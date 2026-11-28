@@ -1,14 +1,14 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-11-28T10:03:38.785464+00:00
+- Generated: 2026-11-28T18:07:56.816989+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 80
 - Feeds OK: 76
-- Total items in window: 268
-- Total clusters raw: 123
+- Total items in window: 266
+- Total clusters raw: 121
 - Total clusters in packet: 55
-- Dropped low score: 68
+- Dropped low score: 66
 - Dropped overflow: 0
 
 ## Cohort metadata
@@ -70,11 +70,6 @@
 
 ## Feed status
 
-- **CrowdStrike** (threat_research_primary)
-  - URL: https://www.crowdstrike.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Microsoft Security Blog** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
@@ -87,6 +82,11 @@
   - In window count: 3
 - **SentinelOne Labs** (threat_research_primary)
   - URL: https://www.sentinelone.com/labs/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **CrowdStrike** (threat_research_primary)
+  - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -110,36 +110,31 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Citizen Lab** (threat_research_primary)
-  - URL: https://citizenlab.ca/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **NCSC UK** (government_authoritative)
-  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
 - **Check Point Research** (threat_research_primary)
   - URL: https://research.checkpoint.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 2
-- **SANS Internet Storm Center** (government_authoritative)
-  - URL: https://isc.sans.edu/rssfeed_full.xml
+- **NCSC UK** (government_authoritative)
+  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 5
+  - Item count: 20
+  - In window count: 2
 - **Kaspersky Securelist** (threat_research_primary)
   - URL: https://securelist.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Volexity** (threat_research_primary)
-  - URL: https://www.volexity.com/feed/
+- **Citizen Lab** (threat_research_primary)
+  - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 0
+  - In window count: 5
+- **SANS Internet Storm Center** (government_authoritative)
+  - URL: https://isc.sans.edu/rssfeed_full.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
 - **ESET WeLiveSecurity** (threat_research_primary)
   - URL: https://www.welivesecurity.com/en/rss/feed/
   - Status: ok
@@ -155,51 +150,56 @@
   - Status: ok
   - Item count: 10
   - In window count: 5
+- **Volexity** (threat_research_primary)
+  - URL: https://www.volexity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Cisco Talos** (threat_research_primary)
   - URL: https://feeds.feedburner.com/feedburner/Talos
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **PortSwigger Research** (offensive_vulnerability_research)
-  - URL: https://portswigger.net/research/rss
+- **Assetnote** (offensive_vulnerability_research)
+  - URL: https://www.assetnote.io/resources/research/rss.xml
   - Status: ok
-  - Item count: 40
+  - Item count: 78
   - In window count: 0
 - **Red Canary** (detection_response_operations)
   - URL: https://redcanary.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Assetnote** (offensive_vulnerability_research)
-  - URL: https://www.assetnote.io/resources/research/rss.xml
+- **PortSwigger Research** (offensive_vulnerability_research)
+  - URL: https://portswigger.net/research/rss
   - Status: ok
-  - Item count: 78
+  - Item count: 40
   - In window count: 0
 - **Exploit-DB** (offensive_vulnerability_research)
   - URL: https://www.exploit-db.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 0
-- **watchTowr Labs** (offensive_vulnerability_research)
-  - URL: https://labs.watchtowr.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
 - **The DFIR Report** (detection_response_operations)
   - URL: https://thedfirreport.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Black Hills Information Security** (detection_response_operations)
-  - URL: https://www.blackhillsinfosec.com/feed/
+- **watchTowr Labs** (offensive_vulnerability_research)
+  - URL: https://labs.watchtowr.com/rss/
   - Status: ok
-  - Item count: 10
+  - Item count: 15
   - In window count: 0
 - **TrustedSec** (detection_response_operations)
   - URL: https://www.trustedsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
+- **Black Hills Information Security** (detection_response_operations)
+  - URL: https://www.blackhillsinfosec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Active Countermeasures** (detection_response_operations)
   - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
@@ -210,8 +210,8 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **GitHub Security Lab** (offensive_vulnerability_research)
-  - URL: https://github.blog/category/security/feed/
+- **SpecterOps** (detection_response_operations)
+  - URL: https://medium.com/feed/specter-ops-posts
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -220,8 +220,13 @@
   - Status: ok
   - Item count: 15
   - In window count: 1
-- **SpecterOps** (detection_response_operations)
-  - URL: https://medium.com/feed/specter-ops-posts
+- **Rapid7** (offensive_vulnerability_research)
+  - URL: https://www.rapid7.com/blog/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 5
+- **GitHub Security Lab** (offensive_vulnerability_research)
+  - URL: https://github.blog/category/security/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -235,41 +240,31 @@
   - Status: ok
   - Item count: 30
   - In window count: 1
-- **Rapid7** (offensive_vulnerability_research)
-  - URL: https://www.rapid7.com/blog/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 5
-- **AWS Security Blog** (cloud_identity_infrastructure)
-  - URL: https://aws.amazon.com/blogs/security/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 15
 - **Permiso Security** (cloud_identity_infrastructure)
   - URL: https://permiso.io/blog/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Trail of Bits** (offensive_vulnerability_research)
-  - URL: https://blog.trailofbits.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Huntress** (detection_response_operations)
-  - URL: https://www.huntress.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 4
-- **Google Project Zero** (offensive_vulnerability_research)
-  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **Sysdig** (detection_response_operations)
   - URL: https://sysdig.com/feed/
   - Status: ok
   - Item count: 100
   - In window count: 1
+- **Huntress** (detection_response_operations)
+  - URL: https://www.huntress.com/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 4
+- **AWS Security Blog** (cloud_identity_infrastructure)
+  - URL: https://aws.amazon.com/blogs/security/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 15
+- **Trail of Bits** (offensive_vulnerability_research)
+  - URL: https://blog.trailofbits.com/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **Cloudflare Security** (cloud_identity_infrastructure)
   - URL: https://blog.cloudflare.com/tag/security/rss/
   - Status: ok
@@ -280,78 +275,78 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Google Cloud Threat Intelligence** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Google DeepMind Blog** (ai_security_agentic_risk)
-  - URL: https://deepmind.google/blog/rss.xml
+- **Google Cloud Threat Intelligence** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
   - Status: ok
-  - Item count: 100
+  - Item count: 20
+  - In window count: 0
+- **Google Project Zero** (offensive_vulnerability_research)
+  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **Chainalysis** (ransomware_ecrime_financial_crime)
+  - URL: https://www.chainalysis.com/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **Coveware** (ransomware_ecrime_financial_crime)
+  - URL: https://www.coveware.com/blog?format=rss
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **OpenSSF Blog** (ai_security_agentic_risk)
+  - URL: https://openssf.org/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 2
 - **Wiz Research** (cloud_identity_infrastructure)
   - URL: https://www.wiz.io/feed/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 6
-- **OpenSSF Blog** (ai_security_agentic_risk)
-  - URL: https://openssf.org/feed/
+- **Google DeepMind Blog** (ai_security_agentic_risk)
+  - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
-  - Item count: 10
+  - Item count: 100
   - In window count: 2
-- **Coveware** (ransomware_ecrime_financial_crime)
-  - URL: https://www.coveware.com/blog?format=rss
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Chainalysis** (ransomware_ecrime_financial_crime)
-  - URL: https://www.chainalysis.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **The Record** (cyber_news_breach_reporting)
   - URL: https://therecord.media/feed
   - Status: ok
   - Item count: 5
   - In window count: 5
-- **Interconnects** (ai_security_agentic_risk)
-  - URL: https://www.interconnects.ai/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - URL: https://www.bleepingcomputer.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 15
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 5
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - URL: https://www.securityweek.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **CyberScoop** (cyber_news_breach_reporting)
-  - URL: https://cyberscoop.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - URL: https://www.bleepingcomputer.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 15
+- **Interconnects** (ai_security_agentic_risk)
+  - URL: https://www.interconnects.ai/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - URL: https://www.securityweek.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 5
+- **CyberScoop** (cyber_news_breach_reporting)
+  - URL: https://cyberscoop.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
@@ -359,27 +354,22 @@
   - URL: https://simonwillison.net/atom/everything/
   - Status: ok
   - Item count: 30
-  - In window count: 17
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
-- **AI Snake Oil** (ai_security_agentic_risk)
-  - URL: https://www.aisnakeoil.com/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
+  - In window count: 18
 - **Dark Reading** (cyber_news_breach_reporting)
   - URL: https://www.darkreading.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 15
-- **Team Cymru** (ransomware_ecrime_financial_crime)
-  - URL: https://www.team-cymru.com/post/rss.xml
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
   - Status: ok
-  - Item count: 100
+  - Item count: 50
   - In window count: 0
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Schneier on Security** (practitioner_analysis)
   - URL: https://www.schneier.com/feed/atom/
   - Status: ok
@@ -390,11 +380,16 @@
   - Status: ok
   - Item count: 15
   - In window count: 2
-- **Reddit r/netsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/netsec/.rss
+- **Team Cymru** (ransomware_ecrime_financial_crime)
+  - URL: https://www.team-cymru.com/post/rss.xml
   - Status: ok
-  - Item count: 0
+  - Item count: 100
   - In window count: 0
+- **AI Snake Oil** (ai_security_agentic_risk)
+  - URL: https://www.aisnakeoil.com/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
 - **Reddit r/cybersecurity** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
@@ -405,11 +400,21 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Reddit r/netsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/netsec/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Reddit r/sysadmin** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/sysadmin/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Graham Cluley** (practitioner_analysis)
+  - URL: https://grahamcluley.com/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 3
 - **Reddit r/msp** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/msp/.rss
   - Status: ok
@@ -425,11 +430,6 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Graham Cluley** (practitioner_analysis)
-  - URL: https://grahamcluley.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 3
 - **Krebs on Security** (practitioner_analysis)
   - URL: https://krebsonsecurity.com/feed/
   - Status: ok
@@ -439,21 +439,21 @@
   - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
   - Item count: 50
-  - In window count: 46
+  - In window count: 43
 - **Infosecurity Magazine** (cyber_news_breach_reporting)
   - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
   - In window count: 28
-- **tl;dr sec** (practitioner_analysis)
-  - URL: https://tldrsec.com/feed.xml
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **Embrace the Red** (ai_security_agentic_risk)
   - URL: https://embracethered.com/blog/index.xml
   - Status: ok
   - Item count: 100
+  - In window count: 0
+- **tl;dr sec** (practitioner_analysis)
+  - URL: https://tldrsec.com/feed.xml
+  - Status: ok
+  - Item count: 20
   - In window count: 0
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
@@ -477,7 +477,7 @@
 - Anchor signal: Palo Alto Networks
 - Theme key: palo-alto-networks
 - Cluster count: 6
-- Article count: 8
+- Article count: 7
 - Cohesion: 0.227
 - Shared strong signals: Palo Alto Networks
 - Member CVEs: (none)
@@ -493,7 +493,6 @@
   - https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/
   - https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html
   - https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/
-  - https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/
   - https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/
   - https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/
   - https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html
@@ -525,27 +524,26 @@
 - Theme key: microsoft-365
 - Cluster count: 4
 - Article count: 4
-- Cohesion: 0.269
+- Cohesion: 0.228
 - Shared strong signals: Microsoft 365
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - threat_categories: phishing_social_eng, credential_theft, zero_day
-  - affected_industries: healthcare, manufacturing_industrial
-  - affected_products: Microsoft 365, GitHub, Microsoft SharePoint
-  - urgency_signals: zero_day
-- Cluster IDs: e43e6a5b14, 9aeb88f9ea, 854fd296d9, 45780f5140
+  - threat_categories: phishing_social_eng
+  - affected_industries: critical_infrastructure, healthcare, manufacturing_industrial
+  - affected_products: Microsoft 365, Google Workspace, Microsoft SharePoint
+- Cluster IDs: 20f6db2b1e, e43e6a5b14, 9aeb88f9ea, 45780f5140
 - Links:
+  - https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
   - https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
   - https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365
-  - https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/
   - https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html
 
 ### ShinyHunters targeting Palo Alto Networks
 - Anchor signal: ShinyHunters
 - Theme key: shinyhunters
 - Cluster count: 3
-- Article count: 11
+- Article count: 10
 - Cohesion: 0.317
 - Shared strong signals: ShinyHunters
 - Member CVEs: (none)
@@ -561,7 +559,6 @@
   - https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/
   - https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html
   - https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/
-  - https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/
   - https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/
   - https://risky.biz/RBNEWS639/
   - https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
@@ -603,6 +600,23 @@
 - Links:
   - https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html
   - https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp
+
+### CVE-2026-129243 exploitation activity
+- Anchor signal: CVE-2026-129243
+- Theme key: cve-2026-129243
+- Cluster count: 2
+- Article count: 2
+- Cohesion: 0.231
+- Shared strong signals: CVE-2026-129243
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - cve_ids: CVE-2026-120705, CVE-2026-129243, CVE-2026-129244, CVE-2026-129245
+  - urgency_signals: preauth_unauth
+- Cluster IDs: 40fc3a3950, 1fd69b6fe4
+- Links:
+  - https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html
+  - https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/
 
 ### CVE-2026-129245 exploitation activity
 - Anchor signal: CVE-2026-129245
@@ -655,23 +669,6 @@
   - https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html
   - https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/
 
-### CVE-2026-129243 exploitation activity
-- Anchor signal: CVE-2026-129243
-- Theme key: cve-2026-129243
-- Cluster count: 2
-- Article count: 2
-- Cohesion: 0.231
-- Shared strong signals: CVE-2026-129243
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - cve_ids: CVE-2026-120705, CVE-2026-129243, CVE-2026-129244, CVE-2026-129245
-  - urgency_signals: preauth_unauth
-- Cluster IDs: 40fc3a3950, 1fd69b6fe4
-- Links:
-  - https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html
-  - https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/
-
 ### web shell backdoor targeting Android
 - Anchor signal: Android
 - Theme key: android
@@ -691,24 +688,23 @@
   - https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/
   - https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/
 
-### CVE-2026-133968 exploitation activity
-- Anchor signal: CVE-2026-133968
-- Theme key: cve-2026-133968
+### WordPress vulnerability activity
+- Anchor signal: WordPress
+- Theme key: wordpress
 - Cluster count: 2
-- Article count: 3
-- Cohesion: 0.5
-- Shared strong signals: CVE-2026-133968
+- Article count: 4
+- Cohesion: 0.2
+- Shared strong signals: WordPress
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - threat_categories: zero_day
-  - affected_industries: healthcare, education
-  - cve_ids: CVE-2026-133968
-  - urgency_signals: zero_day
-- Cluster IDs: 8ca64448a3, 97d0321d69
+  - affected_products: OpenAI/ChatGPT, WordPress
+- Cluster IDs: fea37b2ee2, 80fa76093a
 - Links:
-  - https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html
-  - https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html
+  - https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/
+  - https://www.wiz.io/blog/wiz-openai-codex-integration
+  - https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/
+  - https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html
 
 ## Forward signals
 
@@ -766,7 +762,7 @@
   - Prior top products: Android, Cisco, GitHub
 
 ### Persistence (7)
-- actor_attribution: ShinyHunters (weeks observed: 14, cluster 1fd69b6fe4)
+- actor_attribution: ShinyHunters (weeks observed: 13, cluster 1fd69b6fe4)
 - actor_attribution: Salt Typhoon (weeks observed: 8, cluster 8274ad1bd4)
 - actor_attribution: LockBit (weeks observed: 8, cluster 7511eed480)
 - cve_ids: CVE-2026-84869 (weeks observed: 5, cluster ba1bc3518e)
@@ -972,7 +968,7 @@ Blog FastX in a Box: Using Docker to Find Where a Pre-Auth RCE Lived (and How It
   - Link: https://trustedsec.com/blog/fastx-in-a-box
   - Summary: <p>The pre-auth RCE worked on the engagement; it didn’t work in the lab. In this blog, we use Docker to track down why, mapping which FastX builds are affected and where the bug stopped.</p>
 
-### Cluster be34119f4f — score 24
+### Cluster be34119f4f — score 23
 
 - Title: Unpatched Cacti zero-day with public PoC gives remote code execution
 - Source: BleepingComputer (cyber_news_breach_reporting)
@@ -1651,47 +1647,6 @@ Infosecurity Magazine Home » News » OpenAI and Cisco Release Open-Source Tool 
   - Link: https://www.wiz.io/blog/wiz-openai-codex-integration
   - Summary: Bringing cloud security intelligence to AI-driven vulnerability investigation and code remediation.
 
-### Cluster 016cd1a6ec — score 11
-
-- Title: Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
-- Source: BleepingComputer (cyber_news_breach_reporting)
-- Published: 2026-11-27T15:00:10+00:00
-- Link: https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- urgency_signals: no_patch_yet
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- urgency_signals: no_patch_yet
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
-```
-
-#### Full body
-
-```
-Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs Sponsored by ISPsystem November 27, 2026 10:00 AM 0 When discussing IT infrastructure security, the focus is usually on firewalls, EDR, backup, vulnerability management, and network segmentation. However, all of them are effective only under one condition — if the infrastructure itself is under control. Incidents often begin not with the exploitation of a vulnerability or bypassing protection systems, but with shortcomings in basic infrastructure management. Every virtual machine, server, access, and IP address must have an owner, a lifetime, and a controlled path for creation and deletion. When management processes are opaque, the infrastructure itself becomes a source of information security risks, and security tools have to operate over an unknown environment and merely contain the consequences. This principle is equally critical for enterprise companies and service providers — regardless of whether the platform serves internal services, development teams, or external customers, a loss of control over administration can lead to the compromise of the entire environment. Why Security Grows Out of Manageability In modern IT infrastructure, hundreds of systems run on the same resources, and the environment itself is constantly changing — dozens of services are created, scaled, and deleted daily. In such conditions, provisioning comes to the fore. Deploying a new virtual machine without a regulation and recording the owner leaves "forgotten" VMs in the environment. They do not receive updates, fall out of monitoring, and become an easy entry point for an attacker. Centralized access management is no less critical. The platform must delineate the rights of users and administrators and record all operations; otherwise, excessive rights accumulate, allowing attackers to move laterally across the network. We should not forget about the isolation of environments — the resources of different customers at a hosting provider, or internal systems, external services, and development environments in corporate IT infrastructure. If isolation is violated, an incident in the test environment can affect business-critical services. All this is impossible without lifecycle control — linking capacity allocation to billing, quotas, and timely deletion of resources, so that outdated accounts and "abandoned" IP addresses do not remain in the network. Finally, manageability is impossible without accurate accounting of the physical layer: the appearance, decommissioning, and movement of servers between racks and sites. Inaccurate accounting generates unaccounted servers and loss of control over security configurations. Therefore, the foundation of information security is the transparency of resource management throughout their entire lifecycle. Bring Virtualization and Infrastructure Management Under Control ISPsystem brings VM management, physical infrastructure inventory, and resource lifecycle workflows together in one environment. See how VMmanager, DCImanager, and BILLmanager help teams gain visibility and control across their IT infrastructure. Explore ISPsystem Migration from VMware and the Change in the Management Model Broadcom's change in licensing policy forced companies to reconsider their infrastructure strategies and look for alternatives to VMware — for example, considering Proxmox VE, OpenStack, and other open-source solutions. However, migrating to a new platform requires more than just the correct transfer of virtual machines. Over the years of working with VMware, many have become accustomed to perceiving it as a single whole — virtualization, resource management, access, automation, and accounting. When migrating to another stack, it quickly becomes clear that virtualization is not equal to infrastructure management: the hypervisor is just one element, and the remaining functions have to be assembled from several independent solutions. Proxmox and OpenStack solve virtuali
-```
-
-#### Corroborating sources (1)
-
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
-  - Published: 2026-11-27T15:00:10+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
-  - Summary: Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
-
 ### Cluster 9a9f7eb13e — score 11
 
 - Title: Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers
@@ -2196,6 +2151,135 @@ Oh, is it Thanksgiving? I hadn’t noticed! By David J. Bianco Wednesday, Novemb
   - Link: https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/
   - Summary: In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).
 
+### Cluster a2f20c46f9 — score 10
+
+- Title: College Board confirms data breach after unauthorized password changes
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-11-28T17:45:59+00:00
+- Link: https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: data_breach
+- affected_industries: education, financial_services
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: data_breach
+- affected_industries: financial_services, education
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+```
+
+#### Full body
+
+```
+College Board confirms data breach after unauthorized password changes By Lawrence Abrams November 28, 2026 12:45 PM 0 College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. College Board is a nonprofit organization that provides college admissions and financial aid services to millions of students. The organization creates and administers the SAT and Advanced Placement (AP) exams, provides students with access to their exam scores, and operates the CSS Profile and Institutional Documentation Service (IDOC), which colleges and universities use to evaluate students' eligibility for financial aid. In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid. "Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide," reads College Board's security update . "While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid." College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems. The intrusion allowed the threat actors to initiate password resets for some users and access basic account information submitted during account registration, such as names and email addresses. While the investigation is still in its early stages, College Board told BleepingComputer the breach affects only a small portion of its total user base and is working with third-party cybersecurity experts to determine the full scope of the attack. College Board also told BleepingComputer that a third-party vendor that stores submitted financial aid information suffered a separate security breach at the same time, believed to be linked to the attack on College Board. An investigation is underway to determine what information was accessed during this breach. The organization says it took action to protect users after detecting the security incident and implemented additional security protections. While existing users can still access their accounts, College Board has temporarily turned off new account registrations and access to its CSS Profile service. The organization confirmed to BleepingComputer that its repository of test scores and exam questions remains secure and was not accessed during the attack. College Board also said it has not been contacted by any threat actors regarding the attack, and BleepingComputer has not seen any threat groups claim responsibility for the breach. If you have any information regarding this incident or other undisclosed attacks, you can contact us confidentially via Signal at 646-961-3731 or at tips@bleepingcomputer.com. Students report unauthorized password changes The unauthorized password changes were first reported on Thanksgiving, with a parent contacting BleepingComputer on Friday to report that their son had received an email from College Board the previous day notifying him that his account password had been changed from a device in North Bergen, New Jersey. The student had not initiated the password change but was able to regain access to his account and reset his password. Multiple students also reported similar unauthorized password changes on Reddit , with the password change notifications shown as being done from the same location in New Jersey. Some students reported that they could no longer log in using their original passwords or perform a manual password rese
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: College Board confirms data breach after unauthorized password changes
+  - Published: 2026-11-28T17:45:59+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+  - Summary: College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+
+### Cluster 20f6db2b1e — score 10
+
+- Title: Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-11-28T15:32:49+00:00
+- Link: https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: phishing_social_eng
+- affected_industries: critical_infrastructure
+- affected_products: Fortinet, Google Workspace, Microsoft 365
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: phishing_social_eng
+- affected_industries: critical_infrastructure
+- affected_products: Fortinet, Microsoft 365, Google Workspace
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
+```
+
+#### Full body
+
+```
+Q-Dir and DesktopOK Windows utilities compromised to push Python RAT By Bill Toulas November 28, 2026 10:32 AM 0 Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer. Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution. Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators. Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations. Downloaded archive which contains the RAT payload Source: ASEC “Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report . “Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.” ASEC lists the following release versions as impacted: Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0 DesktopOK version 12.82.0.0 and 12.85.0.0 The security researchers said that not all listed versions were infected and shared SHA-256 hashes to help users distinguish legitimate from malicious installers. However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use. The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices. It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device. ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye. This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected. Attack chain Source: ASEC ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed. Users are advised to check their downloads against the SHA-256 published on the official download page. The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication. BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan. Related Articles: NIKKE PC game launcher hacked to spread remote access, data-stealing ma
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+  - Published: 2026-11-28T15:32:49+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+  - Summary: Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
+
+### Cluster 016cd1a6ec — score 10
+
+- Title: Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-11-27T15:00:10+00:00
+- Link: https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
+```
+
+#### Full body
+
+```
+Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs Sponsored by ISPsystem November 27, 2026 10:00 AM 0 When discussing IT infrastructure security, the focus is usually on firewalls, EDR, backup, vulnerability management, and network segmentation. However, all of them are effective only under one condition — if the infrastructure itself is under control. Incidents often begin not with the exploitation of a vulnerability or bypassing protection systems, but with shortcomings in basic infrastructure management. Every virtual machine, server, access, and IP address must have an owner, a lifetime, and a controlled path for creation and deletion. When management processes are opaque, the infrastructure itself becomes a source of information security risks, and security tools have to operate over an unknown environment and merely contain the consequences. This principle is equally critical for enterprise companies and service providers — regardless of whether the platform serves internal services, development teams, or external customers, a loss of control over administration can lead to the compromise of the entire environment. Why Security Grows Out of Manageability In modern IT infrastructure, hundreds of systems run on the same resources, and the environment itself is constantly changing — dozens of services are created, scaled, and deleted daily. In such conditions, provisioning comes to the fore. Deploying a new virtual machine without a regulation and recording the owner leaves "forgotten" VMs in the environment. They do not receive updates, fall out of monitoring, and become an easy entry point for an attacker. Centralized access management is no less critical. The platform must delineate the rights of users and administrators and record all operations; otherwise, excessive rights accumulate, allowing attackers to move laterally across the network. We should not forget about the isolation of environments — the resources of different customers at a hosting provider, or internal systems, external services, and development environments in corporate IT infrastructure. If isolation is violated, an incident in the test environment can affect business-critical services. All this is impossible without lifecycle control — linking capacity allocation to billing, quotas, and timely deletion of resources, so that outdated accounts and "abandoned" IP addresses do not remain in the network. Finally, manageability is impossible without accurate accounting of the physical layer: the appearance, decommissioning, and movement of servers between racks and sites. Inaccurate accounting generates unaccounted servers and loss of control over security configurations. Therefore, the foundation of information security is the transparency of resource management throughout their entire lifecycle. Bring Virtualization and Infrastructure Management Under Control ISPsystem brings VM management, physical infrastructure inventory, and resource lifecycle workflows together in one environment. See how VMmanager, DCImanager, and BILLmanager help teams gain visibility and control across their IT infrastructure. Explore ISPsystem Migration from VMware and the Change in the Management Model Broadcom's change in licensing policy forced companies to reconsider their infrastructure strategies and look for alternatives to VMware — for example, considering Proxmox VE, OpenStack, and other open-source solutions. However, migrating to a new platform requires more than just the correct transfer of virtual machines. Over the years of working with VMware, many have become accustomed to perceiving it as a single whole — virtualization, resource management, access, automation, and accounting. When migrating to another stack, it quickly becomes clear that virtualization is not equal to infrastructure management: the hypervisor is just one element, and the remaining functions have to be assembled from several independent solutions. Proxmox and OpenStack solve virtuali
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
+  - Published: 2026-11-27T15:00:10+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
+  - Summary: Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
+
 ### Cluster c5b181304a — score 10
 
 - Title: 13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps
@@ -2246,8 +2330,8 @@ Cybersecurity researchers have discovered 13 malicious NuGet packages that are d
 - Published: 2026-11-24T13:28:21+00:00
 - Link: https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html
 - Fetch status: ok
-- Member count: 3
-- Corroborating source count: 3
+- Member count: 2
+- Corroborating source count: 2
 - Strong signals: Okta, ShinyHunters
 
 #### Cluster taxonomy (union across members)
@@ -2255,7 +2339,7 @@ Cybersecurity researchers have discovered 13 malicious NuGet packages that are d
 - actor_attribution: ShinyHunters, UNC6671
 - affected_industries: financial_services, healthcare, legal_professional, retail_ecommerce
 - affected_products: Okta, Palo Alto Networks
-- content_type: incident_report, news_report
+- content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
@@ -2278,7 +2362,7 @@ A threat cluster previously assessed to be affiliated with the ShinyHunters exto
 Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site  Ravie Lakshmanan  Nov 24, 2026 Cybercrime / Identity Security A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION , according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053 , is characterized by the use of voice phishing (aka vishing) attacks to trick targets into entering credentials in phishing pages and approving multi-factor authentication (MFA). Okta said it's been tracking the group since March 2026. The identity and access management provider said targets of this cluster previously had stolen data published to the ShinyHunters data leak site (DLS). However, as of November 16, 2026, a new data leak site operating under the name INCEPTION has listed the data siphoned from O-UNC-053 targets. "While this threat cluster has changed their brand affiliation, the operators remain active in targeting organizations with voice phishing attacks and account takeovers resulting in data theft and extortion," Okta researchers Moussa Diallo and Katie Nickels said in a report shared with The Hacker News. Social engineering and credential harvesting attacks mounted by O-UNC-053 have targeted a broad range of sectors, including technology, healthcare, biotechnology, financial services, insurance, entertainment, gaming, retail, transportation, hospitality, and legal. Similar to O-UNC-066 and UNC6671 , the newly identified cluster also relies on a phishing kit to intercept authentication flows and capture a user's credentials and MFA codes. However, the kit is not designed to bypass phishing-resistant methods like passkeys and Okta FastPass. "While interacting with targeted users on the phone, the operators socially engineer them into sharing factors like one-time passcodes and approving push notifications," Okta said. "If successful, the operators gain access to SaaS applications and exfiltrate sensitive data, which is often used to extort targets under the threat of releasing it on a data leak site." Domains created by the group are registered through NiceNIC, Spaceship, Tucows, and NameSilo, with the domain names using the following patterns - legal-<target>[.]com legaldept-<target>[.]com <target>[.]legal <target>-legal[.]com The use of "legal" themes in these attacks is said to have started in October 2026, and is often registered on or within a day of a campaign starting. Prior campaign waves have employed help desk-, support-, and claims-related themes for the registered domains. These findings also dovetail with an alert from Palo Alto Networks Unit 42, which has warned of widespread vishing activity using legal-themed domains that either begin with "legal-" or end with "-legal" using the ".com" top-level domain. More than 70 such domains have been observed since October 2026, it said, adding each domain is specifically created for an intended target operating in different industries, like cryptocurrency, financial services, healthcare, high technology, and hospitality, among others. "Registered in rapid evening batches and shielded behind Cloudflare, these web-only domains deploy a filtered kit that delivers tailored content to intended victims while routing visitors it is not configured to attack to the targeted organization's legitimate Okta or NetIQ sign-in flow," ReversingLabs researcher Robert Simmons said . Some of the confirmed domains linked to the activity are listed below - legal-pepsico[.]com legal-paychex[.]com legal-duolingo[.]com activisionblizzard-legal[.]com legal-westernunion[.]com legal-dropbox[.]com legal-indeed[.]com legal-creditkarma[.]com legal-amd[.]com legal-grubhub[.]com legal-twitch[.]tv The crux of the campaign is to tailor the landing page to the specific identity provider of the target, while filtering unwanted visitors and forwarding them to the organization's authentication infrastructur
 ```
 
-#### Corroborating sources (3)
+#### Corroborating sources (2)
 
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
@@ -2290,11 +2374,6 @@ Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
   - Published: 2026-11-24T16:30:00+00:00
   - Link: https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/
   - Summary: Okta and ReversingLabs linked Inception to an SSO vishing campaign targeting employee credentials
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Fake paid expert interviews impersonate brands to steal Google logins
-  - Published: 2026-11-26T17:15:27+00:00
-  - Link: https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/
-  - Summary: An ongoing phishing campaign dubbed "GoodGuys" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]
 
 ### Cluster 8ca64448a3 — score 10
 
@@ -2538,53 +2617,6 @@ When I asked Claude to write the blog post below, I already knew what was in the
   - Link: https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/
   - Summary: When I asked Claude to write the blog post below, I already knew what was in the messages it would read. Hundreds of emails back and forth with companies that had had data breaches, and some very common patterns. I knew the emails contained standoffish behaviour, deliberate delays, heavy involvement
 
-### Cluster 9d0dd5df74 — score 9
-
-- Title: FIFA Confirms Cyber-Attack, Personal and Business Information Compromised
-- Source: Infosecurity Magazine (cyber_news_breach_reporting)
-- Published: 2026-11-27T10:30:00+00:00
-- Link: https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: data_breach, ransomware_extortion
-- affected_industries: education, financial_services, government, legal_professional
-- affected_products: GitHub, OpenAI/ChatGPT
-- urgency_signals: no_patch_yet
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, data_breach
-- affected_industries: financial_services, government, education, legal_professional
-- affected_products: GitHub, OpenAI/ChatGPT
-- urgency_signals: no_patch_yet
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”
-```
-
-#### Full body
-
-```
-Infosecurity Magazine Home » News » FIFA Confirms Cyber-Attack, Personal and Business Information Compromised FIFA Confirms Cyber-Attack, Personal and Business Information Compromised News 27 November 2026 Written by Kevin Poireault Reporter , Infosecurity Magazine Follow @Kpoireault Connect on LinkedIn FIFA has confirmed a cyber-attack where hackers gained access to a “limited set of personal and business information.” The world football's governing body told Associated Press on November 26 that it is “working closely with the relevant authorities, including law enforcement.” "FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. Such actions constitute a serious and unacceptable violation of privacy and can have significant consequences for the individuals concerned,” a FIFA spokesperson told the press agency. Cybercriminals Claim 12 GB FIFA Data Theft in Extortion Attempt On November 20, a group calling itself the Handsome Boy Hacking Club (HBHC) claimed that it had stolen more than 12 GB of data from FIFA and was trying to extort the organization. The group claimed the files were extracted from FIFA's Microsoft environment and internal governance systems. Data allegedly exposed include identity and immigration documents, executive information, financial records, legal documents, internal governance records and screenshots. FIFA has not confirmed any of the HBHC claims. On November 21, it was reported that the HBHC group published the stolen data on a cybercriminal forum. HBHC is an emerging cybercriminal group, with its first victim published on November 19 on its data leak site. The FIFA incident comes a few days after Spain’s top professional football league LaLiga revealed a data breach which resulted in the compromise of fans’ personal data. You may also like Colt Admits Customer Data Likely Stolen in Cyber-Attack News 21 August 2025 South Carolina School District Data Breach Affects 31,000 People News 5 September 2025 Ransomware Attacks Reach Record High for 2026 News 23 September 2026 Staffing Company Manpower Discloses Data Breach News 13 August 2025 French Football Federation Suffers Data Breach News 28 November 2025 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice 1Password Hit by Backend Breach via Hijacked Employee GitHub Account News 26 November 2026 1 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 2 Ransomware Attacks Surge 23% in October Following Record Quarter News 25 November 2026 3 NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools News 25 November 2026 4 US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches News 25 November 2026 5 Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test News 24 November 2026 6 Critical Cisco Expressway Flaw Exploited in Attacks News 23 November 2026 1 Rakuten Securities Breach Could Impact 15 Million Customers News 19 November 2026 2 JPMorgan Confirms Customer Data Breach Following Third-Party Compromise News 20 November 2026 3 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 4 Suspected North Korea-Aligned Group Hides C2 on Solana Blockchain News 20 November 2026 5 OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems News 24 November 2026 6 Your Vendor’s Outage Is Your Incident: Managing Third-Party Risk Beyond The Spreadsheet Webinar 13:00 — 14:00, 19 November 2026 1 See What Attackers See: A Unified Approach to Validating Security Exposure Webinar 15:00 — 16:00, 29 October 2026 2 Fix What Matters: A Risk-Based Approach to Vulnerability Remediation Webinar 15:00 — 16:00, 22 October 2026 3 Who Authorized That Agent? Enforcing AI Authority Before the Action Webinar 15:00 — 16:00, 8 October 2026 4 Your Security Awareness Programme Isn't Failing, It's Just Not Relevant Webinar 15:00 — 16:00, 17 September 20
-```
-
-#### Corroborating sources (1)
-
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - Title: FIFA Confirms Cyber-Attack, Personal and Business Information Compromised
-  - Published: 2026-11-27T10:30:00+00:00
-  - Link: https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/
-  - Summary: A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”
-
 ### Cluster 9aeb88f9ea — score 8
 
 - Title: Three Attacks, Zero Exploits in Microsoft 365
@@ -2629,51 +2661,6 @@ Home Blog Three Attacks, Zero Exploits: When the Victim Does the Attacker's Job 
   - Published: 2026-11-25T08:00:00+00:00
   - Link: https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365
   - Summary: Learn how three real-world attacks turn ordinary user actions into full Microsoft 365 compromise, and what to fix before they land in your inbox.
-
-### Cluster 854fd296d9 — score 8
-
-- Title: Remus malware steals Gmail messages via fake Google Sheets extension
-- Source: BleepingComputer (cyber_news_breach_reporting)
-- Published: 2026-11-26T15:23:28+00:00
-- Link: https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: credential_theft, phishing_social_eng, zero_day
-- affected_products: GitHub, Microsoft 365, PyPI
-- urgency_signals: zero_day
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng, credential_theft, zero_day
-- affected_products: GitHub, PyPI, Microsoft 365
-- urgency_signals: zero_day
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]
-```
-
-#### Full body
-
-```
-Remus malware steals Gmail messages via fake Google Sheets extension By Bill Toulas November 26, 2026 10:23 AM 0 The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. On November 8, the Remus infostealer developer started advertising the alleged Gmail zero-day flaw that allowed the malware to collect emails even if victims changed their passwords and revoked all sessions. Threat intelligence company Hudson Rock investigated the claims but came to inconclusive results. The researchers noted that evidence from the malware customers matched the seller's pitch, although there was no technical proof that a zero-day vulnerability was being exploited. Remus stealer panel Source: GenDigital GenDigital and Invoke RE researchers published their independent findings yesterday, explaining that the advertised “zero-day” was just a malicious Chrome extension installed on the victims' browsers. The extension is designed to steal unread emails from signed-in Gmail accounts. It can also survive password changes and session revocations because it remains installed in the victim's Chrome browser. Its access to Gmail stops when the active session ends, and resumes again when the victim signs back in. GenDigital discovered the extension after reverse-engineering the Remus infostealer. The researchers found no trace of an email-stealing module, suggesting that the functionality is implemented via an add-on. “In a nutshell, the loaded module is a native DLL whose sole purpose is to install a malicious extension into Google Chrome, which, notably, is the only browser it targets,” GenDigital explains . “The extension itself is bundled directly inside the DLL, stored as an unencrypted ZIP archive in its .rdata section.” GenDigital explains that Chrome versions 137 and later removed a command-line option that allowed malware to load extensions. Remus takes a complex route to overcome this restriction, editing the victim’s Chrome profile to register the malicious extension and then enabling ‘Developer Mode’ in the browser, which is required to run unpacked extensions. The extension uses the name “Google Sheets,” copies the description of Google Docs Offline, and requests access to all websites. Installed malicious extension Source: GenDigital Once active in the browser, it checks for unread emails every minute across up to 10 account slots and retrieves them in full, in raw format. The extension sends the email subject, message body, sender, and victim’s email address to its command-and-control server, along with a campaign identifier. Email theft Source: GenDigital Failed uploads are queued and retried, while a local record helps the extension keep track of what has succeeded so it doesn’t send duplicates. Although the extension also parses attachment filenames, it does not send those to its operators, so this feature may not be fully implemented yet. To defend against this threat, users are advised to download software only from trusted sources and scrutinize “chrome://extensions” for rogue installations or unexpected activation of Developer Mode. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan. Related Articles: SYS010 malware abuses browser management to spy on Gmail, Outlook Fake security tools on GitHub push backdoors and infostealers Vercel rolls out new protection against stolen session cookie attacks LiteLLM release pipeline hacked to distribute info-stealer malware Microsoft’s Agent Framework PyPI package compromised to steal credentials
-```
-
-#### Corroborating sources (1)
-
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Remus malware steals Gmail messages via fake Google Sheets extension
-  - Published: 2026-11-26T15:23:28+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/
-  - Summary: The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]
 
 ### Cluster 843767485f — score 8
 
@@ -2827,6 +2814,45 @@ Advertisement Get our latest cybersecurity news first on Google. Click here! Clo
   - Link: https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html
   - Summary: WordPress has removed six WordPress plugins developed by WP Connect after they were backdoored on November 22, 2026, to enable arbitrary code execution on sites that have them installed, following a suspected compromise of the developer's account. The WordPress plugins team has proactively detected and blocked the threat before it could be officially released. Visiting each plugin listing now
 
+### Cluster 624ff65f75 — score 8
+
+- Title: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
+- Source: Dark Reading (cyber_news_breach_reporting)
+- Published: 2026-11-23T16:17:21+00:00
+- Link: https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes
+- Fetch status: fetch_failed:HTTPError
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: zero_day
+- affected_industries: education, healthcare
+- urgency_signals: zero_day
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: zero_day
+- affected_industries: healthcare, education
+- urgency_signals: zero_day
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.
+```
+
+#### Corroborating sources (1)
+
+- **Dark Reading** (cyber_news_breach_reporting)
+  - Title: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
+  - Published: 2026-11-23T16:17:21+00:00
+  - Link: https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes
+  - Summary: A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.
+
 ### Cluster c138cdea59 — score 8
 
 - Title: Flight Centre Travel Group warns of customer data breach involving some passport details
@@ -2869,45 +2895,6 @@ Sinisa Markovic , Managing Editor, Help Net Security November 27, 2026 Share Fli
   - Published: 2026-11-27T09:31:44+00:00
   - Link: https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/
   - Summary: Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed. In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents. Flight bookings … More → The post Flight Centre Travel Group warns of customer data breach involving some passport details appeared first on Help Net Security .
-
-### Cluster 624ff65f75 — score 8
-
-- Title: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
-- Source: Dark Reading (cyber_news_breach_reporting)
-- Published: 2026-11-23T16:17:21+00:00
-- Link: https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes
-- Fetch status: fetch_failed:HTTPError
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: zero_day
-- affected_industries: education, healthcare
-- urgency_signals: zero_day
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: zero_day
-- affected_industries: healthcare, education
-- urgency_signals: zero_day
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.
-```
-
-#### Corroborating sources (1)
-
-- **Dark Reading** (cyber_news_breach_reporting)
-  - Title: AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes
-  - Published: 2026-11-23T16:17:21+00:00
-  - Link: https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes
-  - Summary: A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.
 
 ### Cluster 45780f5140 — score 8
 
@@ -2956,52 +2943,52 @@ Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Exto
   - Link: https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html
   - Summary: Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to "numerous waves of vishing attacks" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Australia. Other targets include construction,
 
-### Cluster 97d0321d69 — score 8
+### Cluster 9d0dd5df74 — score 8
 
-- Title: Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access
-- Source: The Hacker News (cyber_news_breach_reporting)
-- Published: 2026-11-21T11:03:17+00:00
-- Link: https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html
+- Title: FIFA Confirms Cyber-Attack, Personal and Business Information Compromised
+- Source: Infosecurity Magazine (cyber_news_breach_reporting)
+- Published: 2026-11-27T10:30:00+00:00
+- Link: https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, zero_day
-- affected_industries: education, government, healthcare
-- cve_ids: CVE-2026-133968
-- urgency_signals: zero_day
-- content_type: news_report
+- threat_categories: data_breach, ransomware_extortion
+- affected_industries: education, financial_services, government, legal_professional
+- affected_products: GitHub, OpenAI/ChatGPT
+- urgency_signals: no_patch_yet
+- content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: zero_day, apt_espionage
-- affected_industries: healthcare, government, education
-- cve_ids: CVE-2026-133968
-- urgency_signals: zero_day
-- content_type: news_report
+- threat_categories: ransomware_extortion, data_breach
+- affected_industries: financial_services, government, education, legal_professional
+- affected_products: GitHub, OpenAI/ChatGPT
+- urgency_signals: no_patch_yet
+- content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,
+A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”
 ```
 
 #### Full body
 
 ```
-Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access  Ravie Lakshmanan  Nov 21, 2026 Artificial Intelligence / Cyber Espionage Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label , an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup, which runs with no login enabled. The maintainers have merged a fix in the source code, but there is still no fixed version to install. MONAI Label is a server that research teams use to label medical scans and train imaging models; it is a separate program from the broader MONAI framework. The weakness is a path-traversal flaw in the parts of the server that store uploaded images and labels. A file identifier supplied by the caller is appended to the storage folder and written to disk without checking that the result remains within that folder. The server writes with the privileges of the account it runs under, so an attacker cannot write anywhere on the machine, but a writable code or settings location can open a path to running code. Authentication is off by default, so any client that can reach the server over the network can set off the write. Versions 0.8.5 and earlier are affected. Amazon reconstructed the intrusion after finding the operator's own Cairn control panel sitting on the internet without a password. Cairn is an open-source framework that runs AI agents as automated penetration testers, and the exposed panel revealed the agents' task settings, prompts, and run history. Over about 48 hours in September, the agents mapped the application's interface and reached the point of writing files to the server in roughly 11 minutes, the company said in its incident report . The agents worked with little step-by-step direction. The operator set the goal of getting shell access and chose the targets, and the agents selected the methods themselves, according to the company. Investigators tie the campaign to a China-linked actor with moderate confidence, pointing to Simplified Chinese prompts, China Standard Time settings, and targets likely of interest to China. They did not connect the work to a named group or establish that a government was behind it. A root shell came later, and not within those 11 minutes. In a separate session, the agents used the same flaw to plant a file that Python runs automatically at startup. They then triggered a training feature that started a new Python process, which loaded that file and connected back to the attacker as root. That root access was on one university server, and whether another MONAI Label system would give the same result depends on how it is run and what its service account can do. In a later session, the operator handed the agents a tunnel into a second university network running the same software. Amazon believes the network was broken into in the same way but has not confirmed the second compromise. The maintainers confirmed the flaw and merged the source fix on October 19, which forces uploads to resolve inside the approved folders and rejects empty names or names that begin with a dot. Their security advisory , published earlier this week, still lists no patched version and says the correction will arrive in a future release. The newest release listing remains 0.8.5, which dates to 2024. A merged fix in source code is not the same as a package you can install. The flaw is now listed in the CVE record as CVE-2026-133968, published this week and rated 9.8 out of 10, a critical score. The project's advisory still shows no CVE assigned, which is a lag in updating that page, not a sign of a second flaw. What to Do Now With no fixed release available, the practical steps are to cut off exposure and limit what a compromised
+Infosecurity Magazine Home » News » FIFA Confirms Cyber-Attack, Personal and Business Information Compromised FIFA Confirms Cyber-Attack, Personal and Business Information Compromised News 27 November 2026 Written by Kevin Poireault Reporter , Infosecurity Magazine Follow @Kpoireault Connect on LinkedIn FIFA has confirmed a cyber-attack where hackers gained access to a “limited set of personal and business information.” The world football's governing body told Associated Press on November 26 that it is “working closely with the relevant authorities, including law enforcement.” "FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. Such actions constitute a serious and unacceptable violation of privacy and can have significant consequences for the individuals concerned,” a FIFA spokesperson told the press agency. Cybercriminals Claim 12 GB FIFA Data Theft in Extortion Attempt On November 20, a group calling itself the Handsome Boy Hacking Club (HBHC) claimed that it had stolen more than 12 GB of data from FIFA and was trying to extort the organization. The group claimed the files were extracted from FIFA's Microsoft environment and internal governance systems. Data allegedly exposed include identity and immigration documents, executive information, financial records, legal documents, internal governance records and screenshots. FIFA has not confirmed any of the HBHC claims. On November 21, it was reported that the HBHC group published the stolen data on a cybercriminal forum. HBHC is an emerging cybercriminal group, with its first victim published on November 19 on its data leak site. The FIFA incident comes a few days after Spain’s top professional football league LaLiga revealed a data breach which resulted in the compromise of fans’ personal data. You may also like Colt Admits Customer Data Likely Stolen in Cyber-Attack News 21 August 2025 South Carolina School District Data Breach Affects 31,000 People News 5 September 2025 Ransomware Attacks Reach Record High for 2026 News 23 September 2026 Staffing Company Manpower Discloses Data Breach News 13 August 2025 French Football Federation Suffers Data Breach News 28 November 2025 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice 1Password Hit by Backend Breach via Hijacked Employee GitHub Account News 26 November 2026 1 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 2 Ransomware Attacks Surge 23% in October Following Record Quarter News 25 November 2026 3 NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools News 25 November 2026 4 US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches News 25 November 2026 5 Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test News 24 November 2026 6 Critical Cisco Expressway Flaw Exploited in Attacks News 23 November 2026 1 Rakuten Securities Breach Could Impact 15 Million Customers News 19 November 2026 2 JPMorgan Confirms Customer Data Breach Following Third-Party Compromise News 20 November 2026 3 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 4 Suspected North Korea-Aligned Group Hides C2 on Solana Blockchain News 20 November 2026 5 OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems News 24 November 2026 6 Your Vendor’s Outage Is Your Incident: Managing Third-Party Risk Beyond The Spreadsheet Webinar 13:00 — 14:00, 19 November 2026 1 See What Attackers See: A Unified Approach to Validating Security Exposure Webinar 15:00 — 16:00, 29 October 2026 2 Fix What Matters: A Risk-Based Approach to Vulnerability Remediation Webinar 15:00 — 16:00, 22 October 2026 3 Who Authorized That Agent? Enforcing AI Authority Before the Action Webinar 15:00 — 16:00, 8 October 2026 4 Your Security Awareness Programme Isn't Failing, It's Just Not Relevant Webinar 15:00 — 16:00, 17 September 20
 ```
 
 #### Corroborating sources (1)
 
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access
-  - Published: 2026-11-21T11:03:17+00:00
-  - Link: https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html
-  - Summary: Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server's storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - Title: FIFA Confirms Cyber-Attack, Personal and Business Information Compromised
+  - Published: 2026-11-27T10:30:00+00:00
+  - Link: https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/
+  - Summary: A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”
 
 ### Cluster 7511eed480 — score 8
 
