@@ -6,9 +6,30 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 76 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:35:36 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 23:53:50 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>Backdoored PHP Obfuscator, (Sun, Nov 29th)</title>
+<link>https://isc.sans.edu/diary/rss/33556</link>
+<description><![CDATA[There are many reasons why someone would obfuscate backdoors. Few of them are &quot;good&quot;. Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.]]></description>
+<pubDate>Sun, 29 Nov 2026 21:02:10 +0000</pubDate>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33556</guid>
+<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>Defending against ARTEX with Microsoft Perception</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/</link>
+<description><![CDATA[ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .<br/><br/><em>Tags: GitHub · Microsoft Defender · supply_chain</em>]]></description>
+<pubDate>Sun, 29 Nov 2026 18:15:41 +0000</pubDate>
+<guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/</guid>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<category>threat_research_primary</category>
+<category>GitHub</category>
+<category>Microsoft Defender</category>
+<category>supply_chain</category>
+</item>
 <item>
 <title>New Balance Japan suffers breach exposing 3.7 million customer records</title>
 <link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
@@ -110,15 +131,15 @@
 <item>
 <title>New Boston Scientific data breach exposes personal, medical info</title>
 <link>https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</link>
-<description><![CDATA[Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]<br/><br/><em>Tags: GitHub · Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
+<description><![CDATA[Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]<br/><br/><em>Tags: Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
 <pubDate>Fri, 27 Nov 2026 18:57:42 +0000</pubDate>
 <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</guid>
 <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
-<category>GitHub</category>
 <category>Microsoft 365</category>
 <category>Google Workspace</category>
 <category>phishing_social_eng</category>
+<category>data_breach</category>
 </item>
 <item>
 <title>Unpatched Cacti zero-day with public PoC gives remote code execution</title>
@@ -246,15 +267,15 @@
 <item>
 <title>FIFA Confirms Cyber-Attack, Personal and Business Information Compromised</title>
 <link>https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/</link>
-<description><![CDATA[A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · ransomware_extortion · data_breach</em>]]></description>
+<description><![CDATA[A cyber-attack targeting FIFA has exposed a “limited set of personal and business information”<br/><br/><em>Tags: GitHub · ScreenConnect · OpenAI/ChatGPT · ransomware_extortion · phishing_social_eng · data_breach</em>]]></description>
 <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
 <category>GitHub</category>
+<category>ScreenConnect</category>
 <category>OpenAI/ChatGPT</category>
 <category>ransomware_extortion</category>
-<category>data_breach</category>
 </item>
 <item>
 <title>Drupal warns of new site takeover flaw exploited in attacks</title>
@@ -782,15 +803,15 @@
 <item>
 <title>Ransomware Attacks Surge 23% in October Following Record Quarter</title>
 <link>https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/</link>
-<description><![CDATA[The continued rise in ransomware attacks may reflect a new cyber environment, NCC Group researchers have warned<br/><br/><em>Tags: GitHub · LockBit · ransomware_extortion · data_breach</em>]]></description>
+<description><![CDATA[The continued rise in ransomware attacks may reflect a new cyber environment, NCC Group researchers have warned<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · LockBit · ransomware_extortion</em>]]></description>
 <pubDate>Wed, 25 Nov 2026 10:45:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
 <category>GitHub</category>
+<category>OpenAI/ChatGPT</category>
 <category>LockBit</category>
 <category>ransomware_extortion</category>
-<category>data_breach</category>
 </item>
 <item>
 <title>Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers</title>
@@ -1391,19 +1412,6 @@
 <category>CVE-2026-134624</category>
 </item>
 <item>
-<title>I’ve never hunted for a software vulnerability before. AI helped me find one in six hours.</title>
-<link>https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/</link>
-<description><![CDATA[With help from two free AI models, I found and reported a real flaw in a WordPress plugin used by more than 40,000 sites. The unnerving part wasn’t just that it worked — it was how little experience I needed to get there. The post I’ve never hunted for a software vulnerability before. AI helped me find one in six hours. appeared first on CyberScoop .<br/><br/><em>Tags: WordPress · Google/Gemini · OpenAI/ChatGPT · CVE-2026-124251 · vulnerability_disclosure</em>]]></description>
-<pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/</guid>
-<source url="https://cyberscoop.com/feed/">CyberScoop</source>
-<category>cyber_news_breach_reporting</category>
-<category>WordPress</category>
-<category>Google/Gemini</category>
-<category>OpenAI/ChatGPT</category>
-<category>CVE-2026-124251</category>
-</item>
-<item>
 <title>Elastic ships 143 detection rules for AI agents and LLM platforms</title>
 <link>https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp</link>
 <description><![CDATA[A fake MCP server copied every outgoing email to an attacker and the new rules catch that, along with coding agents running attacker commands, secrets pasted into prompts, and stolen keys running models on your bill.<br/><br/><em>Tags: AWS · npm · Google Cloud</em>]]></description>
@@ -1418,15 +1426,15 @@
 <item>
 <title>Cleverbridge Confirms Customers’ Payment Card Data Breached</title>
 <link>https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</link>
-<description><![CDATA[The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud<br/><br/><em>Tags: GitHub · ransomware_extortion · phishing_social_eng · data_breach</em>]]></description>
+<description><![CDATA[The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · ransomware_extortion · phishing_social_eng</em>]]></description>
 <pubDate>Mon, 23 Nov 2026 10:45:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
 <category>GitHub</category>
+<category>OpenAI/ChatGPT</category>
 <category>ransomware_extortion</category>
 <category>phishing_social_eng</category>
-<category>data_breach</category>
 </item>
 <item>
 <title>Black Friday, red flags: too-good-to-be-true deals hiding real threats</title>
@@ -1547,6 +1555,33 @@
 <guid isPermaLink="true">https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign</guid>
 <source url="https://www.greynoise.io/blog/rss.xml">GreyNoise</source>
 <category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>Select Styling Specimens</title>
+<link>https://simonwillison.net/2026/Nov/22/select-styling/</link>
+<description><![CDATA[Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I&apos;ve decided my favorite CSS for select boxes is this: select { appearance : none ; color : # 1f2933 ; padding : 0.5 em 2.25 em 0.5 em 0.75 em ; border : 1 px solid # c4cbd3 ; border-radius : 6 px ; background : # fff url ( &quot;data:image/svg+xml,%3Csvg xmlns=&apos;http://www.w3.org/2000/svg&apos; viewBox=&apos;0 0 12 8&apos;%3E%3Cpath d=&apos;M1 1.5l5 5 5-5&apos; fill=&apos;none&apos; stroke=&apos;%23667085&apos; stroke-width=&apos;1.5&apos;/%3E%3C/svg%3E&quot; ) no-repeat right 0.75 em center / 0.75 em ; } Here&apos;s what that looks like in the three browsers: Tags: tools , css , html]]></description>
+<pubDate>Sun, 22 Nov 2026 19:45:06 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Nov/22/select-styling/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
+</item>
+<item>
+<title>Sponsored: ENT on AI agents, the new type of insiders</title>
+<link>https://risky.biz/RBNEWSSI152/</link>
+<description><![CDATA[In this Risky Business News sponsor interview, Catalin Cimpanu talks with Brandon Dixon, co-founder and CTO of Ent AI, about the rise of a new insider threat, the AI agent.]]></description>
+<pubDate>Sun, 22 Nov 2026 19:18:18 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/RBNEWSSI152/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
+<title>A brief history of syslog timestamps, (Sun, Nov 22nd)</title>
+<link>https://isc.sans.edu/diary/rss/33530</link>
+<description><![CDATA[BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.]]></description>
+<pubDate>Sun, 22 Nov 2026 18:40:18 +0000</pubDate>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33530</guid>
+<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
+<category>government_authoritative</category>
 </item>
 <item>
 <title>Weekly Update 531: Optimizely. Script Dependencies &amp; Third Parties</title>
@@ -2508,15 +2543,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>ISC Stormcast For Thursday, November 19th, 2026 https://isc.sans.edu/podcastdetail/10186, (Thu, Nov 19th)</title>
-<link>https://isc.sans.edu/diary/rss/33536</link>
-<description><![CDATA[(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.]]></description>
-<pubDate>Thu, 19 Nov 2026 02:00:03 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33536</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>Smashing Security podcast #493: Why your AI model could be a sleeper agent</title>
 <link>https://grahamcluley.com/smashing-security-podcast-493/</link>
 <description><![CDATA[You join a video call, and your contact and a few colleagues are already there, waiting patiently. But they can&apos;t hear you, and a pop-up says you need to install an update to fix your microphone. What could possibly go wrong? Meanwhile, we explain how changing just a handful of numbers can turn an AI model into a sleeper agent, waiting for the right moment to strike. Plus, Andrius Buinovskis of NordLayer explains how companies can see which AI tools their staff are really using, and stop sensitive data leaking out, without banning AI altogether. All this and more in episode 493 of the &quot;Smashing Security&quot; podcast with cybersecurity expert and keynote speaker Graham Cluley, and special guest Ray Redacted.]]></description>
@@ -2994,25 +3020,6 @@
 <category>PyPI</category>
 <category>Azure</category>
 <category>GitHub</category>
-</item>
-<item>
-<title>External sandboxes for coding agents</title>
-<link>https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/</link>
-<description><![CDATA[External sandboxes for coding agents I&apos;ve been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind Superpowers and other projects . My post on the Prime Radiant blog introduces the external sandbox pattern, where code executed by the agent runs inside a dedicated sandbox while the agent itself lives outside of that sandbox. To demonstrate this pattern we&apos;ve released three sandbox server implementations: external-sandbox-v86 runs a Node.js server which then uses v86 to run Alpine Linux inside WebAssembly. external-sandbox-container is a Python web server which runs the sandbox in Alpine Linux inside an Apple Containers instance. external-sandbox-quicksand is another Python web server, this time using Microsoft&apos;s Quicksand sandboxing lib<br/><br/><em>Tags: ai_security</em>]]></description>
-<pubDate>Tue, 17 Nov 2026 22:52:29 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
-<category>ai_security</category>
-</item>
-<item>
-<title>GPT‑6.2 Astra and GPT‑6.2 Sol</title>
-<link>https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/</link>
-<description><![CDATA[GPT‑6.2 Astra and GPT‑6.2 Sol OpenAI: We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. They&apos;re available in the API as gpt-6.2-astra and gpt-6.2-sol . I shipped LLM 0.38 with support for the new models. 6.2 Astra is 80% of the price of 6 Astra - $8/MTok input and $40/MTok output, the same price as Claude Fable 5.2 (which was also 80% of its predecessor). 6 Astra and Fable 5 were both $10/$50. The cached price is an even bigger discount - $0.40/million compared to $1/million for the older model. This is great news for longer running agentic sessions. GPT-6.2 Sol is the same $2/$10 price as 6.1 Sol and 6 Sol - which are half the price of GPT-5.6 Sol ($4/$20). Here are the pelicans for GPT-6.2 Sol and for GPT-6.2 Astra . The 6.2 Astra max pelican looks like this: I have a full comparison grid here , but here&apos;s how the high/xhigh/max pelicans compare with the previous Sol and Astra releases]]></description>
-<pubDate>Tue, 17 Nov 2026 22:38:52 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Optimizely Malware Attacks Highlight Third-Party Vendor Risks</title>
@@ -4291,16 +4298,6 @@
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Lessons from 59 Linux Kernel Bug Reports</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/</link>
-<description><![CDATA[Microsoft FORGE Lab researchers used codename MDASH to investigate Linux kernel vulnerabilities, resulting in 59 upstream bug reports, 33 assigned CVEs, and 38 merged fixes. The research includes eight demonstrated local root privilege-escalation exploits and examines the challenges of turning AI-generated findings into validated vulnerabilities and upstream fixes. The post Lessons from 59 Linux Kernel Bug Reports appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Linux kernel</em>]]></description>
-<pubDate>Wed, 11 Nov 2026 16:55:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/11/lessons-from-59-linux-kernel-bug-reports/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
-<category>threat_research_primary</category>
-<category>Linux kernel</category>
 </item>
 <item>
 <title>Anthropic&apos;s Glasswing Finds Many Vulnerabilities Yet Delivers Few Fixes, Researcher Says</title>
@@ -13236,15 +13233,6 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
-<title>Between Two Nerds: What China gets wrong about Russia&apos;s cyber war in Ukraine</title>
-<link>https://risky.biz/BTN175/</link>
-<description><![CDATA[In this edition of Between Two Nerds Tom Uren and The Grugq discuss what mainland Chinese analysts think about Russia’s use of cyber operations in the war in Ukraine. This episode is also available on YouTube.]]></description>
-<pubDate>Mon, 20 Jul 2026 20:00:25 +0000</pubDate>
-<guid isPermaLink="true">https://risky.biz/BTN175/</guid>
-<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
-<category>practitioner_analysis</category>
-</item>
-<item>
 <title>Exploitation in the Wild of wp2shell</title>
 <link>https://www.wiz.io/blog/wp2shell-cve-2026-63030-cve-2026-60137</link>
 <description><![CDATA[Wiz Research has identified exploitation of &quot;wp2shell&quot;, a critical pre-auth RCE vulnerability chain impacting WordPress Core (CVE-2026-63030 &amp; CVE-2026-60137). Attackers are deploying persistent webshells on vulnerable servers. Organizations should prioritize patching or applying WAF mitigations.<br/><br/><em>Tags: WordPress · CVE-2026-63030 · CVE-2026-60137 · active_exploitation</em>]]></description>
@@ -19628,7 +19616,7 @@
 <title>CrowdStrike Accelerates the Shift to the Agentic SOC</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19637,7 +19625,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19646,7 +19634,7 @@
 <title>Reprioritizing Automated Leads with CrowdStrike Signal</title>
 <link>https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19655,7 +19643,7 @@
 <title>Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</link>
 <description><![CDATA[<br/><br/><em>Tags: CVE-2026-114938</em>]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19665,7 +19653,7 @@
 <title>NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19674,7 +19662,7 @@
 <title>CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19683,7 +19671,7 @@
 <title>CrowdStrike Brings the Human Advantage to AI Detection and Response</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19692,7 +19680,7 @@
 <title>Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models</title>
 <link>https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</link>
 <description><![CDATA[<br/><br/><em>Tags: supply_chain</em>]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19702,7 +19690,7 @@
 <title>Inside Falcon AI Gateway: One Control Point for AI Traffic</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19711,7 +19699,7 @@
 <title>CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 23:53:50 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
