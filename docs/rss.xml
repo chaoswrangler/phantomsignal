@@ -6,9 +6,77 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 76 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 08:31:02 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 17:35:36 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>New Balance Japan suffers breach exposing 3.7 million customer records</title>
+<link>https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</link>
+<description><![CDATA[New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]<br/><br/><em>Tags: data_breach</em>]]></description>
+<pubDate>Sun, 29 Nov 2026 15:16:42 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>Webz.io launches self-service dark web APIs with free monthly credits</title>
+<link>https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/</link>
+<description><![CDATA[Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]]]></description>
+<pubDate>Sun, 29 Nov 2026 14:20:29 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike</title>
+<link>https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=russia-warship-libya-neutral-port-ukraine</link>
+<description><![CDATA[The strongest conclusion is that the attack on Russia&apos;s Merkury violated the law of neutrality, as would an attack anywhere in Libya’s internal waters or territorial sea. The post Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike appeared first on Just Security .]]></description>
+<pubDate>Sun, 29 Nov 2026 14:11:30 +0000</pubDate>
+<guid isPermaLink="true">https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=russia-warship-libya-neutral-port-ukraine</guid>
+<source url="https://www.justsecurity.org/feed/">Just Security</source>
+<category>policy_strategy_geopolitics</category>
+</item>
+<item>
+<title>YARA-X 1.24.0 &amp; YARA-X 1.25.0 Release, (Sun, Nov 29th)</title>
+<link>https://isc.sans.edu/diary/rss/33542</link>
+<description><![CDATA[YARA-X&amp;#39&amp;#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.]]></description>
+<pubDate>Sun, 29 Nov 2026 09:23:32 +0000</pubDate>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33542</guid>
+<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>Wireshark 4.6.10 Released, (Sun, Nov 29th)</title>
+<link>https://isc.sans.edu/diary/rss/33540</link>
+<description><![CDATA[Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.]]></description>
+<pubDate>Sun, 29 Nov 2026 09:21:14 +0000</pubDate>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33540</guid>
+<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised</title>
+<link>https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/</link>
+<description><![CDATA[Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .<br/><br/><em>Tags: Microsoft Entra · Azure · OpenAI/ChatGPT · CVE-2026-76466 · CVE-2026-131914 · zero_day</em>]]></description>
+<pubDate>Sun, 29 Nov 2026 09:00:10 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>Microsoft Entra</category>
+<category>Azure</category>
+<category>OpenAI/ChatGPT</category>
+<category>CVE-2026-76466</category>
+</item>
+<item>
+<title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
+<link>https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</link>
+<description><![CDATA[The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .]]></description>
+<pubDate>Sun, 29 Nov 2026 08:30:58 +0000</pubDate>
+<guid isPermaLink="true">https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/</guid>
+<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+<category>cyber_news_breach_reporting</category>
+</item>
 <item>
 <title>College Board confirms data breach after unauthorized password changes</title>
 <link>https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/</link>
@@ -22,15 +90,13 @@
 <item>
 <title>Q-Dir and DesktopOK Windows utilities compromised to push Python RAT</title>
 <link>https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</link>
-<description><![CDATA[Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]<br/><br/><em>Tags: Fortinet · Microsoft 365 · Google Workspace · phishing_social_eng</em>]]></description>
+<description><![CDATA[Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]<br/><br/><em>Tags: Microsoft Defender · supply_chain</em>]]></description>
 <pubDate>Sat, 28 Nov 2026 15:32:49 +0000</pubDate>
 <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/</guid>
 <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
-<category>Fortinet</category>
-<category>Microsoft 365</category>
-<category>Google Workspace</category>
-<category>phishing_social_eng</category>
+<category>Microsoft Defender</category>
+<category>supply_chain</category>
 </item>
 <item>
 <title>pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts</title>
@@ -270,14 +336,14 @@
 <item>
 <title>SAP Confirms Cyberattack, Source Code Reportedly Compromised</title>
 <link>https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</link>
-<description><![CDATA[SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .<br/><br/><em>Tags: Azure · Anthropic/Claude · GitHub · ShinyHunters · ransomware_extortion · data_breach</em>]]></description>
+<description><![CDATA[SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .<br/><br/><em>Tags: Anthropic/Claude · GitHub · OpenAI/ChatGPT · ShinyHunters · ransomware_extortion · data_breach</em>]]></description>
 <pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
 <guid isPermaLink="true">https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</guid>
 <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
 <category>cyber_news_breach_reporting</category>
-<category>Azure</category>
 <category>Anthropic/Claude</category>
 <category>GitHub</category>
+<category>OpenAI/ChatGPT</category>
 <category>ShinyHunters</category>
 </item>
 <item>
@@ -408,16 +474,6 @@
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
 <category>GitHub</category>
-</item>
-<item>
-<title>Data recovery firm co-founder accused of cashing in on ransomware victims</title>
-<link>https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/</link>
-<description><![CDATA[The co-founder of a Florida data recovery firm has been indicted on charges that he secretly paid ransomware gangs while telling victims his company never did. Juan Ricardo Palacio Escobar, a 52-year-old Colombian national, was arrested in Las Vegas on October 22 and has been charged by a federal grand jury in the District of Rhode Island with three counts of wire fraud, each carrying a maximum of 20 years in prison, the US Department … More → The post Data recovery firm co-founder accused of cashing in on ransomware victims appeared first on Help Net Security .<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
-<pubDate>Thu, 26 Nov 2026 09:59:07 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/26/ransomware-recovery-fraud-florida-firm-co-founder-charged/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-<category>ransomware_extortion</category>
 </item>
 <item>
 <title>1Password Hit by Backend Breach via Hijacked Employee GitHub Account</title>
@@ -597,7 +653,7 @@
 <description><![CDATA[The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Microsoft Defender · Salt Typhoon · supply_chain · apt_espionage</em>]]></description>
 <pubDate>Wed, 25 Nov 2026 18:09:06 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 <category>Microsoft Defender</category>
 <category>Salt Typhoon</category>
@@ -610,7 +666,7 @@
 <description><![CDATA[The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Salt Typhoon</em>]]></description>
 <pubDate>Wed, 25 Nov 2026 18:09:06 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 <category>Salt Typhoon</category>
 </item>
@@ -622,19 +678,6 @@
 <guid isPermaLink="true">https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments</guid>
 <source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Two Newly Disclosed GeoServer Vulnerabilities Under Attack</title>
-<link>https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/</link>
-<description><![CDATA[Attackers are probing GeoServer instances for two high-severity flaws that can be chained with other bugs for unauthenticated RCE. The post Two Newly Disclosed GeoServer Vulnerabilities Under Attack appeared first on SecurityWeek .<br/><br/><em>Tags: Palo Alto Networks · Azure · Anthropic/Claude · ShinyHunters · CVE-2026-120705 · CVE-2026-129243 · CVE-2026-129244 · CVE-2026-129245</em>]]></description>
-<pubDate>Wed, 25 Nov 2026 15:27:36 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>Palo Alto Networks</category>
-<category>Azure</category>
-<category>Anthropic/Claude</category>
-<category>ShinyHunters</category>
 </item>
 <item>
 <title>Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks</title>
@@ -1234,15 +1277,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
-<link>https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</link>
-<description><![CDATA[Today, we are proud to announce that Gartner has recognized Google as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). Among the 15 vendors evaluated this year, Google was positioned furthest on “Completeness of Vision.” Today&apos;s threat landscape requires a new approach to security operations that can keep pace with the speed, scale, and sophistication of autonomous attacks. Traditional SIEM architectures centralized logs and alerts, but left analysts to manually stitch together context, write and maintain detections, and craft response playbooks. Now, working alongside analysts, autonomous agents can reason over enterprise context and use frontline threat intelligence to compress detection and response cycles from days to seconds. Advancing the agentic SOC across threat investigation, detection, and response We feel our placement in the 2026 Leaders Quadrant reflects our rapid pace of engineering innovation in Google Security Operation]]></description>
-<pubDate>Mon, 23 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>How Sinch modernized its enterprise data warehouse from Snowflake to BigQuery to power AI</title>
 <link>https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/</link>
 <description><![CDATA[As the scale of global communications grows larger and larger, enterprise platforms must process billions of interactions with customers across a complex network of touchpoints without breaking them. A prime example is Sinch , one of the world’s leading cloud communications and customer engagement (CPaaS) companies, which processes billions of customer interactions, SMS routing events, voice calls, and transactional messages. Managing massive international messaging traffic brings significant architectural challenges, so Sinch built a distributed, multi-cloud data footprint across AWS and GCP, with separate Snowflake instances running in the EU, US, and Australia. To eliminate data silos, curb monthly billing spikes, establish a single governed source of truth, and unlock the next generation of predictive AI capabilities, Sinch partnered with Google Cloud Professional Services to migrate its enterprise data warehouse to Google BigQuery . Here’s how we engineered Sinch’s new, modern, co<br/><br/><em>Tags: Google Cloud</em>]]></description>
@@ -1251,6 +1285,15 @@
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 <category>Google Cloud</category>
+</item>
+<item>
+<title>Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
+<link>https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</link>
+<description><![CDATA[Today, we are proud to announce that Gartner has recognized Google as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). Among the 15 vendors evaluated this year, Google was positioned furthest on “Completeness of Vision.” Today&apos;s threat landscape requires a new approach to security operations that can keep pace with the speed, scale, and sophistication of autonomous attacks. Traditional SIEM architectures centralized logs and alerts, but left analysts to manually stitch together context, write and maintain detections, and craft response playbooks. Now, working alongside analysts, autonomous agents can reason over enterprise context and use frontline threat intelligence to compress detection and response cycles from days to seconds. Advancing the agentic SOC across threat investigation, detection, and response We feel our placement in the 2026 Leaders Quadrant reflects our rapid pace of engineering innovation in Google Security Operation]]></description>
+<pubDate>Mon, 23 Nov 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</title>
@@ -1746,20 +1789,20 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>Ultimate guide for fixing your team’s API keys</title>
-<link>https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/</link>
-<description><![CDATA[Most Gemini prototypes start the same way. You grab an API key from Google AI Studio , then paste it into your coding agent to start building a prototype. That speed is the point, and shouldn’t be slowed down. The trouble starts later, when the prototype gets real users and the key comes along unchanged. By then it usually isn&apos;t one key. Every developer has their own, often several, sitting in .env files, shell profiles and chat threads. The app has one more, baked into its config. For example, imagine an account that normally spends $180 a month. One of those keys ends up in a public repo, a Slack channel or a mobile app bundle. Automated scrapers find it within minutes and use it to run large workloads. By the time the first billing alert arrives, the bill is in the tens of thousands. Under the shared responsibility model , the customer pays for usage made with their own valid credentials. For a seed-stage company, that’s runway gone in a weekend. In our recent post, 10 questions eve]]></description>
+<title>Introducing ambient networking for GKE</title>
+<link>https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/</link>
+<description><![CDATA[Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone marks an important evolution in how your run service mesh on GKE, bringing a sidecar-less architecture into production. Introduced earlier this year, ambient networking decouples functionality traditionally provided as a service mesh from application workloads, allowing platform operators and developers to help secure, observe, and route traffic without the resource overhead and operational complexity of managing sidecar proxies. Ambient networking architecture The ambient networking architecture shifts networking responsibilities from individual application pods to shared per-node components and managed control plane services. Control plane The ambient networking control plane orchestrates operations across the]]></description>
 <pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/</guid>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
-<title>Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents</title>
-<link>https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/</link>
-<description><![CDATA[When an Airflow pipeline fails in production, the hard part is rarely the fix. It&apos;s finding out what to fix. A task dies without a traceback. Is it the code, the data, or the environment? Hard to say, as clues are scattered across task logs, scheduler logs, and worker metrics. And once you know what the problem is, the question becomes whether to add memory, rewrite the DAG , or finally take on the major version upgrade you&apos;ve been putting off. Answering these questions takes time and deep Airflow expertise, usually while you&apos;re on call in the middle of an incident. AI agents can increasingly do much of this legwork. Managed Service for Apache Airflow (formerly Cloud Composer) now offers agentic help across a pipeline&apos;s entire lifecycle. In the Google Cloud console, Managed Airflow Agent investigates failed tasks, recommends improvements to your environment, and checks whether your DAGs are ready for a newer Airflow version. In your IDE or coding agent, Data Agent Kit writes, migrates,]]></description>
+<title>How Vodafone is using the Data Engineering Agent to improve their data pipelines</title>
+<link>https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/</link>
+<description><![CDATA[For large organizations, building and maintaining data pipelines is one of the most complex tasks that data engineering teams are tasked with. In BigQuery environments, the Data Engineering Agent can help, leveraging Gemini to to automate these workflows. In this blog post, Vodafone Czech Republic describes how it has used the Data Engineering Agent to modernize and optimize BigQuery stored procedures, transforming them into modern data pipelines and reducing pipeline execution times by half. - Pedro Esteves, Google Cloud The Data Engineering Agent makes it easy to build and maintain modern data pipelines. The agent is available in BigQuery pipelines and Dataform . At Vodafone, we used the agent directly in Dataform to build Dataform pipelines. As shown in the example below, the Data Engineering Agent takes natural language instructions together with any code provided in the instruction file to build the Dataform pipeline. How Vodafone currently executes its pipelines Vodafone Czech Re]]></description>
 <pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/</guid>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
@@ -1782,6 +1825,15 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
+<title>Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow agents</title>
+<link>https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/</link>
+<description><![CDATA[When an Airflow pipeline fails in production, the hard part is rarely the fix. It&apos;s finding out what to fix. A task dies without a traceback. Is it the code, the data, or the environment? Hard to say, as clues are scattered across task logs, scheduler logs, and worker metrics. And once you know what the problem is, the question becomes whether to add memory, rewrite the DAG , or finally take on the major version upgrade you&apos;ve been putting off. Answering these questions takes time and deep Airflow expertise, usually while you&apos;re on call in the middle of an incident. AI agents can increasingly do much of this legwork. Managed Service for Apache Airflow (formerly Cloud Composer) now offers agentic help across a pipeline&apos;s entire lifecycle. In the Google Cloud console, Managed Airflow Agent investigates failed tasks, recommends improvements to your environment, and checks whether your DAGs are ready for a newer Airflow version. In your IDE or coding agent, Data Agent Kit writes, migrates,]]></description>
+<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
 <title>What’s new in Managed Service for Apache Spark 4.0</title>
 <link>https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/</link>
 <description><![CDATA[As organizations move from reactive analytics to proactive systems of action powered by autonomous AI agents, data platforms face a new set of demands. Moving from human scale to agent scale changes both how data pipelines run and how they are built: Teams and AI agents now use Model Context Protocol (MCP) tools and agentic troubleshooting to build, submit, and diagnose Apache Spark pipelines while preparing multimodal datasets, performing feature engineering, and acting on live business signals around the clock. Over the past year, customer use of Managed Service for Apache Spark in serverless deployments has nearly doubled, with millions of jobs running each month as enterprises build on Google’s Agentic Data Cloud . In the Agentic Data Cloud, Apache Spark doesn&apos;t operate in isolation. Managed Service for Apache Spark runs on Google Cloud&apos;s borderless lakehouse, so Apache Spark and BigQuery can read and write the same tables with high performance. Through Knowledge Catalog, both engi]]></description>
@@ -1791,29 +1843,20 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
+<title>Ultimate guide for fixing your team’s API keys</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/</link>
+<description><![CDATA[Most Gemini prototypes start the same way. You grab an API key from Google AI Studio , then paste it into your coding agent to start building a prototype. That speed is the point, and shouldn’t be slowed down. The trouble starts later, when the prototype gets real users and the key comes along unchanged. By then it usually isn&apos;t one key. Every developer has their own, often several, sitting in .env files, shell profiles and chat threads. The app has one more, baked into its config. For example, imagine an account that normally spends $180 a month. One of those keys ends up in a public repo, a Slack channel or a mobile app bundle. Automated scrapers find it within minutes and use it to run large workloads. By the time the first billing alert arrives, the bill is in the tens of thousands. Under the shared responsibility model , the customer pays for usage made with their own valid credentials. For a seed-stage company, that’s runway gone in a weekend. In our recent post, 10 questions eve]]></description>
+<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
 <title>How Spanner Graph detects ads fraud and abuse at Google at multi-billion node scale</title>
 <link>https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/</link>
 <description><![CDATA[Ever wonder how the Google Ads team keeps the massive system stable and online, despite continuous attempts by hackers to take it down? Part of the answer is using Spanner as its core operational and graph database. The Google Ads team uses a central graph-based platform to fight fraud and abuse with batch and real-time signals. Built to protect the Google Ads ecosystem and now used by multiple teams across Google, the platform organizes anti-abuse intelligence into a single, interconnected view. Its core mission is simple but critical: uncover hidden connections between malicious assets in real time before they can harm users or advertisers. This blog talks about the challenging modern fraud and abuse landscape, and how Spanner, specifically Spanner Graph, helps Google successfully detect those threats. The rising cost and sophistication of modern fraud The need for a graph-based abuse detection platform stems from how the global threat landscape has evolved. Digital advertising fraud]]></description>
 <pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>How Vodafone is using the Data Engineering Agent to improve their data pipelines</title>
-<link>https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/</link>
-<description><![CDATA[For large organizations, building and maintaining data pipelines is one of the most complex tasks that data engineering teams are tasked with. In BigQuery environments, the Data Engineering Agent can help, leveraging Gemini to to automate these workflows. In this blog post, Vodafone Czech Republic describes how it has used the Data Engineering Agent to modernize and optimize BigQuery stored procedures, transforming them into modern data pipelines and reducing pipeline execution times by half. - Pedro Esteves, Google Cloud The Data Engineering Agent makes it easy to build and maintain modern data pipelines. The agent is available in BigQuery pipelines and Dataform . At Vodafone, we used the agent directly in Dataform to build Dataform pipelines. As shown in the example below, the Data Engineering Agent takes natural language instructions together with any code provided in the instruction file to build the Dataform pipeline. How Vodafone currently executes its pipelines Vodafone Czech Re]]></description>
-<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Introducing ambient networking for GKE</title>
-<link>https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/</link>
-<description><![CDATA[Network sidecars have a deserved reputation for excessive resource consumption and increased management overhead, especially in a service mesh environment. Today, we are announcing the general availability of ambient networking for Google Kubernetes Engine (GKE). This milestone marks an important evolution in how your run service mesh on GKE, bringing a sidecar-less architecture into production. Introduced earlier this year, ambient networking decouples functionality traditionally provided as a service mesh from application workloads, allowing platform operators and developers to help secure, observe, and route traffic without the resource overhead and operational complexity of managing sidecar proxies. Ambient networking architecture The ambient networking architecture shifts networking responsibilities from individual application pods to shared per-node components and managed control plane services. Control plane The ambient networking control plane orchestrates operations across the]]></description>
-<pubDate>Fri, 20 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
@@ -2187,20 +2230,20 @@
 <category>Google Cloud</category>
 </item>
 <item>
-<title>Introducing object enrichments: Transform unstructured data into agent-ready context</title>
-<link>https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</link>
-<description><![CDATA[The vast majority of enterprise information is unstructured, locked away in object storage as petabytes of images, PDFs, videos, and audio files. This data holds the institutional knowledge AI agents need to do business-critical work. But to an agent, a raw object is just bytes it can&apos;t reason over. As enterprises start to deploy agents in production, the focus has shifted toward transforming these raw objects into rich, agent-ready context. Today, we are introducing object enrichments , a new Google Cloud Storage capability that uses AI models to automatically extract rich contextual metadata from Cloud Storage objects and saves it in-place as object context , enabling agents to acquire the information needed to make complex business decisions. Object enrichments gives customers access to the AI models used by internal Google services such as Google Photos, offering image annotations like object detection and image labeling at 75% cost savings when compared to similar services from ot]]></description>
-<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>Helping our partners market smarter, together, with Gemini</title>
 <link>https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/</link>
 <description><![CDATA[At Google Cloud, our commitment to agentic transformation extends to everyone, including the partners who build and grow alongside us. Today, we are excited to introduce new Gemini-powered co-marketing capabilities directly within everyday go-to-market workflows for our partners. These new features enable partners to produce customized, brand-aligned joint assets in minutes, scaling campaign execution and driving pipeline more effectively. From marketing together to innovating together: Scaling impact with Gemini As technology evolves and customer expectations shift, marketers are no longer just producing campaigns. We’re building continuous, hyper-personalized, data-driven demand engines, and we’re doing it across an increasingly fragmented buyer journey. For our partner network, delivering on this expectation means solving a dual challenge: differentiating core offerings while articulating a unified vision with Google Cloud. Bridging that gap at enterprise scale requires more than in]]></description>
 <pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>Introducing object enrichments: Transform unstructured data into agent-ready context</title>
+<link>https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</link>
+<description><![CDATA[The vast majority of enterprise information is unstructured, locked away in object storage as petabytes of images, PDFs, videos, and audio files. This data holds the institutional knowledge AI agents need to do business-critical work. But to an agent, a raw object is just bytes it can&apos;t reason over. As enterprises start to deploy agents in production, the focus has shifted toward transforming these raw objects into rich, agent-ready context. Today, we are introducing object enrichments , a new Google Cloud Storage capability that uses AI models to automatically extract rich contextual metadata from Cloud Storage objects and saves it in-place as object context , enabling agents to acquire the information needed to make complex business decisions. Object enrichments gives customers access to the AI models used by internal Google services such as Google Photos, offering image annotations like object detection and image labeling at 75% cost savings when compared to similar services from ot]]></description>
+<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
@@ -2340,13 +2383,17 @@
 <category>CVE-2026-123890</category>
 </item>
 <item>
-<title>Scaling workforce productivity and upskilling in the agentic era</title>
-<link>https://cloud.google.com/blog/topics/public-sector/scaling-workforce-productivity-and-upskilling-in-the-agentic-era/</link>
-<description><![CDATA[As state and local agencies modernize to meet evolving public needs, leaders have an unprecedented opportunity to empower and elevate their teams. Modernizing public sector operations starts with giving dedicated public servants the right tools to thrive. By replacing repetitive administrative routines with intuitive, intelligent workflows, agencies can free their staff to do what they do best: focus on high-impact problem-solving, build rewarding careers, and deliver responsive, compassionate services to the residents and communities they serve. Modernizing an agency workforce means transitioning employees from institutional systems to agentic platforms—redirecting their efforts away from manual administration and freeing up time for high-touch service delivery. By leveraging Google Cloud’s integrated stack to modernize daily operations, agency leaders can reliably meet regulatory requirements while creating the operational capacity to innovate, develop staff, and strengthen public tr]]></description>
+<title>ARMORY CASTLE Exploits vSphere</title>
+<link>https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</link>
+<description><![CDATA[Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a blog post detailing recent activity in which the suspected PRC-nexus threat actor ARMORY CASTLE (formerly tracked as UNC5221) exploited CVE-2026-102764, a zero-day vulnerability in BeyondTrust Remote Support, which was patched in BT26-05 . We also described some of the threat actor’s post-exploitation operations. In this blog we describe additional post-compromise activity involving the exploitation of a vulnerability in VMware vCenter and the deployment of additional malware families. On Nov. 19, 2026, VMware disclosed CVE-2026-123890, which impacts VMware vCenter Server deployments. vSphere consists of both ESXi (the hypervisor) and vCenter Server. The vCenter server is a centralized platform deployed as a Photon Linux virtual appliance and is used to configure, control,<br/><br/><em>Tags: VMware · UNC5221 · CVE-2026-102764 · CVE-2026-123890 · zero_day</em>]]></description>
 <pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/public-sector/scaling-workforce-productivity-and-upskilling-in-the-agentic-era/</guid>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
+<category>VMware</category>
+<category>UNC5221</category>
+<category>CVE-2026-102764</category>
+<category>CVE-2026-123890</category>
 </item>
 <item>
 <title>Why Holiday Security Can&apos;t Wait for Black Friday</title>
@@ -2470,15 +2517,6 @@
 <category>government_authoritative</category>
 </item>
 <item>
-<title>Treat Your Honeypot Analysis Like Code: Git, Pull Requests and a Human Gate for AI [Guest Diary], (Wed, Nov 18th)</title>
-<link>https://isc.sans.edu/diary/rss/33534</link>
-<description><![CDATA[[This is a Guest Diary by Kevin Truong, an ISC intern as part of the SANS.edu BACS program]]]></description>
-<pubDate>Thu, 19 Nov 2026 01:53:48 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33534</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>Smashing Security podcast #493: Why your AI model could be a sleeper agent</title>
 <link>https://grahamcluley.com/smashing-security-podcast-493/</link>
 <description><![CDATA[You join a video call, and your contact and a few colleagues are already there, waiting patiently. But they can&apos;t hear you, and a pop-up says you need to install an update to fix your microphone. What could possibly go wrong? Meanwhile, we explain how changing just a handful of numbers can turn an AI model into a sleeper agent, waiting for the right moment to strike. Plus, Andrius Buinovskis of NordLayer explains how companies can see which AI tools their staff are really using, and stop sensitive data leaking out, without banning AI altogether. All this and more in episode 493 of the &quot;Smashing Security&quot; podcast with cybersecurity expert and keynote speaker Graham Cluley, and special guest Ray Redacted.]]></description>
@@ -2592,16 +2630,6 @@
 <category>cyber_news_breach_reporting</category>
 <category>ransomware_extortion</category>
 <category>apt_espionage</category>
-</item>
-<item>
-<title>Java4Shell, NGINX2Shell and more: Why we are not at &quot;Yellow&quot;, (Wed, Nov 18th)</title>
-<link>https://isc.sans.edu/diary/rss/33532</link>
-<description><![CDATA[About a month ago, we went to Infocon Yellow for the first time in a few years. We decided to address the php2shell vulnerability and alert our readers to its significant impact. Following php2shell, we had a number of vulnerabilities and events that may also have scored high enough to trigger an Infocon &quot;Yellow&quot; [infocon]. In the last few days, we had a major Microsoft 365 outage, a critical vulnerability in Java, and a critical vulnerability in NGINX, which was disclosed today.<br/><br/><em>Tags: Microsoft 365</em>]]></description>
-<pubDate>Wed, 18 Nov 2026 19:54:50 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33532</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-<category>Microsoft 365</category>
 </item>
 <item>
 <title>What’s in the SOSS? Podcast #78 – S3E30 From Signal Processing to Open Source Security: Sal Kimmich on Linux Kernel Defense</title>
@@ -2898,15 +2926,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>ISC Stormcast For Wednesday, November 18th, 2026 https://isc.sans.edu/podcastdetail/10184, (Wed, Nov 18th)</title>
-<link>https://isc.sans.edu/diary/rss/33528</link>
-<description><![CDATA[(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.]]></description>
-<pubDate>Wed, 18 Nov 2026 02:00:03 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33528</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>CVE-2026-114938: Critical vulnerability in OpenJDK Java</title>
 <link>https://blog.talosintelligence.com/java4shell/</link>
 <description><![CDATA[Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).<br/><br/><em>Tags: Cisco · CVE-2026-114938</em>]]></description>
@@ -3128,7 +3147,7 @@
 <description><![CDATA[Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog .<br/><br/><em>Tags: GitHub · phishing_social_eng</em>]]></description>
 <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 <category>GitHub</category>
 <category>phishing_social_eng</category>
@@ -3139,7 +3158,7 @@
 <description><![CDATA[Lab research shows how device code phishing, a technique that applies to any device-flow client, can extend to AI coding agents, using GitHub Copilot CLI as an illustrative example. The post The risks of device code authentication for AI coding agents appeared first on Microsoft Security Blog .<br/><br/><em>Tags: GitHub · phishing_social_eng</em>]]></description>
 <pubDate>Tue, 17 Nov 2026 15:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 <category>GitHub</category>
 <category>phishing_social_eng</category>
@@ -3305,7 +3324,7 @@
 <description><![CDATA[Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide. The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Microsoft 365 · phishing_social_eng</em>]]></description>
 <pubDate>Tue, 17 Nov 2026 00:08:41 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 <category>Microsoft 365</category>
 <category>phishing_social_eng</category>
@@ -3316,7 +3335,7 @@
 <description><![CDATA[Microsoft Threat Intelligence observed a high-volume phishing campaign using Microsoft 365 outage-themed lures to target organizations across multiple sectors worldwide. The post High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Microsoft 365 · phishing_social_eng</em>]]></description>
 <pubDate>Tue, 17 Nov 2026 00:08:41 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 <category>Microsoft 365</category>
 <category>phishing_social_eng</category>
@@ -3724,7 +3743,7 @@
 <description><![CDATA[SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog .]]></description>
 <pubDate>Fri, 13 Nov 2026 21:31:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 </item>
 <item>
@@ -3733,7 +3752,7 @@
 <description><![CDATA[SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessions appeared first on Microsoft Security Blog .]]></description>
 <pubDate>Fri, 13 Nov 2026 21:31:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 </item>
 <item>
@@ -4004,7 +4023,7 @@
 <description><![CDATA[Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Microsoft Defender · supply_chain</em>]]></description>
 <pubDate>Thu, 12 Nov 2026 17:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 <category>Microsoft Defender</category>
 <category>supply_chain</category>
@@ -4015,7 +4034,7 @@
 <description><![CDATA[Microsoft Defender Research and the AI Red Team discuss how poisoned datasets and poisoned model checkpoints can trigger remote code execution and other malicious activities. The post Trained to betray: How post-training supply chain attacks hijack coding agents appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Microsoft Defender · supply_chain</em>]]></description>
 <pubDate>Thu, 12 Nov 2026 17:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 <category>Microsoft Defender</category>
 <category>supply_chain</category>
@@ -4232,7 +4251,7 @@
 <description><![CDATA[Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared first on Microsoft Security Blog .]]></description>
 <pubDate>Wed, 11 Nov 2026 19:49:57 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
+<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
 </item>
 <item>
@@ -4241,7 +4260,7 @@
 <description><![CDATA[Threat actors are deploying GSocket on compromised Linux servers to keep encrypted remote access after the original vulnerability is patched. Learn how to detect, investigate, and remediate this activity. The post The global socket: how threat actors are weaponizing GSocket for stealthy C2 appeared first on Microsoft Security Blog .]]></description>
 <pubDate>Wed, 11 Nov 2026 19:49:57 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/</guid>
-<source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
+<source url="https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/">Microsoft Threat Intelligence</source>
 <category>threat_research_primary</category>
 </item>
 <item>
@@ -5693,16 +5712,6 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>Shutting the Door on the XCPE Botnet</title>
-<link>https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/</link>
-<description><![CDATA[Introduction Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co., an Android Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM). Videostrong monetized the backdoor by selling access to criminal affiliates and loading those affiliates’ malware modules onto infected devices. These secondary modules were conducting ad-fraud; silently enrolling infected devices into residential proxy networks; and loading additional malware onto XCPE-compromised devices. We also took action to disrupt the command and control (C2) domains that operate these affiliate modules. Because these affiliates each have diversified distribution channels for their modules beyond XCPE, we assess that taking down their C2 domains will sever access to at <br/><br/><em>Tags: web_shell_backdoor</em>]]></description>
-<pubDate>Mon, 02 Nov 2026 14:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/</guid>
-<source url="https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v">Google Cloud Threat Intelligence</source>
-<category>threat_research_primary</category>
-<category>web_shell_backdoor</category>
-</item>
-<item>
 <title>The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources</title>
 <link>https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/</link>
 <description><![CDATA[Written by: Christopher Romano, Codi Starks, Garrett Mahoney, John Wolfram, Josh Murchie, K Singh, Mathew Potaczek, Mike Lombardi, Rik Dolfing Introduction Mandiant responded to multiple incidents in 2026 in which threat actors hijacked enterprise access to Large Language Models (LLMs), a tactic known as &quot;LLMJacking.&quot; Spanning a variety of cloud and LLM providers, these intrusions impacted organizations in North America, South America, and Asia Pacific across the financial services, retail, technology, and transportation sectors. Unlike the gradual resource consumption associated with cryptojacking, LLMJacking can generate large spikes in fraudulent cloud charges in a matter of hours. Across individual incidents, we observed fraudulent charges associated with resource consumption exceeding $100,000 USD in a single day, with cumulative charges at some organizations reaching $1 million USD before access was revoked. Figure 1: Usage chart showing LLMJacking generating a spike in API reque<br/><br/><em>Tags: cryptojacking</em>]]></description>
@@ -5711,6 +5720,16 @@
 <source url="https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v">Google Cloud Threat Intelligence</source>
 <category>threat_research_primary</category>
 <category>cryptojacking</category>
+</item>
+<item>
+<title>Shutting the Door on the XCPE Botnet</title>
+<link>https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/</link>
+<description><![CDATA[Introduction Last week, Google and industry partners dismantled the XCPE backdoor which enrolled more than 1.3 million set-top boxes into a botnet. We assess with high confidence that the backdoor and botnet were intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co., an Android Original Equipment Manufacturer (OEM) and Original Design Manufacturer (ODM). Videostrong monetized the backdoor by selling access to criminal affiliates and loading those affiliates’ malware modules onto infected devices. These secondary modules were conducting ad-fraud; silently enrolling infected devices into residential proxy networks; and loading additional malware onto XCPE-compromised devices. We also took action to disrupt the command and control (C2) domains that operate these affiliate modules. Because these affiliates each have diversified distribution channels for their modules beyond XCPE, we assess that taking down their C2 domains will sever access to at <br/><br/><em>Tags: web_shell_backdoor</em>]]></description>
+<pubDate>Mon, 02 Nov 2026 14:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/</guid>
+<source url="https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v">Google Cloud Threat Intelligence</source>
+<category>threat_research_primary</category>
+<category>web_shell_backdoor</category>
 </item>
 <item>
 <title>From Reactive to Proactive: Empowering SOC Teams with the Wiz Red and Blue Agents</title>
@@ -19609,7 +19628,7 @@
 <title>CrowdStrike Accelerates the Shift to the Agentic SOC</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19618,7 +19637,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19627,7 +19646,7 @@
 <title>Reprioritizing Automated Leads with CrowdStrike Signal</title>
 <link>https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19636,7 +19655,7 @@
 <title>Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</link>
 <description><![CDATA[<br/><br/><em>Tags: CVE-2026-114938</em>]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19646,7 +19665,7 @@
 <title>NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19655,7 +19674,7 @@
 <title>CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19664,7 +19683,7 @@
 <title>CrowdStrike Brings the Human Advantage to AI Detection and Response</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19673,7 +19692,7 @@
 <title>Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models</title>
 <link>https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</link>
 <description><![CDATA[<br/><br/><em>Tags: supply_chain</em>]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19683,7 +19702,7 @@
 <title>Inside Falcon AI Gateway: One Control Point for AI Traffic</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19692,7 +19711,7 @@
 <title>CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 29 Nov 2026 08:31:02 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 17:35:36 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
