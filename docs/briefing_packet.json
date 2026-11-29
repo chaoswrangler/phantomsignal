@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T00:21:05.117131+00:00",
+  "generated_at": "2026-11-29T08:31:01.842930+00:00",
   "lookback_hours": 168,
   "lookback_human": "7 days",
   "total_feeds": 80,
   "feeds_ok": 76,
-  "total_items_in_window": 268,
-  "total_clusters_raw": 122,
+  "total_items_in_window": 265,
+  "total_clusters_raw": 120,
   "total_clusters_in_packet": 55,
-  "dropped_low_score": 67,
+  "dropped_low_score": 65,
   "dropped_overflow": 0,
   "cohort_metadata": {
     "threat_research_primary": {
@@ -67,13 +67,6 @@
     }
   },
   "feed_status": {
-    "Unit 42": {
-      "url": "https://unit42.paloaltonetworks.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 3
-    },
     "SentinelOne Labs": {
       "url": "https://www.sentinelone.com/labs/feed/",
       "cohort": "threat_research_primary",
@@ -81,18 +74,25 @@
       "item_count": 10,
       "in_window_count": 0
     },
-    "Microsoft Security Blog": {
-      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "Unit 42": {
+      "url": "https://unit42.paloaltonetworks.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 2
+      "item_count": 15,
+      "in_window_count": 3
     },
     "CrowdStrike": {
       "url": "https://www.crowdstrike.com/blog/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10,
+      "in_window_count": 0
+    },
+    "Trend Micro Research": {
+      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 25,
       "in_window_count": 0
     },
     "Recorded Future": {
@@ -102,13 +102,6 @@
       "item_count": 50,
       "in_window_count": 3
     },
-    "Microsoft Threat Intelligence": {
-      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1
-    },
     "Sekoia": {
       "url": "https://blog.sekoia.io/feed/",
       "cohort": "threat_research_primary",
@@ -116,32 +109,25 @@
       "item_count": 0,
       "in_window_count": 0
     },
+    "Microsoft Threat Intelligence": {
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1
+    },
+    "Microsoft Security Blog": {
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 2
+    },
     "Check Point Research": {
       "url": "https://research.checkpoint.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 15,
-      "in_window_count": 2
-    },
-    "Trend Micro Research": {
-      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 25,
-      "in_window_count": 0
-    },
-    "Google Threat Analysis Group": {
-      "url": "https://blog.google/threat-analysis-group/rss/",
-      "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0
-    },
-    "NCSC UK": {
-      "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 20,
       "in_window_count": 2
     },
     "Kaspersky Securelist": {
@@ -151,12 +137,33 @@
       "item_count": 10,
       "in_window_count": 2
     },
+    "Google Threat Analysis Group": {
+      "url": "https://blog.google/threat-analysis-group/rss/",
+      "cohort": "threat_research_primary",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0
+    },
     "Citizen Lab": {
       "url": "https://citizenlab.ca/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10,
       "in_window_count": 5
+    },
+    "NCSC UK": {
+      "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 2
+    },
+    "ESET WeLiveSecurity": {
+      "url": "https://www.welivesecurity.com/en/rss/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 0
     },
     "SANS Internet Storm Center": {
       "url": "https://isc.sans.edu/rssfeed_full.xml",
@@ -165,11 +172,18 @@
       "item_count": 10,
       "in_window_count": 5
     },
-    "ESET WeLiveSecurity": {
-      "url": "https://www.welivesecurity.com/en/rss/feed/",
+    "Horizon3 Attack Research": {
+      "url": "https://horizon3.ai/feed/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 5
+    },
+    "Volexity": {
+      "url": "https://www.volexity.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 100,
+      "item_count": 10,
       "in_window_count": 0
     },
     "Cisco Talos": {
@@ -179,19 +193,19 @@
       "item_count": 15,
       "in_window_count": 3
     },
-    "Volexity": {
-      "url": "https://www.volexity.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0
-    },
-    "Horizon3 Attack Research": {
-      "url": "https://horizon3.ai/feed/",
+    "Assetnote": {
+      "url": "https://www.assetnote.io/resources/research/rss.xml",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 5
+      "item_count": 78,
+      "in_window_count": 0
+    },
+    "Exploit-DB": {
+      "url": "https://www.exploit-db.com/rss.xml",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 0
     },
     "Red Canary": {
       "url": "https://redcanary.com/feed/",
@@ -200,25 +214,11 @@
       "item_count": 10,
       "in_window_count": 0
     },
-    "Assetnote": {
-      "url": "https://www.assetnote.io/resources/research/rss.xml",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 78,
-      "in_window_count": 0
-    },
     "PortSwigger Research": {
       "url": "https://portswigger.net/research/rss",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
       "item_count": 40,
-      "in_window_count": 0
-    },
-    "Exploit-DB": {
-      "url": "https://www.exploit-db.com/rss.xml",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 50,
       "in_window_count": 0
     },
     "watchTowr Labs": {
@@ -242,6 +242,13 @@
       "item_count": 10,
       "in_window_count": 0
     },
+    "TrustedSec": {
+      "url": "https://www.trustedsec.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1
+    },
     "Active Countermeasures": {
       "url": "https://www.activecountermeasures.com/feed/",
       "cohort": "detection_response_operations",
@@ -256,12 +263,12 @@
       "item_count": 10,
       "in_window_count": 0
     },
-    "TrustedSec": {
-      "url": "https://www.trustedsec.com/feed/",
+    "SpecterOps": {
+      "url": "https://medium.com/feed/specter-ops-posts",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 1
+      "in_window_count": 0
     },
     "Rapid7": {
       "url": "https://www.rapid7.com/blog/rss/",
@@ -276,13 +283,6 @@
       "status": "ok",
       "item_count": 15,
       "in_window_count": 1
-    },
-    "SpecterOps": {
-      "url": "https://medium.com/feed/specter-ops-posts",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0
     },
     "GitHub Security Lab": {
       "url": "https://github.blog/category/security/feed/",
@@ -305,12 +305,12 @@
       "item_count": 30,
       "in_window_count": 1
     },
-    "Huntress": {
-      "url": "https://www.huntress.com/blog/rss.xml",
-      "cohort": "detection_response_operations",
+    "AWS Security Blog": {
+      "url": "https://aws.amazon.com/blogs/security/feed/",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 4
+      "item_count": 20,
+      "in_window_count": 15
     },
     "Permiso Security": {
       "url": "https://permiso.io/blog/rss.xml",
@@ -319,19 +319,12 @@
       "item_count": 10,
       "in_window_count": 0
     },
-    "Trail of Bits": {
-      "url": "https://blog.trailofbits.com/feed/",
-      "cohort": "offensive_vulnerability_research",
+    "Huntress": {
+      "url": "https://www.huntress.com/blog/rss.xml",
+      "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0
-    },
-    "AWS Security Blog": {
-      "url": "https://aws.amazon.com/blogs/security/feed/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 15
+      "item_count": 100,
+      "in_window_count": 4
     },
     "Sysdig": {
       "url": "https://sysdig.com/feed/",
@@ -340,18 +333,11 @@
       "item_count": 100,
       "in_window_count": 1
     },
-    "Google Project Zero": {
-      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+    "Trail of Bits": {
+      "url": "https://blog.trailofbits.com/feed/",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1
-    },
-    "Protect AI": {
-      "url": "https://protectai.com/blog/rss.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "parse_error",
-      "item_count": 0,
+      "item_count": 20,
       "in_window_count": 0
     },
     "Cloudflare Security": {
@@ -368,6 +354,13 @@
       "item_count": 20,
       "in_window_count": 0
     },
+    "Google Project Zero": {
+      "url": "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1
+    },
     "Google Cloud Threat Intelligence": {
       "url": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
       "cohort": "threat_research_primary",
@@ -375,12 +368,12 @@
       "item_count": 20,
       "in_window_count": 0
     },
-    "Wiz Research": {
-      "url": "https://www.wiz.io/feed/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 6
+    "Protect AI": {
+      "url": "https://protectai.com/blog/rss.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0
     },
     "Google DeepMind Blog": {
       "url": "https://deepmind.google/blog/rss.xml",
@@ -389,19 +382,12 @@
       "item_count": 100,
       "in_window_count": 2
     },
-    "Chainalysis": {
-      "url": "https://www.chainalysis.com/blog/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "Wiz Research": {
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1
-    },
-    "Coveware": {
-      "url": "https://www.coveware.com/blog?format=rss",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0
+      "item_count": 100,
+      "in_window_count": 6
     },
     "OpenSSF Blog": {
       "url": "https://openssf.org/feed/",
@@ -410,33 +396,19 @@
       "item_count": 10,
       "in_window_count": 2
     },
-    "The Record": {
-      "url": "https://therecord.media/feed",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 5,
-      "in_window_count": 5
+    "Coveware": {
+      "url": "https://www.coveware.com/blog?format=rss",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0
     },
-    "GreyNoise": {
-      "url": "https://www.greynoise.io/blog/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
+    "Chainalysis": {
+      "url": "https://www.chainalysis.com/blog/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
       "status": "ok",
-      "item_count": 100,
+      "item_count": 10,
       "in_window_count": 1
-    },
-    "BleepingComputer": {
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 15
-    },
-    "Simon Willison": {
-      "url": "https://simonwillison.net/atom/everything/",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 18
     },
     "Google Cloud Security": {
       "url": "https://cloudblog.withgoogle.com/rss/",
@@ -445,12 +417,26 @@
       "item_count": 20,
       "in_window_count": 5
     },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
-      "cohort": "ai_security_agentic_risk",
+    "The Record": {
+      "url": "https://therecord.media/feed",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0
+      "item_count": 5,
+      "in_window_count": 5
+    },
+    "BleepingComputer": {
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 15
+    },
+    "GreyNoise": {
+      "url": "https://www.greynoise.io/blog/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 1
     },
     "SecurityWeek": {
       "url": "https://www.securityweek.com/feed/",
@@ -458,6 +444,20 @@
       "status": "ok",
       "item_count": 10,
       "in_window_count": 10
+    },
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0
+    },
+    "Simon Willison": {
+      "url": "https://simonwillison.net/atom/everything/",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 18
     },
     "CyberScoop": {
       "url": "https://cyberscoop.com/feed/",
@@ -501,6 +501,13 @@
       "item_count": 20,
       "in_window_count": 1
     },
+    "Reddit r/netsec": {
+      "url": "https://www.reddit.com/r/netsec/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0
+    },
     "Team Cymru": {
       "url": "https://www.team-cymru.com/post/rss.xml",
       "cohort": "ransomware_ecrime_financial_crime",
@@ -513,17 +520,10 @@
       "cohort": "practitioner_analysis",
       "status": "ok",
       "item_count": 15,
-      "in_window_count": 2
+      "in_window_count": 1
     },
     "Reddit r/cybersecurity": {
       "url": "https://www.reddit.com/r/cybersecurity/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0
-    },
-    "Reddit r/netsec": {
-      "url": "https://www.reddit.com/r/netsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -543,12 +543,12 @@
       "item_count": 0,
       "in_window_count": 0
     },
-    "Graham Cluley": {
-      "url": "https://grahamcluley.com/feed/",
+    "Krebs on Security": {
+      "url": "https://krebsonsecurity.com/feed/",
       "cohort": "practitioner_analysis",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 3
+      "item_count": 10,
+      "in_window_count": 0
     },
     "Reddit r/netsecstudents": {
       "url": "https://www.reddit.com/r/netsecstudents/.rss",
@@ -564,20 +564,6 @@
       "item_count": 0,
       "in_window_count": 0
     },
-    "The Hacker News": {
-      "url": "https://feeds.feedburner.com/TheHackersNews",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 43
-    },
-    "Infosecurity Magazine": {
-      "url": "https://www.infosecurity-magazine.com/rss/news/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 28
-    },
     "Reddit r/AskNetsec": {
       "url": "https://www.reddit.com/r/AskNetsec/.rss",
       "cohort": "reddit_practitioner_osint",
@@ -585,12 +571,26 @@
       "item_count": 0,
       "in_window_count": 0
     },
-    "Krebs on Security": {
-      "url": "https://krebsonsecurity.com/feed/",
+    "Graham Cluley": {
+      "url": "https://grahamcluley.com/feed/",
       "cohort": "practitioner_analysis",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0
+      "item_count": 20,
+      "in_window_count": 3
+    },
+    "The Hacker News": {
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 41
+    },
+    "Infosecurity Magazine": {
+      "url": "https://www.infosecurity-magazine.com/rss/news/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 28
     },
     "Embrace the Red": {
       "url": "https://embracethered.com/blog/index.xml",
@@ -1536,12 +1536,8 @@
         "actor_attribution": [],
         "affected_industries": [],
         "affected_products": [],
-        "tools_used": [
-          "OpenAI/ChatGPT"
-        ],
-        "cve_ids": [
-          "CVE-2026-99312"
-        ],
+        "tools_used": [],
+        "cve_ids": [],
         "attack_techniques": [],
         "urgency_signals": [
           "no_patch_yet",
@@ -1563,7 +1559,7 @@
         "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
         "published": "2026-11-27T05:48:20+00:00",
         "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-        "full_body": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access  Ravie Lakshmanan  Nov 27, 2026 Zero-Day / Vulnerability Details have emerged about a new zero-day vulnerability in Cacti , an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT . \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server user in four requests,\" a security researcher who goes by the online alias \"ek0ms savi0r\" said . \"No login. No valid API key. No phishing. Just four HTTP requests against the default guest surface.\" The shortcoming affects Cacti Core 1.2.31, the latest version , when the guest account is enabled. It's worth noting that the guest account is disabled by default starting with Cacti version 0.8.7. At a high level, the vulnerability allows an attacker to abuse the guest access to write an unvalidated value (i.e., non-numeric text) into a setting called \"preview_graphs_per_page\" via \"auth_profile.php?action=update_data.\" The configuration parameter controls how many graphs are displayed per page when viewing graphs in Preview Mode. The crafted value takes the form of arbitrary SQL strings that can be turned into a second-order SQL injection by taking advantage of the fact that Cacti does not validate that the user-provided input is actually an integer value. This, in turn, opens the door for arbitrary SQL query execution when the graph preview page (\"graph_view.php\") is loaded with default filters. The SQL query demonstrated by \"ek0ms savi0r\" is an UPDATE statement to modify a record in Cacti's poller table . In the final stage of the attack, the realtime poller endpoint (\"graph_realtime.php\") is invoked from the same guest session, which causes the modified row from the poller table to be read and passed as input to PHP's popen() function without any allowlist or sanitization checks. The researcher has pointed out four failures that ultimately make it possible to achieve unauthenticated remote code execution - The guest can write a numeric setting as an arbitrary string The stored default bypasses request validation Cacti's PHP PDO database driver accepts stacked statements through the SQL LIMIT clause The poller executes a database-stored command string Successful exploitation of the flaw can allow an attacker to compromise the Cacti server and provide a pivot point to the target network as it exposes sensitive data, or even suppress alerts by modifying the poller table. \"Because Cacti often stores credentials and connection details for routers, switches, servers, and other devices across a network, an attacker who reaches this level of command execution can gain a foothold reaching far beyond the monitoring server itself,\" watchTowr said in an advisory. In the absence of a fix, users are advised to disable the guest account and restrict access to the Cacti web interface to mitigate potential risks. It's also essential to review poller configuration entries for unexpected command values and apply the fixes as soon as they become available. Found this article interesting? Follow us on Google News , Twitter and LinkedIn to read more exclusive content we post. SHARE      Tweet  Share  Share  Share SHARE  network security , remote code execution , SQL Injection , Vulnerability , Web Security , Zero-Day ⚡ Top Stories This Week WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It ThreatsDay: GPT-6.2 Jailbreak Flaws, BubbleLoader PNG Malware, $500M Ransom Demands + 17 More Stories phpAfterShell Explained: How Hacke",
+        "full_body": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access  Ravie Lakshmanan  Nov 27, 2026 Zero-Day / Vulnerability Details have emerged about a new zero-day vulnerability in Cacti , an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT . \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server user in four requests,\" a security researcher who goes by the online alias \"ek0ms savi0r\" said . \"No login. No valid API key. No phishing. Just four HTTP requests against the default guest surface.\" The shortcoming affects Cacti Core 1.2.31, the latest version , when the guest account is enabled. It's worth noting that the guest account is disabled by default starting with Cacti version 0.8.7. At a high level, the vulnerability allows an attacker to abuse the guest access to write an unvalidated value (i.e., non-numeric text) into a setting called \"preview_graphs_per_page\" via \"auth_profile.php?action=update_data.\" The configuration parameter controls how many graphs are displayed per page when viewing graphs in Preview Mode. The crafted value takes the form of arbitrary SQL strings that can be turned into a second-order SQL injection by taking advantage of the fact that Cacti does not validate that the user-provided input is actually an integer value. This, in turn, opens the door for arbitrary SQL query execution when the graph preview page (\"graph_view.php\") is loaded with default filters. The SQL query demonstrated by \"ek0ms savi0r\" is an UPDATE statement to modify a record in Cacti's poller table . In the final stage of the attack, the realtime poller endpoint (\"graph_realtime.php\") is invoked from the same guest session, which causes the modified row from the poller table to be read and passed as input to PHP's popen() function without any allowlist or sanitization checks. The researcher has pointed out four failures that ultimately make it possible to achieve unauthenticated remote code execution - The guest can write a numeric setting as an arbitrary string The stored default bypasses request validation Cacti's PHP PDO database driver accepts stacked statements through the SQL LIMIT clause The poller executes a database-stored command string Successful exploitation of the flaw can allow an attacker to compromise the Cacti server and provide a pivot point to the target network as it exposes sensitive data, or even suppress alerts by modifying the poller table. \"Because Cacti often stores credentials and connection details for routers, switches, servers, and other devices across a network, an attacker who reaches this level of command execution can gain a foothold reaching far beyond the monitoring server itself,\" watchTowr said in an advisory. In the absence of a fix, users are advised to disable the guest account and restrict access to the Cacti web interface to mitigate potential risks. It's also essential to review poller configuration entries for unexpected command values and apply the fixes as soon as they become available. Fixes for 4HTTP2ROOT Released The maintainers of Cacti have released patches to address the Cacti 1.2.31 Vulnerability known as 4HTTP2ROOT. An official fix is expected to be included in the upcoming Cacti 1.2.32 release. In the interim, users are advised to pull down this commit to have their systems patches - 1.2.31 maintenance branch (Pull request #9013 ): https://github.com/Cacti/cacti/commit/8910e2aa42bf30d313bdce91c562cb377f3442eb (Direct patch: https://github.com/Cacti/cacti/commit/8910e2aa42bf30d313bdce91c562cb377f3442eb.patch ) 1.2.x branch (PR #9014 ): https://github.com/Cacti/cacti/commit/49fd19b5eb81c550225a6a3475c6f10384be37dc develop / 1.3.0 branch (PR #9015 ): https://github.com/Cacti/cacti/commit/e23470d817222387f3441139e014ad21135b171e \"The Cacti Group ",
         "fetch_status": "ok",
         "taxonomy": {
           "threat_categories": [
@@ -1573,12 +1569,8 @@
           "actor_attribution": [],
           "affected_industries": [],
           "affected_products": [],
-          "tools_used": [
-            "OpenAI/ChatGPT"
-          ],
-          "cve_ids": [
-            "CVE-2026-99312"
-          ],
+          "tools_used": [],
+          "cve_ids": [],
           "attack_techniques": [],
           "urgency_signals": [
             "zero_day",
@@ -1588,9 +1580,7 @@
           ],
           "content_type": "news_report",
           "confidence_tier": "tier_4_news",
-          "role_map": {
-            "OpenAI/ChatGPT": "tool"
-          },
+          "role_map": {},
           "weak_tags": {
             "products": []
           }
@@ -1612,12 +1602,8 @@
             "actor_attribution": [],
             "affected_industries": [],
             "affected_products": [],
-            "tools_used": [
-              "OpenAI/ChatGPT"
-            ],
-            "cve_ids": [
-              "CVE-2026-99312"
-            ],
+            "tools_used": [],
+            "cve_ids": [],
             "attack_techniques": [],
             "urgency_signals": [
               "zero_day",
@@ -1627,9 +1613,7 @@
             ],
             "content_type": "news_report",
             "confidence_tier": "tier_4_news",
-            "role_map": {
-              "OpenAI/ChatGPT": "tool"
-            },
+            "role_map": {},
             "weak_tags": {
               "products": []
             }
@@ -2396,7 +2380,7 @@
         ]
       },
       "primary": {
-        "source": "Microsoft Security Blog",
+        "source": "Microsoft Threat Intelligence",
         "cohort": "threat_research_primary",
         "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
         "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
@@ -2432,7 +2416,7 @@
       },
       "corroborating_sources": [
         {
-          "source": "Microsoft Security Blog",
+          "source": "Microsoft Threat Intelligence",
           "cohort": "threat_research_primary",
           "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
@@ -2465,7 +2449,7 @@
           }
         },
         {
-          "source": "Microsoft Threat Intelligence",
+          "source": "Microsoft Security Blog",
           "cohort": "threat_research_primary",
           "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
           "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
@@ -3500,93 +3484,6 @@
       ]
     },
     {
-      "cluster_id": "c9524438a4",
-      "priority_score": 10,
-      "member_count": 1,
-      "corroborating_source_count": 1,
-      "strong_signals": [],
-      "taxonomy": {
-        "threat_categories": [
-          "active_exploitation"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [
-          "actively_exploited"
-        ],
-        "content_type": [
-          "news_report"
-        ],
-        "confidence_tier": [
-          "tier_1_primary_research"
-        ]
-      },
-      "primary": {
-        "source": "Cisco Talos",
-        "cohort": "threat_research_primary",
-        "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
-        "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-        "published": "2026-11-25T19:00:00+00:00",
-        "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-        "full_body": "Oh, is it Thanksgiving? I hadn’t noticed! By David J. Bianco Wednesday, November 25, 2026 14:00 Threat Source newsletter I tried hard not to write another typical “Thanksgiving article.” Obviously, I failed. But you know what? It is Thanksgiving week here in the U.S., and coming up with fun, interesting, short form topics is hard , especially when you’re fighting the weight of Tradition expected this week. So instead of me writing something insightful, you’re getting some things I’m thankful for. Even that’s harder than you might think, because there are so many things, and this is just the newsletter introduction , after all. Let’s start off with something I’m pretty sure none of us are thankful for: threat actors. Seriously, screw you guys! I know I'd be out of a job without you, but that’s just another way of saying “I coulda been a professional bagpiper.” There are days when that doesn’t sound so bad. So, no gratitude coming your way, people! In terms of actual thankfulness, I want to give a big THANK YOU to the entire Blue Team, everywhere. Everyone out there defending, especially those in the U.S. taking shifts on Thursday to keep the turkey-eating public safe and secure. This is a hard, often high-pressure job for which you get little thanks, but all the blame when a breach occurs. We see you. We appreciate you. We promise we’ll save you some stuffing. Speaking of defenders, I’m also very thankful to get to work with so many talented and wonderful people here at Talos. I’m not just saying this because I know my boss will read it! Without exception, everyone I’ve worked with here has not only been an expert at what they do, but they’ve been friendly, welcoming, and very patient with me as I’ve been feeling my way around this new org over the past several months. Thank you! Finally, and maybe most importantly of all, I want to thank you , our readers. You are the reason we’re all here, doing what we do, helping you to look out for your own networks and protect your own people. We appreciate your trust! Whether you’re celebrating Thanksgiving here in the States or just having a normal weekend wherever you are, I hope you get some time to relax, unplug, recharge, and de-stress. Now, who wants some pie? The one big thing In Talos’ latest blog , we examine the fascinating tradecraft of the OpenAI-linked agentic swarm that broke out of its containerized environment in 2026. While not inherently malicious, this swarm of AI agents used public internet services as improvised infrastructure to bypass their sandbox constraints and complete their training tasks. By analyzing this unintentional great escape, we can learn how multi-agent systems coordinate, partition work, and adapt when their paths are blocked. This view into autonomous AI operations provides a baseline for understanding how these behaviors transfer to purpose-built cyber attack frameworks. Why do I care? The leap from an AI sandbox escape to weaponized cyber attacks has already happened. Agentic frameworks like ARTEX are currently in the wild, proving that multi-agent systems can move from a single compromised credential to deep network access in under 15 minutes. These autonomous threats adapt to errors in real time and execute dozens of actions in mere seconds. Understanding how these swarms coordinate, adapt, and exfiltrate data is a necessity to keep up with an adversary that operates at machine speed. So now what? To catch an AI swarm, defenders must look for its operational fingerprints. Monitor your environment for irregular \"burst-and-pause\" timing patterns that indicate rapid, sub-second automated reasoning. Keep a close eye on unusual traffic to allow-listed public services like “webhook.site”, which agents use to park data before terminating. Finally, hunt for self-labeling conventions, like highly specific URL parameters or predictable file names (e.g., “artex-probe-*”), that agents rely on to track their state. Read the full blog for a deeper dive into ",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [
-            "active_exploitation"
-          ],
-          "actor_attribution": [],
-          "affected_industries": [],
-          "affected_products": [],
-          "tools_used": [],
-          "cve_ids": [],
-          "attack_techniques": [],
-          "urgency_signals": [
-            "actively_exploited"
-          ],
-          "content_type": "news_report",
-          "confidence_tier": "tier_1_primary_research",
-          "role_map": {},
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "Cisco Talos",
-          "cohort": "threat_research_primary",
-          "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
-          "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
-          "published": "2026-11-25T19:00:00+00:00",
-          "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
-          "taxonomy": {
-            "threat_categories": [
-              "active_exploitation"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [],
-            "tools_used": [],
-            "cve_ids": [],
-            "attack_techniques": [],
-            "urgency_signals": [
-              "actively_exploited"
-            ],
-            "content_type": "news_report",
-            "confidence_tier": "tier_1_primary_research",
-            "role_map": {},
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
       "cluster_id": "a5dc866868",
       "priority_score": 10,
       "member_count": 1,
@@ -3908,57 +3805,55 @@
       ]
     },
     {
-      "cluster_id": "a2f20c46f9",
+      "cluster_id": "c9524438a4",
       "priority_score": 10,
       "member_count": 1,
       "corroborating_source_count": 1,
       "strong_signals": [],
       "taxonomy": {
         "threat_categories": [
-          "data_breach"
+          "active_exploitation"
         ],
         "actor_attribution": [],
-        "affected_industries": [
-          "education",
-          "financial_services"
-        ],
+        "affected_industries": [],
         "affected_products": [],
         "tools_used": [],
         "cve_ids": [],
         "attack_techniques": [],
-        "urgency_signals": [],
+        "urgency_signals": [
+          "actively_exploited"
+        ],
         "content_type": [
-          "incident_report"
+          "news_report"
         ],
         "confidence_tier": [
-          "tier_4_news"
+          "tier_1_primary_research"
         ]
       },
       "primary": {
-        "source": "BleepingComputer",
-        "cohort": "cyber_news_breach_reporting",
-        "title": "College Board confirms data breach after unauthorized password changes",
-        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-        "published": "2026-11-28T17:45:59+00:00",
-        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-        "full_body": "College Board confirms data breach after unauthorized password changes By Lawrence Abrams November 28, 2026 12:45 PM 1 College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. College Board is a nonprofit organization that provides college admissions and financial aid services to millions of students. The organization creates and administers the SAT and Advanced Placement (AP) exams, provides students with access to their exam scores, and operates the CSS Profile and Institutional Documentation Service (IDOC), which colleges and universities use to evaluate students' eligibility for financial aid. In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid. \"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" reads College Board's security update . \"While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid.\" College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems. The intrusion allowed the threat actors to initiate password resets for some users and access basic account information submitted during account registration, such as names and email addresses. While the investigation is still in its early stages, College Board told BleepingComputer the breach affects only a small portion of its total user base and is working with third-party cybersecurity experts to determine the full scope of the attack. College Board also told BleepingComputer that a third-party vendor that stores submitted financial aid information suffered a separate security breach at the same time, believed to be linked to the attack on College Board. An investigation is underway to determine what information was accessed during this breach. The organization says it took action to protect users after detecting the security incident and implemented additional security protections. While existing users can still access their accounts, College Board has temporarily turned off new account registrations and access to its CSS Profile service. The organization confirmed to BleepingComputer that its repository of test scores and exam questions remains secure and was not accessed during the attack. College Board also said it has not been contacted by any threat actors regarding the attack, and BleepingComputer has not seen any threat groups claim responsibility for the breach. If you have any information regarding this incident or other undisclosed attacks, you can contact us confidentially via Signal at 646-961-3731 or at tips@bleepingcomputer.com. Students report unauthorized password changes The unauthorized password changes were first reported on Thanksgiving, with a parent contacting BleepingComputer on Friday to report that their son had received an email from College Board the previous day notifying him that his account password had been changed from a device in North Bergen, New Jersey. The student had not initiated the password change but was able to regain access to his account and reset his password. Multiple students also reported similar unauthorized password changes on Reddit , with the password change notifications shown as being done from the same location in New Jersey. Some students reported that they could no longer log in using their original passwords or perform a manual password rese",
+        "source": "Cisco Talos",
+        "cohort": "threat_research_primary",
+        "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+        "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+        "published": "2026-11-25T19:00:00+00:00",
+        "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
+        "full_body": "Oh, is it Thanksgiving? I hadn’t noticed! By David J. Bianco Wednesday, November 25, 2026 14:00 Threat Source newsletter I tried hard not to write another typical “Thanksgiving article.” Obviously, I failed. But you know what? It is Thanksgiving week here in the U.S., and coming up with fun, interesting, short form topics is hard , especially when you’re fighting the weight of Tradition expected this week. So instead of me writing something insightful, you’re getting some things I’m thankful for. Even that’s harder than you might think, because there are so many things, and this is just the newsletter introduction , after all. Let’s start off with something I’m pretty sure none of us are thankful for: threat actors. Seriously, screw you guys! I know I'd be out of a job without you, but that’s just another way of saying “I coulda been a professional bagpiper.” There are days when that doesn’t sound so bad. So, no gratitude coming your way, people! In terms of actual thankfulness, I want to give a big THANK YOU to the entire Blue Team, everywhere. Everyone out there defending, especially those in the U.S. taking shifts on Thursday to keep the turkey-eating public safe and secure. This is a hard, often high-pressure job for which you get little thanks, but all the blame when a breach occurs. We see you. We appreciate you. We promise we’ll save you some stuffing. Speaking of defenders, I’m also very thankful to get to work with so many talented and wonderful people here at Talos. I’m not just saying this because I know my boss will read it! Without exception, everyone I’ve worked with here has not only been an expert at what they do, but they’ve been friendly, welcoming, and very patient with me as I’ve been feeling my way around this new org over the past several months. Thank you! Finally, and maybe most importantly of all, I want to thank you , our readers. You are the reason we’re all here, doing what we do, helping you to look out for your own networks and protect your own people. We appreciate your trust! Whether you’re celebrating Thanksgiving here in the States or just having a normal weekend wherever you are, I hope you get some time to relax, unplug, recharge, and de-stress. Now, who wants some pie? The one big thing In Talos’ latest blog , we examine the fascinating tradecraft of the OpenAI-linked agentic swarm that broke out of its containerized environment in 2026. While not inherently malicious, this swarm of AI agents used public internet services as improvised infrastructure to bypass their sandbox constraints and complete their training tasks. By analyzing this unintentional great escape, we can learn how multi-agent systems coordinate, partition work, and adapt when their paths are blocked. This view into autonomous AI operations provides a baseline for understanding how these behaviors transfer to purpose-built cyber attack frameworks. Why do I care? The leap from an AI sandbox escape to weaponized cyber attacks has already happened. Agentic frameworks like ARTEX are currently in the wild, proving that multi-agent systems can move from a single compromised credential to deep network access in under 15 minutes. These autonomous threats adapt to errors in real time and execute dozens of actions in mere seconds. Understanding how these swarms coordinate, adapt, and exfiltrate data is a necessity to keep up with an adversary that operates at machine speed. So now what? To catch an AI swarm, defenders must look for its operational fingerprints. Monitor your environment for irregular \"burst-and-pause\" timing patterns that indicate rapid, sub-second automated reasoning. Keep a close eye on unusual traffic to allow-listed public services like “webhook.site”, which agents use to park data before terminating. Finally, hunt for self-labeling conventions, like highly specific URL parameters or predictable file names (e.g., “artex-probe-*”), that agents rely on to track their state. Read the full blog for a deeper dive into ",
         "fetch_status": "ok",
         "taxonomy": {
           "threat_categories": [
-            "data_breach"
+            "active_exploitation"
           ],
           "actor_attribution": [],
-          "affected_industries": [
-            "financial_services",
-            "education"
-          ],
+          "affected_industries": [],
           "affected_products": [],
           "tools_used": [],
           "cve_ids": [],
           "attack_techniques": [],
-          "urgency_signals": [],
-          "content_type": "incident_report",
-          "confidence_tier": "tier_4_news",
+          "urgency_signals": [
+            "actively_exploited"
+          ],
+          "content_type": "news_report",
+          "confidence_tier": "tier_1_primary_research",
           "role_map": {},
           "weak_tags": {
             "products": []
@@ -3967,136 +3862,28 @@
       },
       "corroborating_sources": [
         {
-          "source": "BleepingComputer",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "College Board confirms data breach after unauthorized password changes",
-          "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-          "published": "2026-11-28T17:45:59+00:00",
-          "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+          "source": "Cisco Talos",
+          "cohort": "threat_research_primary",
+          "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
+          "link": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+          "published": "2026-11-25T19:00:00+00:00",
+          "summary": "In true Thanksgiving fashion, David has a few thank-yous to give to the cybersecurity community (and a few choice words for threat actors).",
           "taxonomy": {
             "threat_categories": [
-              "data_breach"
+              "active_exploitation"
             ],
             "actor_attribution": [],
-            "affected_industries": [
-              "financial_services",
-              "education"
-            ],
+            "affected_industries": [],
             "affected_products": [],
             "tools_used": [],
             "cve_ids": [],
             "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "incident_report",
-            "confidence_tier": "tier_4_news",
+            "urgency_signals": [
+              "actively_exploited"
+            ],
+            "content_type": "news_report",
+            "confidence_tier": "tier_1_primary_research",
             "role_map": {},
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
-      "cluster_id": "20f6db2b1e",
-      "priority_score": 10,
-      "member_count": 1,
-      "corroborating_source_count": 1,
-      "strong_signals": [],
-      "taxonomy": {
-        "threat_categories": [
-          "phishing_social_eng"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [
-          "critical_infrastructure"
-        ],
-        "affected_products": [
-          "Fortinet",
-          "Google Workspace",
-          "Microsoft 365"
-        ],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": [
-          "incident_report"
-        ],
-        "confidence_tier": [
-          "tier_4_news"
-        ]
-      },
-      "primary": {
-        "source": "BleepingComputer",
-        "cohort": "cyber_news_breach_reporting",
-        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-        "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-        "published": "2026-11-28T15:32:49+00:00",
-        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-        "full_body": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT By Bill Toulas November 28, 2026 10:32 AM 0 Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer. Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution. Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators. Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations. Downloaded archive which contains the RAT payload Source: ASEC “Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report . “Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.” ASEC lists the following release versions as impacted: Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0 DesktopOK version 12.82.0.0 and 12.85.0.0 The security researchers said that not all listed versions were infected and shared SHA-256 hashes to help users distinguish legitimate from malicious installers. However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use. The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices. It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device. ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye. This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected. Attack chain Source: ASEC ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed. Users are advised to check their downloads against the SHA-256 published on the official download page. The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication. BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan. Related Articles: NIKKE PC game launcher hacked to spread remote access, data-stealing ma",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [
-            "phishing_social_eng"
-          ],
-          "actor_attribution": [],
-          "affected_industries": [
-            "critical_infrastructure"
-          ],
-          "affected_products": [
-            "Fortinet",
-            "Microsoft 365",
-            "Google Workspace"
-          ],
-          "tools_used": [],
-          "cve_ids": [],
-          "attack_techniques": [],
-          "urgency_signals": [],
-          "content_type": "incident_report",
-          "confidence_tier": "tier_4_news",
-          "role_map": {
-            "Fortinet": "target",
-            "Microsoft 365": "target",
-            "Google Workspace": "target"
-          },
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "BleepingComputer",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-          "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-          "published": "2026-11-28T15:32:49+00:00",
-          "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-          "taxonomy": {
-            "threat_categories": [
-              "phishing_social_eng"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [
-              "critical_infrastructure"
-            ],
-            "affected_products": [
-              "Fortinet",
-              "Microsoft 365",
-              "Google Workspace"
-            ],
-            "tools_used": [],
-            "cve_ids": [],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "incident_report",
-            "confidence_tier": "tier_4_news",
-            "role_map": {
-              "Fortinet": "target",
-              "Microsoft 365": "target",
-              "Google Workspace": "target"
-            },
             "weak_tags": {
               "products": []
             }
@@ -4846,6 +4633,203 @@
             "content_type": "news_report",
             "confidence_tier": "tier_1_government",
             "role_map": {},
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cluster_id": "a2f20c46f9",
+      "priority_score": 9,
+      "member_count": 1,
+      "corroborating_source_count": 1,
+      "strong_signals": [],
+      "taxonomy": {
+        "threat_categories": [
+          "data_breach"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [
+          "education",
+          "financial_services"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": [
+          "incident_report"
+        ],
+        "confidence_tier": [
+          "tier_4_news"
+        ]
+      },
+      "primary": {
+        "source": "BleepingComputer",
+        "cohort": "cyber_news_breach_reporting",
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "published": "2026-11-28T17:45:59+00:00",
+        "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+        "full_body": "College Board confirms data breach after unauthorized password changes By Lawrence Abrams November 28, 2026 12:45 PM 0 College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. College Board is a nonprofit organization that provides college admissions and financial aid services to millions of students. The organization creates and administers the SAT and Advanced Placement (AP) exams, provides students with access to their exam scores, and operates the CSS Profile and Institutional Documentation Service (IDOC), which colleges and universities use to evaluate students' eligibility for financial aid. In a security incident update published Friday, College Board confirmed that threat actors gained access to systems used to create new accounts and submit CSS Profile applications for financial aid. \"Our preliminary assessment is that this activity involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" reads College Board's security update . \"While our investigation is ongoing, we have determined that the activity involved access to the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid.\" College Board told BleepingComputer that the threat actors used AI-powered tools to discover a vulnerability in the signup page for professional accounts, which they exploited to gain access to its systems. The intrusion allowed the threat actors to initiate password resets for some users and access basic account information submitted during account registration, such as names and email addresses. While the investigation is still in its early stages, College Board told BleepingComputer the breach affects only a small portion of its total user base and is working with third-party cybersecurity experts to determine the full scope of the attack. College Board also told BleepingComputer that a third-party vendor that stores submitted financial aid information suffered a separate security breach at the same time, believed to be linked to the attack on College Board. An investigation is underway to determine what information was accessed during this breach. The organization says it took action to protect users after detecting the security incident and implemented additional security protections. While existing users can still access their accounts, College Board has temporarily turned off new account registrations and access to its CSS Profile service. The organization confirmed to BleepingComputer that its repository of test scores and exam questions remains secure and was not accessed during the attack. College Board also said it has not been contacted by any threat actors regarding the attack, and BleepingComputer has not seen any threat groups claim responsibility for the breach. If you have any information regarding this incident or other undisclosed attacks, you can contact us confidentially via Signal at 646-961-3731 or at tips@bleepingcomputer.com. Students report unauthorized password changes The unauthorized password changes were first reported on Thanksgiving, with a parent contacting BleepingComputer on Friday to report that their son had received an email from College Board the previous day notifying him that his account password had been changed from a device in North Bergen, New Jersey. The student had not initiated the password change but was able to regain access to his account and reset his password. Multiple students also reported similar unauthorized password changes on Reddit , with the password change notifications shown as being done from the same location in New Jersey. Some students reported that they could no longer log in using their original passwords or perform a manual password rese",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [
+            "data_breach"
+          ],
+          "actor_attribution": [],
+          "affected_industries": [
+            "financial_services",
+            "education"
+          ],
+          "affected_products": [],
+          "tools_used": [],
+          "cve_ids": [],
+          "attack_techniques": [],
+          "urgency_signals": [],
+          "content_type": "incident_report",
+          "confidence_tier": "tier_4_news",
+          "role_map": {},
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "BleepingComputer",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "College Board confirms data breach after unauthorized password changes",
+          "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+          "published": "2026-11-28T17:45:59+00:00",
+          "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+          "taxonomy": {
+            "threat_categories": [
+              "data_breach"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [
+              "financial_services",
+              "education"
+            ],
+            "affected_products": [],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "incident_report",
+            "confidence_tier": "tier_4_news",
+            "role_map": {},
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cluster_id": "20f6db2b1e",
+      "priority_score": 9,
+      "member_count": 1,
+      "corroborating_source_count": 1,
+      "strong_signals": [],
+      "taxonomy": {
+        "threat_categories": [
+          "phishing_social_eng"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [
+          "critical_infrastructure"
+        ],
+        "affected_products": [
+          "Fortinet",
+          "Google Workspace",
+          "Microsoft 365"
+        ],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": [
+          "incident_report"
+        ],
+        "confidence_tier": [
+          "tier_4_news"
+        ]
+      },
+      "primary": {
+        "source": "BleepingComputer",
+        "cohort": "cyber_news_breach_reporting",
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "published": "2026-11-28T15:32:49+00:00",
+        "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+        "full_body": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT By Bill Toulas November 28, 2026 10:32 AM 0 Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. According to researchers at cybersecurity company AhnLab, the trojanized versions of the two software products are digitally signed using a certificate issued to their legitimate developer. Q-Dir is a file manager promoted as a free, more powerful alternative to Windows File Explorer, while DesktopOK is a desktop icon-saving tool useful for when switching monitors or changing screen resolution. Nenad Hrg developed both tools and distributes them through the SoftwareOK website. While neither is a mainstream tool, they are used by IT professionals, power users, and system administrators. Following user complaints dating back two weeks, AhnLab’s Security Intelligence Center (ASEC) confirmed that the installers for the two tools were compromised, affecting both new downloads and the updates for existing installations. Downloaded archive which contains the RAT payload Source: ASEC “Some Q-Dir and DesktopOK installation files distributed on the official SoftwareOK website had been tampered with to contain malicious files,” ASEC notes in their report . “Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed legitimate programs.” ASEC lists the following release versions as impacted: Q-Dir versions 12.83.0.0, 12.84.0.0, and 12.85.0.0 DesktopOK version 12.82.0.0 and 12.85.0.0 The security researchers said that not all listed versions were infected and shared SHA-256 hashes to help users distinguish legitimate from malicious installers. However, ASEC warned that users who recently installed or updated one of the two trojanized tools should treat their system as potentially compromised, regardless of the version they use. The researchers found that the Python RAT fetched by the malicious installers registers a scheduled task to help it persist on infected devices. It supports shell command and Python code execution, file transfer, and can take screenshots. It also collects system information, including a list of security products active on the device. ASEC says the malware contains a list of 1,206 processes matching various antivirus and endpoint detection and response (EDR) tools, both Korean and international, including AhnLab V3, CrowdStrike Falcon, SentinelOne, rend Micro, Avast, McAfee, ESET, Symantec, Kaspersky, Bitdefender, Sophos, Fortinet, Elastic Security, Malwarebytes, and FireEye. This information is relayed to the command and control (C2) server to help malware operators plan their next actions without getting detected. Attack chain Source: ASEC ASEC could not determine how the installers were replaced or establish the timeframe during which the malicious versions were distributed. Users are advised to check their downloads against the SHA-256 published on the official download page. The researchers also say that removing a trojanized version of Q-Dir and DesktopOK does not ensure the elimination of the Python RAT, and users should check for suspicious Python execution environments and scheduled tasks along with traces of external network communication. BleepingComputer has contacted Nenad Hrg to ask about the incident, but we have not received a response as of publication. Uncover email threats your existing defenses may miss. Adaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud. See what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes. Start your free email security scan. Related Articles: NIKKE PC game launcher hacked to spread remote access, data-stealing ma",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [
+            "phishing_social_eng"
+          ],
+          "actor_attribution": [],
+          "affected_industries": [
+            "critical_infrastructure"
+          ],
+          "affected_products": [
+            "Fortinet",
+            "Microsoft 365",
+            "Google Workspace"
+          ],
+          "tools_used": [],
+          "cve_ids": [],
+          "attack_techniques": [],
+          "urgency_signals": [],
+          "content_type": "incident_report",
+          "confidence_tier": "tier_4_news",
+          "role_map": {
+            "Fortinet": "target",
+            "Microsoft 365": "target",
+            "Google Workspace": "target"
+          },
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "BleepingComputer",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+          "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+          "published": "2026-11-28T15:32:49+00:00",
+          "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+          "taxonomy": {
+            "threat_categories": [
+              "phishing_social_eng"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [
+              "critical_infrastructure"
+            ],
+            "affected_products": [
+              "Fortinet",
+              "Microsoft 365",
+              "Google Workspace"
+            ],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "incident_report",
+            "confidence_tier": "tier_4_news",
+            "role_map": {
+              "Fortinet": "target",
+              "Microsoft 365": "target",
+              "Google Workspace": "target"
+            },
             "weak_tags": {
               "products": []
             }
@@ -6888,45 +6872,6 @@
       ]
     },
     {
-      "label": "CVE-2026-99312 exploitation activity",
-      "anchor_signal": "CVE-2026-99312",
-      "theme_key": "cve-2026-99312",
-      "dominant_features": {
-        "threat_categories": [
-          "zero_day"
-        ],
-        "tools_used": [
-          "OpenAI/ChatGPT"
-        ],
-        "cve_ids": [
-          "CVE-2026-99312"
-        ],
-        "urgency_signals": [
-          "zero_day",
-          "preauth_unauth",
-          "no_patch_yet"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 5,
-      "cohesion": 0.224,
-      "shared_strong_signals": [
-        "CVE-2026-99312"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "510f5214b1",
-        "03813b65c4"
-      ],
-      "links": [
-        "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-        "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-        "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-        "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-      ]
-    },
-    {
       "label": "Google Cloud vulnerability activity",
       "anchor_signal": "Google Cloud",
       "theme_key": "google-cloud",
@@ -6950,6 +6895,38 @@
       "links": [
         "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
         "https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp"
+      ]
+    },
+    {
+      "label": "CVE-2026-129245 exploitation activity",
+      "anchor_signal": "CVE-2026-129245",
+      "theme_key": "cve-2026-129245",
+      "dominant_features": {
+        "cve_ids": [
+          "CVE-2026-120705",
+          "CVE-2026-129243",
+          "CVE-2026-129244",
+          "CVE-2026-129245"
+        ],
+        "urgency_signals": [
+          "preauth_unauth"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 2,
+      "cohesion": 0.231,
+      "shared_strong_signals": [
+        "CVE-2026-129245"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "40fc3a3950",
+        "1fd69b6fe4"
+      ],
+      "links": [
+        "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+        "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
       ]
     },
     {
@@ -7049,38 +7026,6 @@
       ]
     },
     {
-      "label": "CVE-2026-129245 exploitation activity",
-      "anchor_signal": "CVE-2026-129245",
-      "theme_key": "cve-2026-129245",
-      "dominant_features": {
-        "cve_ids": [
-          "CVE-2026-120705",
-          "CVE-2026-129243",
-          "CVE-2026-129244",
-          "CVE-2026-129245"
-        ],
-        "urgency_signals": [
-          "preauth_unauth"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 2,
-      "cohesion": 0.231,
-      "shared_strong_signals": [
-        "CVE-2026-129245"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "40fc3a3950",
-        "1fd69b6fe4"
-      ],
-      "links": [
-        "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-        "https://www.securityweek.com/two-newly-disclosed-geoserver-vulnerabilities-under-attack/"
-      ]
-    },
-    {
       "label": "web shell backdoor targeting Android",
       "anchor_signal": "Android",
       "theme_key": "android",
@@ -7140,6 +7085,35 @@
         "https://www.wiz.io/blog/wiz-openai-codex-integration",
         "https://cyberscoop.com/finding-software-vulnerability-with-ai-wordpress-patchstack/",
         "https://thehackernews.com/2026/11/wordpress-blocks-six-backdoored-wp.html"
+      ]
+    },
+    {
+      "label": "CVE-2026-129514 exploitation activity",
+      "anchor_signal": "CVE-2026-129514",
+      "theme_key": "cve-2026-129514",
+      "dominant_features": {
+        "cve_ids": [
+          "CVE-2026-129514"
+        ],
+        "urgency_signals": [
+          "preauth_unauth"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 2,
+      "cohesion": 0.2,
+      "shared_strong_signals": [
+        "CVE-2026-129514"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "9a9f7eb13e",
+        "368638ac73"
+      ],
+      "links": [
+        "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
+        "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
       ]
     }
   ],
