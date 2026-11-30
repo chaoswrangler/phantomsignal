@@ -4,11 +4,452 @@
 <title>PHANTOMSignal Feed</title>
 <link>https://chaoswrangler.github.io/phantomsignal/</link>
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
-<description>Curated CTI from 76 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
+<description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 07:35:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 21:04:03 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>CVE-2026-99362: Critical Linux NFS Flaw Enables Unauthenticated Remote Root Access</title>
+<link>https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/</link>
+<description><![CDATA[A critical vulnerability, CVE-2026-99362 (CVSS 9.8), has been disclosed in the Linux kernel’s built-in NFS server (nfsd). It allows attackers to achieve full remote code execution and obtain a root shell over TCP port 2049. Because exploitation can lead to complete system compromise without any authentication, immediate patching is required. CVE-2026-99362 at a glance What […]<br/><br/><em>Tags: Linux kernel · Kubernetes · CVE-2026-99362 · active_exploitation</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 20:24:32 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>Linux kernel</category>
+<category>Kubernetes</category>
+<category>CVE-2026-99362</category>
+<category>active_exploitation</category>
+</item>
+<item>
+<title>German drugstore dm discloses Bazaarvoice customer data breach</title>
+<link>https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/</link>
+<description><![CDATA[German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]<br/><br/><em>Tags: Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 20:18:59 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>Microsoft 365</category>
+<category>Google Workspace</category>
+<category>phishing_social_eng</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>Between Two Nerds: Learning to love China&apos;s hackers</title>
+<link>https://risky.biz/BTN192/</link>
+<description><![CDATA[In this edition of Between Two Nerds Tom Uren and The Grugq talk about the rights and wrongs of China’s hackers targeting scam compounds. This episode is also available on YouTube.]]></description>
+<pubDate>Mon, 30 Nov 2026 20:17:58 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/BTN192/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
+<title>&apos;React2Keys&apos; Campaign Plunders Org Credentials via React2Shell</title>
+<link>https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell</link>
+<description><![CDATA[An attacker automated the exploitation of the critical &apos;React2Shell&apos; Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.]]></description>
+<pubDate>Mon, 30 Nov 2026 19:36:32 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>pCloud Says Hackers Accessed Encrypted Password Manager Data</title>
+<link>https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/</link>
+<description><![CDATA[pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .]]></description>
+<pubDate>Mon, 30 Nov 2026 18:55:41 +0000</pubDate>
+<guid isPermaLink="true">https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/</guid>
+<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks</title>
+<link>https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/</link>
+<description><![CDATA[The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .<br/><br/><em>Tags: Palo Alto Networks · data_breach · active_exploitation</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 18:38:45 +0000</pubDate>
+<guid isPermaLink="true">https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/</guid>
+<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+<category>cyber_news_breach_reporting</category>
+<category>Palo Alto Networks</category>
+<category>data_breach</category>
+<category>active_exploitation</category>
+</item>
+<item>
+<title>SAT Administrator College Board Breached in AI-Assisted Attack</title>
+<link>https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/</link>
+<description><![CDATA[The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .]]></description>
+<pubDate>Mon, 30 Nov 2026 18:27:07 +0000</pubDate>
+<guid isPermaLink="true">https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/</guid>
+<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
+<link>https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</link>
+<description><![CDATA[Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider]]></description>
+<pubDate>Mon, 30 Nov 2026 17:53:41 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
+<link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
+<description><![CDATA[Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to cloud breaches.<br/><br/><em>Tags: Anthropic/Claude · ransomware_extortion · supply_chain</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 17:08:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
+<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>Anthropic/Claude</category>
+<category>ransomware_extortion</category>
+<category>supply_chain</category>
+</item>
+<item>
+<title>College Board says ‘sophisticated AI tools’ used to breach user accounts</title>
+<link>https://therecord.media/cyberattack-college-board-ai</link>
+<description><![CDATA[The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”]]></description>
+<pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
+<guid isPermaLink="true">https://therecord.media/cyberattack-college-board-ai</guid>
+<source url="https://therecord.media/feed">The Record</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps</title>
+<link>https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html</link>
+<description><![CDATA[A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners&apos; internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet]]></description>
+<pubDate>Mon, 30 Nov 2026 16:38:52 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Hackers exploit critical WordPress WP Rocket flaw to breach sites</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/</link>
+<description><![CDATA[Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]<br/><br/><em>Tags: WordPress · Drupal · GitLab · CVE-2026-125812 · phishing_social_eng · active_exploitation</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 16:20:14 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>WordPress</category>
+<category>Drupal</category>
+<category>GitLab</category>
+<category>CVE-2026-125812</category>
+</item>
+<item>
+<title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
+<link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
+<description><![CDATA[A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in<br/><br/><em>Tags: AWS</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 16:02:56 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>AWS</category>
+</item>
+<item>
+<title>Private vulnerability reporting is reshaping open source security on GitHub</title>
+<link>https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
+<description><![CDATA[More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog .<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
+<source url="https://github.blog/category/security/feed/">GitHub Security Lab</source>
+<category>offensive_vulnerability_research</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>Cloud CISO Perspectives: Security Summit 2026: A CISO&apos;s guide to machine-speed defense</title>
+<link>https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/</link>
+<description><![CDATA[Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block &lt;ListValue: [StructValue([(&apos;title&apos;, &apos;Get vital board insights with Google Cloud&apos;), (&apos;body&apos;, &lt;wagtail.rich_text.RichText object at 0x7fe101712490&gt;), (&apos;btn_text&apos;, &apos;Visit the hub&apos;), (&apos;href&apos;, &apos;https://cloud.google.com/solutions/security/board-of-directors?utm_source=cgc-site&amp;utm_medium=et&amp;utm_campaign=FY26-Q2-GLOBAL-GCP39634-email-dl-dgcsm-CISOP-NL-177159&amp;utm_content=-&amp;utm_term=-&apos;), (&apos;image&apos;, None)])]&gt; Security Summit 2026: A CISO&apos;s guide to machine-speed defense By Sandra Joyce, VP, Google Threat Intelligence Sandra Joyce, VP, Google Threat Intelligence Autonomous agents and large language models have fundamentall<br/><br/><em>Tags: Google/Gemini · Google Cloud · UNC6780</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 16:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+<category>Google/Gemini</category>
+<category>Google Cloud</category>
+<category>UNC6780</category>
+</item>
+<item>
+<title>Kazakh education platform has 2nd cyberattack, this time aimed at students</title>
+<link>https://therecord.media/kazakhstan-bilimclass-second-breach</link>
+<description><![CDATA[The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.]]></description>
+<pubDate>Mon, 30 Nov 2026 15:55:00 +0000</pubDate>
+<guid isPermaLink="true">https://therecord.media/kazakhstan-bilimclass-second-breach</guid>
+<source url="https://therecord.media/feed">The Record</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>&apos;TrojanPony&apos; Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos</title>
+<link>https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</link>
+<description><![CDATA[Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.<br/><br/><em>Tags: supply_chain</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 15:48:50 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+<category>supply_chain</category>
+</item>
+<item>
+<title>⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle</title>
+<link>https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html</link>
+<description><![CDATA[A job interview, a payment email, a software update. It&apos;s getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week&apos;s security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate<br/><br/><em>Tags: Drupal · web_shell_backdoor</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 15:16:38 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>Drupal</category>
+<category>web_shell_backdoor</category>
+</item>
+<item>
+<title>Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks</title>
+<link>https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/</link>
+<description><![CDATA[A Rhysida affiliate leverages open-source AI coding agent OpenCode when conducting cyber-attacks<br/><br/><em>Tags: Rhysida · CVE-2026-72898 · ransomware_extortion · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 15:15:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+<category>Rhysida</category>
+<category>CVE-2026-72898</category>
+<category>ransomware_extortion</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>30th November – Threat Intelligence Report</title>
+<link>https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/</link>
+<description><![CDATA[For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […] The post 30th November – Threat Intelligence Report appeared first on Check Point Research .<br/><br/><em>Tags: GitHub · CVE-2026-76466 · CVE-2026-123903 · CVE-2026-120705 · CVE-2026-129243 · phishing_social_eng · active_exploitation</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 14:54:33 +0000</pubDate>
+<guid isPermaLink="true">https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/</guid>
+<source url="https://research.checkpoint.com/feed/">Check Point Research</source>
+<category>threat_research_primary</category>
+<category>GitHub</category>
+<category>CVE-2026-76466</category>
+<category>CVE-2026-123903</category>
+<category>CVE-2026-120705</category>
+</item>
+<item>
+<title>RuneScape Developer Jagex Urges Password Changes After Breach</title>
+<link>https://www.infosecurity-magazine.com/news/jagex-runescape-breach/</link>
+<description><![CDATA[Jagex said emails, hashed passwords and authenticator token data may have been accessed]]></description>
+<pubDate>Mon, 30 Nov 2026 14:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/jagex-runescape-breach/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages</title>
+<link>https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages</link>
+<description><![CDATA[Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-<br/><br/><em>Tags: CVE-2026-125958 · CVE-2026-86206 · CVE-2026-86207 · vulnerability_disclosure</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages</guid>
+<source url="https://www.rapid7.com/blog/rss/">Rapid7</source>
+<category>offensive_vulnerability_research</category>
+<category>CVE-2026-125958</category>
+<category>CVE-2026-86206</category>
+<category>CVE-2026-86207</category>
+<category>vulnerability_disclosure</category>
+</item>
+<item>
+<title>Early Edition: November 30, 2026</title>
+<link>https://www.justsecurity.org/166170/166170/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=166170</link>
+<description><![CDATA[Sign up to receive the Early Edition in your inbox here. A curated weekday guide to major news and developments over the weekend. Here’s today’s news: RUSSIA-UKRAINE WAR Drone attacks on Saturday killed at least 10 Ukrainian civilians, while Russia downed over 1,000 Ukrainian drones. Ukraine’s State Emergency Service on Saturday said seven people were killed […] The post Early Edition: November 30, 2026 appeared first on Just Security .]]></description>
+<pubDate>Mon, 30 Nov 2026 13:30:09 +0000</pubDate>
+<guid isPermaLink="true">https://www.justsecurity.org/166170/166170/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=166170</guid>
+<source url="https://www.justsecurity.org/feed/">Just Security</source>
+<category>policy_strategy_geopolitics</category>
+</item>
+<item>
+<title>Wiz at Re:Invent: Secure AI with the breadth, depth, and speed it demands</title>
+<link>https://www.wiz.io/blog/wiz-at-reinvent-2026</link>
+<description><![CDATA[Announcing new capabilities to help teams stay ahead of AI-powered attackers and agentic innovation, with deeper coverage and AI understanding from code to runtime<br/><br/><em>Tags: supply_chain · zero_day</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 13:01:02 +0000</pubDate>
+<guid isPermaLink="true">https://www.wiz.io/blog/wiz-at-reinvent-2026</guid>
+<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>supply_chain</category>
+<category>zero_day</category>
+</item>
+<item>
+<title>10 Projects That Explain What Comes After ARTEX</title>
+<link>https://horizon3.ai/intelligence/blogs/what-comes-after-artex/</link>
+<description><![CDATA[ARTEX didn&apos;t invent autonomous hacking. Ten public projects show how reverse engineering, vulnerability discovery, agent orchestration, and tool execution are converging, and what security teams should ask about each.<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://horizon3.ai/intelligence/blogs/what-comes-after-artex/</guid>
+<source url="https://horizon3.ai/feed/">Horizon3 Attack Research</source>
+<category>offensive_vulnerability_research</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>SAP stays tight-lipped on breach of its GitHub environment</title>
+<link>https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/</link>
+<description><![CDATA[German enterprise software maker SAP is still not sharing details about the breach it suffered last week. “SAP has identified suspicious activity and promptly implemented the necessary measures to protect its customers and preserve the security of its services. Based on our investigation to date, we have found no evidence of unauthorized access to customer business data,” the company told Help Net Security on Monday, repeating the initial canned statement it made to media outlets … More → The post SAP stays tight-lipped on breach of its GitHub environment appeared first on Help Net Security .<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 12:51:36 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>AI-powered React2Keys campaign steals secrets from 400 organizations</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</link>
+<description><![CDATA[An automated AI-powered credential theft campaign dubbed &quot;React2Keys&quot; has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]<br/><br/><em>Tags: credential_theft</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 12:39:54 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>credential_theft</category>
+</item>
+<item>
+<title>Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials</title>
+<link>https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html</link>
+<description><![CDATA[A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin&apos;s OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a]]></description>
+<pubDate>Mon, 30 Nov 2026 12:23:02 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
+<link>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</link>
+<description><![CDATA[China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it&apos;s immediately discontinuing the tool following its abuse by threat actors. &quot;The platform and related projects have been permanently removed from open source communities such as GitHub,&quot; ThreatBook said in a<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 12:04:14 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>Boston Scientific hit by vishing attack impacting 177,789 people</title>
+<link>https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/</link>
+<description><![CDATA[Personal and medical data was stolen from Boston Scientific after attackers broke into its cloud business applications, the medical device maker told state regulators. Boston Scientific is a Massachusetts-based medical device maker that develops products for heart, vascular, urology, gastroenterology and neurology treatments. “Boston Scientific became aware of potential unauthorized access to company data on May 12, 2026. In response, we promptly activated our cybersecurity incident response protocols and began an investigation with the assistance … More → The post Boston Scientific hit by vishing attack impacting 177,789 people appeared first on Help Net Security .<br/><br/><em>Tags: phishing_social_eng</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 12:00:12 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>phishing_social_eng</category>
+</item>
+<item>
+<title>AI-Linked Attack on College Board Disrupts Financial Aid Applications</title>
+<link>https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/</link>
+<description><![CDATA[College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · ransomware_extortion · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+<category>OpenAI/ChatGPT</category>
+<category>ransomware_extortion</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>RuneScape maker Jagex confirms breach, resets authentication tokens</title>
+<link>https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/</link>
+<description><![CDATA[Jagex, the studio behind the popular fantasy multiplayer game RuneScape and the Old School RuneScape version, confirmed that users’ account information may have been accessed by attackers. More specifically, the potentially accessed information includes email addresses, hashed passwords, and authenticator token information (for those who use it for multi-factor authentication). “Our initial investigations indicate that no game information, payment details or other sensitive data has been exposed,” the company said on Saturday, but did not … More → The post RuneScape maker Jagex confirms breach, resets authentication tokens appeared first on Help Net Security .]]></description>
+<pubDate>Mon, 30 Nov 2026 10:58:13 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</title>
+<link>https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html</link>
+<description><![CDATA[RubyGems.org, the central registry for the Ruby community&apos;s gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry&apos;s maintainers chained the flaw with a memory corruption bug in Ruby&apos;s regexp compiler and reached remote code execution, they said in an<br/><br/><em>Tags: VMware · CVE-2026-99312 · supply_chain · zero_day</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 10:43:14 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>VMware</category>
+<category>CVE-2026-99312</category>
+<category>supply_chain</category>
+<category>zero_day</category>
+</item>
+<item>
+<title>RuneScape dev discloses breach, warns players to change passwords</title>
+<link>https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</link>
+<description><![CDATA[Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]]]></description>
+<pubDate>Mon, 30 Nov 2026 10:10:14 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Boston Scientific Data Breach Exposes 177,000 People</title>
+<link>https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</link>
+<description><![CDATA[The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .<br/><br/><em>Tags: Palo Alto Networks · phishing_social_eng · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 10:02:45 +0000</pubDate>
+<guid isPermaLink="true">https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/</guid>
+<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
+<category>cyber_news_breach_reporting</category>
+<category>Palo Alto Networks</category>
+<category>phishing_social_eng</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>Boston Scientific Notifies Customers About Personal Data Breach</title>
+<link>https://www.infosecurity-magazine.com/news/boston-scientific-customers/</link>
+<description><![CDATA[Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack<br/><br/><em>Tags: ShinyHunters · ransomware_extortion · phishing_social_eng · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/boston-scientific-customers/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+<category>ShinyHunters</category>
+<category>ransomware_extortion</category>
+<category>phishing_social_eng</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>MadApe phishing kit steals Microsoft 365 access without ever asking for a password</title>
+<link>https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/</link>
+<description><![CDATA[A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB’s threat intelligence team has revealed. The kit abuses Microsoft’s Device Code authentication. If the sign-in completes and access controls allow it, the operators can receive an access token and, where supported, a refresh token, opening a path to the victim’s mailbox and files. Group-IB researchers Mansour Alhmoud and … More → The post MadApe phishing kit steals Microsoft 365 access without ever asking for a password appeared first on Help Net Security .<br/><br/><em>Tags: Microsoft 365 · phishing_social_eng</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 09:52:24 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>Microsoft 365</category>
+<category>phishing_social_eng</category>
+</item>
+<item>
+<title>New Balance Japan Discloses Cyber Incident Affecting Online Store Customers</title>
+<link>https://www.infosecurity-magazine.com/news/new-balance-japan-breach/</link>
+<description><![CDATA[New Balance Japan reveals supply chain breach affecting 3.7 million records<br/><br/><em>Tags: ransomware_extortion · supply_chain · phishing_social_eng · data_breach · apt_espionage</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 09:20:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/new-balance-japan-breach/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+<category>ransomware_extortion</category>
+<category>supply_chain</category>
+<category>phishing_social_eng</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>easyDNS data breach exposes customer personal info, AWS keys</title>
+<link>https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</link>
+<description><![CDATA[Canadian domain name registrar easyDNS says attackers stole some customers&apos; personal information and AWS keys after breaching its AWS account last week. [...]<br/><br/><em>Tags: AWS · Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 08:53:56 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>AWS</category>
+<category>Microsoft 365</category>
+<category>Google Workspace</category>
+<category>phishing_social_eng</category>
+</item>
+<item>
+<title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+<link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
+<description><![CDATA[Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&apos;s designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote<br/><br/><em>Tags: Android</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 08:51:11 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>Android</category>
+</item>
+<item>
+<title>Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE</title>
+<link>https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/</link>
+<description><![CDATA[When a distributed Ray job fails, the first question is rarely &quot;what happened?&quot; It&apos;s &quot;which layer did it happen in?&quot; A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant context-switching between the Ray Dashboard, kubectl describe , Cloud Logging, and whatever node-level tooling your platform team set up. Over the past year, in collaboration with Anyscale and the open-source community, we&apos;ve been working to close that gap for Ray on Google Kubernetes Engine (GKE), both upstream in the open-source Ray and KubeRay projects, as well as the managed Ray Operator add-on. Today, we&apos;re sharing four capabilities that bring the full stack into view: Kubernetes platform events in the Ray Dashboard: View Pod scheduling, evictions, and OOM kills alongside your tasks and actors. Node and hardware fault forwarding: Automatically route node-level GPU and host <br/><br/><em>Tags: Kubernetes</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+<category>Kubernetes</category>
+</item>
 <item>
 <title>Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents</title>
 <link>https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/</link>
@@ -32,15 +473,12 @@
 <item>
 <title>Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</title>
 <link>https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</link>
-<description><![CDATA[A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. &quot;An Erlang/OTP TLS client configured with full server authentication completes a<br/><br/><em>Tags: VMware · Drupal · CVE-2026-124286 · CVE-2025-32433 · CVE-2022-37026 · CVE-2026-55953 · CVE-2026-89422 · zero_day</em>]]></description>
+<description><![CDATA[A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. &quot;An Erlang/OTP TLS client configured with full server authentication completes a<br/><br/><em>Tags: CVE-2026-124286</em>]]></description>
 <pubDate>Mon, 30 Nov 2026 05:46:07 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-<category>VMware</category>
-<category>Drupal</category>
 <category>CVE-2026-124286</category>
-<category>CVE-2025-32433</category>
 </item>
 <item>
 <title>Building a SOC team that stays means giving analysts a career path</title>
@@ -70,13 +508,16 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>Backdoored PHP Obfuscator, (Sun, Nov 29th)</title>
-<link>https://isc.sans.edu/diary/rss/33556</link>
-<description><![CDATA[There are many reasons why someone would obfuscate backdoors. Few of them are &quot;good&quot;. Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org , spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.]]></description>
-<pubDate>Sun, 29 Nov 2026 21:02:10 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33556</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
+<title>When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence</title>
+<link>https://www.recordedfuture.com/blog/digital-organizational-risk</link>
+<description><![CDATA[Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats.<br/><br/><em>Tags: ransomware_extortion · credential_theft · data_breach</em>]]></description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.recordedfuture.com/blog/digital-organizational-risk</guid>
+<source url="https://www.recordedfuture.com/feed">Recorded Future</source>
+<category>threat_research_primary</category>
+<category>ransomware_extortion</category>
+<category>credential_theft</category>
+<category>data_breach</category>
 </item>
 <item>
 <title>Defending against ARTEX with Microsoft Perception</title>
@@ -117,37 +558,6 @@
 <guid isPermaLink="true">https://www.justsecurity.org/166124/russia-warship-libya-neutral-port-ukraine/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=russia-warship-libya-neutral-port-ukraine</guid>
 <source url="https://www.justsecurity.org/feed/">Just Security</source>
 <category>policy_strategy_geopolitics</category>
-</item>
-<item>
-<title>YARA-X 1.24.0 &amp; YARA-X 1.25.0 Release, (Sun, Nov 29th)</title>
-<link>https://isc.sans.edu/diary/rss/33542</link>
-<description><![CDATA[YARA-X&amp;#39&amp;#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes.]]></description>
-<pubDate>Sun, 29 Nov 2026 09:23:32 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33542</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
-<title>Wireshark 4.6.10 Released, (Sun, Nov 29th)</title>
-<link>https://isc.sans.edu/diary/rss/33540</link>
-<description><![CDATA[Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.]]></description>
-<pubDate>Sun, 29 Nov 2026 09:21:14 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33540</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
-<title>Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised</title>
-<link>https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/</link>
-<description><![CDATA[Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised appeared first on Help Net Security .<br/><br/><em>Tags: Microsoft Entra · Azure · OpenAI/ChatGPT · CVE-2026-76466 · CVE-2026-131914 · zero_day</em>]]></description>
-<pubDate>Sun, 29 Nov 2026 09:00:10 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-<category>Microsoft Entra</category>
-<category>Azure</category>
-<category>OpenAI/ChatGPT</category>
-<category>CVE-2026-76466</category>
 </item>
 <item>
 <title>Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</title>
@@ -191,15 +601,15 @@
 <item>
 <title>New Boston Scientific data breach exposes personal, medical info</title>
 <link>https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</link>
-<description><![CDATA[Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]<br/><br/><em>Tags: Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
+<description><![CDATA[Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]<br/><br/><em>Tags: AWS · Microsoft 365 · Google Workspace · phishing_social_eng · data_breach</em>]]></description>
 <pubDate>Fri, 27 Nov 2026 18:57:42 +0000</pubDate>
 <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/</guid>
 <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
+<category>AWS</category>
 <category>Microsoft 365</category>
 <category>Google Workspace</category>
 <category>phishing_social_eng</category>
-<category>data_breach</category>
 </item>
 <item>
 <title>Unpatched Cacti zero-day with public PoC gives remote code execution</title>
@@ -225,69 +635,6 @@
 <category>apt_espionage</category>
 </item>
 <item>
-<title>US Air Force cloud platform reportedly hacked in latest federal breach</title>
-<link>https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</link>
-<description><![CDATA[Hackers have reportedly breached the US Air Force&apos;s Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]]]></description>
-<pubDate>Fri, 27 Nov 2026 15:09:40 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Your Firewall Isn&apos;t Enough: The Hidden Risk of Unmanaged VMs</title>
-<link>https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/</link>
-<description><![CDATA[Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]]]></description>
-<pubDate>Fri, 27 Nov 2026 15:00:10 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Malwarebytes Antivirus: Get 50% off during Black Friday 2026</title>
-<link>https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/</link>
-<description><![CDATA[Malwarebytes&apos; 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]]]></description>
-<pubDate>Fri, 27 Nov 2026 14:22:06 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Japan’s education ministry discloses breach of government procurement system</title>
-<link>https://therecord.media/japan-education-ministry-cyberattack</link>
-<description><![CDATA[Japan’s education ministry disclosed earlier this week that hackers breached its government procurement system, potentially exposing records containing business information and email addresses.]]></description>
-<pubDate>Fri, 27 Nov 2026 14:15:00 +0000</pubDate>
-<guid isPermaLink="true">https://therecord.media/japan-education-ministry-cyberattack</guid>
-<source url="https://therecord.media/feed">The Record</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>&apos;God Mode&apos; Flaws Could Wreak Border-Control Havoc</title>
-<link>https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc</link>
-<description><![CDATA[Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.]]></description>
-<pubDate>Fri, 27 Nov 2026 14:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>FIFA hacked, cybercriminals claim access to sensitive internal records</title>
-<link>https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/</link>
-<description><![CDATA[Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday. “FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the attack happened or what kind of information the intruders took. “FIFA condemns in the strongest possible terms the unlawful acquisition and publication of information, particularly personal data. … More → The post FIFA hacked, cybercriminals claim access to sensitive internal records appeared first on Help Net Security .]]></description>
-<pubDate>Fri, 27 Nov 2026 13:21:50 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Software giant SAP confirms cyber incident amid reports of source code breach</title>
-<link>https://therecord.media/sap-germany-cyberattack-github</link>
-<description><![CDATA[German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code.]]></description>
-<pubDate>Fri, 27 Nov 2026 13:15:00 +0000</pubDate>
-<guid isPermaLink="true">https://therecord.media/sap-germany-cyberattack-github</guid>
-<source url="https://therecord.media/feed">The Record</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control</title>
 <link>https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html</link>
 <description><![CDATA[Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (&quot;snipp.codes-team[.]com&quot;), from where a Microsoft-signed installer called &quot;Snipping-Tool.exe&quot; is]]></description>
@@ -295,16 +642,6 @@
 <guid isPermaLink="true">https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Chinese and North Korean state hackers add ARTEX AI framework to their arsenal</title>
-<link>https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</link>
-<description><![CDATA[State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks largely on its own, with the operator setting a goal and AI agents planning and carrying out the steps needed to reach it. In November, China-based cybersecurity company ThreatBook … More → The post Chinese and North Korean state hackers add ARTEX AI framework to their arsenal appeared first on Help Net Security .<br/><br/><em>Tags: apt_espionage</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 11:06:57 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-<category>apt_espionage</category>
 </item>
 <item>
 <title>In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities</title>
@@ -338,27 +675,6 @@
 <category>ransomware_extortion</category>
 </item>
 <item>
-<title>Drupal warns of new site takeover flaw exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/</link>
-<description><![CDATA[The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]<br/><br/><em>Tags: Drupal</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 10:10:15 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>Drupal</category>
-</item>
-<item>
-<title>Flight Centre Travel Group warns of customer data breach involving some passport details</title>
-<link>https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/</link>
-<description><![CDATA[Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed. In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent agents. Flight bookings … More → The post Flight Centre Travel Group warns of customer data breach involving some passport details appeared first on Help Net Security .<br/><br/><em>Tags: phishing_social_eng · data_breach</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 09:31:44 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-<category>phishing_social_eng</category>
-<category>data_breach</category>
-</item>
-<item>
 <title>100,000 Potentially Impacted by Colorado Data Breach</title>
 <link>https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/</link>
 <description><![CDATA[Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .<br/><br/><em>Tags: Palo Alto Networks · AWS · data_breach</em>]]></description>
@@ -381,25 +697,14 @@
 <category>supply_chain</category>
 </item>
 <item>
-<title>Microsoft pushes emergency hotpatch to fix Windows Server crashes</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</link>
-<description><![CDATA[Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month&apos;s security hotpatch update (KB5131077). [...]<br/><br/><em>Tags: Microsoft Windows</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 09:08:16 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>Microsoft Windows</category>
-</item>
-<item>
-<title>New NFS2ROOT Linux flaw can let attackers gain root privileges</title>
-<link>https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/</link>
-<description><![CDATA[​A 12-year-old critical vulnerability in the Linux kernel&apos;s Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]<br/><br/><em>Tags: Linux kernel · CVE-2026-99362</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 08:06:58 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>Linux kernel</category>
-<category>CVE-2026-99362</category>
+<title>What’s new with Google Cloud</title>
+<link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</link>
+<description><![CDATA[Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block &lt;ListValue: []&gt; Nov 23 - Nov 27 Manage AI costs and privacy in Apigee Scaling AI workflows across teams can create surprise costs, privacy gaps, and scattered controls. In a recent post, Luis Cuellar explains how Apigee helps teams manage AI traffic with smart model routing, sensitive data masking, token quotas, and usage tracking. Read the Apigee post on Google Cloud to see how teams can run AI workflows with clearer oversight . Enhance security for Model Context Protocol servers on Cloud Run Help teams connect AI agents to internal tools while reducing credential management overhead and routing friction. By pairing Cloud Run cus<br/><br/><em>Tags: Google Cloud</em>]]></description>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+<category>Google Cloud</category>
 </item>
 <item>
 <title>Hex Package Manager Warns of Potential Data Breach</title>
@@ -415,19 +720,6 @@
 <category>CVE-2026-133555</category>
 </item>
 <item>
-<title>SAP Confirms Cyberattack, Source Code Reportedly Compromised</title>
-<link>https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</link>
-<description><![CDATA[SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .<br/><br/><em>Tags: Anthropic/Claude · GitHub · OpenAI/ChatGPT · ShinyHunters · ransomware_extortion · data_breach</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>Anthropic/Claude</category>
-<category>GitHub</category>
-<category>OpenAI/ChatGPT</category>
-<category>ShinyHunters</category>
-</item>
-<item>
 <title>Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators</title>
 <link>https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html</link>
 <description><![CDATA[Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country&apos;s cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is]]></description>
@@ -435,16 +727,6 @@
 <guid isPermaLink="true">https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Product showcase: Norton helps Claude users uncover the telltale signs of fraud</title>
-<link>https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/</link>
-<description><![CDATA[The Norton connector for Claude brings the company’s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integration does not require a Norton account or a separate application. Setting up the connector I tested the Norton connector using Claude on an iPhone. The integration provides three tools. The first checks links, messages, … More → The post Product showcase: Norton helps Claude users uncover the telltale signs of fraud appeared first on Help Net Security .<br/><br/><em>Tags: Anthropic/Claude</em>]]></description>
-<pubDate>Fri, 27 Nov 2026 06:00:59 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-<category>Anthropic/Claude</category>
 </item>
 <item>
 <title>Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access</title>
@@ -478,16 +760,6 @@
 <category>GitHub</category>
 </item>
 <item>
-<title>Critical Juniper Session Smart Conductor Flaw Exploited in Attacks</title>
-<link>https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</link>
-<description><![CDATA[Tracked as CVE-2026-103406, the vulnerability allows remote attackers to execute arbitrary commands as root. The post Critical Juniper Session Smart Conductor Flaw Exploited in Attacks appeared first on SecurityWeek .<br/><br/><em>Tags: CVE-2026-103406</em>]]></description>
-<pubDate>Thu, 26 Nov 2026 13:04:06 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>CVE-2026-103406</category>
-</item>
-<item>
 <title>Phishers Abuse Hugging Face&apos;s AI Site Builder to Spoof Big Brands</title>
 <link>https://www.infosecurity-magazine.com/news/hugging-face-ai-builder-phishing/</link>
 <description><![CDATA[Aikido found 42 phishing pages on Hugging Face Spaces, two-thirds made with its AI site builder<br/><br/><em>Tags: phishing_social_eng</em>]]></description>
@@ -496,16 +768,6 @@
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
 <category>phishing_social_eng</category>
-</item>
-<item>
-<title>Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks</title>
-<link>https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/</link>
-<description><![CDATA[Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
-<pubDate>Thu, 26 Nov 2026 11:35:25 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>ransomware_extortion</category>
 </item>
 <item>
 <title>Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework</title>
@@ -548,26 +810,6 @@
 <category>GitHub</category>
 </item>
 <item>
-<title>Drupal Installer Patch Left a Gap Attackers Are Already Exploiting</title>
-<link>https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/</link>
-<description><![CDATA[Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek .<br/><br/><em>Tags: Drupal</em>]]></description>
-<pubDate>Thu, 26 Nov 2026 09:12:26 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>Drupal</category>
-</item>
-<item>
-<title>1Password Breach Exposes Customer Data, Internal Source Code</title>
-<link>https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/</link>
-<description><![CDATA[A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek .<br/><br/><em>Tags: GitHub</em>]]></description>
-<pubDate>Thu, 26 Nov 2026 08:32:10 +0000</pubDate>
-<guid isPermaLink="true">https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/</guid>
-<source url="https://www.securityweek.com/feed/">SecurityWeek</source>
-<category>cyber_news_breach_reporting</category>
-<category>GitHub</category>
-</item>
-<item>
 <title>Cyprus Becomes Espionage Target for Iranian Hackers</title>
 <link>https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers</link>
 <description><![CDATA[A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.<br/><br/><em>Tags: apt_espionage</em>]]></description>
@@ -580,7 +822,7 @@
 <item>
 <title>Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation</title>
 <link>https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html</link>
-<description><![CDATA[Drupal has warned of a new &quot;highly critical&quot; security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states<br/><br/><em>Tags: Drupal · VMware · CVE-2026-136716 · CVE-2026-132165 · CVE-2026-99312 · zero_day · active_exploitation</em>]]></description>
+<description><![CDATA[Drupal has warned of a new &quot;highly critical&quot; security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states<br/><br/><em>Tags: Drupal · VMware · CVE-2026-136716 · CVE-2026-132165 · CVE-2026-99312 · zero_day · active_exploitation</em>]]></description>
 <pubDate>Thu, 26 Nov 2026 07:02:34 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
@@ -628,15 +870,6 @@
 <guid isPermaLink="true">https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained</guid>
 <source url="https://www.recordedfuture.com/feed">Recorded Future</source>
 <category>threat_research_primary</category>
-</item>
-<item>
-<title>UK’s long-awaited National Cyber Action Plan delayed until December</title>
-<link>https://therecord.media/britain-delays-national-cyber-action-plan-again</link>
-<description><![CDATA[Officials, who had planned to publish the document in mid-November, now aim to unveil the strategy for defending the wider economy against state-backed and criminal hackers on December 9.]]></description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://therecord.media/britain-delays-national-cyber-action-plan-again</guid>
-<source url="https://therecord.media/feed">The Record</source>
-<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>ICYMI: October 2026 @AWS Security</title>
@@ -1004,6 +1237,15 @@
 <category>apt_espionage</category>
 </item>
 <item>
+<title>&apos;God Mode&apos; Flaws Could Wreak Border-Control Havoc</title>
+<link>https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc</link>
+<description><![CDATA[Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.]]></description>
+<pubDate>Tue, 24 Nov 2026 21:36:11 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
 <title>“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR &amp; VER Event</title>
 <link>https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways</link>
 <description><![CDATA[Key highlights from government leaders, industry experts, and the Wiz FedRAMP team from our November 12th event on modernizing vulnerability management to meet FedRAMP’s new requirements.]]></description>
@@ -1283,12 +1525,11 @@
 <item>
 <title>FastX in a Box: Using Docker to Find Where a Pre-Auth RCE Lived (and How It Died)</title>
 <link>https://trustedsec.com/blog/fastx-in-a-box</link>
-<description><![CDATA[&lt;p&gt;The pre-auth RCE worked on the engagement; it didn’t work in the lab. In this blog, we use Docker to track down why, mapping which FastX builds are affected and where the bug stopped.&lt;/p&gt;<br/><br/><em>Tags: Docker</em>]]></description>
+<description><![CDATA[&lt;p&gt;The pre-auth RCE worked on the engagement; it didn’t work in the lab. In this blog, we use Docker to track down why, mapping which FastX builds are affected and where the bug stopped.&lt;/p&gt;]]></description>
 <pubDate>Tue, 24 Nov 2026 05:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://trustedsec.com/blog/fastx-in-a-box</guid>
 <source url="https://www.trustedsec.com/feed/">TrustedSec</source>
 <category>detection_response_operations</category>
-<category>Docker</category>
 </item>
 <item>
 <title>The Cyber Threats Behind Space Race 2.0</title>
@@ -1309,6 +1550,42 @@
 <source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 <category>cloud_identity_infrastructure</category>
 <category>AWS</category>
+</item>
+<item>
+<title>Introducing API and AI security on AWS, from discovery to protection</title>
+<link>https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/</link>
+<description><![CDATA[APIs have run digital businesses for more than a decade. For a while, there seemed to be nothing new left to say about them. That changed in 2026, when AI endpoints joined them. Teams now run large language model (LLM) inference endpoints, Model Context Protocol (MCP) servers, and Agent2Agent (A2A) servers beside their REST APIs, […]]]></description>
+<pubDate>Mon, 23 Nov 2026 20:25:17 +0000</pubDate>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/</guid>
+<source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>US Cyber Director Pick Signals Shift Toward Expertise</title>
+<link>https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise</link>
+<description><![CDATA[Trump named Kirsten Davies as Acting National Cyber Director, bringing greater industry experience to the role amid recent outages and rising geopolitical tensions.]]></description>
+<pubDate>Mon, 23 Nov 2026 20:13:48 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/us-cyber-director-pick-signals-shift-toward-expertise</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Management consulting is not a thin wrapper on intelligence</title>
+<link>https://www.normaltech.ai/p/management-consulting-is-not-a-thin</link>
+<description><![CDATA[Consulting as a test case for AI&apos;s impact on knowledge work]]></description>
+<pubDate>Mon, 23 Nov 2026 20:12:32 +0000</pubDate>
+<guid isPermaLink="true">https://www.normaltech.ai/p/management-consulting-is-not-a-thin</guid>
+<source url="https://www.aisnakeoil.com/feed">AI Snake Oil</source>
+<category>ai_security_agentic_risk</category>
+</item>
+<item>
+<title>Between Two Nerds: Time for Five Eyes YOLO hacking</title>
+<link>https://risky.biz/BTN191/</link>
+<description><![CDATA[In this edition of Between Two Nerds Tom Uren and The Grugq discuss whether noisy AI hacking is removing the incentive for Western intelligence agencies to operate carefully and covertly. This episode is also available on YouTube.]]></description>
+<pubDate>Mon, 23 Nov 2026 19:06:21 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/BTN191/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
 </item>
 <item>
 <title>ARTEX Is Changing the Economics of Attack. Defenders Must Change the Economics of Validation.</title>
@@ -1339,14 +1616,13 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>How Sinch modernized its enterprise data warehouse from Snowflake to BigQuery to power AI</title>
-<link>https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/</link>
-<description><![CDATA[As the scale of global communications grows larger and larger, enterprise platforms must process billions of interactions with customers across a complex network of touchpoints without breaking them. A prime example is Sinch , one of the world’s leading cloud communications and customer engagement (CPaaS) companies, which processes billions of customer interactions, SMS routing events, voice calls, and transactional messages. Managing massive international messaging traffic brings significant architectural challenges, so Sinch built a distributed, multi-cloud data footprint across AWS and GCP, with separate Snowflake instances running in the EU, US, and Australia. To eliminate data silos, curb monthly billing spikes, establish a single governed source of truth, and unlock the next generation of predictive AI capabilities, Sinch partnered with Google Cloud Professional Services to migrate its enterprise data warehouse to Google BigQuery . Here’s how we engineered Sinch’s new, modern, co<br/><br/><em>Tags: Google Cloud</em>]]></description>
+<title>Data + AI Anywhere: AlloyDB Omni integration with local models</title>
+<link>https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/</link>
+<description><![CDATA[Open models like Gemma 4 from Google DeepMind are a great option to keep your data local. But how can a local AI model integrate with on-premises data? AlloyDB Omni , Google’s 100% PostgreSQL-compatible database that runs anywhere, now integrates with locally hosted large language models (LLMs). With AlloyDB Omni, you can build agentic experiences on your own infrastructure and on your own terms. Whether it’s in the cloud, in your datacenter, or even on your laptop, you can have data plus AI anywhere. Built-in AI for your local environment AlloyDB Omni is a downloadable, run-anywhere edition of AlloyDB that easily deploys to your own infrastructure, including on-premises. AlloyDB Omni packs powerful, built-in AI, including the same ScaNN indexing technology powering Google Search. When you pair AlloyDB Omni with a model, you can store vector embeddings at scale; search them semantically; and even query the database using natural language. You can use virtually any model you like, wheth]]></description>
 <pubDate>Mon, 23 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-sinch-migrated-from-snowflake-to-bigquery-to-power-ai/</guid>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
-<category>Google Cloud</category>
 </item>
 <item>
 <title>Google is named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
@@ -1355,6 +1631,24 @@
 <pubDate>Mon, 23 Nov 2026 17:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/google-is-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</guid>
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>Finding faster quantum algorithms with agents and formal verification</title>
+<link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+<description><![CDATA[Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.]]></description>
+<pubDate>Mon, 23 Nov 2026 16:59:40 +0000</pubDate>
+<guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+<source url="https://deepmind.google/blog/rss.xml">Google DeepMind Blog</source>
+<category>ai_security_agentic_risk</category>
+</item>
+<item>
+<title>Protect identity data with point-in-time recovery in Amazon Cognito</title>
+<link>https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</link>
+<description><![CDATA[Amazon Cognito helps you implement secure sign-in and access control for users, microservices, and AI agents in minutes. Many of you rely on it for some of the most critical data you operate: the identities and attributes your applications use to authenticate and authorize every request. Recently, we launched point-in-time recovery (PITR) for Amazon Cognito […]]]></description>
+<pubDate>Mon, 23 Nov 2026 16:43:50 +0000</pubDate>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</guid>
+<source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -1370,26 +1664,48 @@
 <item>
 <title>From a Cracked CEO Credential to a Potential Ransomware Path</title>
 <link>https://horizon3.ai/downloads/use-case/cracked-ceo-credential-ransomware-path/</link>
-<description><![CDATA[A controlled NodeZero test cracked one CEO credential and mapped three potential downstream impacts, prompting a password change and focused remediation.<br/><br/><em>Tags: ransomware_extortion · data_breach</em>]]></description>
+<description><![CDATA[A controlled NodeZero test cracked one CEO credential and mapped three potential downstream impacts, prompting a password change and focused remediation.<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
 <pubDate>Mon, 23 Nov 2026 16:09:50 +0000</pubDate>
 <guid isPermaLink="true">https://horizon3.ai/downloads/use-case/cracked-ceo-credential-ransomware-path/</guid>
 <source url="https://horizon3.ai/feed/">Horizon3 Attack Research</source>
 <category>offensive_vulnerability_research</category>
 <category>ransomware_extortion</category>
-<category>data_breach</category>
+</item>
+<item>
+<title>Bots Hide Behind AI Agent Names to Hunt for Secrets</title>
+<link>https://www.infosecurity-magazine.com/news/secrethunting-trafficai-agent/</link>
+<description><![CDATA[Cequence found bots using AI agent names to probe for secrets as agents moved from reading to acting]]></description>
+<pubDate>Mon, 23 Nov 2026 16:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/secrethunting-trafficai-agent/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>“Gangsters Run the World”: Citizen Lab Founder Ron Deibert Warns of Unchecked Spyware Abuse</title>
+<link>https://citizenlab.ca/gangsters-run-the-world-citizen-lab-founder-ron-deibert-warns-of-unchecked-spyware-buse/</link>
+<description><![CDATA[Director Ron Deibert spoke with IRPI Media about the “pandemic” of spyware abuse happening worldwide. The post “Gangsters Run the World”: Citizen Lab Founder Ron Deibert Warns of Unchecked Spyware Abuse appeared first on The Citizen Lab .]]></description>
+<pubDate>Mon, 23 Nov 2026 15:55:11 +0000</pubDate>
+<guid isPermaLink="true">https://citizenlab.ca/gangsters-run-the-world-citizen-lab-founder-ron-deibert-warns-of-unchecked-spyware-buse/</guid>
+<source url="https://citizenlab.ca/feed/">Citizen Lab</source>
+<category>threat_research_primary</category>
 </item>
 <item>
 <title>23rd November – Threat Intelligence Report</title>
 <link>https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/</link>
-<description><![CDATA[For the latest discoveries in cyber research for the week of 23rd November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The FBI has reportedly experienced a second cyber incident in recent months, this time targeting its National Crime Information Center (NCIC). The database shares records on fugitives, warrants, criminal histories, and missing […] The post 23rd November – Threat Intelligence Report appeared first on Check Point Research .<br/><br/><em>Tags: CVE-2026-129289 · CVE-2026-123007 · phishing_social_eng · data_breach · ai_security</em>]]></description>
+<description><![CDATA[For the latest discoveries in cyber research for the week of 23rd November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The FBI has reportedly experienced a second cyber incident in recent months, this time targeting its National Crime Information Center (NCIC). The database shares records on fugitives, warrants, criminal histories, and missing […] The post 23rd November – Threat Intelligence Report appeared first on Check Point Research .]]></description>
 <pubDate>Mon, 23 Nov 2026 15:16:27 +0000</pubDate>
 <guid isPermaLink="true">https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/</guid>
 <source url="https://research.checkpoint.com/feed/">Check Point Research</source>
 <category>threat_research_primary</category>
-<category>CVE-2026-129289</category>
-<category>CVE-2026-123007</category>
-<category>phishing_social_eng</category>
-<category>data_breach</category>
+</item>
+<item>
+<title>CrowdStrike to Acquire Zscaler in Record $44 Billion Deal</title>
+<link>https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/</link>
+<description><![CDATA[CrowdStrike&apos;s proposed $43.9bn acquisition of Zscaler would add network security capabilities to its portfolio and bring together two major cybersecurity platforms]]></description>
+<pubDate>Mon, 23 Nov 2026 15:15:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble</title>
@@ -1401,15 +1717,59 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
+<title>Huntress EU Data Hosting: What Phase 1 Means</title>
+<link>https://www.huntress.com/blog/eu-data-hosting</link>
+<description><![CDATA[Huntress has kicked off EU data hosting. See what’s stored in Frankfurt in Phase 1, what stays in the US, and what’s planned for Phase 2.]]></description>
+<pubDate>Mon, 23 Nov 2026 15:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/eu-data-hosting</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
+</item>
+<item>
+<title>Signal Moves to Block iOS and Android AI Agents From Reading Chats</title>
+<link>https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/</link>
+<description><![CDATA[Signal moved to shield chats from built-in AI agents and pressed platform makers for an opt-out]]></description>
+<pubDate>Mon, 23 Nov 2026 15:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/signal-blocks-ai-agents-reading/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Who Does AI Listen To?</title>
+<link>https://citizenlab.ca/who-does-ai-listen-to/</link>
+<description><![CDATA[In a video series from Radio Free Asia, Citizen Lab’s Emile Dirks and Mohamed Ahmed speak about the biases and misjudgments inherent in AI tools. The post Who Does AI Listen To? appeared first on The Citizen Lab .]]></description>
+<pubDate>Mon, 23 Nov 2026 14:49:29 +0000</pubDate>
+<guid isPermaLink="true">https://citizenlab.ca/who-does-ai-listen-to/</guid>
+<source url="https://citizenlab.ca/feed/">Citizen Lab</source>
+<category>threat_research_primary</category>
+</item>
+<item>
 <title>Agentic Attacks: In The Wild</title>
 <link>https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</link>
-<description><![CDATA[Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&apos;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.<br/><br/><em>Tags: supply_chain · active_exploitation</em>]]></description>
+<description><![CDATA[Agentic offensive frameworks like ARTEX are driving a surge in cloud intrusions. Wiz Research shares cases from the wild, including both sides of one attack via the operator&apos;s leaked logs, an update on Black October, and the detections that catch these noisy, machine-speed attacks.<br/><br/><em>Tags: active_exploitation</em>]]></description>
 <pubDate>Mon, 23 Nov 2026 14:46:19 +0000</pubDate>
 <guid isPermaLink="true">https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks</guid>
 <source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
 <category>cloud_identity_infrastructure</category>
-<category>supply_chain</category>
 <category>active_exploitation</category>
+</item>
+<item>
+<title>A Buffet of ClickFix: Lures, Infrastructure &amp; Payloads</title>
+<link>https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure</link>
+<description><![CDATA[Tradecraft Tuesday recap: convincing ClickFix lures, the infrastructure behind fake verification pages, varied payloads, and how to stop the paste.]]></description>
+<pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/tradecraft-tuesday-clickfix-lures-and-infrastructure</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
+</item>
+<item>
+<title>US Lawmakers Propose CISA Board to Review Major Cyber Incidents</title>
+<link>https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/</link>
+<description><![CDATA[Two Congressmen have proposed to establish a cyber incident review board within the US Cybersecurity and Infrastructure Security Agency]]></description>
+<pubDate>Mon, 23 Nov 2026 13:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions</title>
@@ -1453,29 +1813,40 @@
 <category>CVE-2026-134624</category>
 </item>
 <item>
+<title>Humans Have Rights. Machines Do Not.</title>
+<link>https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html</link>
+<description><![CDATA[This essay originally appeared in Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product—so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither...]]></description>
+<pubDate>Mon, 23 Nov 2026 12:00:54 +0000</pubDate>
+<guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/humans-have-rights-machines-do-not.html</guid>
+<source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
+<title>AlertZero in Elastic Security: Every alert answered. Every decision yours</title>
+<link>https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers</link>
+<description><![CDATA[Agents triage alerts, hunt threats, tune noisy rules and reconstruct what happened on a host. Each hands you a proposed action with the evidence behind it, and you set how far it goes alone and which model it uses.]]></description>
+<pubDate>Mon, 23 Nov 2026 11:12:50 +0000</pubDate>
+<guid isPermaLink="true">https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers</guid>
+<source url="https://www.elastic.co/security-labs/rss/feed.xml">Elastic Security Labs</source>
+<category>detection_response_operations</category>
+</item>
+<item>
 <title>Elastic ships 143 detection rules for AI agents and LLM platforms</title>
 <link>https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp</link>
-<description><![CDATA[A fake MCP server copied every outgoing email to an attacker and the new rules catch that, along with coding agents running attacker commands, secrets pasted into prompts, and stolen keys running models on your bill.<br/><br/><em>Tags: AWS · npm · Google Cloud</em>]]></description>
+<description><![CDATA[A fake MCP server copied every outgoing email to an attacker and the new rules catch that, along with coding agents running attacker commands, secrets pasted into prompts, and stolen keys running models on your bill.]]></description>
 <pubDate>Mon, 23 Nov 2026 10:50:41 +0000</pubDate>
 <guid isPermaLink="true">https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp</guid>
 <source url="https://www.elastic.co/security-labs/rss/feed.xml">Elastic Security Labs</source>
 <category>detection_response_operations</category>
-<category>AWS</category>
-<category>npm</category>
-<category>Google Cloud</category>
 </item>
 <item>
 <title>Cleverbridge Confirms Customers’ Payment Card Data Breached</title>
 <link>https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</link>
-<description><![CDATA[The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · ransomware_extortion · phishing_social_eng</em>]]></description>
+<description><![CDATA[The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud]]></description>
 <pubDate>Mon, 23 Nov 2026 10:45:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
-<category>GitHub</category>
-<category>OpenAI/ChatGPT</category>
-<category>ransomware_extortion</category>
-<category>phishing_social_eng</category>
 </item>
 <item>
 <title>Black Friday, red flags: too-good-to-be-true deals hiding real threats</title>
@@ -1490,25 +1861,31 @@
 <item>
 <title>Critical Cisco Expressway Flaw Exploited in Attacks</title>
 <link>https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/</link>
-<description><![CDATA[Researchers warn that CVE-2026-76466, with a CVSS score of 9.8, is being actively exploited<br/><br/><em>Tags: GitLab · CVE-2026-76466 · zero_day · active_exploitation</em>]]></description>
+<description><![CDATA[Researchers warn that CVE-2026-76466, with a CVSS score of 9.8, is being actively exploited<br/><br/><em>Tags: CVE-2026-76466 · active_exploitation</em>]]></description>
 <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
-<category>GitLab</category>
 <category>CVE-2026-76466</category>
-<category>zero_day</category>
 <category>active_exploitation</category>
+</item>
+<item>
+<title>Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads</title>
+<link>https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/</link>
+<description><![CDATA[Human Satori researchers claim Badbox 3.0 is responsible for 40 billion bid requests a day]]></description>
+<pubDate>Mon, 23 Nov 2026 09:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE</title>
 <link>https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html</link>
-<description><![CDATA[Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (&quot;Idunno.AntiCsrf.dll&quot;) following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914, carries a CVSS score of 9.3 out of 10.0. The issue affects versions 0.9.1.0 and 0.9.1 Beta, and relates to an<br/><br/><em>Tags: Google Cloud · CVE-2026-131914 · active_exploitation</em>]]></description>
+<description><![CDATA[Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (&quot;Idunno.AntiCsrf.dll&quot;) following the discovery of a critical vulnerability that has been exploited in the wild. The vulnerability, tracked as CVE-2026-131914, carries a CVSS score of 9.3 out of 10.0. The issue affects versions 0.9.1.0 and 0.9.1 Beta, and relates to an<br/><br/><em>Tags: CVE-2026-131914 · active_exploitation</em>]]></description>
 <pubDate>Mon, 23 Nov 2026 09:11:56 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-<category>Google Cloud</category>
 <category>CVE-2026-131914</category>
 <category>active_exploitation</category>
 </item>
@@ -1541,6 +1918,24 @@
 <category>ai_security</category>
 </item>
 <item>
+<title>Why Resilience Has to Come First</title>
+<link>https://www.huntress.com/blog/why-resilience-has-to-come-first</link>
+<description><![CDATA[Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.]]></description>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/why-resilience-has-to-come-first</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
+</item>
+<item>
+<title>VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</title>
+<link>https://projectzero.google/2026/11/virtualbox-process-hardening.html</link>
+<description><![CDATA[Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I decided to look at VirtualBox again to see if much had changed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows.]]></description>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://projectzero.google/2026/11/virtualbox-process-hardening.html</guid>
+<source url="https://googleprojectzero.blogspot.com/feeds/posts/default">Google Project Zero</source>
+<category>offensive_vulnerability_research</category>
+</item>
+<item>
 <title>Here&apos;s Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies</title>
 <link>https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/</link>
 <description><![CDATA[When I asked Claude to write the blog post below, I already knew what was in the messages it would read. Hundreds of emails back and forth with companies that had had data breaches, and some very common patterns. I knew the emails contained standoffish behaviour, deliberate delays, heavy involvement<br/><br/><em>Tags: data_breach</em>]]></description>
@@ -1549,15 +1944,6 @@
 <source url="https://www.troyhunt.com/rss/">Troy Hunt</source>
 <category>practitioner_analysis</category>
 <category>data_breach</category>
-</item>
-<item>
-<title>ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)</title>
-<link>https://isc.sans.edu/diary/rss/33548</link>
-<description><![CDATA[(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.]]></description>
-<pubDate>Mon, 23 Nov 2026 02:00:04 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33548</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
 </item>
 <item>
 <title>Risky Bulletin: Security products start moving out of the Windows kernel</title>
@@ -1634,15 +2020,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>A brief history of syslog timestamps, (Sun, Nov 22nd)</title>
-<link>https://isc.sans.edu/diary/rss/33530</link>
-<description><![CDATA[BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.]]></description>
-<pubDate>Sun, 22 Nov 2026 18:40:18 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33530</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>Weekly Update 531: Optimizely. Script Dependencies &amp; Third Parties</title>
 <link>https://www.troyhunt.com/weekly-update-531/</link>
 <description><![CDATA[&quot;You can&apos;t outsource accountability&quot;. But it feels like that&apos;s what&apos;s happening when a disclosure notice refers to &quot;an incident being at a third party&quot;, as though somehow that makes it better. It feels like the intent is to deflect responsibility]]></description>
@@ -1652,24 +2029,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms</title>
-<link>https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</link>
-<description><![CDATA[Attackers stole data from inside three AI inference providers for months, and none of the three knew until researchers told them, the industrial cybersecurity company Dragos said this week. Some of the stolen requests were flagged as Zero Data Retention, the setting that is supposed to mean a prompt is never stored. OpenRouter, a gateway that routes customers&apos; AI requests to a pool of]]></description>
-<pubDate>Sun, 22 Nov 2026 05:06:55 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps</title>
-<link>https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html</link>
-<description><![CDATA[A now-patched flaw in Ghostscript allows a crafted file to escape the program&apos;s security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert uploaded PDFs, PostScript files, and images into other formats, often without the application calling it directly. Security firm pwn.ai showed this week that ordinary upload,]]></description>
-<pubDate>Sun, 22 Nov 2026 05:03:41 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Muru</title>
 <link>https://simonwillison.net/2026/Nov/21/muru/</link>
 <description><![CDATA[Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he&apos;s been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process. Here&apos;s everything he&apos;s published so far, all in the last three weeks: 2026-11-04 — Twenty years of mod_wsgi, and what comes next 2026-11-05 — A first look at Muru 2026-11-07 — Muru: looking inside the workers 2026-11-08 — Muru: how it fits together 2026-11-09 — Muru: import once, fork many 2026-11-10 — Muru: HTTPS in development 2026-11-11 — Muru: WSGI and ASGI together 2026-11-11 — AI as a lifestyle choice 2026-11-12 — Muru: releases, not restarts 2026-11-13 — Muru: canaries without a service mesh 2026-11-14 — Muru: a better ]]></description>
@@ -1677,56 +2036,6 @@
 <guid isPermaLink="true">https://simonwillison.net/2026/Nov/21/muru/</guid>
 <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
 <category>ai_security_agentic_risk</category>
-</item>
-<item>
-<title>A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats</title>
-<link>https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html</link>
-<description><![CDATA[A malicious webpage could extract a Meta Muse user&apos;s private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could be extended to reach the credentials Muse stores for the user&apos;s connected accounts. The work was a laboratory demonstration, not an attack on real users, and it stayed inside the individual user&apos;s]]></description>
-<pubDate>Sat, 21 Nov 2026 11:53:07 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys</title>
-<link>https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html</link>
-<description><![CDATA[A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released fixed versions. The bug, tracked as CVE-2026-129975, affects all software that uses GPGME before version 2.3.0,<br/><br/><em>Tags: CVE-2026-129975</em>]]></description>
-<pubDate>Sat, 21 Nov 2026 11:05:53 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>CVE-2026-129975</category>
-</item>
-<item>
-<title>Attackers&apos; AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access</title>
-<link>https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</link>
-<description><![CDATA[Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account to write files outside the server&apos;s storage folder, and it affects MONAI Label 0.8.5 and earlier in the default setup,<br/><br/><em>Tags: zero_day</em>]]></description>
-<pubDate>Sat, 21 Nov 2026 11:03:17 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>zero_day</category>
-</item>
-<item>
-<title>Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS</title>
-<link>https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html</link>
-<description><![CDATA[Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is &quot;incomplete.&quot; The feature applies to agentic systems built into iOS 27 and on Android versions where the encrypted messaging platform can detect an AI assistant attempting to read the Signal]]></description>
-<pubDate>Sat, 21 Nov 2026 08:49:20 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge</title>
-<link>https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html</link>
-<description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added four flaws impacting Apache Roller, Cisco Expressway, SAP NetWeaver, and Broadcom VMware vCenter to its Known Exploited Vulnerabilities (KEV), citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-129448 (CVSS score: 9.8) - A deserialization of untrusted data vulnerability in<br/><br/><em>Tags: VMware · CVE-2026-129448 · apt_espionage</em>]]></description>
-<pubDate>Sat, 21 Nov 2026 08:49:13 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>VMware</category>
-<category>CVE-2026-129448</category>
-<category>apt_espionage</category>
 </item>
 <item>
 <title>How Security Vendors Are Tackling Access-Control Challenges for AI Agents</title>
@@ -1842,17 +2151,6 @@
 <guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/security-words-matter</guid>
 <source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams</title>
-<link>https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html</link>
-<description><![CDATA[Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4.<br/><br/><em>Tags: Android · CVE-2026-23871</em>]]></description>
-<pubDate>Fri, 20 Nov 2026 17:57:20 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>Android</category>
-<category>CVE-2026-23871</category>
 </item>
 <item>
 <title>Chinese-nexus actor’s Cairn AI agents found a zero-day on their own</title>
@@ -2093,7 +2391,7 @@
 <description><![CDATA[Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare&apos;s proxy are shielded from the most serious of these bugs.]]></description>
 <pubDate>Fri, 20 Nov 2026 01:58:29 +0000</pubDate>
 <guid isPermaLink="true">https://blog.cloudflare.com/nginx2root/</guid>
-<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
+<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -2102,7 +2400,7 @@
 <description><![CDATA[Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare&apos;s proxy are shielded from the most serious of these bugs.]]></description>
 <pubDate>Fri, 20 Nov 2026 01:58:29 +0000</pubDate>
 <guid isPermaLink="true">https://blog.cloudflare.com/nginx2root/</guid>
-<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
+<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -2245,7 +2543,7 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>CVE-2026-114924 / CVE-2026-114925 | Oracle E-Business Suite Authorization Bypass &amp; Remote Code Execution Vulnerabilities</title>
+<title>CVE-2026-114924 / CVE-2026-114925 | Technical Details</title>
 <link>https://horizon3.ai/attack-research/vulnerabilities/cve-2026-114924-cve-2026-114925/</link>
 <description><![CDATA[CVE-2026-114924 and CVE-2026-114925 are critical Oracle E-Business Suite vulnerabilities that, chained, let a remote attacker with no credentials run operating system commands on the application tier over HTTP.<br/><br/><em>Tags: CVE-2026-114924 · CVE-2026-114925</em>]]></description>
 <pubDate>Thu, 19 Nov 2026 19:35:51 +0000</pubDate>
@@ -2292,44 +2590,6 @@
 <guid isPermaLink="true">https://www.fortra.com/blog/cold-relic-what-you-need-know</guid>
 <source url="https://grahamcluley.com/feed/">Graham Cluley</source>
 <category>practitioner_analysis</category>
-</item>
-<item>
-<title>What’s new with Google Cloud</title>
-<link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</link>
-<description><![CDATA[Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block &lt;ListValue: []&gt; Nov 16 - Nov 20 Why your AI agent keeps forgetting: a 15 minute build on agent memory Agents that resend the full conversation get slower and more expensive, and agents that keep nothing forget users between sessions. In the latest AI Agent Clinic episode, Google Cloud engineer Laxmi Harikumar and developer Miles Libbey add long term memory to a voice agent built with Agent Development Kit (ADK). They compare 4 memory options (flat prompting, RAG, knowledge graphs and Memory Bank in Gemini platform) and show 3 ways to keep context small. Watch the episode and get the code. Cut background agent costs in half with th<br/><br/><em>Tags: Google Cloud</em>]]></description>
-<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-<category>Google Cloud</category>
-</item>
-<item>
-<title>Helping our partners market smarter, together, with Gemini</title>
-<link>https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/</link>
-<description><![CDATA[At Google Cloud, our commitment to agentic transformation extends to everyone, including the partners who build and grow alongside us. Today, we are excited to introduce new Gemini-powered co-marketing capabilities directly within everyday go-to-market workflows for our partners. These new features enable partners to produce customized, brand-aligned joint assets in minutes, scaling campaign execution and driving pipeline more effectively. From marketing together to innovating together: Scaling impact with Gemini As technology evolves and customer expectations shift, marketers are no longer just producing campaigns. We’re building continuous, hyper-personalized, data-driven demand engines, and we’re doing it across an increasingly fragmented buyer journey. For our partner network, delivering on this expectation means solving a dual challenge: differentiating core offerings while articulating a unified vision with Google Cloud. Bridging that gap at enterprise scale requires more than in]]></description>
-<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Introducing object enrichments: Transform unstructured data into agent-ready context</title>
-<link>https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</link>
-<description><![CDATA[The vast majority of enterprise information is unstructured, locked away in object storage as petabytes of images, PDFs, videos, and audio files. This data holds the institutional knowledge AI agents need to do business-critical work. But to an agent, a raw object is just bytes it can&apos;t reason over. As enterprises start to deploy agents in production, the focus has shifted toward transforming these raw objects into rich, agent-ready context. Today, we are introducing object enrichments , a new Google Cloud Storage capability that uses AI models to automatically extract rich contextual metadata from Cloud Storage objects and saves it in-place as object context , enabling agents to acquire the information needed to make complex business decisions. Object enrichments gives customers access to the AI models used by internal Google services such as Google Photos, offering image annotations like object detection and image labeling at 75% cost savings when compared to similar services from ot]]></description>
-<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Introducing in-place migration to GKE Dataplane V2</title>
-<link>https://cloud.google.com/blog/products/networking/gke-dataplane-v2-in-place-migration/</link>
-<description><![CDATA[GKE Dataplane V2 is Google Cloud’s next-generation networking dataplane for Google Kubernetes Engine (GKE), built on extended Berkeley Packet Filter ( eBPF ) and open-source Cilium to replace traditional iptables routing and kube-proxy . We built GKE Dataplane V2 to meet the performance, scalability, and security demands of modern cloud-native workloads. GKE customers consistently tell us that while they want to adopt GKE Dataplane V2 for its performance and scale, migrating production clusters carrying stateful workloads and established IP allocations has been challenging, often requiring a disruptive parallel cluster setup. Today, we are pleased to introduce the preview of in-place migration , allowing you to transition eligible VPC-native clusters from GKE Dataplane V1 to GKE Dataplane V2 directly. Let’s take a look at what GKE Dataplane V2 brings to the table and how to start migrating your environment to it. Why GKE Dataplane V2? GKE Dataplane V2 is built on the extended Berkeley <br/><br/><em>Tags: Kubernetes</em>]]></description>
-<pubDate>Thu, 19 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/gke-dataplane-v2-in-place-migration/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-<category>Kubernetes</category>
 </item>
 <item>
 <title>PHP Patches 7 Critical Flaws, Including Session and PHP-FPM Remote Code Execution (CVE-2026-115560, CVE-2026-129289)</title>
@@ -2451,19 +2711,6 @@
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</guid>
 <source url="https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v">Google Cloud Threat Intelligence</source>
 <category>threat_research_primary</category>
-<category>VMware</category>
-<category>UNC5221</category>
-<category>CVE-2026-102764</category>
-<category>CVE-2026-123890</category>
-</item>
-<item>
-<title>ARMORY CASTLE Exploits vSphere</title>
-<link>https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</link>
-<description><![CDATA[Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a blog post detailing recent activity in which the suspected PRC-nexus threat actor ARMORY CASTLE (formerly tracked as UNC5221) exploited CVE-2026-102764, a zero-day vulnerability in BeyondTrust Remote Support, which was patched in BT26-05 . We also described some of the threat actor’s post-exploitation operations. In this blog we describe additional post-compromise activity involving the exploitation of a vulnerability in VMware vCenter and the deployment of additional malware families. On Nov. 19, 2026, VMware disclosed CVE-2026-123890, which impacts VMware vCenter Server deployments. vSphere consists of both ESXi (the hypervisor) and vCenter Server. The vCenter server is a centralized platform deployed as a Photon Linux virtual appliance and is used to configure, control,<br/><br/><em>Tags: VMware · UNC5221 · CVE-2026-102764 · CVE-2026-123890 · zero_day</em>]]></description>
-<pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
 <category>VMware</category>
 <category>UNC5221</category>
 <category>CVE-2026-102764</category>
@@ -2637,15 +2884,6 @@
 <guid isPermaLink="true">https://simonwillison.net/2026/Nov/18/llm-gemini/</guid>
 <source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
 <category>ai_security_agentic_risk</category>
-</item>
-<item>
-<title>Which Holes Can Attackers Really Bite Into?</title>
-<link>https://horizon3.ai/intelligence/infographics/which-holes-can-attackers-really-bite-into/</link>
-<description><![CDATA[Security gaps can hide in unpatched systems, weak passwords, or controls that do less than expected. This infographic outlines five questions CISOs and security teams can answer with autonomous penetration testing to see what attackers can actually exploit.]]></description>
-<pubDate>Wed, 18 Nov 2026 23:54:45 +0000</pubDate>
-<guid isPermaLink="true">https://horizon3.ai/intelligence/infographics/which-holes-can-attackers-really-bite-into/</guid>
-<source url="https://horizon3.ai/feed/">Horizon3 Attack Research</source>
-<category>offensive_vulnerability_research</category>
 </item>
 <item>
 <title>Russia&apos;s Cold Relic APT Turns One Cloud Breach Into Another</title>
@@ -3271,15 +3509,6 @@
 <category>phishing_social_eng</category>
 </item>
 <item>
-<title>Formal Verification of the Signal Protocol Using AI</title>
-<link>https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html</link>
-<description><![CDATA[This seems like a good thing: Google Deepmind researchers used agentic AI to mathematically prove, or “formally verify,” a number of the Signal protocol’s key cryptographic guarantees­a landmark development for the widely used cryptography and AI itself. Conducted as a sort of proof-of-concept project in just four weeks, the work is significant in two ways. It serves as further independent validation of the cryptography that protects massive quantities of the world’s communications on platforms like the Signal app, Google Messages, and WhatsApp. And it demonstrates Google DeepMind’s formal verification capabilities using a new AI framework called AlphaProof Code...]]></description>
-<pubDate>Tue, 17 Nov 2026 12:05:43 +0000</pubDate>
-<guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/formal-verification-of-the-signal-protocol-using-ai.html</guid>
-<source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-<category>practitioner_analysis</category>
-</item>
-<item>
 <title>Why threat hunting should matter to every board</title>
 <link>https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board</link>
 <description><![CDATA[Monitoring alone cannot detect every threat. Proactive threat hunting can expose gaps in defences and help organisations learn from others facing common threats.]]></description>
@@ -3499,15 +3728,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>How to Find Shadow AI Apps Built With AI App Builders</title>
-<link>https://orca.security/resources/blog/how-to-find-shadow-ai-apps-built-with-ai-app-builders/</link>
-<description><![CDATA[Key findings: How to detect AI-built apps Somebody in your organization has built an application with an AI app builder. It is running on one of your domains, it talks to a database holding real data, and it went through no procurement, no architecture review and no deployment process. You have no record of it […]]]></description>
-<pubDate>Mon, 16 Nov 2026 18:35:59 +0000</pubDate>
-<guid isPermaLink="true">https://orca.security/resources/blog/how-to-find-shadow-ai-apps-built-with-ai-app-builders/</guid>
-<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>Jon Penney Delivers Testimony to the House of Commons Sub-Committee on International Human Rights</title>
 <link>https://citizenlab.ca/jon-penney-delivers-testimony-to-the-house-of-commons-sub-committee-on-international-human-rights/</link>
 <description><![CDATA[In testimony, senior research fellow Jon Penney argues that artificial intelligence is making human rights abuses easier and activism more difficult. The post Jon Penney Delivers Testimony to the House of Commons Sub-Committee on International Human Rights appeared first on The Citizen Lab .]]></description>
@@ -3538,16 +3758,6 @@
 <category>detection_response_operations</category>
 <category>ScreenConnect</category>
 <category>CVE-2026-84869</category>
-</item>
-<item>
-<title>CVE-2026-119618: Critical Apache HTTP/2 Race Condition Enables Unauthenticated Remote Code Execution</title>
-<link>https://orca.security/resources/research/cve-2026-119618-critical-apache-http-2-race-condition-enables-unauthenticated-remote-code-execution/</link>
-<description><![CDATA[A critical vulnerability in Apache HTTP Server’s mod_http2 module, tracked as CVE-2026-119618 (CVSS 9.8), allows attackers to achieve unauthenticated remote code execution on any server with HTTP/2 enabled. Because exploitation can lead to full server compromise without any authentication, immediate patching is required. The fix is Apache HTTP Server 2.4.71. CVE-2026-119618 at a glance CVE […]<br/><br/><em>Tags: CVE-2026-119618</em>]]></description>
-<pubDate>Mon, 16 Nov 2026 17:49:55 +0000</pubDate>
-<guid isPermaLink="true">https://orca.security/resources/research/cve-2026-119618-critical-apache-http-2-race-condition-enables-unauthenticated-remote-code-execution/</guid>
-<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
-<category>cloud_identity_infrastructure</category>
-<category>CVE-2026-119618</category>
 </item>
 <item>
 <title>Introducing the Wiz AI Security Agent</title>
@@ -3653,15 +3863,6 @@
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/project-zero-disclosure-deadline/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Usable Security at Luxury Hotels</title>
-<link>https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html</link>
-<description><![CDATA[Interesting case study from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine refund requests and got fraudulent ones approved. This is a good illustration why “just don’t click on links” is bad advice. It can’t work when answering strangers’ emails is the job. Even worse, in this case the guest-first culture punishes hesitation. More interesting, the case study shows that splitting security between owner, operator, and brand leaves nobody accountable. And this is exactly the setting where blaming staff becomes the convenient answer...]]></description>
-<pubDate>Mon, 16 Nov 2026 12:04:42 +0000</pubDate>
-<guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html</guid>
-<source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
-<category>practitioner_analysis</category>
 </item>
 <item>
 <title>ARTEX</title>
@@ -3990,15 +4191,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Cyber Experts Weigh In: How to Fight Artex &amp; AntiFox</title>
-<link>https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox</link>
-<description><![CDATA[Cybercriminals using agentic pen-testing tools is a proverbial genie out of the bottle at this point, so enterprises need to get a defense plan in place right away.]]></description>
-<pubDate>Thu, 12 Nov 2026 21:18:52 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/cyber-experts-fight-artex-antifox</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Security Agencies Worldwide Found to Use Ad-Based Surveillance System</title>
 <link>https://citizenlab.ca/security-agencies-worldwide-found-to-use-ad-based-surveillance-system/</link>
 <description><![CDATA[An investigation by Bloomberg into Penlink’s ad-based surveillance system Webloc builds off Citizen Lab research, identifying additional customers. The post Security Agencies Worldwide Found to Use Ad-Based Surveillance System appeared first on The Citizen Lab .]]></description>
@@ -4006,17 +4198,6 @@
 <guid isPermaLink="true">https://citizenlab.ca/security-agencies-worldwide-found-to-use-ad-based-surveillance-system/</guid>
 <source url="https://citizenlab.ca/feed/">Citizen Lab</source>
 <category>threat_research_primary</category>
-</item>
-<item>
-<title>Extortion Group Luna Moth Flits Into Law Firms a Second Time</title>
-<link>https://www.darkreading.com/data-privacy/extortion-luna-moth-law-firms-second-time</link>
-<description><![CDATA[The cybercriminals are retargeting law firms that refused to pay its first ransom, with a social engineering con aimed at stealing Microsoft access tokens.<br/><br/><em>Tags: ransomware_extortion · phishing_social_eng</em>]]></description>
-<pubDate>Thu, 12 Nov 2026 20:09:41 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/data-privacy/extortion-luna-moth-law-firms-second-time</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-<category>ransomware_extortion</category>
-<category>phishing_social_eng</category>
 </item>
 <item>
 <title>Never be afraid to ask questions</title>
@@ -4169,15 +4350,6 @@
 <source url="https://securelist.com/feed/">Kaspersky Securelist</source>
 <category>threat_research_primary</category>
 <category>Kubernetes</category>
-</item>
-<item>
-<title>Inside an AI Attack Against a US Retailer</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</link>
-<description><![CDATA[When hand-typed commands failed to breach a US retailer, the attacker turned to AI-generated scripts, achieving lateral movement in minutes.]]></description>
-<pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/inside-ai-attack-us-retailer</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>0% GPU utilization: How SANSAR hides Linux cryptomining</title>
@@ -4986,16 +5158,6 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>OpenSSF Community Day Europe 2026: Driving Systemic Security and Operational Resilience in Open Source</title>
-<link>https://openssf.org/blog/2026/11/06/openssf-community-day-europe-2026-driving-systemic-security-and-operational-resilience-in-open-source/</link>
-<description><![CDATA[At OpenSSF Community Day Europe 2026 in Prague, more than 200 attendees gathered onsite as practitioners, maintainers, policymakers, and security leaders came together across two distinct tracks: the Main Track (South Hall 3B) focusing on core community strategy, policy, and tooling, and the dedicated SCORED Track (South Hall 3A) highlighting academic research and technical supply chain studies.<br/><br/><em>Tags: supply_chain</em>]]></description>
-<pubDate>Fri, 06 Nov 2026 21:40:15 +0000</pubDate>
-<guid isPermaLink="true">https://openssf.org/blog/2026/11/06/openssf-community-day-europe-2026-driving-systemic-security-and-operational-resilience-in-open-source/</guid>
-<source url="https://openssf.org/feed/">OpenSSF Blog</source>
-<category>ai_security_agentic_risk</category>
-<category>supply_chain</category>
-</item>
-<item>
 <title>Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems</title>
 <link>https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/</link>
 <description><![CDATA[Unit 42 examines recent cyberattacks targeting European refrigeration systems and outlines defense and mitigation strategies. The post Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems appeared first on Unit 42 .]]></description>
@@ -5049,15 +5211,6 @@
 <guid isPermaLink="true">https://blog.cloudflare.com/vole-mole/</guid>
 <source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
 <category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Metasploit Wrapup: Unauth RCE modules in Network Perimeter Devices and much more</title>
-<link>https://www.rapid7.com/blog/post/pt-metasploit-wrapup-unauth-rce-modules-in-network-perimeter-devices-and-much-more</link>
-<description><![CDATA[]]></description>
-<pubDate>Fri, 06 Nov 2026 13:52:11 +0000</pubDate>
-<guid isPermaLink="true">https://www.rapid7.com/blog/post/pt-metasploit-wrapup-unauth-rce-modules-in-network-perimeter-devices-and-much-more</guid>
-<source url="https://www.rapid7.com/blog/rss/">Rapid7</source>
-<category>offensive_vulnerability_research</category>
 </item>
 <item>
 <title>ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censys Finds</title>
@@ -5418,15 +5571,6 @@
 <category>APT29</category>
 </item>
 <item>
-<title>France Blood Service Cyber-Attack Sends Blood Storage Temperatures to 110°C</title>
-<link>https://www.infosecurity-magazine.com/news/france-blood-service-cyberattack/</link>
-<description><![CDATA[A supplier of the French National Blood Service was hit by a cyber-attack in which hackers turned cold rooms hosting blood samples up to 110°C (230°F)]]></description>
-<pubDate>Wed, 04 Nov 2026 12:52:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/france-blood-service-cyberattack/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Modernising threat hunting: Using Semantic Search to Find Risky AI Agent Behavior</title>
 <link>https://www.elastic.co/security-labs/blog/ai-agent-session-monitoring-embedding-models</link>
 <description><![CDATA[I tested vector search on 7,454 turns of my own agent sessions. One in seven sessions needed review, the agent’s reasoning carried more signal than the prompt, and the stored vectors answer questions nobody thought to ask at ingest.]]></description>
@@ -5436,25 +5580,6 @@
 <category>detection_response_operations</category>
 </item>
 <item>
-<title>3AM Ransomware Used Human-AI Hybrid Tactics in UK School Estate Compromise</title>
-<link>https://www.infosecurity-magazine.com/news/3am-ransomware-hybrid-ai-uk-school/</link>
-<description><![CDATA[Bitdefender highlighted a unique human-AI approach during a September attack on a UK school estate, which resulted in financial data being exfiltrated<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
-<pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/3am-ransomware-hybrid-ai-uk-school/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-<category>ransomware_extortion</category>
-</item>
-<item>
-<title>Police Seize 100+ Servers After Four-Year Investment Fraud Probe</title>
-<link>https://www.infosecurity-magazine.com/news/police-100-servers-fouryear/</link>
-<description><![CDATA[A German-led coalition of law enforcers has intensified efforts to strike at a €4m investment fraud scheme]]></description>
-<pubDate>Wed, 04 Nov 2026 11:02:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/police-100-servers-fouryear/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware</title>
 <link>https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/</link>
 <description><![CDATA[ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method]]></description>
@@ -5462,15 +5587,6 @@
 <guid isPermaLink="true">https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/</guid>
 <source url="https://www.welivesecurity.com/en/rss/feed/">ESET WeLiveSecurity</source>
 <category>threat_research_primary</category>
-</item>
-<item>
-<title>Fake Interview of Software Engineer Led to Binance Mega-Heist</title>
-<link>https://www.infosecurity-magazine.com/news/fake-interview-software-engineer/</link>
-<description><![CDATA[Binance has revealed details of how North Korean hackers stole $6.4bn theft of crypto assets]]></description>
-<pubDate>Wed, 04 Nov 2026 09:25:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/fake-interview-software-engineer/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>Risky Bulletin: Hackers brick Chinese EVs in Russia</title>
@@ -5537,15 +5653,6 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>Russia-Aligned Gorbag Targets Ukraine for Intelligence</title>
-<link>https://www.infosecurity-magazine.com/news/russia-gorbag-targets-ukraine/</link>
-<description><![CDATA[Russia-aligned Gorbag has hit Ukrainian justice, local government and defense bodies since 2025]]></description>
-<pubDate>Tue, 03 Nov 2026 15:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/russia-gorbag-targets-ukraine/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Huntress + Hudu Integration: Security Context in Your IT Docs</title>
 <link>https://www.huntress.com/blog/hudu-huntress-integration</link>
 <description><![CDATA[Hudu&apos;s new Huntress integration brings your Huntress organizations, agents, memberships, and identities into Hudu. See what it does, how to set it up, and how Hudu built it on the Huntress API.]]></description>
@@ -5564,21 +5671,12 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>Hackers Exploit BTCPay Server Flaw to Steal Cryptocurrency</title>
-<link>https://www.infosecurity-magazine.com/news/btcpay-server-flaw-cryptocurrency/</link>
-<description><![CDATA[Attackers drained hot wallets on outdated BTCPay Server instances, with $1.63m traced so far]]></description>
-<pubDate>Tue, 03 Nov 2026 14:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/btcpay-server-flaw-cryptocurrency/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities</title>
 <link>https://blog.cloudflare.com/zero-wire/</link>
 <description><![CDATA[Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.]]></description>
 <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.cloudflare.com/zero-wire/</guid>
-<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
+<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -5587,7 +5685,7 @@
 <description><![CDATA[Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.]]></description>
 <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.cloudflare.com/zero-wire/</guid>
-<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
+<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -6377,21 +6475,21 @@
 <category>detection_response_operations</category>
 </item>
 <item>
-<title>What took the Internet offline in Q3 2026</title>
-<link>https://blog.cloudflare.com/q3-2026-internet-disruption-summary/</link>
-<description><![CDATA[An examination of global Internet disruptions observed by Cloudflare Radar during the third quarter of 2026. This review analyzes how power failures, natural disasters, and government shutdowns impacted network connectivity and traffic.]]></description>
-<pubDate>Tue, 27 Oct 2026 13:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://blog.cloudflare.com/q3-2026-internet-disruption-summary/</guid>
-<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>Introducing the Cloudflare PHP Capture the Flag challenge</title>
 <link>https://blog.cloudflare.com/php-ctf/</link>
 <description><![CDATA[We are launching a PHP Capture the Flag challenge integrated with our Bug Bounty program to test our WAF protections. Security researchers are invited to bypass our defenses and capture the flag to help make the Internet safer.]]></description>
 <pubDate>Tue, 27 Oct 2026 13:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.cloudflare.com/php-ctf/</guid>
 <source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>What took the Internet offline in Q3 2026</title>
+<link>https://blog.cloudflare.com/q3-2026-internet-disruption-summary/</link>
+<description><![CDATA[An examination of global Internet disruptions observed by Cloudflare Radar during the third quarter of 2026. This review analyzes how power failures, natural disasters, and government shutdowns impacted network connectivity and traffic.]]></description>
+<pubDate>Tue, 27 Oct 2026 13:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://blog.cloudflare.com/q3-2026-internet-disruption-summary/</guid>
+<source url="https://blog.cloudflare.com/tag/cloudflare-radar/rss/">Cloudflare Radar</source>
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
@@ -6492,15 +6590,6 @@
 <guid isPermaLink="true">https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-joins-microsoft-integrated-cloud-email-security-ices-ecosystem</guid>
 <source url="https://www.proofpoint.com/us/rss.xml">Proofpoint Threat Insight</source>
 <category>detection_response_operations</category>
-</item>
-<item>
-<title>26th October – Threat Intelligence Report</title>
-<link>https://research.checkpoint.com/2026/26th-october-threat-intelligence-report/</link>
-<description><![CDATA[For the latest discoveries in cyber research for the week of 26th October, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Japanese cloud hosting provider Onamae Desktop Cloud has confirmed a cyberattack in which intruders compromised its infrastructure and installed malware on customer servers. More than 26,000 servers were potentially affected. The provider […] The post 26th October – Threat Intelligence Report appeared first on Check Point Research .]]></description>
-<pubDate>Mon, 26 Oct 2026 16:12:38 +0000</pubDate>
-<guid isPermaLink="true">https://research.checkpoint.com/2026/26th-october-threat-intelligence-report/</guid>
-<source url="https://research.checkpoint.com/feed/">Check Point Research</source>
-<category>threat_research_primary</category>
 </item>
 <item>
 <title>Meet the Huntress Neighborhood Watch Program</title>
@@ -12299,15 +12388,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>5 useful things you&apos;ll learn in my new post-training textbook (shipping now!)</title>
-<link>https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my</link>
-<description><![CDATA[After a few long years of finding time to document my lessons from training open models, my post-training book is done!]]></description>
-<pubDate>Mon, 10 Aug 2026 13:02:42 +0000</pubDate>
-<guid isPermaLink="true">https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my</guid>
-<source url="https://www.interconnects.ai/feed">Interconnects</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
 <title>Inside the Metabase SQLi: Exploited in the Wild</title>
 <link>https://www.wiz.io/blog/inside-the-metabase-sqli-exploited-in-the-wild</link>
 <description><![CDATA[Reverse engineering Metabase CVE-2026-72898 with AI to accelerate defense.<br/><br/><em>Tags: CVE-2026-72898 · active_exploitation</em>]]></description>
@@ -12337,16 +12417,6 @@
 <category>practitioner_analysis</category>
 <category>WordPress</category>
 <category>zero_day</category>
-</item>
-<item>
-<title>The Hugging Face Hack Was Cheap Persistence at Work</title>
-<link>https://www.recordedfuture.com/blog/hugging-face-cheap-persistence</link>
-<description><![CDATA[The Hugging Face and OpenAI security incident showed AI doesn&apos;t make attackers smarter. It makes persistence cheap, and defenses built for alerts can&apos;t keep up.<br/><br/><em>Tags: OpenAI/ChatGPT</em>]]></description>
-<pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.recordedfuture.com/blog/hugging-face-cheap-persistence</guid>
-<source url="https://www.recordedfuture.com/feed">Recorded Future</source>
-<category>threat_research_primary</category>
-<category>OpenAI/ChatGPT</category>
 </item>
 <item>
 <title>Sponsored: Island&apos;s expansion to SASE and enterprise AI</title>
@@ -12891,16 +12961,6 @@
 <category>ai_security_agentic_risk</category>
 </item>
 <item>
-<title>Tame Dependabot: Group your updates, slow the cadence, keep security fast</title>
-<link>https://github.blog/security/supply-chain-security/tame-dependabot-group-your-updates-slow-the-cadence-keep-security-fast/</link>
-<description><![CDATA[Dependabot keeps your dependencies current, but its defaults can flood your repository with pull requests. Here&apos;s how grouping updates, slowing the cadence, and keeping security fixes fast cut the noise on a Microsoft open source project. The post Tame Dependabot: Group your updates, slow the cadence, keep security fast appeared first on The GitHub Blog .<br/><br/><em>Tags: GitHub</em>]]></description>
-<pubDate>Wed, 29 Jul 2026 16:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.blog/security/supply-chain-security/tame-dependabot-group-your-updates-slow-the-cadence-keep-security-fast/</guid>
-<source url="https://github.blog/category/security/feed/">GitHub Security Lab</source>
-<category>offensive_vulnerability_research</category>
-<category>GitHub</category>
-</item>
-<item>
 <title>Wiz’s First 6 Months as Part of Google</title>
 <link>https://www.wiz.io/blog/6-months-google</link>
 <description><![CDATA[Fast gets even faster: redefining security for the AI era and doubling down on our multicloud commit]]></description>
@@ -13114,15 +13174,6 @@
 <category>practitioner_analysis</category>
 </item>
 <item>
-<title>Srsly Risky Biz: Knives are out for open-weight AI models</title>
-<link>https://risky.biz/SRB176/</link>
-<description><![CDATA[Tom Uren and James Wilson talk about the future of open-weight models. For different reasons, both the Chinese and American governments have reasons to crack down on them. They also talk about arrests of several members of the Scattered Spider juvenile cybercrime collective. This episode is also available on YouTube]]></description>
-<pubDate>Thu, 23 Jul 2026 07:07:25 +0000</pubDate>
-<guid isPermaLink="true">https://risky.biz/SRB176/</guid>
-<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
-<category>practitioner_analysis</category>
-</item>
-<item>
 <title>How Elasticsearch ES|QL COMPLETION turns noisy curl and wget rules into high-fidelity cloud security alerts</title>
 <link>https://www.elastic.co/security-labs/blog/esql-completion-curl-wget-detection-triage</link>
 <description><![CDATA[Elastic InfoSec tested this detection rule pattern on their own cloud fleet, filtering noisy curl and wget events with deterministic logic and LLM triage so only genuine threats reach an analyst.]]></description>
@@ -13195,15 +13246,6 @@
 <guid isPermaLink="true">https://www.wiz.io/blog/agentless-visibility-uncovering-cloud-blind-spots</guid>
 <source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
 <category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Iran War Cyber Threat Landscape | A Midyear Assessment on What Matters</title>
-<link>https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters/</link>
-<description><![CDATA[In April, SentinelLABS’ Tom Hegel published an initial assessment of the first five weeks of the conflict. Three months later, the evidence supports refinement.]]></description>
-<pubDate>Tue, 21 Jul 2026 13:00:21 +0000</pubDate>
-<guid isPermaLink="true">https://www.sentinelone.com/labs/iran-war-cyber-threat-landscape-a-midyear-assessment-on-what-matters/</guid>
-<source url="https://www.sentinelone.com/labs/feed/">SentinelOne Labs</source>
-<category>threat_research_primary</category>
 </item>
 <item>
 <title>How the 2026 World Cup affected Internet traffic</title>
@@ -13746,15 +13788,6 @@
 <category>CVE-2026-8451</category>
 </item>
 <item>
-<title>Start Secure in the AI Era: Accelerating AI Threat Readiness with WizOS</title>
-<link>https://www.wiz.io/blog/ai-threat-readiness-with-wizos</link>
-<description><![CDATA[As the time from vulnerability discovery to exploitation shrinks, building with minimal, secured components is more important than ever. Here is how WizOS helps.]]></description>
-<pubDate>Tue, 30 Jun 2026 17:50:35 +0000</pubDate>
-<guid isPermaLink="true">https://www.wiz.io/blog/ai-threat-readiness-with-wizos</guid>
-<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>Start building with Nano Banana 2 Lite and Gemini Omni Flash</title>
 <link>https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash/</link>
 <description><![CDATA[]]></description>
@@ -13793,15 +13826,6 @@
 <category>CVE-2026-8037</category>
 </item>
 <item>
-<title>Bridging the Visibility Gap: A Unified Security Operating Model for Hybrid Cloud Teams</title>
-<link>https://www.wiz.io/blog/sensor-wls-for-on-prem</link>
-<description><![CDATA[Move beyond chasing vulnerabilities to a unified hybrid risk strategy. The Sensor Workload Scanner is now GA and extends our risk prioritization engine to on-premise environments to identify the critical attack paths across your hybrid cloud.]]></description>
-<pubDate>Mon, 29 Jun 2026 13:39:33 +0000</pubDate>
-<guid isPermaLink="true">https://www.wiz.io/blog/sensor-wls-for-on-prem</guid>
-<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira</title>
 <link>https://thedfirreport.com/2026/06/29/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira-3/</link>
 <description><![CDATA[Key Takeaways This case was first reported to customers in a threat brief released in July 2025 and in a public flash alert in August 2025 in partnership with Swisscom B2B CSIRT, which observed another intrusion tied to the same campaign. This report contains data from both intrusions. We plan to release a DFIR Labs […] The post From Bing Search to Ransomware: Bumblebee and AdaptixC2 Deliver Akira appeared first on The DFIR Report .<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
@@ -13810,15 +13834,6 @@
 <source url="https://thedfirreport.com/feed/">The DFIR Report</source>
 <category>detection_response_operations</category>
 <category>ransomware_extortion</category>
-</item>
-<item>
-<title>The Borderless Attack Surface: Securing Public Sector Hybrid Environments</title>
-<link>https://www.wiz.io/blog/wiz-xm-securing-public-sector-hybrid-environments</link>
-<description><![CDATA[Aligning Modern CNAPP Telemetry with realistic risk assessments to drive agency efficiency through cross-team collaboration]]></description>
-<pubDate>Mon, 29 Jun 2026 11:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.wiz.io/blog/wiz-xm-securing-public-sector-hybrid-environments</guid>
-<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
-<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>Inside the inbox: Why cybercriminals want to break into your email account</title>
@@ -18877,15 +18892,6 @@
 <category>offensive_vulnerability_research</category>
 </item>
 <item>
-<title>Refining your HTTP perspective, with bambdas</title>
-<link>https://portswigger.net/research/adjusting-your-http-perspective-with-bambdas</link>
-<description><![CDATA[When you open a HTTP request or response, what do you instinctively look for? Suspicious parameter names? CORS headers? Some clue as to the request&apos;s origin or underlying purpose? A single HTTP messag]]></description>
-<pubDate>Wed, 29 May 2024 13:31:49 +0000</pubDate>
-<guid isPermaLink="true">https://portswigger.net/research/adjusting-your-http-perspective-with-bambdas</guid>
-<source url="https://portswigger.net/research/rss">PortSwigger Research</source>
-<category>offensive_vulnerability_research</category>
-</item>
-<item>
 <title>Automatic Tool Invocation when Browsing with ChatGPT - Threats and Mitigations</title>
 <link>https://embracethered.com/blog/posts/2024/llm-apps-automatic-tool-invocations/</link>
 <description><![CDATA[In the previous post we demonstrated how instructions embedded in untrusted data can invoke ChatGPT’s memory tool. The examples we looked at included Uploaded Files , Connected Apps and also the Browsing tool. When it came to the browsing tool we observed that mitigations were put in place and older demo exploits did not work anymore. After chatting with other security researchers, I learned that they had observed the same.]]></description>
@@ -19622,10 +19628,19 @@
 <category>Anthropic/Claude</category>
 </item>
 <item>
+<title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
+<link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
+<description><![CDATA[]]></description>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
+<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
+<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
+<category>threat_research_primary</category>
+</item>
+<item>
 <title>CrowdStrike Accelerates the Shift to the Agentic SOC</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-isoc/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19634,7 +19649,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19643,7 +19658,7 @@
 <title>Reprioritizing Automated Leads with CrowdStrike Signal</title>
 <link>https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19652,7 +19667,7 @@
 <title>Java4Shell (CVE-2026-114938): CrowdStrike Detects Exposure and Post-Exploitation Activity</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</link>
 <description><![CDATA[<br/><br/><em>Tags: CVE-2026-114938</em>]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-java4shell-cve-2026-114938/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19662,7 +19677,7 @@
 <title>NGINX2Root: Identify and Protect with the CrowdStrike Falcon Platform</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-helps-protect-against-nginx2root-cve-2026-123007/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19671,7 +19686,7 @@
 <title>CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19680,7 +19695,7 @@
 <title>CrowdStrike Brings the Human Advantage to AI Detection and Response</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-brings-human-advantage-aidr/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19689,7 +19704,7 @@
 <title>Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models</title>
 <link>https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</link>
 <description><![CDATA[<br/><br/><em>Tags: supply_chain</em>]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/supply-chain-risk-from-backdoored-lora-models/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19699,17 +19714,8 @@
 <title>Inside Falcon AI Gateway: One Control Point for AI Traffic</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 21:04:03 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-ai-gateway-one-control-point-for-ai-traffic/</guid>
-<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
-<category>threat_research_primary</category>
-</item>
-<item>
-<title>CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions</title>
-<link>https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</link>
-<description><![CDATA[]]></description>
-<pubDate>Mon, 30 Nov 2026 07:35:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
 </item>
