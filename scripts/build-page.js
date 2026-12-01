@@ -2171,6 +2171,20 @@ const html = `<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PHANTOMSignal: threat signal, not threat noise. Curated English-language Cyber News and Threat Insights feed. Last 7 days only. CTI-relevant items only. Deduplicated and dynamically filterable by threat category, industry, and source cohort.">
   <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://chaoswrangler.github.io/phantomsignal/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PHANTOMSignal">
+  <meta property="og:title" content="PHANTOMSignal Feed">
+  <meta property="og:description" content="Threat signal, not threat noise. Curated CTI feed from 80 sources, refreshed hourly. Last 7 days, deduplicated, filterable by threat category, industry, and source cohort.">
+  <meta property="og:url" content="https://chaoswrangler.github.io/phantomsignal/">
+  <meta property="og:image" content="https://chaoswrangler.github.io/phantomsignal/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PHANTOMSignal: threat signal, not threat noise">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PHANTOMSignal Feed">
+  <meta name="twitter:description" content="Threat signal, not threat noise. Curated CTI feed from 80 sources, refreshed hourly. Last 7 days, deduplicated, filterable by threat category, industry, and source cohort.">
+  <meta name="twitter:image" content="https://chaoswrangler.github.io/phantomsignal/og-image.png">
 
   <script type="application/ld+json">
 ${JSON.stringify(jsonLd, null, 2)}
