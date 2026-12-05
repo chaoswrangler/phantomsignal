@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-05T07:06:28.772831+00:00",
+  "last_run": "2026-12-05T16:58:00.883229+00:00",
   "observations": {
     "cve_ids": {
       "CVE-2026-0257": [
@@ -20011,6 +20011,15 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2025-60710": [
@@ -34322,16 +34331,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -34362,16 +34361,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -34401,16 +34390,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -34439,16 +34418,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -34463,16 +34432,6 @@
           "tier": "tier_1_offensive_research",
           "industries": [],
           "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-07T12:45:00+00:00",
@@ -34500,14 +34459,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34526,14 +34491,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34552,14 +34523,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34578,14 +34555,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34604,14 +34587,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34630,14 +34619,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34656,14 +34651,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34682,14 +34683,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34708,14 +34715,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34734,14 +34747,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34760,14 +34779,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -34786,16 +34811,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-08T11:01:27+00:00",
           "cohort": "offensive_vulnerability_research",
           "tier": "tier_1_offensive_research",
@@ -34812,16 +34827,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-08T11:01:27+00:00",
           "cohort": "offensive_vulnerability_research",
           "tier": "tier_1_offensive_research",
@@ -34836,302 +34841,6 @@
             "government"
           ],
           "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35405,6 +35114,13 @@
             "GitHub",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-11-30T14:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-11-30T14:00:00+00:00",
@@ -35532,16 +35248,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -35572,16 +35278,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -35611,16 +35307,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -35649,16 +35335,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -35673,16 +35349,6 @@
           "tier": "tier_1_offensive_research",
           "industries": [],
           "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-07T12:45:00+00:00",
@@ -35710,14 +35376,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35736,14 +35408,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35762,14 +35440,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35788,14 +35472,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35814,14 +35504,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35840,14 +35536,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35866,14 +35568,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35892,14 +35600,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35918,14 +35632,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35944,14 +35664,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35970,14 +35696,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-08T11:01:27+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
+        },
+        {
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -35996,16 +35728,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-08T11:01:27+00:00",
           "cohort": "offensive_vulnerability_research",
           "tier": "tier_1_offensive_research",
@@ -36022,16 +35744,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-08T11:01:27+00:00",
           "cohort": "offensive_vulnerability_research",
           "tier": "tier_1_offensive_research",
@@ -36046,302 +35758,6 @@
             "government"
           ],
           "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-08T11:01:27+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-08T11:01:27+00:00",
@@ -36615,6 +36031,13 @@
             "GitHub",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-11-30T14:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-11-30T14:00:00+00:00",
@@ -36784,16 +36207,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -36824,16 +36237,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -36863,16 +36266,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -36901,16 +36294,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T12:45:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -36925,16 +36308,6 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-07T12:45:00+00:00",
@@ -36962,14 +36335,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -36988,14 +36367,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37014,14 +36399,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37040,14 +36431,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37066,14 +36463,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37092,14 +36495,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37118,14 +36527,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37144,14 +36559,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37170,14 +36591,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37196,14 +36623,20 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-09-07T08:31:12+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37222,14 +36655,13 @@
           "products": []
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
+          "ts": "2026-09-09T04:27:51+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": []
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -37241,23 +36673,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-09T04:27:51+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -37267,23 +36682,6 @@
           "products": []
         },
         {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-09T04:27:51+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -37291,281 +36689,6 @@
             "government"
           ],
           "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-07T08:31:12+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T04:27:51+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": []
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
         },
         {
           "ts": "2026-09-09T04:27:51+00:00",
@@ -66399,6 +65522,31 @@
           ],
           "products": [
             "Drupal",
+            "GitHub",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T07:37:14+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "SonicWall",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T08:02:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
             "GitHub",
             "cPanel"
           ]
@@ -98730,6 +97878,18 @@
             "Anthropic/Claude",
             "Citrix"
           ]
+        },
+        {
+          "ts": "2026-12-01T21:45:59+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "retail_ecommerce"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Citrix"
+          ]
         }
       ],
       "CVE-2026-88772": [
@@ -101788,6 +100948,18 @@
             "retail_ecommerce"
           ],
           "products": [
+            "Citrix"
+          ]
+        },
+        {
+          "ts": "2026-12-01T21:45:59+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "retail_ecommerce"
+          ],
+          "products": [
+            "Anthropic/Claude",
             "Citrix"
           ]
         },
@@ -109948,6 +109120,18 @@
             "retail_ecommerce"
           ],
           "products": [
+            "Citrix"
+          ]
+        },
+        {
+          "ts": "2026-12-01T21:45:59+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "retail_ecommerce"
+          ],
+          "products": [
+            "Anthropic/Claude",
             "Citrix"
           ]
         },
@@ -170788,6 +169972,19 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-11-30T14:54:33+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2026-76473": [
@@ -174457,6 +173654,13 @@
         },
         {
           "ts": "2026-11-19T16:11:36+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-01T18:18:48+00:00",
           "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
@@ -179920,6 +179124,18 @@
           "ts": "2026-12-04T18:48:52+00:00",
           "cohort": "ai_security_agentic_risk",
           "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Apple iOS/macOS"
+          ]
+        },
+        {
+          "ts": "2026-12-01T02:29:47+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [
             "government"
           ],
@@ -208009,6 +207225,20 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-04T17:26:31+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-01T18:18:48+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-129448": [
@@ -210118,6 +209348,13 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-01T18:18:48+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-123633": [
@@ -210916,6 +210153,13 @@
           "products": [
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-01T18:18:48+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-12-01T18:18:48+00:00",
@@ -212796,6 +212040,13 @@
         },
         {
           "ts": "2026-11-20T20:24:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-01T18:18:48+00:00",
           "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
@@ -218214,6 +217465,19 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-11-30T14:54:33+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2026-123910": [
@@ -219240,6 +218504,19 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-11-30T14:54:33+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2026-129243": [
@@ -219554,6 +218831,19 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-11-30T14:54:33+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
         },
         {
           "ts": "2026-11-30T14:54:33+00:00",
@@ -221205,6 +220495,16 @@
             "Kubernetes",
             "Linux kernel"
           ]
+        },
+        {
+          "ts": "2026-11-30T20:24:32+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Kubernetes",
+            "Linux kernel"
+          ]
         }
       ],
       "CVE-2022-37026": [
@@ -221283,6 +220583,13 @@
         }
       ],
       "CVE-2026-125958": [
+        {
+          "ts": "2026-11-30T14:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-11-30T14:00:00+00:00",
           "cohort": "offensive_vulnerability_research",
@@ -221430,6 +220737,17 @@
             "Drupal",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-01T06:20:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Drupal",
+            "WordPress"
+          ]
         }
       ],
       "CVE-2026-125160": [
@@ -221502,9 +220820,27 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-02T16:52:36+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-43503": [
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
+        },
         {
           "ts": "2026-12-01T10:00:35+00:00",
           "cohort": "threat_research_primary",
@@ -221614,6 +220950,15 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2026-55255": [
@@ -221670,9 +221015,27 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
         }
       ],
       "CVE-2026-64849": [
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
+        },
         {
           "ts": "2026-12-01T10:00:35+00:00",
           "cohort": "threat_research_primary",
@@ -221801,6 +221164,13 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-02T18:07:26+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-15307": [
@@ -221850,6 +221220,13 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-02T18:07:26+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-87890": [
@@ -221878,6 +221255,13 @@
             "GitHub",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-02T18:07:26+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-12-02T18:07:26+00:00",
@@ -221976,6 +221360,13 @@
             "Drupal",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-03T09:33:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-137329": [
@@ -222053,6 +221444,13 @@
             "Drupal",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-03T09:33:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-137330": [
@@ -222130,6 +221528,13 @@
             "Drupal",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-03T09:33:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-137843": [
@@ -222149,6 +221554,22 @@
           "industries": [
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-02T10:18:44+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-04T07:26:58+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
           "products": []
         },
         {
@@ -222245,6 +221666,15 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-02T10:18:44+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-93627": [
@@ -222264,6 +221694,22 @@
           "industries": [
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-02T10:18:44+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-04T07:26:58+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
           "products": []
         },
         {
@@ -222381,6 +221827,22 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-02T10:18:44+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-04T07:26:58+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-93629": [
@@ -222400,6 +221862,22 @@
           "industries": [
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-02T10:18:44+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-04T07:26:58+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
           "products": []
         },
         {
@@ -222507,6 +221985,18 @@
             "GitHub",
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-04T10:51:24+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "Palo Alto Networks"
+          ]
         }
       ],
       "CVE-2026-45530": [
@@ -222555,6 +222045,16 @@
         }
       ],
       "CVE-2026-139281": [
+        {
+          "ts": "2026-11-30T20:24:32+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Kubernetes",
+            "Linux kernel"
+          ]
+        },
         {
           "ts": "2026-11-30T20:24:32+00:00",
           "cohort": "cloud_identity_infrastructure",
@@ -222831,6 +222331,31 @@
             "GitHub",
             "cPanel"
           ]
+        },
+        {
+          "ts": "2026-12-04T07:37:14+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "SonicWall",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T08:02:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "cPanel"
+          ]
         }
       ],
       "CVE-2024-40711": [
@@ -222840,6 +222365,17 @@
           "tier": "tier_4_news",
           "industries": [
             "government"
+          ],
+          "products": [
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:50:25+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
           ],
           "products": [
             "cPanel"
@@ -222901,6 +222437,29 @@
           "products": [
             "cPanel"
           ]
+        },
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:50:25+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "cPanel"
+          ]
         }
       ],
       "CVE-2026-58073": [
@@ -222936,9 +222495,39 @@
           "products": [
             "cPanel"
           ]
+        },
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:50:25+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "cPanel"
+          ]
         }
       ],
       "CVE-2026-93648": [
+        {
+          "ts": "2026-12-04T07:26:58+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-04T07:26:58+00:00",
           "cohort": "cyber_news_breach_reporting",
@@ -222971,6 +222560,94 @@
           ],
           "products": [
             "Azure"
+          ]
+        },
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
+          ]
+        }
+      ],
+      "CVE-2026-126443": [
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        }
+      ],
+      "CVE-2026-24849": [
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        }
+      ],
+      "CVE-2026-32238": [
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        }
+      ],
+      "CVE-2026-139934": [
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
+          ]
+        }
+      ],
+      "CVE-2026-80326": [
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
           ]
         }
       ]
@@ -275867,6 +275544,18 @@
             "Anthropic/Claude",
             "Apple iOS/macOS"
           ]
+        },
+        {
+          "ts": "2026-12-01T02:29:47+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Apple iOS/macOS"
+          ]
         }
       ],
       "Palo Alto Networks": [
@@ -283332,6 +283021,51 @@
           "products": [
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-11-30T22:00:04+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-02T15:00:42+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-01T23:00:43+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:51:24+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "Palo Alto Networks"
+          ]
         }
       ],
       "Anthropic/Claude": [
@@ -283420,13 +283154,17 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
+          "ts": "2026-09-07T14:54:29+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "healthcare",
+            "manufacturing_industrial"
+          ],
           "products": [
             "Anthropic/Claude",
-            "OpenAI/ChatGPT"
+            "Microsoft Windows",
+            "SonicWall"
           ]
         },
         {
@@ -283444,13 +283182,17 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
+          "ts": "2026-09-07T14:54:29+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "healthcare",
+            "manufacturing_industrial"
+          ],
           "products": [
             "Anthropic/Claude",
-            "OpenAI/ChatGPT"
+            "Microsoft Windows",
+            "SonicWall"
           ]
         },
         {
@@ -283468,16 +283210,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -283489,64 +283221,6 @@
             "Anthropic/Claude",
             "Microsoft Windows",
             "SonicWall"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-07T14:54:29+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "healthcare",
-            "manufacturing_industrial"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Microsoft Windows",
-            "SonicWall"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-07T14:54:29+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "healthcare",
-            "manufacturing_industrial"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Microsoft Windows",
-            "SonicWall"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
           ]
         },
         {
@@ -283572,16 +283246,6 @@
             "manufacturing_industrial",
             "retail_ecommerce"
           ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -283627,10 +283291,39 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
+          "ts": "2026-09-07T14:54:29+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Microsoft Windows",
+            "SonicWall"
+          ]
+        },
+        {
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
+          "products": [
+            "AWS",
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T11:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "government",
+            "manufacturing_industrial",
+            "retail_ecommerce"
+          ],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -283676,16 +283369,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -283719,65 +283402,6 @@
             "manufacturing_industrial",
             "retail_ecommerce"
           ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-07T14:54:29+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "healthcare",
-            "manufacturing_industrial"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Microsoft Windows",
-            "SonicWall"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T11:00:00+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [
-            "government",
-            "manufacturing_industrial",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -283834,11 +283458,26 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
+          "ts": "2026-09-07T14:54:29+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Microsoft Windows",
+            "SonicWall"
+          ]
+        },
+        {
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
           "products": [
+            "AWS",
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -283869,16 +283508,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -283904,10 +283533,14 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
+          "ts": "2026-09-09T11:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "government",
+            "manufacturing_industrial",
+            "retail_ecommerce"
+          ],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -283953,16 +283586,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -283996,65 +283619,6 @@
             "manufacturing_industrial",
             "retail_ecommerce"
           ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-07T14:54:29+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "healthcare",
-            "manufacturing_industrial"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Microsoft Windows",
-            "SonicWall"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T11:00:00+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [
-            "government",
-            "manufacturing_industrial",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -284095,16 +283659,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -284134,16 +283688,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -284205,16 +283749,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -284308,16 +283842,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T20:00:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -284405,16 +283929,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -284512,16 +284026,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T20:00:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -284609,16 +284113,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -284726,16 +284220,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T20:00:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -284833,16 +284317,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -284944,16 +284418,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T20:00:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -285034,16 +284498,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -285145,16 +284599,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-07T14:54:29+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -285235,16 +284679,6 @@
           "industries": [],
           "products": [
             "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
@@ -309542,6 +308976,140 @@
             "Anthropic/Claude",
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-11-30T16:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "GitHub",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-01T02:29:47+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Apple iOS/macOS"
+          ]
+        },
+        {
+          "ts": "2026-12-01T06:20:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Drupal",
+            "WordPress"
+          ]
+        },
+        {
+          "ts": "2026-12-02T23:00:38+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Anthropic/Claude"
+          ]
+        },
+        {
+          "ts": "2026-12-01T21:45:59+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "retail_ecommerce"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Citrix"
+          ]
+        },
+        {
+          "ts": "2026-12-01T18:30:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude"
+          ]
+        },
+        {
+          "ts": "2026-12-04T21:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-03T18:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-03T16:51:28+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
+          ]
         }
       ],
       "Microsoft Windows": [
@@ -328666,6 +328234,18 @@
             "Cisco",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-03T11:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "WordPress"
+          ]
         }
       ],
       "Google Cloud": [
@@ -334516,6 +334096,20 @@
             "government"
           ],
           "products": [
+            "Google Cloud",
+            "Google/Gemini"
+          ]
+        },
+        {
+          "ts": "2026-12-04T17:00:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Drupal",
             "Google Cloud",
             "Google/Gemini"
           ]
@@ -345745,6 +345339,29 @@
           "industries": [],
           "products": [
             "Drupal",
+            "WordPress"
+          ]
+        },
+        {
+          "ts": "2026-12-01T06:20:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Drupal",
+            "WordPress"
+          ]
+        },
+        {
+          "ts": "2026-12-03T11:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
             "WordPress"
           ]
         }
@@ -365546,6 +365163,126 @@
             "Anthropic/Claude",
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-11-30T16:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "GitHub",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-11-29T18:15:41+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "GitHub",
+            "Microsoft Defender"
+          ]
+        },
+        {
+          "ts": "2026-11-30T14:54:33+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-01T10:00:35+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:51:24+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-04T08:38:40+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services",
+            "retail_ecommerce"
+          ],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-04T11:50:11+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-04T11:34:01+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-04T08:02:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-03T16:51:28+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "GitHub"
+          ]
         }
       ],
       "OpenAI/ChatGPT": [
@@ -365639,16 +365376,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-08T10:47:36+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -365675,56 +365402,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-09T11:00:00+00:00",
           "cohort": "offensive_vulnerability_research",
           "tier": "tier_1_offensive_research",
@@ -365733,16 +365410,6 @@
             "manufacturing_industrial",
             "retail_ecommerce"
           ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -365774,10 +365441,25 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
+          "products": [
+            "AWS",
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T11:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "government",
+            "manufacturing_industrial",
+            "retail_ecommerce"
+          ],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -365809,16 +365491,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-09T16:06:00+00:00",
           "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
@@ -365838,51 +365510,6 @@
             "manufacturing_industrial",
             "retail_ecommerce"
           ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T11:00:00+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [
-            "government",
-            "manufacturing_industrial",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -365927,16 +365554,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-09T16:06:00+00:00",
           "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
@@ -365957,16 +365574,6 @@
           ],
           "products": [
             "AWS",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -366006,10 +365613,61 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
+          "ts": "2026-09-10T14:32:46+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Android",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
+          "products": [
+            "AWS",
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T09:11:03+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education",
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-10T16:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender",
+            "Microsoft/Copilot",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T11:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "government",
+            "manufacturing_industrial",
+            "retail_ecommerce"
+          ],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -366077,10 +365735,61 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
+          "ts": "2026-09-10T14:32:46+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Android",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
           "tier": "tier_2_operator",
           "industries": [],
+          "products": [
+            "AWS",
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T09:11:03+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education",
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-10T16:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender",
+            "Microsoft/Copilot",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T11:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "government",
+            "manufacturing_industrial",
+            "retail_ecommerce"
+          ],
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
@@ -366143,158 +365852,6 @@
             "retail_ecommerce"
           ],
           "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T14:32:46+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "financial_services"
-          ],
-          "products": [
-            "Android",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T09:11:03+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "education",
-            "government"
-          ],
-          "products": [
-            "AWS",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T16:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender",
-            "Microsoft/Copilot",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T11:00:00+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [
-            "government",
-            "manufacturing_industrial",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T14:32:46+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "financial_services"
-          ],
-          "products": [
-            "Android",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T09:11:03+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "education",
-            "government"
-          ],
-          "products": [
-            "AWS",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T16:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender",
-            "Microsoft/Copilot",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T11:00:00+00:00",
-          "cohort": "offensive_vulnerability_research",
-          "tier": "tier_1_offensive_research",
-          "industries": [
-            "government",
-            "manufacturing_industrial",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -366368,16 +365925,6 @@
             "retail_ecommerce"
           ],
           "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -366463,16 +366010,6 @@
             "retail_ecommerce"
           ],
           "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -366585,16 +366122,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T06:46:18+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -366703,16 +366230,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-11T06:46:18+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -366817,16 +366334,6 @@
             "retail_ecommerce"
           ],
           "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -366944,16 +366451,6 @@
             "retail_ecommerce"
           ],
           "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -367083,12 +366580,127 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
+          "ts": "2026-09-10T00:56:41+00:00",
+          "cohort": "ai_security_agentic_risk",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-11T06:46:18+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education"
+          ],
+          "products": [
+            "AWS",
+            "OpenAI/ChatGPT",
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-09-10T14:32:46+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Android",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T13:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
           "industries": [],
           "products": [
             "Anthropic/Claude",
+            "OpenAI/ChatGPT",
+            "ScreenConnect"
+          ]
+        },
+        {
+          "ts": "2026-09-08T21:23:40+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Fortinet",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-10T16:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T14:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T16:06:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS",
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-09T09:11:03+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education",
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-12T09:07:56+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-10T16:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender",
+            "Microsoft/Copilot",
             "OpenAI/ChatGPT"
           ]
         },
@@ -367218,151 +366830,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T00:56:41+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-11T06:46:18+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "education"
-          ],
-          "products": [
-            "AWS",
-            "OpenAI/ChatGPT",
-            "VMware"
-          ]
-        },
-        {
-          "ts": "2026-09-10T14:32:46+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "financial_services"
-          ],
-          "products": [
-            "Android",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T13:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-08T21:23:40+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Fortinet",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T16:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [
-            "critical_infrastructure"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T14:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T16:06:00+00:00",
-          "cohort": "cloud_identity_infrastructure",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "AWS",
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-09T09:11:03+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "education",
-            "government"
-          ],
-          "products": [
-            "AWS",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-12T09:07:56+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-10T16:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender",
-            "Microsoft/Copilot",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-10T00:56:41+00:00",
           "cohort": "ai_security_agentic_risk",
           "tier": "tier_2_operator",
@@ -367473,16 +366940,6 @@
           "products": [
             "Microsoft Defender",
             "Microsoft/Copilot",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -367601,16 +367058,6 @@
           ]
         },
         {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
           "ts": "2026-09-10T00:56:41+00:00",
           "cohort": "ai_security_agentic_risk",
           "tier": "tier_2_operator",
@@ -367721,16 +367168,6 @@
           "products": [
             "Microsoft Defender",
             "Microsoft/Copilot",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-06T11:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
         },
@@ -395512,6 +394949,69 @@
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-11-30T16:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "GitHub",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-04T14:00:48+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Android",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-04T21:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-02T00:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-03T18:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "financial_services"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "npm": [
@@ -406756,6 +406256,58 @@
             "Drupal",
             "WordPress"
           ]
+        },
+        {
+          "ts": "2026-12-04T07:37:14+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "SonicWall",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T17:00:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "Google Cloud",
+            "Google/Gemini"
+          ]
+        },
+        {
+          "ts": "2026-12-01T06:20:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Drupal",
+            "WordPress"
+          ]
+        },
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
+          ]
         }
       ],
       "Microsoft SharePoint": [
@@ -412217,6 +411769,17 @@
             "Microsoft 365",
             "Microsoft SharePoint",
             "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-03T14:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Microsoft 365",
+            "Microsoft Entra",
+            "Microsoft SharePoint"
           ]
         },
         {
@@ -423627,6 +423190,40 @@
             "GitHub",
             "Microsoft Defender"
           ]
+        },
+        {
+          "ts": "2026-12-03T02:34:26+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "critical_infrastructure"
+          ],
+          "products": [
+            "Microsoft Defender"
+          ]
+        },
+        {
+          "ts": "2026-12-01T22:34:57+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "telecommunications"
+          ],
+          "products": [
+            "Microsoft Defender"
+          ]
+        },
+        {
+          "ts": "2026-11-29T18:15:41+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "GitHub",
+            "Microsoft Defender"
+          ]
         }
       ],
       "Docker": [
@@ -430349,6 +429946,16 @@
           "industries": [],
           "products": [
             "Kubernetes"
+          ]
+        },
+        {
+          "ts": "2026-11-30T20:24:32+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Kubernetes",
+            "Linux kernel"
           ]
         },
         {
@@ -438185,6 +437792,16 @@
             "Linux kernel",
             "OpenAI/ChatGPT",
             "WordPress"
+          ]
+        },
+        {
+          "ts": "2026-11-30T20:24:32+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Kubernetes",
+            "Linux kernel"
           ]
         },
         {
@@ -453288,6 +452905,15 @@
           "products": [
             "AWS"
           ]
+        },
+        {
+          "ts": "2026-12-04T15:30:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
         }
       ],
       "Azure": [
@@ -459743,6 +459369,20 @@
           "products": [
             "Azure"
           ]
+        },
+        {
+          "ts": "2026-12-05T05:51:09+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Azure",
+            "Drupal"
+          ]
         }
       ],
       "Google/Gemini": [
@@ -465766,6 +465406,32 @@
           "products": [
             "Google Cloud",
             "Google/Gemini"
+          ]
+        },
+        {
+          "ts": "2026-12-04T17:00:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "Google Cloud",
+            "Google/Gemini"
+          ]
+        },
+        {
+          "ts": "2026-12-04T17:00:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Google/Gemini",
+            "Salesforce"
           ]
         },
         {
@@ -475274,6 +474940,18 @@
             "Android",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-04T14:00:48+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Android",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "Microsoft 365": [
@@ -482636,6 +482314,17 @@
             "Microsoft Entra",
             "Microsoft SharePoint"
           ]
+        },
+        {
+          "ts": "2026-12-03T14:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Microsoft 365",
+            "Microsoft Entra",
+            "Microsoft SharePoint"
+          ]
         }
       ],
       "Okta": [
@@ -487252,6 +486941,18 @@
           "industries": [],
           "products": [
             "Atlassian Jira",
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-05T11:04:59+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
+          ],
+          "products": [
+            "Anthropic/Claude",
             "VMware"
           ]
         }
@@ -517510,6 +517211,17 @@
             "Microsoft Entra",
             "Microsoft SharePoint"
           ]
+        },
+        {
+          "ts": "2026-12-03T14:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Microsoft 365",
+            "Microsoft Entra",
+            "Microsoft SharePoint"
+          ]
         }
       ],
       "SonicWall": [
@@ -521278,6 +520990,19 @@
             "SonicWall",
             "cPanel"
           ]
+        },
+        {
+          "ts": "2026-12-04T07:37:14+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "SonicWall",
+            "cPanel"
+          ]
         }
       ],
       "Salesforce": [
@@ -523932,6 +523657,18 @@
             "Google/Gemini",
             "Salesforce"
           ]
+        },
+        {
+          "ts": "2026-12-04T17:00:00+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Google/Gemini",
+            "Salesforce"
+          ]
         }
       ],
       "Microsoft/Copilot": [
@@ -526484,6 +526221,42 @@
           "tier": "tier_4_news",
           "industries": [
             "government"
+          ],
+          "products": [
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T08:02:45+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitHub",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T07:37:14+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal",
+            "SonicWall",
+            "cPanel"
+          ]
+        },
+        {
+          "ts": "2026-12-04T10:50:25+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "healthcare"
           ],
           "products": [
             "cPanel"
@@ -532341,6 +532114,18 @@
             "retail_ecommerce"
           ],
           "products": [
+            "Citrix"
+          ]
+        },
+        {
+          "ts": "2026-12-01T21:45:59+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "retail_ecommerce"
+          ],
+          "products": [
+            "Anthropic/Claude",
             "Citrix"
           ]
         },
@@ -544658,37 +544443,7 @@
     ],
     "cve_ids:CVE-2026-86206|affected_products:OpenAI/ChatGPT": [
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -544714,37 +544469,7 @@
     ],
     "cve_ids:CVE-2026-86207|affected_products:OpenAI/ChatGPT": [
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -544770,37 +544495,7 @@
     ],
     "cve_ids:CVE-2026-86218|affected_products:OpenAI/ChatGPT": [
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-08T10:37:58+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -544830,36 +544525,6 @@
       "2026-09-08T13:34:47+00:00"
     ],
     "cve_ids:CVE-2026-86206|affected_products:Anthropic/Claude": [
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -544873,36 +544538,6 @@
       "2026-11-09T21:00:00+00:00"
     ],
     "cve_ids:CVE-2026-86207|affected_products:Anthropic/Claude": [
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -544916,36 +544551,6 @@
       "2026-11-09T21:00:00+00:00"
     ],
     "cve_ids:CVE-2026-86218|affected_products:Anthropic/Claude": [
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
-      "2026-09-06T11:00:00+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
       "2026-09-09T04:27:51+00:00",
@@ -550686,6 +550291,8 @@
       "2026-09-16T11:08:54+00:00",
       "2026-09-16T11:08:54+00:00",
       "2026-12-04T04:19:14+00:00",
+      "2026-12-04T07:37:14+00:00",
+      "2026-12-04T08:02:45+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T08:02:45+00:00",
       "2026-12-04T07:37:14+00:00",
@@ -556658,6 +556265,7 @@
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00"
     ],
     "cve_ids:CVE-2026-88772|affected_products:Citrix": [
@@ -556810,6 +556418,7 @@
       "2026-10-05T13:57:30+00:00",
       "2026-10-05T13:57:30+00:00",
       "2026-10-05T13:57:30+00:00",
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
@@ -579385,6 +578994,7 @@
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
+      "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00"
     ],
     "cve_ids:CVE-2026-76466|affected_products:GitLab": [
@@ -581144,6 +580754,7 @@
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
+      "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00"
     ],
     "cve_ids:CVE-2026-99362|affected_products:Microsoft 365": [
@@ -581223,9 +580834,11 @@
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
+      "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00"
     ],
     "cve_ids:CVE-2026-120705|affected_products:GitHub": [
+      "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
@@ -581243,9 +580856,11 @@
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
+      "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00"
     ],
     "cve_ids:CVE-2026-129243|affected_products:GitHub": [
+      "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
       "2026-11-30T14:54:33+00:00",
@@ -581270,6 +580885,7 @@
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
+      "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00"
     ],
     "cve_ids:CVE-2026-125812|affected_products:GitLab": [
@@ -581279,6 +580895,7 @@
       "2026-11-30T16:20:14+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T10:59:57+00:00",
+      "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
@@ -581326,9 +580943,11 @@
       "2026-12-01T02:29:47+00:00",
       "2026-12-04T14:01:25+00:00",
       "2026-12-04T18:48:52+00:00",
+      "2026-12-01T02:29:47+00:00",
       "2026-12-01T02:29:47+00:00"
     ],
     "cve_ids:CVE-2025-62593|affected_products:GitHub": [
+      "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
@@ -581342,9 +580961,11 @@
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
+      "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00"
     ],
     "cve_ids:CVE-2026-49869|affected_products:GitHub": [
+      "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
@@ -581358,9 +580979,11 @@
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
+      "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00"
     ],
     "cve_ids:CVE-2026-64849|affected_products:GitHub": [
+      "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
       "2026-12-01T10:00:35+00:00",
@@ -581370,6 +580993,7 @@
     ],
     "cve_ids:CVE-2026-125812|affected_products:Anthropic/Claude": [
       "2026-12-01T10:59:57+00:00",
+      "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
       "2026-12-01T06:20:22+00:00",
@@ -581395,6 +581019,7 @@
       "2026-12-04T14:01:25+00:00"
     ],
     "cve_ids:CVE-2026-1731|affected_products:Citrix": [
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
@@ -581426,9 +581051,11 @@
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
+      "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00"
     ],
     "cve_ids:CVE-2026-139281|affected_products:Linux kernel": [
+      "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
       "2026-11-30T20:24:32+00:00",
@@ -581534,15 +581161,18 @@
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00"
     ],
     "cve_ids:CVE-2026-88771|affected_products:Anthropic/Claude": [
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00"
     ],
     "cve_ids:CVE-2026-88772|affected_products:Anthropic/Claude": [
+      "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
       "2026-12-01T21:45:59+00:00",
@@ -581570,10 +581200,12 @@
       "2026-12-04T04:19:14+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00",
+      "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00"
     ],
     "cve_ids:CVE-2026-87886|affected_products:GitHub": [
       "2026-12-04T04:19:14+00:00",
+      "2026-12-04T08:02:45+00:00",
       "2026-12-04T08:02:45+00:00",
       "2026-12-04T08:02:45+00:00",
       "2026-12-04T08:02:45+00:00"
@@ -581582,16 +581214,20 @@
       "2026-12-04T04:19:14+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00",
+      "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00"
     ],
     "cve_ids:CVE-2026-87887|affected_products:GitHub": [
       "2026-12-04T04:19:14+00:00",
       "2026-12-04T08:02:45+00:00",
       "2026-12-04T08:02:45+00:00",
+      "2026-12-04T08:02:45+00:00",
       "2026-12-04T08:02:45+00:00"
     ],
     "cve_ids:CVE-2026-87887|affected_products:cPanel": [
       "2026-12-04T04:19:14+00:00",
+      "2026-12-04T07:37:14+00:00",
+      "2026-12-04T08:02:45+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T08:02:45+00:00",
       "2026-12-04T07:37:14+00:00",
@@ -581608,6 +581244,7 @@
     "cve_ids:CVE-2026-97631|affected_products:Apple iOS/macOS": [
       "2026-12-04T14:01:25+00:00",
       "2026-12-04T18:48:52+00:00",
+      "2026-12-01T02:29:47+00:00",
       "2026-12-01T02:29:47+00:00"
     ],
     "cve_ids:CVE-2026-97631|affected_products:GitHub": [
@@ -581619,9 +581256,11 @@
     "cve_ids:CVE-2026-87886|affected_products:SonicWall": [
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00",
+      "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00"
     ],
     "cve_ids:CVE-2026-87887|affected_products:SonicWall": [
+      "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00",
       "2026-12-04T07:37:14+00:00"
@@ -581629,9 +581268,11 @@
     "cve_ids:CVE-2024-40711|affected_products:cPanel": [
       "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00",
+      "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00"
     ],
     "cve_ids:CVE-2026-58072|affected_products:cPanel": [
+      "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00"
@@ -581639,14 +581280,17 @@
     "cve_ids:CVE-2026-58073|affected_products:cPanel": [
       "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00",
+      "2026-12-04T10:50:25+00:00",
       "2026-12-04T10:50:25+00:00"
     ],
     "cve_ids:CVE-2026-136858|affected_products:GitHub": [
       "2026-12-04T10:51:24+00:00",
       "2026-12-04T10:51:24+00:00",
+      "2026-12-04T10:51:24+00:00",
       "2026-12-04T10:51:24+00:00"
     ],
     "cve_ids:CVE-2026-136858|affected_products:Palo Alto Networks": [
+      "2026-12-04T10:51:24+00:00",
       "2026-12-04T10:51:24+00:00",
       "2026-12-04T10:51:24+00:00",
       "2026-12-04T10:51:24+00:00"
@@ -581662,6 +581306,61 @@
       "2026-12-04T15:00:00+00:00"
     ],
     "cve_ids:CVE-2026-80325|affected_products:Azure": [
+      "2026-12-05T05:51:09+00:00",
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-126443|affected_products:Anthropic/Claude": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-126443|affected_products:VMware": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-24849|affected_products:Anthropic/Claude": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-24849|affected_products:VMware": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-32238|affected_products:Anthropic/Claude": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-32238|affected_products:VMware": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-58072|affected_products:Anthropic/Claude": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-58072|affected_products:VMware": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-58073|affected_products:Anthropic/Claude": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-58073|affected_products:VMware": [
+      "2026-12-05T11:04:59+00:00"
+    ],
+    "cve_ids:CVE-2026-139934|affected_products:Anthropic/Claude": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-139934|affected_products:Azure": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-139934|affected_products:Drupal": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-80325|affected_products:Anthropic/Claude": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-80325|affected_products:Drupal": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-80326|affected_products:Anthropic/Claude": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-80326|affected_products:Azure": [
+      "2026-12-05T05:51:09+00:00"
+    ],
+    "cve_ids:CVE-2026-80326|affected_products:Drupal": [
       "2026-12-05T05:51:09+00:00"
     ]
   }
