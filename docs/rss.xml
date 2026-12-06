@@ -6,9 +6,60 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 13:07:40 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:43:20 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
+<link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
+<description><![CDATA[An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to &quot;hack back&quot; and compromise the attacker&apos;s environment. [...]]]></description>
+<pubDate>Sun, 06 Dec 2026 21:27:55 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Liberty Mutual investigates data breach after hackers email customers</title>
+<link>https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</link>
+<description><![CDATA[Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]<br/><br/><em>Tags: ransomware_extortion · data_breach</em>]]></description>
+<pubDate>Sun, 06 Dec 2026 21:01:30 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>ransomware_extortion</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>Principal Financial Group hit by cyberattack, takes systems offline</title>
+<link>https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</link>
+<description><![CDATA[Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]]]></description>
+<pubDate>Sun, 06 Dec 2026 18:36:49 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>FBI urges automated defenses against AI-powered cyberattacks</title>
+<link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+<description><![CDATA[The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]]]></description>
+<pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Monash IVF data breach exposes fertility, patient data</title>
+<link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+<description><![CDATA[Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]<br/><br/><em>Tags: ransomware_extortion · phishing_social_eng · credential_theft · data_breach</em>]]></description>
+<pubDate>Sun, 06 Dec 2026 15:13:25 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>ransomware_extortion</category>
+<category>phishing_social_eng</category>
+<category>credential_theft</category>
+<category>data_breach</category>
+</item>
 <item>
 <title>Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast</title>
 <link>https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/</link>
@@ -79,15 +130,13 @@
 <item>
 <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: Anthropic/Claude · OpenAI/ChatGPT · CVE-2026-58072 · CVE-2026-58073 · CVE-2026-24849 · CVE-2026-32238 · CVE-2026-126443 · credential_theft</em>]]></description>
+<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: CVE-2026-58072 · active_exploitation</em>]]></description>
 <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-<category>Anthropic/Claude</category>
-<category>OpenAI/ChatGPT</category>
 <category>CVE-2026-58072</category>
-<category>CVE-2026-58073</category>
+<category>active_exploitation</category>
 </item>
 <item>
 <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
@@ -384,13 +433,14 @@
 <item>
 <title>Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)</title>
 <link>https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/</link>
-<description><![CDATA[Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel &amp; WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .<br/><br/><em>Tags: cPanel · CVE-2026-87887 · active_exploitation</em>]]></description>
+<description><![CDATA[Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel &amp; WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .<br/><br/><em>Tags: cPanel · CVE-2026-87887 · CVE-2026-87886 · active_exploitation</em>]]></description>
 <pubDate>Fri, 04 Dec 2026 10:56:23 +0000</pubDate>
 <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/</guid>
 <source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
 <category>cyber_news_breach_reporting</category>
 <category>cPanel</category>
 <category>CVE-2026-87887</category>
+<category>CVE-2026-87886</category>
 <category>active_exploitation</category>
 </item>
 <item>
@@ -405,19 +455,6 @@
 <category>GitHub</category>
 <category>CVE-2026-136858</category>
 <category>zero_day</category>
-</item>
-<item>
-<title>Hackers now exploiting critical Veeam flaws patched in August</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
-<description><![CDATA[Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]<br/><br/><em>Tags: cPanel · CVE-2026-58072 · CVE-2026-58073 · CVE-2024-40711 · ransomware_extortion · credential_theft · active_exploitation</em>]]></description>
-<pubDate>Fri, 04 Dec 2026 10:50:25 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>cPanel</category>
-<category>CVE-2026-58072</category>
-<category>CVE-2026-58073</category>
-<category>CVE-2024-40711</category>
 </item>
 <item>
 <title>UK Advances Targeted Ransomware Payment Ban</title>
@@ -452,17 +489,6 @@
 <category>Apple iOS/macOS</category>
 </item>
 <item>
-<title>Woolworths discloses data breach affecting up to 14 million Australians</title>
-<link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
-<description><![CDATA[Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]<br/><br/><em>Tags: GitHub · data_breach</em>]]></description>
-<pubDate>Fri, 04 Dec 2026 08:38:40 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>GitHub</category>
-<category>data_breach</category>
-</item>
-<item>
 <title>Another Acronis Backup Plugin Zero-Day Exploited in Attacks</title>
 <link>https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/</link>
 <description><![CDATA[A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .<br/><br/><em>Tags: cPanel · GitHub · CVE-2026-87887 · CVE-2026-87886 · ransomware_extortion · zero_day · data_breach · apt_espionage</em>]]></description>
@@ -474,19 +500,6 @@
 <category>GitHub</category>
 <category>CVE-2026-87887</category>
 <category>CVE-2026-87886</category>
-</item>
-<item>
-<title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
-<link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
-<description><![CDATA[Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]<br/><br/><em>Tags: Drupal · SonicWall · cPanel · CVE-2026-87887 · CVE-2026-87886 · mfa_bypass · active_exploitation</em>]]></description>
-<pubDate>Fri, 04 Dec 2026 07:37:14 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>Drupal</category>
-<category>SonicWall</category>
-<category>cPanel</category>
-<category>CVE-2026-87887</category>
 </item>
 <item>
 <title>December 2026 Patch Tuesday forecast: Patch without unexpected downtime</title>
@@ -551,17 +564,6 @@
 <category>practitioner_analysis</category>
 <category>Drupal</category>
 <category>ransomware_extortion</category>
-</item>
-<item>
-<title>DoorDash discloses data breach caused by AI-powered cyberattack</title>
-<link>https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</link>
-<description><![CDATA[DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company&apos;s systems and steal customer information. [...]<br/><br/><em>Tags: phishing_social_eng · data_breach</em>]]></description>
-<pubDate>Fri, 04 Dec 2026 01:08:48 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>phishing_social_eng</category>
-<category>data_breach</category>
 </item>
 <item>
 <title>GreyNoise Releases AI Threats Tracker</title>
@@ -702,15 +704,15 @@
 <item>
 <title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
 <link>https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</link>
-<description><![CDATA[The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .<br/><br/><em>Tags: Anthropic/Claude · GitHub · ransomware_extortion · data_breach · apt_espionage</em>]]></description>
+<description><![CDATA[The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .<br/><br/><em>Tags: Anthropic/Claude · ransomware_extortion · data_breach · apt_espionage</em>]]></description>
 <pubDate>Thu, 03 Dec 2026 16:51:28 +0000</pubDate>
 <guid isPermaLink="true">https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/</guid>
 <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
 <category>cyber_news_breach_reporting</category>
 <category>Anthropic/Claude</category>
-<category>GitHub</category>
 <category>ransomware_extortion</category>
 <category>data_breach</category>
+<category>apt_espionage</category>
 </item>
 <item>
 <title>Preview: The crypto crack that wasn’t (a PLUS bonus)</title>
@@ -854,14 +856,12 @@
 <item>
 <title>Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</title>
 <link>https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</link>
-<description><![CDATA[A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have<br/><br/><em>Tags: CVE-2026-137330 · CVE-2026-137328 · CVE-2026-137329</em>]]></description>
+<description><![CDATA[A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have<br/><br/><em>Tags: CVE-2026-137330</em>]]></description>
 <pubDate>Thu, 03 Dec 2026 09:33:45 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
 <category>CVE-2026-137330</category>
-<category>CVE-2026-137328</category>
-<category>CVE-2026-137329</category>
 </item>
 <item>
 <title>Cyberattacks on Ghanaian Banks Spark Fears of &apos;AI Swarms&apos;</title>
@@ -1562,15 +1562,6 @@
 <category>phishing_social_eng</category>
 </item>
 <item>
-<title>Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware</title>
-<link>https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/</link>
-<description><![CDATA[Researchers said that what stood out about the targeting is the “extreme cruelty” of appealing to wives of imprisoned husbands. The post Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware appeared first on CyberScoop .]]></description>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/</guid>
-<source url="https://cyberscoop.com/feed/">CyberScoop</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</title>
 <link>https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html</link>
 <description><![CDATA[A crafted USB device can make an unpatched Linux machine run an attacker&apos;s command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed &quot;USB2Shell,&quot; is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as<br/><br/><em>Tags: Linux kernel</em>]]></description>
@@ -1847,11 +1838,13 @@
 <item>
 <title>Boston Scientific Notifies Customers About Personal Data Breach</title>
 <link>https://www.infosecurity-magazine.com/news/boston-scientific-customers/</link>
-<description><![CDATA[Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack<br/><br/><em>Tags: phishing_social_eng · data_breach</em>]]></description>
+<description><![CDATA[Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack<br/><br/><em>Tags: ShinyHunters · ransomware_extortion · phishing_social_eng · data_breach</em>]]></description>
 <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/boston-scientific-customers/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
+<category>ShinyHunters</category>
+<category>ransomware_extortion</category>
 <category>phishing_social_eng</category>
 <category>data_breach</category>
 </item>
@@ -1896,16 +1889,22 @@
 <category>data_breach</category>
 </item>
 <item>
+<title>Sponsored: Using ARTEX to pentest your own infrastructure</title>
+<link>https://risky.biz/RBNEWSSI153/</link>
+<description><![CDATA[In this Risky Business sponsored interview Patrick Gray chats with Knocknoc CEO Adam Pointon about how he used the ARTEX hacking framework to conduct an automated penetration test of Knocknoc’s infrastructure. Worried that if he didn’t do it someone else would, Adam fired up ARTEX and gave it some instructions, then strapped himself in and watched it like a hawk to make sure it didn’t go on a spontaneous crime spree. In the end, he says it found real issues and was a worthwhile exercise!]]></description>
+<pubDate>Sun, 29 Nov 2026 19:23:48 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/RBNEWSSI153/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
 <title>Defending against ARTEX with Microsoft Perception</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/</link>
-<description><![CDATA[ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .<br/><br/><em>Tags: GitHub · Microsoft Defender · supply_chain</em>]]></description>
+<description><![CDATA[ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes. The post Defending against ARTEX with Microsoft Perception appeared first on Microsoft Security Blog .]]></description>
 <pubDate>Sun, 29 Nov 2026 18:15:41 +0000</pubDate>
 <guid isPermaLink="true">https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/</guid>
 <source url="https://www.microsoft.com/en-us/security/blog/feed/">Microsoft Security Blog</source>
 <category>threat_research_primary</category>
-<category>GitHub</category>
-<category>Microsoft Defender</category>
-<category>supply_chain</category>
 </item>
 <item>
 <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
@@ -19298,7 +19297,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19307,7 +19306,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19316,7 +19315,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19325,7 +19324,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19334,7 +19333,7 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19343,7 +19342,7 @@
 <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19352,7 +19351,7 @@
 <title>Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19361,7 +19360,7 @@
 <title>How Session Token Theft Works and How CrowdStrike Stops It</title>
 <link>https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</link>
 <description><![CDATA[<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19371,7 +19370,7 @@
 <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19380,7 +19379,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
