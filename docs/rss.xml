@@ -6,9 +6,20 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 03:46:12 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 13:07:40 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast</title>
+<link>https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/</link>
+<description><![CDATA[Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, … More → The post Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast appeared first on Help Net Security .<br/><br/><em>Tags: GitHub · Microsoft 365</em>]]></description>
+<pubDate>Sun, 06 Dec 2026 09:00:13 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+<category>Microsoft 365</category>
+</item>
 <item>
 <title>Mixpanel discloses new security breach impacting customers</title>
 <link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
@@ -68,13 +79,13 @@
 <item>
 <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: Anthropic/Claude · VMware · CVE-2026-58072 · CVE-2026-58073 · CVE-2026-24849 · CVE-2026-32238 · CVE-2026-126443 · credential_theft</em>]]></description>
+<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: Anthropic/Claude · OpenAI/ChatGPT · CVE-2026-58072 · CVE-2026-58073 · CVE-2026-24849 · CVE-2026-32238 · CVE-2026-126443 · credential_theft</em>]]></description>
 <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
 <category>Anthropic/Claude</category>
-<category>VMware</category>
+<category>OpenAI/ChatGPT</category>
 <category>CVE-2026-58072</category>
 <category>CVE-2026-58073</category>
 </item>
@@ -161,15 +172,6 @@
 <category>CVE-2026-114938</category>
 </item>
 <item>
-<title>A guide to improve your brand safety</title>
-<link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
-<description><![CDATA[As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system limits: Deterministic controls enforce explicit rules while instruction-based controls reduce failure probability. Pair guardrails with an incident response plan. Accounting for latency: Every safety layer sits on the request path, so size your classifiers and filters for traffic spikes. Outline what you can predict, versus what you can’t Effective brand safety depends on multiple layers working together to address predictable threats. To be thorough, make sure you have all the right layers working together, for example]]></description>
-<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>What’s new with Google Cloud</title>
 <link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</link>
 <description><![CDATA[Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block &lt;ListValue: []&gt; Nov 30 - Dec 4 Dynamic LLM Routing on Gemini platform: Cut Inference Costs Without Retraining Route prompts dynamically across models on Gemini platform to lower inference costs—without training a classifier or redeploying containers. Sending simpler requests to lighter models and harder tasks to larger models helps reduce spend while preserving output quality. Read the blog post on Google Cloud Community Hardening your external developer portal: Best practices and a deep dive on Drupal security As AI accelerates vulnerability discovery and remediation, external Drupal developer portals face heightened security dem<br/><br/><em>Tags: Drupal · Google/Gemini · Google Cloud</em>]]></description>
@@ -190,6 +192,15 @@
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 <category>Salesforce</category>
+</item>
+<item>
+<title>A guide to improve your brand safety</title>
+<link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
+<description><![CDATA[As part of Google Cloud&apos;s forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system limits: Deterministic controls enforce explicit rules while instruction-based controls reduce failure probability. Pair guardrails with an incident response plan. Accounting for latency: Every safety layer sits on the request path, so size your classifiers and filters for traffic spikes. Outline what you can predict, versus what you can’t Effective brand safety depends on multiple layers working together to address predictable threats. To be thorough, make sure you have all the right layers working together, for example]]></description>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
@@ -520,15 +531,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam</title>
-<link>https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/</link>
-<description><![CDATA[AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Link Checker, and the Email Breach Check. AVO is available for iPhone, iPad , and Android phones and tablets. The Apple mobile app requires iOS or iPadOS 17 or … More → The post Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam appeared first on Help Net Security .]]></description>
-<pubDate>Fri, 04 Dec 2026 06:00:15 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
 <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
 <description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been<br/><br/><em>Tags: cPanel · CVE-2026-87887</em>]]></description>
@@ -679,6 +681,15 @@
 <category>GitHub</category>
 </item>
 <item>
+<title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
+<link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
+<description><![CDATA[Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing with AlloyDB&apos;s native BM25 full-text indexing for hybrid search . AlloyDB’s ScaNN index applies built-in vector compression, during index creation, combining dimensionality reduction and quantization, as well as building indexes directly on raw embeddings while the index itself works with a compact representation. That means no separate preprocessing pipeline to maintain, no need to increase the machine size to account for high-dimensional embeddings, and no compromises on accuracy. In this post, we explore how AlloyDB’s ScaNN index automatically shrinks vector footprints, helping teams reduce operational overhead and development co]]></description>
+<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
 <title>Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework</title>
 <link>https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/</link>
 <description><![CDATA[Myralis is a 17-year-old family-owned pharmaceutical company and the largest producer of Vitamin D in Brazil. Innovation and technology are deeply rooted in our company’s identity, and drive our continuous effort to modernize operational models and transform industry standards. In 2021, persistent power and infrastructure challenges at a rural data center prompted Myralis to become the first Brazilian pharmaceutical enterprise to move its SAP system to Google Cloud, to bring resilience and savings to their operations, strategic initiatives, and supply chain. The success of that first project inspired an ambitious data and artificial intelligence modernization journey. This work could not have come at a more opportune time, given an upcoming reorganization of the Brazilian tax code that will require new processes and data architectures — all of which will be deployed more efficiently and effectively with the help of AI. Healing our fragmented data architecture Before adopting modern dat<br/><br/><em>Tags: supply_chain</em>]]></description>
@@ -687,15 +698,6 @@
 <source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
 <category>cloud_identity_infrastructure</category>
 <category>supply_chain</category>
-</item>
-<item>
-<title>Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
-<link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
-<description><![CDATA[Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing with AlloyDB&apos;s native BM25 full-text indexing for hybrid search . AlloyDB’s ScaNN index applies built-in vector compression, during index creation, combining dimensionality reduction and quantization, as well as building indexes directly on raw embeddings while the index itself works with a compact representation. That means no separate preprocessing pipeline to maintain, no need to increase the machine size to account for high-dimensional embeddings, and no compromises on accuracy. In this post, we explore how AlloyDB’s ScaNN index automatically shrinks vector footprints, helping teams reduce operational overhead and development co]]></description>
-<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</title>
@@ -1374,6 +1376,16 @@
 <category>CVE-2026-132825</category>
 </item>
 <item>
+<title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
+<link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</link>
+<description><![CDATA[When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview of Network Services Monitoring , which was first announced at Google Cloud Next ‘26. Built for GKE ambient networking , Network Services Monitoring visualizes layer 4 telemetry with application context generated directly from the data plane, so service owners and network teams can troubleshoot from the same view. With Network Services Monitoring, you can visualize one-hop service dependencies with App Hub context, triage performance issues, and correlate network flows with the services that generate them, all in just a few clicks. And because it uses the same application context as App Hub, service owners, network admins, platform o<br/><br/><em>Tags: Google Cloud</em>]]></description>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</guid>
+<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
+<category>cloud_identity_infrastructure</category>
+<category>Google Cloud</category>
+</item>
+<item>
 <title>Bipartisan lawmakers press ID verification companies on Nexus breach</title>
 <link>https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/</link>
 <description><![CDATA[Five identity verification companies, including CLEAR and ID.me, face questions about how they collect, share and protect Americans&apos; data. The post Bipartisan lawmakers press ID verification companies on Nexus breach appeared first on CyberScoop .]]></description>
@@ -1580,14 +1592,14 @@
 <item>
 <title>Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution</title>
 <link>https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</link>
-<description><![CDATA[Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket&apos;s website, the premium caching plugin is used by more<br/><br/><em>Tags: Drupal · WordPress · Anthropic/Claude · CVE-2026-125812 · zero_day · web_shell_backdoor</em>]]></description>
+<description><![CDATA[Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket&apos;s website, the premium caching plugin is used by more<br/><br/><em>Tags: WordPress · Anthropic/Claude · Linux kernel · CVE-2026-125812</em>]]></description>
 <pubDate>Tue, 01 Dec 2026 06:20:22 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
-<category>Drupal</category>
 <category>WordPress</category>
 <category>Anthropic/Claude</category>
+<category>Linux kernel</category>
 <category>CVE-2026-125812</category>
 </item>
 <item>
@@ -2745,20 +2757,20 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Introducing CORNERSTONE: delivering external services for the NCSC</title>
-<link>https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</link>
-<description><![CDATA[The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.]]></description>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</guid>
-<source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>Familiar weaknesses, exploited faster: defending against agentic cyber attacks</title>
 <link>https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</link>
 <description><![CDATA[How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.]]></description>
 <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</guid>
+<source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>Introducing CORNERSTONE: delivering external services for the NCSC</title>
+<link>https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</link>
+<description><![CDATA[The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.]]></description>
+<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</guid>
 <source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
 <category>government_authoritative</category>
 </item>
@@ -19286,7 +19298,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19295,7 +19307,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19304,7 +19316,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19313,7 +19325,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19322,7 +19334,7 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19331,7 +19343,7 @@
 <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19340,7 +19352,7 @@
 <title>Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19349,7 +19361,7 @@
 <title>How Session Token Theft Works and How CrowdStrike Stops It</title>
 <link>https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</link>
 <description><![CDATA[<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19359,7 +19371,7 @@
 <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19368,7 +19380,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 13:07:40 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
