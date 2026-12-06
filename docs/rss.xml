@@ -6,7 +6,7 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 23:00:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:46:12 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
 <item>
@@ -1835,13 +1835,11 @@
 <item>
 <title>Boston Scientific Notifies Customers About Personal Data Breach</title>
 <link>https://www.infosecurity-magazine.com/news/boston-scientific-customers/</link>
-<description><![CDATA[Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack<br/><br/><em>Tags: ShinyHunters · ransomware_extortion · phishing_social_eng · data_breach</em>]]></description>
+<description><![CDATA[Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack<br/><br/><em>Tags: phishing_social_eng · data_breach</em>]]></description>
 <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infosecurity-magazine.com/news/boston-scientific-customers/</guid>
 <source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
 <category>cyber_news_breach_reporting</category>
-<category>ShinyHunters</category>
-<category>ransomware_extortion</category>
 <category>phishing_social_eng</category>
 <category>data_breach</category>
 </item>
@@ -2230,15 +2228,6 @@
 <category>ransomware_ecrime_financial_crime</category>
 </item>
 <item>
-<title>datasette-charts 0.3a0</title>
-<link>https://simonwillison.net/2026/Nov/25/datasette-charts/</link>
-<description><![CDATA[Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here&apos;s that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here&apos;s what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon&apos;s tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts]]></description>
-<pubDate>Wed, 25 Nov 2026 18:16:50 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/25/datasette-charts/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
 <title>What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</link>
 <description><![CDATA[The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation. The post What defenders need to know about ARTEX, the agentic AI framework threat actors abuse appeared first on Microsoft Security Blog .<br/><br/><em>Tags: Salt Typhoon</em>]]></description>
@@ -2528,15 +2517,6 @@
 <guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking</guid>
 <source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
 <category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Three LLM inflection points in twelve months</title>
-<link>https://simonwillison.net/2026/Nov/24/llm-inflection-points/</link>
-<description><![CDATA[I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here&apos;s the video of the talk. In this post I&apos;m going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5 . With hindsight, this was a consequential model. In the Opus 4.5 announcement, Anthropic said: Testers noted that Claude Opus 4.5 handles ambiguity and reasons about tradeoffs without hand-holding. They told us that, when pointed at a complex, multi-system bug, Opus 4.5 figures out the fix. They said that tasks that were near-impossible for Sonnet 4.5 just a few weeks ago are now within reach. This held up. Claude Code was 9 months old at that point, having been introduced alongside Claude 3.7 Sonnet on February 24th,]]></description>
-<pubDate>Tue, 24 Nov 2026 23:02:07 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/24/llm-inflection-points/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>NGINX HTTP/2 Use-After-Free: CVE-2026-123633</title>
@@ -19306,7 +19286,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19315,7 +19295,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19324,7 +19304,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19333,7 +19313,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19342,7 +19322,7 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19351,7 +19331,7 @@
 <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19360,7 +19340,7 @@
 <title>Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19369,7 +19349,7 @@
 <title>How Session Token Theft Works and How CrowdStrike Stops It</title>
 <link>https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</link>
 <description><![CDATA[<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19379,7 +19359,7 @@
 <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19388,7 +19368,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sat, 05 Dec 2026 23:00:09 +0000</pubDate>
+<pubDate>Sun, 06 Dec 2026 03:46:12 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
