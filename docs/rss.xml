@@ -6,9 +6,28 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 21:43:20 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:12:21 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>Risky Bulletin: Tech giants abandon P256 cryptography as rumours swirl</title>
+<link>https://risky.biz/RBNEWS643/</link>
+<description><![CDATA[AI labs reportedly broke P256 cryptography, hackers breach Woolworths, Doordash and Thai , Greek, and Canadian governments, South African ports go down after a malware attack, and BrixHub creators arrested in France.]]></description>
+<pubDate>Mon, 07 Dec 2026 01:14:45 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/RBNEWS643/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
+<title>ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack</title>
+<link>https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/</link>
+<description><![CDATA[ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your settings after upgrading. Parrot now writes its official sources to /etc/apt/sources.list.d/parrot.sources in deb822, a format that puts each setting in its own named field. The change applies to … More → The post ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack appeared first on Help Net Security .<br/><br/><em>Tags: apt_espionage</em>]]></description>
+<pubDate>Sun, 06 Dec 2026 23:15:50 +0000</pubDate>
+<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/</guid>
+<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
+<category>cyber_news_breach_reporting</category>
+<category>apt_espionage</category>
+</item>
 <item>
 <title>ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers</title>
 <link>https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/</link>
@@ -130,13 +149,15 @@
 <item>
 <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
 <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: CVE-2026-58072 · active_exploitation</em>]]></description>
+<description><![CDATA[The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which<br/><br/><em>Tags: Anthropic/Claude · OpenAI/ChatGPT · CVE-2026-58072 · CVE-2026-58073 · CVE-2026-24849 · CVE-2026-32238 · CVE-2026-126443 · credential_theft</em>]]></description>
 <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
+<category>Anthropic/Claude</category>
+<category>OpenAI/ChatGPT</category>
 <category>CVE-2026-58072</category>
-<category>active_exploitation</category>
+<category>CVE-2026-58073</category>
 </item>
 <item>
 <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
@@ -535,15 +556,6 @@
 <category>ransomware_extortion</category>
 </item>
 <item>
-<title>Slow security in a hospital doesn’t stop attackers, it stops doctors</title>
-<link>https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/</link>
-<description><![CDATA[In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can harm patients. When old medical devices cannot be patched, teams should isolate them and segment networks, an approach that manufacturing and energy can borrow. He warns that controls … More → The post Slow security in a hospital doesn’t stop attackers, it stops doctors appeared first on Help Net Security .]]></description>
-<pubDate>Fri, 04 Dec 2026 06:30:51 +0000</pubDate>
-<guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/</guid>
-<source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
 <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
 <description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been<br/><br/><em>Tags: cPanel · CVE-2026-87887</em>]]></description>
@@ -856,12 +868,14 @@
 <item>
 <title>Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</title>
 <link>https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</link>
-<description><![CDATA[A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have<br/><br/><em>Tags: CVE-2026-137330</em>]]></description>
+<description><![CDATA[A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have<br/><br/><em>Tags: CVE-2026-137330 · CVE-2026-137328 · CVE-2026-137329</em>]]></description>
 <pubDate>Thu, 03 Dec 2026 09:33:45 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
 <category>cyber_news_breach_reporting</category>
 <category>CVE-2026-137330</category>
+<category>CVE-2026-137328</category>
+<category>CVE-2026-137329</category>
 </item>
 <item>
 <title>Cyberattacks on Ghanaian Banks Spark Fears of &apos;AI Swarms&apos;</title>
@@ -1879,14 +1893,30 @@
 <item>
 <title>When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence</title>
 <link>https://www.recordedfuture.com/blog/digital-organizational-risk</link>
-<description><![CDATA[Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats.<br/><br/><em>Tags: ransomware_extortion · credential_theft · data_breach</em>]]></description>
+<description><![CDATA[Discover how combining Malicious Traffic Analysis and Digital Risk Protection helps organizations anticipate and mitigate ransomware threats.<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.recordedfuture.com/blog/digital-organizational-risk</guid>
 <source url="https://www.recordedfuture.com/feed">Recorded Future</source>
 <category>threat_research_primary</category>
 <category>ransomware_extortion</category>
-<category>credential_theft</category>
-<category>data_breach</category>
+</item>
+<item>
+<title>Lenny&apos;s Podcast: Coding is solved—now what do we do?</title>
+<link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+<description><![CDATA[I made my second appearance on Lenny Rachitsky&apos;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&apos;s possible to build, what&apos;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it&apos;s performant and secure and all of these things. These are all responsibilities of engineers. The only one that&apos;s sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the re]]></description>
+<pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
+</item>
+<item>
+<title>sqlite-utils 4.2.2</title>
+<link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
+<description><![CDATA[Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite]]></description>
+<pubDate>Sun, 29 Nov 2026 22:28:22 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/sqlite-utils/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Sponsored: Using ARTEX to pentest your own infrastructure</title>
@@ -2171,15 +2201,6 @@
 <guid isPermaLink="true">https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained</guid>
 <source url="https://www.recordedfuture.com/feed">Recorded Future</source>
 <category>threat_research_primary</category>
-</item>
-<item>
-<title>Quoting Scott Aaronson</title>
-<link>https://simonwillison.net/2026/Nov/25/scott-aaronson/</link>
-<description><![CDATA[It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aaronson Tags: mathematics , llms , ai , generative-ai]]></description>
-<pubDate>Wed, 25 Nov 2026 23:26:32 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/25/scott-aaronson/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>ICYMI: October 2026 @AWS Security</title>
@@ -3099,15 +3120,6 @@
 <category>ai_security</category>
 </item>
 <item>
-<title>Why Resilience Has to Come First</title>
-<link>https://www.huntress.com/blog/why-resilience-has-to-come-first</link>
-<description><![CDATA[Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.]]></description>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.huntress.com/blog/why-resilience-has-to-come-first</guid>
-<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
-<category>detection_response_operations</category>
-</item>
-<item>
 <title>VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</title>
 <link>https://projectzero.google/2026/11/virtualbox-process-hardening.html</link>
 <description><![CDATA[Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I decided to look at VirtualBox again to see if much had changed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows.]]></description>
@@ -3115,6 +3127,15 @@
 <guid isPermaLink="true">https://projectzero.google/2026/11/virtualbox-process-hardening.html</guid>
 <source url="https://googleprojectzero.blogspot.com/feeds/posts/default">Google Project Zero</source>
 <category>offensive_vulnerability_research</category>
+</item>
+<item>
+<title>Why Resilience Has to Come First</title>
+<link>https://www.huntress.com/blog/why-resilience-has-to-come-first</link>
+<description><![CDATA[Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.]]></description>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/why-resilience-has-to-come-first</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
 </item>
 <item>
 <title>Here&apos;s Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies</title>
@@ -12944,15 +12965,6 @@
 <category>supply_chain</category>
 </item>
 <item>
-<title>Between Two Nerds: Cyber is people</title>
-<link>https://risky.biz/BTN176/</link>
-<description><![CDATA[In this edition of Between Two Nerds Tom Uren and The Grugq discuss how important people are to cyber power and whether the rise of AI is changing that. This episode is also available on YouTube.]]></description>
-<pubDate>Mon, 27 Jul 2026 19:58:12 +0000</pubDate>
-<guid isPermaLink="true">https://risky.biz/BTN176/</guid>
-<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
-<category>practitioner_analysis</category>
-</item>
-<item>
 <title>Atlas: Wiz&apos;s autonomous AI Agent for vulnerability research, ranked #1 on CyberGym</title>
 <link>https://www.wiz.io/blog/atlas-ai-vulnerability-researcher</link>
 <description><![CDATA[See how Wiz built Atlas, an autonomous AI system for vulnerability research that validates every finding with a real, working exploit.]]></description>
@@ -19297,7 +19309,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19306,7 +19318,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19315,7 +19327,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19324,7 +19336,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19333,7 +19345,7 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19342,7 +19354,7 @@
 <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19351,7 +19363,7 @@
 <title>Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19360,7 +19372,7 @@
 <title>How Session Token Theft Works and How CrowdStrike Stops It</title>
 <link>https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</link>
 <description><![CDATA[<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19370,7 +19382,7 @@
 <title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19379,7 +19391,7 @@
 <title>Securing Employees’ AI Use Requires a Unified Architecture</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</link>
 <description><![CDATA[]]></description>
-<pubDate>Sun, 06 Dec 2026 21:43:20 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 03:12:21 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
