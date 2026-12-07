@@ -1,14 +1,14 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-07T03:12:21.584956+00:00
+- Generated: 2026-12-07T14:57:44.216804+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 80
 - Feeds OK: 75
-- Total items in window: 324
-- Total clusters raw: 153
-- Total clusters in packet: 59
-- Dropped low score: 94
+- Total items in window: 319
+- Total clusters raw: 147
+- Total clusters in packet: 58
+- Dropped low score: 89
 - Dropped overflow: 0
 
 ## Cohort metadata
@@ -75,101 +75,101 @@
   - Status: ok
   - Item count: 15
   - In window count: 6
-- **CrowdStrike** (threat_research_primary)
-  - URL: https://www.crowdstrike.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **SentinelOne Labs** (threat_research_primary)
-  - URL: https://www.sentinelone.com/labs/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **Google Threat Analysis Group** (threat_research_primary)
-  - URL: https://blog.google/threat-analysis-group/rss/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Microsoft Security Blog** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **Trend Micro Research** (threat_research_primary)
-  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
+- **CrowdStrike** (threat_research_primary)
+  - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
-  - Item count: 25
-  - In window count: 0
-- **Sekoia** (threat_research_primary)
-  - URL: https://blog.sekoia.io/feed/
-  - Status: fetch_error
-  - Item count: 0
+  - Item count: 10
   - In window count: 0
 - **Microsoft Threat Intelligence** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Cisco Talos** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/feedburner/Talos
+- **SentinelOne Labs** (threat_research_primary)
+  - URL: https://www.sentinelone.com/labs/feed/
   - Status: ok
-  - Item count: 15
-  - In window count: 3
-- **NCSC UK** (government_authoritative)
-  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+  - Item count: 10
+  - In window count: 1
+- **Sekoia** (threat_research_primary)
+  - URL: https://blog.sekoia.io/feed/
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
+- **Trend Micro Research** (threat_research_primary)
+  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
   - Status: ok
-  - Item count: 20
-  - In window count: 5
+  - Item count: 25
+  - In window count: 0
+- **Google Threat Analysis Group** (threat_research_primary)
+  - URL: https://blog.google/threat-analysis-group/rss/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Citizen Lab** (threat_research_primary)
   - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
+- **Check Point Research** (threat_research_primary)
+  - URL: https://research.checkpoint.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **NCSC UK** (government_authoritative)
+  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+  - Status: ok
+  - Item count: 20
+  - In window count: 5
+- **Cisco Talos** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/feedburner/Talos
+  - Status: ok
+  - Item count: 15
+  - In window count: 3
 - **SANS Internet Storm Center** (government_authoritative)
   - URL: https://isc.sans.edu/rssfeed_full.xml
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Volexity** (threat_research_primary)
-  - URL: https://www.volexity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **ESET WeLiveSecurity** (threat_research_primary)
   - URL: https://www.welivesecurity.com/en/rss/feed/
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **Kaspersky Securelist** (threat_research_primary)
-  - URL: https://securelist.com/feed/
+- **Volexity** (threat_research_primary)
+  - URL: https://www.volexity.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 2
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 3
-- **Check Point Research** (threat_research_primary)
-  - URL: https://research.checkpoint.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 2
+  - In window count: 0
 - **Horizon3 Attack Research** (offensive_vulnerability_research)
   - URL: https://horizon3.ai/feed/
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Red Canary** (detection_response_operations)
-  - URL: https://redcanary.com/feed/
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 3
+- **Kaspersky Securelist** (threat_research_primary)
+  - URL: https://securelist.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 0
+  - In window count: 2
 - **PortSwigger Research** (offensive_vulnerability_research)
   - URL: https://portswigger.net/research/rss
   - Status: ok
   - Item count: 40
   - In window count: 2
+- **Red Canary** (detection_response_operations)
+  - URL: https://redcanary.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - URL: https://github.blog/category/security/feed/
   - Status: ok
@@ -200,186 +200,196 @@
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Black Hills Information Security** (detection_response_operations)
-  - URL: https://www.blackhillsinfosec.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **TrustedSec** (detection_response_operations)
   - URL: https://www.trustedsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Sophos X-Ops** (detection_response_operations)
-  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
+- **Black Hills Information Security** (detection_response_operations)
+  - URL: https://www.blackhillsinfosec.com/feed/
   - Status: ok
-  - Item count: 15
-  - In window count: 1
+  - Item count: 10
+  - In window count: 0
 - **Active Countermeasures** (detection_response_operations)
   - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Sophos X-Ops** (detection_response_operations)
+  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
 - **SpecterOps** (detection_response_operations)
   - URL: https://medium.com/feed/specter-ops-posts
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Datadog Security Labs** (cloud_identity_infrastructure)
+  - URL: https://securitylabs.datadoghq.com/rss/feed.xml
+  - Status: ok
+  - Item count: 30
+  - In window count: 2
 - **Orca Security Research** (cloud_identity_infrastructure)
   - URL: https://orca.security/resources/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Datadog Security Labs** (cloud_identity_infrastructure)
-  - URL: https://securitylabs.datadoghq.com/rss/feed.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 1
 - **Rapid7** (offensive_vulnerability_research)
   - URL: https://www.rapid7.com/blog/rss/
   - Status: ok
   - Item count: 20
-  - In window count: 5
+  - In window count: 4
 - **AWS Security Blog** (cloud_identity_infrastructure)
   - URL: https://aws.amazon.com/blogs/security/feed/
   - Status: ok
   - Item count: 20
   - In window count: 4
-- **Trail of Bits** (offensive_vulnerability_research)
-  - URL: https://blog.trailofbits.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
 - **Permiso Security** (cloud_identity_infrastructure)
   - URL: https://permiso.io/blog/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Google Project Zero** (offensive_vulnerability_research)
-  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+- **Trail of Bits** (offensive_vulnerability_research)
+  - URL: https://blog.trailofbits.com/feed/
   - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Huntress** (detection_response_operations)
-  - URL: https://www.huntress.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 7
+  - Item count: 20
+  - In window count: 1
 - **Sysdig** (detection_response_operations)
   - URL: https://sysdig.com/feed/
   - Status: ok
   - Item count: 100
   - In window count: 3
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
+- **Huntress** (detection_response_operations)
+  - URL: https://www.huntress.com/blog/rss.xml
   - Status: ok
-  - Item count: 20
-  - In window count: 2
+  - Item count: 100
+  - In window count: 7
+- **Google Project Zero** (offensive_vulnerability_research)
+  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 2
 - **Cloudflare Radar** (cloud_identity_infrastructure)
   - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
   - Status: ok
   - Item count: 20
+  - In window count: 0
+- **Google Cloud Threat Intelligence** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **Wiz Research** (cloud_identity_infrastructure)
+  - URL: https://www.wiz.io/feed/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 7
+- **Coveware** (ransomware_ecrime_financial_crime)
+  - URL: https://www.coveware.com/blog?format=rss
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **Google DeepMind Blog** (ai_security_agentic_risk)
   - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 2
-- **Google Cloud Threat Intelligence** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **OpenSSF Blog** (ai_security_agentic_risk)
   - URL: https://openssf.org/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 2
+  - In window count: 1
 - **Chainalysis** (ransomware_ecrime_financial_crime)
   - URL: https://www.chainalysis.com/blog/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 1
-- **Wiz Research** (cloud_identity_infrastructure)
-  - URL: https://www.wiz.io/feed/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 8
-- **Coveware** (ransomware_ecrime_financial_crime)
-  - URL: https://www.coveware.com/blog?format=rss
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Interconnects** (ai_security_agentic_risk)
-  - URL: https://www.interconnects.ai/feed
-  - Status: ok
-  - Item count: 20
   - In window count: 2
 - **The Record** (cyber_news_breach_reporting)
   - URL: https://therecord.media/feed
   - Status: ok
   - Item count: 5
   - In window count: 5
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 20
 - **BleepingComputer** (cyber_news_breach_reporting)
   - URL: https://www.bleepingcomputer.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 15
+- **Interconnects** (ai_security_agentic_risk)
+  - URL: https://www.interconnects.ai/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
 - **Simon Willison** (ai_security_agentic_risk)
   - URL: https://simonwillison.net/atom/everything/
   - Status: ok
   - Item count: 30
-  - In window count: 20
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - URL: https://www.securityweek.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
+  - In window count: 21
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - URL: https://www.securityweek.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 20
 - **CyberScoop** (cyber_news_breach_reporting)
   - URL: https://cyberscoop.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
 - **AI Snake Oil** (ai_security_agentic_risk)
   - URL: https://www.aisnakeoil.com/feed
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
   - Status: ok
-  - Item count: 10
-  - In window count: 10
+  - Item count: 50
+  - In window count: 0
 - **Dark Reading** (cyber_news_breach_reporting)
   - URL: https://www.darkreading.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 25
-- **Krebs on Security** (practitioner_analysis)
-  - URL: https://krebsonsecurity.com/feed/
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 1
+  - In window count: 10
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
+  - Status: ok
+  - Item count: 10
+  - In window count: 8
+- **Reddit r/cybersecurity** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/cybersecurity/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Reddit r/netsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsec/.rss
   - Status: ok
@@ -389,16 +399,6 @@
   - URL: https://www.team-cymru.com/post/rss.xml
   - Status: ok
   - Item count: 100
-  - In window count: 0
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **Reddit r/cybersecurity** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/cybersecurity/.rss
-  - Status: ok
-  - Item count: 0
   - In window count: 0
 - **Reddit r/blueteamsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/blueteamsec/.rss
@@ -410,23 +410,18 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Krebs on Security** (practitioner_analysis)
+  - URL: https://krebsonsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
 - **Reddit r/msp** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/msp/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
-  - Status: ok
-  - Item count: 10
-  - In window count: 8
 - **Reddit r/netsecstudents** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsecstudents/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Reddit r/AskNetsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/AskNetsec/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -435,6 +430,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 3
+- **Reddit r/AskNetsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/AskNetsec/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **The Hacker News** (cyber_news_breach_reporting)
   - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
@@ -444,7 +444,7 @@
   - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
-  - In window count: 29
+  - In window count: 28
 - **tl;dr sec** (practitioner_analysis)
   - URL: https://tldrsec.com/feed.xml
   - Status: ok
@@ -473,68 +473,131 @@
 
 ## Affinity groups (themes)
 
-### Palo Alto Networks active exploitation
+### CVE-2026-145693 exploitation activity
+- Anchor signal: CVE-2026-145693
+- Theme key: cve-2026-145693
+- Cluster count: 5
+- Article count: 8
+- Cohesion: 0.402
+- Shared strong signals: CVE-2026-145693
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - threat_categories: zero_day, active_exploitation, apt_espionage
+  - affected_industries: government
+  - affected_products: Azure
+  - cve_ids: CVE-2026-145693, CVE-2026-42897
+  - urgency_signals: zero_day, actively_exploited, preauth_unauth, no_patch_yet
+- Cluster IDs: 1c15484dbe, df92e41102, 1f289fbbbd, d2941d4001, 77cbb6eed0
+- Links:
+  - https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/
+  - https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+  - https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+  - https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
+  - https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+  - https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
+  - https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
+  - https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+
+### credential theft targeting Palo Alto Networks
 - Anchor signal: Palo Alto Networks
 - Theme key: palo-alto-networks
 - Cluster count: 4
-- Article count: 6
-- Cohesion: 0.403
+- Article count: 4
+- Cohesion: 0.436
 - Shared strong signals: Palo Alto Networks
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - threat_categories: apt_espionage, credential_theft, active_exploitation
-  - affected_industries: government, manufacturing_industrial
+  - threat_categories: credential_theft
+  - affected_industries: manufacturing_industrial
   - affected_products: Palo Alto Networks
-  - urgency_signals: actively_exploited
-- Cluster IDs: 7a024422f6, 3ce9301246, e75b6ec45c, c56c120b69
+- Cluster IDs: 7a024422f6, 3ce9301246, e75b6ec45c, 9c460436e6
 - Links:
   - https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/
   - https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
   - https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/
-  - https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
   - https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
-  - https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
-
-### cPanel exploitation (2 CVEs)
-- Anchor signal: cPanel
-- Theme key: cpanel
-- Cluster count: 2
-- Article count: 3
-- Cohesion: 0.724
-- Shared strong signals: cPanel
-- Member CVEs: CVE-2026-87886, CVE-2026-87887
-- Also targets: (none)
-- Dominant features:
-  - threat_categories: active_exploitation
-  - affected_industries: government
-  - affected_products: cPanel
-  - cve_ids: CVE-2026-87886, CVE-2026-87887
-  - urgency_signals: actively_exploited
-- Cluster IDs: abd6a4fb41, 0e128722f8
-- Links:
-  - https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/
-  - https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
-  - https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
 
 ### Linux kernel vulnerability activity
 - Anchor signal: Linux kernel
 - Theme key: linux-kernel
-- Cluster count: 2
-- Article count: 5
+- Cluster count: 3
+- Article count: 6
 - Cohesion: 0.2
 - Shared strong signals: Linux kernel
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - affected_products: Linux kernel
+  - affected_products: Linux kernel, Anthropic/Claude
   - urgency_signals: preauth_unauth
-- Cluster IDs: cbe04a33b0, a63067e9b1
+- Cluster IDs: cbe04a33b0, 25779ecf76, a63067e9b1
 - Links:
   - https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/
   - https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html
   - https://isc.sans.edu/diary/rss/33562
+  - https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
   - https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+
+### Drupal active exploitation
+- Anchor signal: Drupal
+- Theme key: drupal
+- Cluster count: 3
+- Article count: 10
+- Cohesion: 0.2
+- Shared strong signals: Drupal
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - threat_categories: active_exploitation
+  - affected_industries: government
+  - affected_products: Drupal
+  - urgency_signals: actively_exploited
+- Cluster IDs: df92e41102, b10c1dbd02, ab440398cd
+- Links:
+  - https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+  - https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
+  - https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+  - https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+  - https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
+  - https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/
+  - https://risky.biz/RBNEWS642/
+
+### WordPress vulnerability activity
+- Anchor signal: WordPress
+- Theme key: wordpress
+- Cluster count: 3
+- Article count: 3
+- Cohesion: 0.2
+- Shared strong signals: WordPress
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - affected_products: WordPress
+  - urgency_signals: preauth_unauth
+- Cluster IDs: b10c1dbd02, a63067e9b1, 53edc216c2
+- Links:
+  - https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+  - https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+  - https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
+
+### ransomware extortion targeting Microsoft 365
+- Anchor signal: Microsoft 365
+- Theme key: microsoft-365
+- Cluster count: 3
+- Article count: 3
+- Cohesion: 0.2
+- Shared strong signals: Microsoft 365
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - threat_categories: ransomware_extortion, phishing_social_eng
+  - affected_products: Microsoft 365, PyPI
+- Cluster IDs: 1f289fbbbd, 9135ff7266, 0029fe165a
+- Links:
+  - https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
+  - https://www.huntress.com/blog/device-code-phishing-m365-registrations
+  - https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/
 
 ### CVE-2026-93627 exploitation activity
 - Anchor signal: CVE-2026-93627
@@ -552,13 +615,13 @@
   - https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2
   - https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
 
-### CVE-2026-93628 exploitation activity
-- Anchor signal: CVE-2026-93628
-- Theme key: cve-2026-93628
+### CVE-2026-93629 exploitation activity
+- Anchor signal: CVE-2026-93629
+- Theme key: cve-2026-93629
 - Cluster count: 2
 - Article count: 2
 - Cohesion: 0.417
-- Shared strong signals: CVE-2026-93628
+- Shared strong signals: CVE-2026-93629
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -568,13 +631,13 @@
   - https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2
   - https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
 
-### CVE-2026-93629 exploitation activity
-- Anchor signal: CVE-2026-93629
-- Theme key: cve-2026-93629
+### CVE-2026-93628 exploitation activity
+- Anchor signal: CVE-2026-93628
+- Theme key: cve-2026-93628
 - Cluster count: 2
 - Article count: 2
 - Cohesion: 0.417
-- Shared strong signals: CVE-2026-93629
+- Shared strong signals: CVE-2026-93628
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -632,44 +695,22 @@
   - https://isc.sans.edu/diary/rss/33576
   - https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/
 
-### WordPress vulnerability activity
-- Anchor signal: WordPress
-- Theme key: wordpress
-- Cluster count: 2
-- Article count: 2
-- Cohesion: 0.2
-- Shared strong signals: WordPress
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - affected_products: WordPress
-- Cluster IDs: a63067e9b1, 53edc216c2
-- Links:
-  - https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
-  - https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
-
-### data breach targeting PyPI
-- Anchor signal: PyPI
-- Theme key: pypi
-- Cluster count: 2
-- Article count: 2
-- Cohesion: 0.289
-- Shared strong signals: PyPI
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - threat_categories: data_breach
-  - affected_industries: financial_services, telecommunications
-  - affected_products: PyPI
-- Cluster IDs: 0029fe165a, 778454467f
-- Links:
-  - https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/
-  - https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/
-
 ## Forward signals
 
 ### Novelty
-- Novel cves: 0
+- Novel cves: 12
+  - CVE-2026-145693 (first seen via Help Net Security at 2026-12-07T14:40:49+00:00, cluster 1c15484dbe)
+  - CVE-2026-4289 (first seen via Help Net Security at 2026-12-07T14:40:49+00:00, cluster 1c15484dbe)
+  - CVE-2026-42897 (first seen via Help Net Security at 2026-12-07T14:40:49+00:00, cluster 1c15484dbe)
+  - CVE-2026-145693 (first seen via BleepingComputer at 2026-12-07T09:34:17+00:00, cluster df92e41102)
+  - CVE-2026-129817 (first seen via The Hacker News at 2026-12-07T05:42:14+00:00, cluster 25779ecf76)
+  - CVE-2026-125690 (first seen via BleepingComputer at 2026-12-07T12:21:42+00:00, cluster b10c1dbd02)
+  - CVE-2026-145693 (first seen via Infosecurity Magazine at 2026-12-07T10:45:00+00:00, cluster 1f289fbbbd)
+  - CVE-2026-42897 (first seen via Infosecurity Magazine at 2026-12-07T10:45:00+00:00, cluster 1f289fbbbd)
+  - CVE-2026-145693 (first seen via SecurityWeek at 2026-12-07T07:48:45+00:00, cluster d2941d4001)
+  - CVE-2026-42897 (first seen via SecurityWeek at 2026-12-07T07:48:45+00:00, cluster d2941d4001)
+  - CVE-2026-145693 (first seen via BleepingComputer at 2026-12-07T08:30:41+00:00, cluster 77cbb6eed0)
+  - CVE-2026-42897 (first seen via BleepingComputer at 2026-12-07T08:30:41+00:00, cluster 77cbb6eed0)
 - Novel actors: 0
 - Novel products: 0
 
@@ -682,43 +723,55 @@
 - Pair: CVE-2026-139281 + Linux kernel (cluster cbe04a33b0, first observation: True)
 - Pair: CVE-2026-99362 + Kubernetes (cluster cbe04a33b0, first observation: True)
 - Pair: CVE-2026-99362 + Linux kernel (cluster cbe04a33b0, first observation: True)
-- Pair: CVE-2026-87887 + cPanel (cluster abd6a4fb41, first observation: True)
-- Pair: CVE-2026-126443 + Anthropic/Claude (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-126443 + OpenAI/ChatGPT (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-24849 + Anthropic/Claude (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-24849 + OpenAI/ChatGPT (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-32238 + Anthropic/Claude (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-32238 + OpenAI/ChatGPT (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-58072 + Anthropic/Claude (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-58072 + OpenAI/ChatGPT (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-58073 + Anthropic/Claude (cluster c5b960fae9, first observation: True)
-- Pair: CVE-2026-58073 + OpenAI/ChatGPT (cluster c5b960fae9, first observation: True)
+- Pair: CVE-2026-139934 + Azure (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-139934 + Drupal (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-139934 + SonicWall (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-145693 + Azure (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-145693 + Drupal (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-145693 + SonicWall (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-80325 + Azure (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-80325 + Drupal (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-80325 + SonicWall (cluster df92e41102, first observation: True)
+- Pair: CVE-2026-119618 + Linux kernel (cluster 25779ecf76, first observation: True)
+- Pair: CVE-2026-119618 + OpenAI/ChatGPT (cluster 25779ecf76, first observation: True)
 
-### Drift (2)
+### Drift (5)
+- **APT29** (cluster b10c1dbd02)
+  - New industries: (none)
+  - New products: Apple iOS/macOS, Drupal, WordPress
+  - Prior top industries: financial_services, government, manufacturing_industrial
+  - Prior top products: AWS, Android, Anthropic/Claude
+- **APT41** (cluster b10c1dbd02)
+  - New industries: (none)
+  - New products: Apple iOS/macOS, Drupal, WordPress
+  - Prior top industries: (none)
+  - Prior top products: Microsoft Windows
+- **LockBit** (cluster 82459b9d8c)
+  - New industries: critical_infrastructure
+  - New products: Anthropic/Claude, Azure
+  - Prior top industries: financial_services, government, manufacturing_industrial
+  - Prior top products: Android, Cisco, OpenAI/ChatGPT
+- **Black Basta** (cluster 0029fe165a)
+  - New industries: (none)
+  - New products: Microsoft 365
+  - Prior top industries: financial_services, telecommunications
+  - Prior top products: Anthropic/Claude, PyPI
 - **Medusa** (cluster b590bf85ec)
   - New industries: retail_ecommerce
   - New products: (none)
   - Prior top industries: critical_infrastructure, healthcare, manufacturing_industrial
   - Prior top products: (none)
-- **ShinyHunters** (cluster d0b7674c24)
-  - New industries: manufacturing_industrial
-  - New products: (none)
-  - Prior top industries: financial_services, government, healthcare
-  - Prior top products: Android, Anthropic/Claude, OpenAI/ChatGPT
 
-### Persistence (12)
-- actor_attribution: ShinyHunters (weeks observed: 13, cluster d0b7674c24)
+### Persistence (9)
+- actor_attribution: LockBit (weeks observed: 7, cluster 82459b9d8c)
 - cve_ids: CVE-2026-88771 (weeks observed: 6, cluster c0acd3654f)
 - cve_ids: CVE-2026-88772 (weeks observed: 5, cluster c0acd3654f)
 - cve_ids: CVE-2026-115560 (weeks observed: 4, cluster b7ff9fd761)
-- cve_ids: CVE-2026-76466 (weeks observed: 4, cluster 075047dc49)
-- cve_ids: CVE-2026-86206 (weeks observed: 3, cluster 847dea981b)
-- cve_ids: CVE-2026-86207 (weeks observed: 3, cluster 847dea981b)
+- cve_ids: CVE-2026-119618 (weeks observed: 3, cluster 25779ecf76)
 - cve_ids: CVE-2026-114938 (weeks observed: 3, cluster b16cd9201b)
 - cve_ids: CVE-2026-123007 (weeks observed: 3, cluster b7ff9fd761)
 - cve_ids: CVE-2026-123633 (weeks observed: 3, cluster b7ff9fd761)
 - cve_ids: CVE-2026-1731 (weeks observed: 3, cluster c0acd3654f)
-- cve_ids: CVE-2026-123903 (weeks observed: 3, cluster 075047dc49)
 
 ### Tier inversion (0)
 
@@ -766,51 +819,6 @@ A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popu
   - Published: 2026-12-02T00:31:45+00:00
   - Link: https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/
   - Summary: A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, […]
-
-### Cluster 847dea981b — score 42
-
-- Title: CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages
-- Source: Rapid7 (offensive_vulnerability_research)
-- Published: 2026-11-30T14:00:00+00:00
-- Link: https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-125958, CVE-2026-86206, CVE-2026-86207
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-125958, CVE-2026-86206, CVE-2026-86207
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_offensive_research
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-125958, CVE-2026-86206, CVE-2026-86207
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_offensive_research
-
-#### Summary
-
-```
-Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-
-```
-
-#### Full body
-
-```
-Rapid7 Intelligence CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages Stephen Fewer Nov 30, 2026 | Last updated on Dec 2, 2026 | 5 min read DISCOVER RAPID7 MDR CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages Table of contents CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages DISCOVER RAPID7 MDR Table of contents Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-central 2026.3 Hotfix 3) with CVE-2026-125958 to achieve RCE with root privileges on an affected appliance. A proof-of-concept is now available to demonstrate the full chain against a vulnerable 2026.3.1.10 appliance, as shown below in Figure 1. Figure 1: Unauth RCE chaining CVE-2026-86206, CVE-2026-86207, and CVE-2026-125958. Product description N-able N-central is an enterprise-grade Remote Monitoring and Management (RMM) platform designed for Managed Service Providers (MSPs) and IT departments to monitor, manage, and secure complex, large-scale networks from a centralized dashboard. Credit This vulnerability was discovered by Stephen Fewer, Senior Principal Security Researcher at Rapid7 , and is being disclosed in accordance with Rapid7's vulnerability disclosure policy . Technical overview CVE-2026-125958 allows a remote attacker to go from an authenticated N-central administrator user to arbitrary code execution with root privileges on the underlying Operating System by leveraging a package-authenticity weakness in the N-central upgrade worker. An authenticated attacker can upload an .nsp update package (a zstd archive file) through the /dms/rest/nac/version-management/uploadNsp endpoint, and then start processing this update via the /dms/rest/nac/version-management/upgrade endpoint. The script /opt/nable/var/ncsai/scripts/ManageVersionChild.sh is run by N-central during processing of a new update package. This script checks the uploaded zstd archive against a .sha2 file taken from the same untrusted package (shown at [1] below). An attacker can create both an arbitrary payload stored in the shell script file n-central-upgrade/upgrade.sh , and a corresponding valid checksum file. The script does not verify a vendor signature before it extracts n-central-upgrade/upgrade.sh from the attacker-controlled zstd archive, and then starts that upgrade script as root via systemd-run (shown at [2] below). echo "INFO: Checking NSP integrity ..." nc_nsp_checksum_file="$(find "${nc_tmp_folder}" -type f -name '*.sha2' -print | sed "s|${nc_tmp_folder}/||g" | xargs)" # <--- [1] nc_nsp_file_basename="${nc_nsp_checksum_file%%.sha2}" if ! sha256sum --quiet --check "${nc_nsp_checksum_file}"; then echo "ERROR: NSP file ${nc_nsp_file_basename}.nsp is corrupted" email_subject="ERROR: The N-central upgrade to N-central ${nc_nsp_file_basename} failed" email_error_message="The N-central upgrade to N-central ${nc_nsp_file_basename} from: $(rpm -q --qf '%{VERSION}' n-central-release) on: $(gawk '{print tolower($0)}' '/etc/hostname') failed downloading or un
-```
-
-#### Corroborating sources (1)
-
-- **Rapid7** (offensive_vulnerability_research)
-  - Title: CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages
-  - Published: 2026-11-30T14:00:00+00:00
-  - Link: https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages
-  - Summary: Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-
 
 ### Cluster cbe04a33b0 — score 35
 
@@ -966,59 +974,116 @@ A critical vulnerability (CVE-2026-124827, CVSS 9.0) was disclosed affecting Dja
   - Link: https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
   - Summary: The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix
 
-### Cluster abd6a4fb41 — score 21
+### Cluster 1c15484dbe — score 25
 
-- Title: Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)
+- Title: Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)
 - Source: Help Net Security (cyber_news_breach_reporting)
-- Published: 2026-12-04T10:56:23+00:00
-- Link: https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/
+- Published: 2026-12-07T14:40:49+00:00
+- Link: https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/
 - Fetch status: ok
 - Member count: 2
 - Corroborating source count: 2
-- Strong signals: CVE-2026-87887, cPanel
+- Strong signals: CVE-2026-145693
 
 #### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation
+- threat_categories: apt_espionage, zero_day
 - affected_industries: government
-- affected_products: cPanel
-- cve_ids: CVE-2026-87886, CVE-2026-87887
-- urgency_signals: actively_exploited, preauth_unauth
-- content_type: news_report, vulnerability_disclosure
+- cve_ids: CVE-2026-145693, CVE-2026-4289, CVE-2026-42897
+- urgency_signals: no_patch_yet, preauth_unauth, zero_day
+- content_type: vulnerability_disclosure
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: active_exploitation
+- threat_categories: zero_day, apt_espionage
 - affected_industries: government
-- affected_products: cPanel
-- cve_ids: CVE-2026-87887, CVE-2026-87886
-- urgency_signals: actively_exploited, preauth_unauth
+- cve_ids: CVE-2026-145693, CVE-2026-42897, CVE-2026-4289
+- urgency_signals: zero_day, preauth_unauth, no_patch_yet
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .
+Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .
 ```
 
 #### Full body
 
 ```
-Sinisa Markovic , Managing Editor, Help Net Security December 4, 2026 Share Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory . CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. Acronis is a data protection company that is popular with web hosting providers and managed service providers (MSPs), because its platform lets them sell backup and security services to clients under their own brand. Web hosts and server administrators use cPanel & WHM and Plesk, two control panels, to manage servers and websites. Acronis’ add-ons connect these panels to the company’s cloud platform so that admins can back up their servers and restore individual sites, databases and mailboxes. Patches, and a downgrade for 1.9.4 Users on version 1.9.3 of the cPanel & WHM plugin should update to build 1.9.3.1031 “as soon as possible,” the advisory says. Users on version 1.9.4 don’t have a fix to install. “We are currently preparing a fixed build,” Acronis noted. Until that build is out, the company advises them to downgrade to 1.9.3, “for which a hotfix has already been published.” The advisory gives the rpm command for the downgrade, which has to be run with root privileges. Plesk users should move to build 1.8.12-659. If that build hasn’t reached the Plesk Extension Catalog, administrators can install it from the command line. Acronis recommends checking for unexpected changes to protection plans and for unknown pre/post commands configured in Backup Options. The US Cybersecurity and Infrastructure Security Agency has also added CVE-2026-87887 to its Known Exploited Vulnerabilities catalog and given federal agencies two weeks to apply Acronis’ mitigations, in line with Binding Operational Directive (BOD) 26-04. “This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise,” the agency cautioned. While the directive applies only to federal civilian agencies, CISA encourages all organizations to prioritize fixing vulnerabilities in the KEV catalog. In September, Acronis warned of attacks exploiting CVE-2026-87886 , a privilege escalation flaw in the same plugins. Subscribe to our breaking news e-mail alert to never miss out on the latest breaches, vulnerabilities and cybersecurity threats. Subscribe here! More about Acronis CVE vulnerability Share
+Zeljka Zorz , Editor-in-Chief, Help Net Security December 7, 2026 Share Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context,” Microsoft says . Successful exploitation may allow the attacker to read or send mail as that user, the company explained in the associated vulnerability advisory. The vulnerability was flagged by Proofpoint researcher Gregory Lesnewich, and has been found to affect on-premises Exchange servers running Exchange Server Subscription Edition (SE), whatever its update level. “Exchange Online is not impacted by this vulnerability. Older versions of Exchange Server such as Exchange 2016 or 2019 are out of support and should be considered permanently vulnerable,” the company added. This is the second exploited OWA flaw in on-prem Exchange this year. The first was CVE-2026-42897 , a cross-site scripting bug that Microsoft permanently fixed on June 9, 2026. CVE-2026-4289 has been leveraged by Russia-affiliated cyber espionage group Laundry Bear (aka Void Blizzard) to target US and European government entities and private companies. What to do? Microsoft is working on releasing a fix, but in the meantime advises admins to rely on a provided mitigation, which is the same one that was provided for CVE-2026-42897 in May 2026. “Servers that still have CVE-2026-42897 mitigation in place are already mitigated for CVE-2026-145693,” Microsoft said. For other servers, admins can choose one of two options: Exchange Emergency Mitigation (EM) Service (recommended): Microsoft has already published the mitigation, and it is applied automatically on Exchange SE servers that have the service enabled (the default since September 2021) and run the June 2026 update or later. Older builds can’t receive new EM mitigations. Exchange on-premises Mitigation Tool (EOMT) : for servers that can’t use the EM Service (e.g., air-gapped ones), run the latest version from an elevated Exchange Management Shell with the CVE-2026-42897 parameter. Admins can check whether the mitigation is in place with the Exchange Health Checker script. Microsoft warned that the mitigation is not a permanent security update and does not protect OWA sessions opened in Internet Explorer or in Microsoft Edge’s IE mode, because those don’t support the Content Security Policy protection it uses. It may also cause some known issues such as OWA Print Calendar not working and inline images not being displayed in the OWA reading pane. Microsoft is working on a security update for Exchange SE but has not said when it will be released. Subscribe to our breaking news e-mail alert to never miss out on the latest breaches, vulnerabilities and cybersecurity threats. Subscribe here! More about 0-day Microsoft Exchange Proofpoint Share
 ```
 
 #### Corroborating sources (2)
 
 - **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)
-  - Published: 2026-12-04T10:56:23+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/
-  - Summary: Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .
+  - Title: Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)
+  - Published: 2026-12-07T14:40:49+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/
+  - Summary: Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .
 - **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
-  - Published: 2026-12-04T04:19:14+00:00
-  - Link: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
-  - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been
+  - Title: New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+  - Published: 2026-12-07T06:16:21+00:00
+  - Link: https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+  - Summary: Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
+
+### Cluster df92e41102 — score 24
+
+- Title: CISA warns of actively exploited Microsoft Azure vulnerability
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-12-07T09:34:17+00:00
+- Link: https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 3
+- Strong signals: Azure, CVE-2026-139934
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, mfa_bypass, zero_day
+- affected_industries: critical_infrastructure, government
+- affected_products: Azure, Drupal, SonicWall
+- cve_ids: CVE-2026-139934, CVE-2026-145693, CVE-2026-80325
+- urgency_signals: actively_exploited, zero_day
+- content_type: news_report, vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: zero_day, mfa_bypass, active_exploitation
+- affected_industries: government, critical_infrastructure
+- affected_products: Azure, Drupal, SonicWall
+- cve_ids: CVE-2026-139934, CVE-2026-145693
+- urgency_signals: actively_exploited, zero_day
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
+```
+
+#### Full body
+
+```
+CISA warns of actively exploited Microsoft Azure vulnerability By Sergiu Gatlan December 7, 2026 04:34 AM 0 The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. Microsoft APIM is a cloud service that lets organizations publish, secure, monitor, and manage Application Programming Interfaces (APIs) that connect applications, services, and data. CISA's warning comes after Microsoft notified customers in late November that it had mitigated an APIM security vulnerability exploited to steal secrets from Developer, Basic, Standard, and Premium tiers of Azure API Management (APIM) Classic instances. "An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance. Successful exploitation could allow an actor to perform administrative operations, including secrets management, against Azure API Management services," Microsoft explains . As the company told BleepingComputer at the time, the exposed information includes secrets stored in Named Values, client secrets associated with identity providers, client secrets associated with OpenID Connect providers, subscription keys, and tokens used to call direct management APIs. One day after Microsoft mitigated the issue , Norway's National Security Authority (NSM) said that threat actors exploited CVE-2026-139934 in attacks targeting energy companies, including Equinor and Skagerak Energi . On Friday, CISA also added the vulnerability to its catalog of actively exploited flaws and ordered Federal Civilian Executive Branch (FCEB) agencies to secure their systems by December 7. Although the vulnerability has already been remediated, Azure customers are advised to rotate credentials that may have been exposed in attacks. Microsoft also urged affected customers to review available logs for signs of unauthorized access and investigate suspicious activity in systems accessible through those credentials. "For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM. Investigate any unexpected activity on the systems and services these credentials and secrets grant access to," Microsoft said. "Credentials and secrets rotated after the first or second Azure Service Health notifications (Tracking ID: MZK9-GH0) do not need to be rotated again. Azure API Management v2 and Consumption tiers are not affected." Over the weekend, Microsoft also released a mitigation for an Exchange Server zero-day (CVE-2026-145693) exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question Related Articles: Microsoft Azure flaw exploited to steal customers' API credentials Hackers exploit new Acronis Backup vulnerability in the wild Hackers now exploit critical Drupal RCE flaw to hijack sites SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks CISA says max severity GitLab flaw now exploited in the wild
+```
+
+#### Corroborating sources (3)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: CISA warns of actively exploited Microsoft Azure vulnerability
+  - Published: 2026-12-07T09:34:17+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+  - Summary: The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: CISA Adds Exploited Azure API Management Vulnerability to KEV
+  - Published: 2026-12-07T11:03:36+00:00
+  - Link: https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/
+  - Summary: Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+  - Published: 2026-12-05T05:51:09+00:00
+  - Link: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+  - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)
 
 ### Cluster 2cfadd86f5 — score 20
 
@@ -1027,14 +1092,14 @@ Sinisa Markovic , Managing Editor, Help Net Security December 4, 2026 Share Atta
 - Published: 2026-11-30T16:00:00+00:00
 - Link: https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/
 - Fetch status: ok
-- Member count: 8
-- Corroborating source count: 4
+- Member count: 7
+- Corroborating source count: 3
 - Strong signals: GitHub
 
 #### Cluster taxonomy (union across members)
 - threat_categories: apt_espionage, supply_chain
 - affected_industries: financial_services, government
-- affected_products: Anthropic/Claude, GitHub, Microsoft 365, OpenAI/ChatGPT
+- affected_products: Anthropic/Claude, GitHub, OpenAI/ChatGPT
 - content_type: news_report, vulnerability_disclosure
 - confidence_tier: tier_1_offensive_research, tier_4_news
 
@@ -1055,7 +1120,7 @@ More repositories are opening a private channel for vulnerability reports—and 
 Private vulnerability reporting is reshaping open source security on GitHub More repositories are opening a private channel for vulnerability reportsâand researchers are using it at record scale. Hereâs what the data tells us about adoption, response times, advisory metadata, and the work ahead. Key findings This year, security researchers submitted over 85,000 private vulnerability reports on GitHub, more than eight times the total for all of 2025. Maintainers completed more triage decisions than in any previous full year, but report volume grew even faster, increasing the number and share of reports waiting for triage. Private vulnerability reporting (PVR) supports this coordination, giving security researchers and maintainers a private place to disclose, discuss, and fix vulnerabilities in public repositories. GitHub introduced the feature in public beta in 2022 and made it generally available in 2023 . Since then, PVR adoption has accelerated. More repositories have opened private reporting channels; more researchers are using them; and maintainers are accepting, closing, and remediating more reports. This growth is good for open source security. It also presents an operational challenge: helping maintainers evaluate a rapidly growing volume of reports without allowing important vulnerabilities to go unnoticed. This post examines aggregate PVR trends from the featureâs launch through August 2026, including adoption, report volume, triage, response times, remediation activity, credits, and advisory metadata. It does not analyze private report text or identify individual reporters. Key findings PVR adoption continues to accelerate. As of September 3, 2026, more than 1.90 million currently eligible public repositories have PVR enabled. From January through August 2026, 680,651 repositories enabled PVRâ40.2% more than in all of 2025. Report volume reached a new scale. Researchers submitted 85,520 reports from January through August 2026, 8.4 times the full-year 2025 total. Maintainers scaled throughput, although triage share declined. Triage decisions (i.e, accepted and closed decisions) covered 59.9% of January through August 2026 intake, compared with an average of 73.4% across 2024 and 2025. The backlog grew in both size and share. Reports waiting for triage rose from 6,256 (28.5%) at the end of 2025 to 40,440 (37.6%) at the end of August 2026. Published advisories remain highly structured. Every published advisory originating from a PVR report submitted from January through August 2026 includes severity and affected-version metadata, and 78.1% include a Common Vulnerability Scoring System (CVSS) assessmentâa 15.1 percentage point difference with other advisories. Read the full report > PVR adoption is accelerating By the end of August 2026, 1,891,639 eligible public repositories active in the last six months across 308,834 owners had enabled PVR. That is 0.9% of the 200+ million eligible public repositories. The percentage is small because the eligible population includes the very long tail of public repositories. Adoption accelerated in 2025 and again from January through August 2026: Period Â Newly enabled repositories Â Owners enabling PVR for the first time Â October-December 2022Â 9,655Â 6,576Â 2023Â 369,410Â 57,201Â 2024Â 354,163Â 53,360Â 2025Â 485,436Â 70,348Â January through August 2026Â 680,651Â 121,349Â Annual PVR enablement among currently eligible public repositories and the first enablement by each repository owner. The 2026 values are projected based on January through August 2026 numbers. August 2026 alone added 95,391 eligible repositories and 24,568 owners enabling PVR for the first time. Enablement rises with repository star count. More than one in three repositories with at least 10,000 stars have enabled PVR. Current stars Â Eligible repositories Â PVR enabled Â Enablement rate Â 0-9Â 209,033,688Â 1,685,251Â 0.8%Â 10-99Â 1,515,059Â 130,299Â 8.6%Â 100-999Â 402,991Â 52,315Â 13.0%Â 1,000-9,999Â 9
 ```
 
-#### Corroborating sources (4)
+#### Corroborating sources (3)
 
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - Title: Private vulnerability reporting is reshaping open source security on GitHub
@@ -1067,16 +1132,60 @@ Private vulnerability reporting is reshaping open source security on GitHub More
   - Published: 2026-12-01T12:36:27+00:00
   - Link: https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
   - Summary: Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast
-  - Published: 2026-12-06T09:00:13+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/
-  - Summary: Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Microsoft 365, … More → The post Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast appeared first on Help Net Security .
 - **Dark Reading** (cyber_news_breach_reporting)
   - Title: What We Missed: 1Password Breached Via GitHub Account
   - Published: 2026-12-03T20:50:06+00:00
   - Link: https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account
   - Summary: In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.
+
+### Cluster 25779ecf76 — score 19
+
+- Title: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2026-12-07T05:42:14+00:00
+- Link: https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-129817
+
+#### Cluster taxonomy (union across members)
+- affected_industries: critical_infrastructure, telecommunications
+- affected_products: Anthropic/Claude, Linux kernel, OpenAI/ChatGPT
+- tools_used: Android
+- cve_ids: CVE-2026-119618, CVE-2026-129448, CVE-2026-129817, CVE-2026-90436
+- urgency_signals: no_patch_yet, preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- affected_industries: critical_infrastructure, telecommunications
+- affected_products: Linux kernel, Anthropic/Claude, OpenAI/ChatGPT
+- tools_used: Android
+- cve_ids: CVE-2026-129817, CVE-2026-119618, CVE-2026-90436, CVE-2026-129448
+- urgency_signals: preauth_unauth, no_patch_yet
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,
+```
+
+#### Full body
+
+```
+Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned  Ravie Lakshmanan  Dec 07, 2026 Vulnerability / Artificial Intelligence Apache has disclosed details of a critical unpatched flaw in Submarine , an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817 , carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed, thereby allowing a bad actor to perform unauthorized operations. This issue affects all versions of Apache Submarine. Security researcher Gjoko Krstic has been acknowledged for discovering and reporting the flaw. Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability. Apache Submarine was designed to help data scientists develop, train, manage, and deploy machine learning workloads on Kubernetes and Apache Hadoop YARN. It also supported machine learning frameworks like TensorFlow, PyTorch, and MXNet. Users are recommended to restrict publicly accessible instances to trusted users, audit API logs for signs of suspicious activity, and consider moving to an alternative like Kubeflow, MLflow, Ray, or KServe. The development comes as Apache project maintainers released fixes for a critical flaw in the mod_http2 module of the Apache HTTP Server ( CVE-2026-119618 , CVSS score: 9.8) that could allow attackers to achieve unauthenticated remote code execution on any server with HTTP/2 enabled and lead to full server compromise. Over the past month, two other critical vulnerabilities impacting Apache Axis ( CVE-2026-90436 , CVSS score: 9.8) and Apache Roller ( CVE-2026-129448 , CVSS score: 9.8) have come under active exploitation. Found this article interesting? Follow us on Google News , Twitter and LinkedIn to read more exclusive content we post. SHARE      Tweet  Share  Share  Share SHARE  Apache , API Security , artificial intelligence , Authentication bypass , machine learning , Vulnerability ⚡ Top Stories This Week How to Keep Your Security Picture Current When Attackers Move at AI Speed Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests fo
+```
+
+#### Corroborating sources (1)
+
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
+  - Published: 2026-12-07T05:42:14+00:00
+  - Link: https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+  - Summary: Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,
 
 ### Cluster 7a024422f6 — score 16
 
@@ -1169,6 +1278,55 @@ Vulnerability Disclosure Untrusted Email to Browser Authority: Calendar Forgery 
   - Published: 2026-12-02T10:18:44+00:00
   - Link: https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2
   - Summary: Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1 , published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilities: three involving calendar forgery, four stored cross-site scripting (XSS) flaws and two affecting mailbox delegation. An attacker does not need a Zimbra account to alter another user's calendar or deliver stored XSS to the Classic and Modern web clients. The calendar manipulations happen during email delivery, before the recipient reads the message, while the XSS payloads execute when the recipient selects a message or uses its calendar or sharing controls. The delegation flaws, CVE-2026-50054 and CVE-2026-137843 , can then preserve access to that mailbox after the session ends or its owner
+
+### Cluster b10c1dbd02 — score 15
+
+- Title: TeamViewer urges customers to patch max severity RCE chain
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-12-07T12:21:42+00:00
+- Link: https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, ransomware_extortion
+- actor_attribution: APT29, APT41
+- affected_products: Apple iOS/macOS, Drupal, WordPress
+- cve_ids: CVE-2026-125690
+- urgency_signals: actively_exploited, no_patch_yet, preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, active_exploitation
+- actor_attribution: APT29, APT41
+- affected_products: Drupal, WordPress, Apple iOS/macOS
+- cve_ids: CVE-2026-125690
+- urgency_signals: actively_exploited, preauth_unauth, no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]
+```
+
+#### Full body
+
+```
+TeamViewer urges customers to patch max severity RCE chain By Sergiu Gatlan December 7, 2026 07:21 AM 0 Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. Tracked as CVE-2026-125690 , this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don't require user interaction. The company said there are no proof-of-concept exploits targeting this flaw and that it has no evidence it was exploited in the wild before it released security patches. "A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed. Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately," TeamViewer said . "At the time of publication, there is no indication that the vulnerability chain has been exploited. To the best of our knowledge, it was not publicly known or disclosed before this bulletin." The company didn't share further technical details to give customers enough time to update and has deployed server-side measures to ensure new connections require approval, making it harder for malicious actors to exploit CVE-2026-125690. "As an additional precaution, TeamViewer has implemented a server-side protection measure. Devices running an affected version will only accept connections from partners that have successfully connected to them before," it added. "New connections to these devices will only be possible once they have been updated. This measure does not replace the security update." TeamViewer advised customers to update their software to the latest version and asked those who can't immediately deploy patches to stop all TeamViewer applications and services until they can apply the update. It also said that TeamViewer DEX, TeamViewer Frontline, and TeamViewer Engage are not affected, and it recommended that all users enable automatic updates so that security patches reach their devices as quickly as possible. Almost three months ago, in late September, TeamViewer also warned customers to patch high-severity vulnerabilities affecting its Windows, Linux, and macOS client and host software as soon as possible. Cybercriminals (including ransomware gangs) have often abuse d TeamViewer's remote access software to breach victims' systems and deploy malware and malicious tools on their networks. Over the last decade, TeamViewer has also disclosed several breaches, including one from 2016 linked to Winnti Chinese threat actors . The company also disclosed an internal corporate network breach two years ago , which was later attributed to a Russian state-backed hacking group tracked as Midnight Blizzard (also known as APT29, Nobelium, Cozy Bear). 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question Related Articles: Critical vBulletin flaw lets attackers run commands without logging in Hackers exploit critical WordPress WP Rocket flaw to breach sites Drupal warns of new site takeover flaw exploited in attacks Hackers now exploit critical Drupal RCE flaw to hijack sites Drupal patches critical RCE flaw, warns exploits may surface quickly
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: TeamViewer urges customers to patch max severity RCE chain
+  - Published: 2026-12-07T12:21:42+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+  - Summary: Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]
 
 ### Cluster c5b960fae9 — score 15
 
@@ -1297,6 +1455,53 @@ About two weeks ago, the "Java4Shell" vulnerability was announced and patched (C
   - Link: https://isc.sans.edu/diary/rss/33576
   - Summary: About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.
 
+### Cluster 1f289fbbbd — score 14
+
+- Title: Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence
+- Source: Infosecurity Magazine (cyber_news_breach_reporting)
+- Published: 2026-12-07T10:45:00+00:00
+- Link: https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, apt_espionage, ransomware_extortion, zero_day
+- affected_products: Microsoft 365, PyPI
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, no_patch_yet, zero_day
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, zero_day, apt_espionage, active_exploitation
+- affected_products: PyPI, Microsoft 365
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, zero_day, no_patch_yet
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release
+```
+
+#### Full body
+
+```
+Infosecurity Magazine Home » News » Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence News 7 December 2026 Written by Kevin Poireault Reporter , Infosecurity Magazine Follow @Kpoireault Connect on LinkedIn Microsoft has released an emergency warning about a critical vulnerability in Exchange Server after observing evidence of exploitation in the wild. The vulnerability, tracked as CVE-2026-145693 , is a cross-site scripting vulnerability in Exchange Outlook Web Access (OWA) with a critical severity rating (CVSSv3.1: 9.3). It affects all on-premises instances of Exchange Server Subscription Edition (SE). In the emergency advisory , published on December 6, Microsoft said an attacker could exploit the vulnerability by sending a specially crafted email to a user. “If the user opens the email in OWA and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context,” the company added. The tech giant has acknowledged evidence of exploitation in the wild has been detected. No patch is currently available, but Microsoft is working on a permanent security update. The CVE was still marked as “reserved” on the CVE program’s website at the time of writing, meaning its full public record and vulnerability details have not yet been published. Users Urged to Apply Mitigation Measures While Awaiting a Patch Microsoft has provided two mitigation measures organizations can deploy while waiting for full remediation to be available. The first option, which is Microsoft’s recommended approach, involves using the Exchange Emergency Mitigation (EM) Service. This service is enabled by default and automatically applies Microsoft's mitigation for CVE-2026-145693 to Exchange Server SE, provided the server is running a version updated to June 2026 or later. Administrators should verify that the mitigation has been successfully applied using the Viewing Applied Mitigations documentation or the Exchange Health Checker script. If the EM Service is disabled, Microsoft recommends enabling it to ensure the vulnerability is mitigated automatically. The second option involves manually applying the mitigation using the Exchange On-premises Mitigation Tool (EOMT). This approach is intended primarily for environments where the EM Service cannot be used, such as disconnected or air-gapped environments. Administrators must download the latest version of EOMT and execute it through an elevated Exchange Management Shell, either on individual servers or across all applicable Exchange servers. The script uses the mitigation previously released for CVE-2026-42897, which also addresses CVE-2026-145693. Both approaches apply the same mitigation and have some known side effects, including issues with OWA calendar printing, inline image rendering and published calendars. Microsoft Exchange Online is not impacted by this vulnerability. Older versions of Exchange Server, such as Exchange 2016 or 2019, are out of support and should be considered permanently vulnerable. Image credits: Stockinq / Shutterstock.com You may also like The Most Exploited Vulnerabilities by State Sponsored Actors, and the Easy Fix News Feature 15 May 2020 Microsoft Reports Severe Zero-Day Flaw in On-Prem Exchange Servers News 15 May 2026 Microsoft Patches Eight Zero-Days to Start the Year News 15 January 2025 Months-Old Palo Alto VPN Vulnerability Remains a Target for Ransomware Groups News 12 October 2026 Microsoft Fixes Seven Zero-Days This Patch Tuesday News 9 June 2021 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice Top 10 Cyber-Attacks of 2026 News Feature 3 December 2026 1 Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot News 4 December 2026 2 NSA Calls for “Immediate” Transition to Post-Quantum Cryptography News 3 December 2026 3 DevGating PyPI Malware Hides Until it Reaches Developers News 2 Decem
+```
+
+#### Corroborating sources (1)
+
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - Title: Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence
+  - Published: 2026-12-07T10:45:00+00:00
+  - Link: https://www.infosecurity-magazine.com/news/microsoft-exchange-server/
+  - Summary: A critical zero-day in on-premises instances of Microsoft Exchange Server Subscription Edition (SE) is being exploited while the patch is still pending release
+
 ### Cluster b7ff9fd761 — score 13
 
 - Title: Weathering the Zero-Day Storm with Orca’s Risk Radar
@@ -1341,6 +1546,53 @@ Is a zero-day storm brewing? For most of the last decade, security teams measure
   - Published: 2026-12-01T18:18:48+00:00
   - Link: https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/
   - Summary: Is a zero-day storm brewing? For most of the last decade, security teams measured the time between “drop everything” vulnerabilities in years. They tended to arrive in small clusters and then disappear. Heartbleed and Shellshock hit in 2014, and then the industry went more than seven years before Log4Shell arrived in December 2021, with Spring4Shell […]
+
+### Cluster d2941d4001 — score 12
+
+- Title: Microsoft Warns of Exploited Exchange Zero-Day
+- Source: SecurityWeek (cyber_news_breach_reporting)
+- Published: 2026-12-07T07:48:45+00:00
+- Link: https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, apt_espionage, data_breach, zero_day
+- affected_products: Azure, GitHub, OpenAI/ChatGPT
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, preauth_unauth, zero_day
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: zero_day, data_breach, apt_espionage, active_exploitation
+- affected_products: OpenAI/ChatGPT, GitHub, Azure
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, zero_day, preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .
+```
+
+#### Full body
+
+```
+Microsoft on Sunday warned that threat actors have been exploiting a new Exchange Server spoofing vulnerability in the wild. Tracked as CVE-2026-145693 (CVSS score of 9.3), the security defect can be exploited without authentication, via crafted emails containing JavaScript code. “An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context,” Microsoft explains . All on-premises Exchange Server Subscription Edition (SE) deployments are affected, as well as Exchange 2016 and 2019 releases, which are no longer supported and will remain vulnerable. Exchange Online is not impacted. On Sunday, Microsoft warned that CVE-2026-145693 has been exploited in the wild and that no patches are available yet. The company credited Gregory Lesnewich of Proofpoint for reporting the issue. However, the mitigations for CVE-2026-42897 , an Exchange zero-day disclosed in May and patched in June , are good for the new security hole as well. Advertisement. Scroll to continue reading. “Exchange Server mitigation for CVE-2026-145693 (December 2026 vulnerability) is exactly the same as for CVE-2026-42897 (May 2026 vulnerability). We are simply re-enabling the same mitigation again. Servers that still have the CVE-2026-42897 mitigation in place are already mitigated for CVE-2026-145693,” Microsoft says. The tech giant recommends using the Exchange Emergency Mitigation (EM) Service on Exchange Server Subscription Edition servers that run the June 2026 or later patches to check that the mitigation is in place. The Exchange on-premises Mitigation Tool (EOMT) can be used to manually apply the mitigation, per Microsoft’s instructions. Microsoft also warns that the CVE-2026-145693 mitigation causes several operational issues that should be resolved once a permanent fix is released. The mitigation does not protect sessions in Internet Explorer (IE) or Edge running in IE mode. “Microsoft is working on and will release and announce a security update for Exchange Server SE in the future. Other versions of Exchange are unsupported and should be considered permanently vulnerable,” Microsoft notes. Related: In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Related: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure Related: Another Acronis Backup Plugin Zero-Day Exploited in Attacks Related: Django Patches ‘Django4Shell’ Flaw Leading to RCE Written By Ionut Arghire Ionut Arghire is an international correspondent for SecurityWeek. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Ionut Arghire DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk JetBrains TeamCity Vulnerability Exploited One Day After Disclosure Another Acronis Backup Plugin Zero-Day Exploited in Attacks GitHub History Exposes Two Years of Chinese Espionage Orders Django Patches ‘Django4Shell’ Flaw Leading to RCE HPE Patches Critical Flaws in Central On-Premises Platform Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Latest News Method Security Hits $1.4 Billion Valuation With $140 Million Series B DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards US Power Giant NRG Reveals Customer Data Theft Mixpanel Resets Credentials in Response to Cyberattack CISA Adds Exploited Azure API Management Vulnerability to KEV Critical PingIDM Vulnerabilities Exploited in Attacks OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead Trending Microsoft Warns of Exploited Exchange Zero-Day In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities SAP Confirms
+```
+
+#### Corroborating sources (1)
+
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: Microsoft Warns of Exploited Exchange Zero-Day
+  - Published: 2026-12-07T07:48:45+00:00
+  - Link: https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/
+  - Summary: The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .
 
 ### Cluster 34e41cda5f — score 12
 
@@ -1392,13 +1644,13 @@ Startups Prescribing innovation: Lessons from Myralis’ AI journey with Cortex 
 - Published: 2026-12-01T02:29:47+00:00
 - Link: https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html
 - Fetch status: ok
-- Member count: 6
-- Corroborating source count: 4
+- Member count: 5
+- Corroborating source count: 3
 - Strong signals: Anthropic/Claude
 
 #### Cluster taxonomy (union across members)
 - affected_industries: government
-- affected_products: Anthropic/Claude, Apple iOS/macOS
+- affected_products: Anthropic/Claude
 - cve_ids: CVE-2026-97631
 - content_type: incident_report, news_report
 - confidence_tier: tier_2_operator, tier_3_analysis, tier_4_news
@@ -1421,7 +1673,7 @@ A quantum algorithm found by Anthropic's unreleased Claude models can, in theory
 Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical  Swati Khandelwal  Dec 01, 2026 Cryptography / Artificial Intelligence A quantum algorithm found by Anthropic 's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no practical threat: at key sizes in real use, the attack costs far more to run than the best attacks already known, which are themselves far out of reach. Both the company and the group say the migration to post-quantum cryptography should continue. The algorithm is the most prominent result in four theoretical papers the company released yesterday along with machine-checked proofs. It runs on a quantum computer in quasi-polynomial time and targets certain module-lattice problems, including some versions of Ring-LWE and Module-LWE, the kind of problem that ML-KEM, which sets up encryption keys, and ML-DSA, which signs data, are built on. The company is blunt about the limits: the results change nothing for the security of systems in use today, it said, and when it tested whether the method could be extended into a practical attack on deployed schemes, it could not. It still calls ML-KEM and ML-DSA "two of the strongest public key algorithms available." Its search also found no improvement in classical, non-quantum attacks on any mainstream lattice system. What moved is the long-term picture: the company now has less confidence that structured lattices, the mathematical shape both standards rely on, will hold up over time, a limited signal that more weaknesses could be found, it said in its announcement post . The other three papers push in the opposite direction, raising their confidence in cryptography built on unstructured lattices. Drafts were sent to external cryptologists and the US government before release. The Cryptography Incident Review Group (CIRG), a group of 21 academic and industry cryptographers who serve in a personal capacity, published its initial assessment alongside the release. Several of its members received the results on November 16. Its member list includes researchers from Stanford, MIT, EPFL, and IBM Research. Applied to ML-KEM and ML-DSA as standardized, the method needs vastly more computation than the best previously known attacks, which are already far beyond practical reach, and "the scale of the new attack is galactic," the assessment says. It would also need large-scale quantum computation, which costs far more than classical computing of comparable scale. Even 2^1000 quantum operations would fall far short of the attack's cost against the smallest parameter sets, ML-KEM-512 and ML-DSA-44, and that comparison already uses assumptions that favor the attacker, a footnote in the assessment says. What the attack changes is the long-range math. If the standards were scaled up by growing the degree of each structured component, their quantum security would rise much more slowly than previously believed. ML-KEM and ML-DSA do not scale that way: they reach higher security levels by adding components, raising the rank k , while keeping the degree n fixed at 256. The group expects the attack to be improved, and calls it a key question whether improvements will actually cut the cost of breaking the standards. It also views the other findings as meaningful evidence for the post-quantum security of mainstream unstructured-lattice systems. Anyone can test the claims. The papers and their Lean 4 proofs, 132 main statements checked down to the proof assistant's kernel, are in a public research repository , and the company leaves it to readers to judge how faithfully the formal statements match the papers. NIST finalized the two schemes on August 13, 2024, as FIPS 203 an
 ```
 
-#### Corroborating sources (4)
+#### Corroborating sources (3)
 
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical
@@ -1438,11 +1690,6 @@ Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Pra
   - Published: 2026-12-02T02:55:31+00:00
   - Link: https://risky.biz/RBNEWS641/
   - Summary: Governments around the world disable services as AI driven attacks bite, an AI-powered campaign stole 50,000 secrets from 400 organisations, Anthropic’s encryption paper is a massive letdown, and Ghana lowers transaction limits after cyberattacks on banks.
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust
-  - Published: 2026-12-04T09:17:04+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/
-  - Summary: Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust compiler. Logic bugs occur when software violates a rule it is expected to follow. These rules, known as invariants, are often implicit in the code and … More → The post Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust appeared first on Help Net Security .
 
 ### Cluster a63067e9b1 — score 11
 
@@ -1501,10 +1748,10 @@ Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Exec
 - Strong signals: Drupal, Google Cloud, Google/Gemini
 
 #### Cluster taxonomy (union across members)
-- threat_categories: ransomware_extortion, web_shell_backdoor
+- threat_categories: ransomware_extortion
 - affected_industries: critical_infrastructure, government
 - affected_products: Drupal, Google Cloud, Google/Gemini
-- content_type: intel_roundup, news_report
+- content_type: news_report
 - confidence_tier: tier_2_operator, tier_3_analysis, tier_4_news
 
 #### Primary article taxonomy
@@ -1532,11 +1779,11 @@ Inside Google Cloud What’s new with Google Cloud December 4, 2026 Google Cloud
   - Published: 2026-12-04T17:00:00+00:00
   - Link: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
   - Summary: Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 30 - Dec 4 Dynamic LLM Routing on Gemini platform: Cut Inference Costs Without Retraining Route prompts dynamically across models on Gemini platform to lower inference costs—without training a classifier or redeploying containers. Sending simpler requests to lighter models and harder tasks to larger models helps reduce spend while preserving output quality. Read the blog post on Google Cloud Community Hardening your external developer portal: Best practices and a deep dive on Drupal security As AI accelerates vulnerability discovery and remediation, external Drupal developer portals face heightened security dem
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
-  - Published: 2026-11-30T15:16:38+00:00
-  - Link: https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
-  - Summary: A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate
+- **Help Net Security** (cyber_news_breach_reporting)
+  - Title: Google previews a tool to catch AI assistants running up your bills
+  - Published: 2026-12-07T13:06:01+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/
+  - Summary: Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the token, a small piece … More → The post Google previews a tool to catch AI assistants running up your bills appeared first on Help Net Security .
 - **Risky Business News** (practitioner_analysis)
   - Title: Risky Bulletin: NSA urges immediate PQC transition
   - Published: 2026-12-04T01:14:49+00:00
@@ -1866,6 +2113,51 @@ Share Link copied to clipboard! Tags CyberStrike Lateral movement Linux Malware 
   - Link: https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
   - Summary: Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .
 
+### Cluster 31af6af96b — score 10
+
+- Title: Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players
+- Source: Check Point Research (threat_research_primary)
+- Published: 2026-12-04T14:00:48+00:00
+- Link: https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: ransomware_extortion
+- affected_industries: financial_services
+- affected_products: Android, OpenAI/ChatGPT
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion
+- affected_industries: financial_services
+- affected_products: Android, OpenAI/ChatGPT
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage […] The post Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players appeared first on Check Point Research .
+```
+
+#### Full body
+
+```
+CATEGORIES AI Research 24 Android Malware 23 Artificial Intelligence 6 ChatGPT 3 Check Point Research Publications 486 Cloud Security 1 CPRadio 44 Crypto 3 Data & Threat Intelligence 2 Data Analysis 0 Demos 22 Global Cyber Attack Reports 436 How To Guides 13 Ransomware 7 Russo-Ukrainian War 1 Security Report 1 Threat and data analysis 0 Threat Research 175 Web 3.0 Security 11 Wipers 0 Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players December 4, 2026 https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/ Research by: Alexey Bukhteyev Key Takeaways Check Point Research identified more more than a thousand YouTube videos across 334 channels, with 3.57 million views, directing users to malicious Roblox extensions. Some videos appeared on hijacked channels, while links rotated across lure domains. The extensions can steal session cookies and other authentication data from a wide range of online services, including email, messaging, social platforms, and AI services, as well as capture sensitive form data and execute C2-directed operations inside the browser. Additional components extend the attack beyond the browser. One analyzed variant adds a collector for cookies from other browsers and profiles and downloads an additional native payload. An accidentally packaged AGENTS.md file and website code comments suggest AI-assisted development, potentially helping multiple actors reproduce and adapt a common concept. Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13 . Like many gamers, Roblox players look for ways to gain an advantage over others. This creates demand for third-party tools, such as ones that let users play Roblox from several accounts at the same time. Check Point Research uncovered a malicious campaign on YouTube that turns this demand into a large-scale data theft operation targeting Roblox players. The videos advertise supposedly useful Chrome extensions for Roblox players. The largest group we encountered consists of “multi-account” extensions, which claim to let users run Roblox on multiple accounts at once. Other lures promise to enable shaders or let users copy games and character clothing. In reality, every extension we analyzed steals user data, and most of them are full-fledged infostealers. Some limit cookie theft to Roblox; others collect cookies from email services, social media, financial services, AI assistants, and AI developer and API platforms. The most capable samples can also extract Discord authentication tokens, Telegram Web session data, collect browsing history and data from webpage storage, capture login credentials, data entered into payment fields, and clipboard text. Some maintain a persistent command-and-control channel that gives attackers remote control over browser functions. In the videos, installation looks like a couple of simple steps: download an archive from the website, enable Developer mode, and drag the file onto the browser’s extensions page. An extension installed this way bypasses the Chrome Web Store and never goes through the review required for publication in the store. Most of these extensions also go undetected by antivirus products. Hijacked Channels, Millions of Views We identified 1075 videos linking to lure websites. They were published by 334 channels and had gathered 3.57 million views as of November 23, 2026. The first videos appeared in January 2026, but their number began to grow rapidly in May 2026, simultaneously with the emergence of new linked domains: Figure 1 – YouTube videos linking to malicious Roblox-themed websites. Many videos follow the same script: against a backdrop of Roblox gameplay footage, the creator demonstrates the advertised tool and then walks viewers through the process o
+```
+
+#### Corroborating sources (1)
+
+- **Check Point Research** (threat_research_primary)
+  - Title: Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players
+  - Published: 2026-12-04T14:00:48+00:00
+  - Link: https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
+  - Summary: Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage […] The post Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players appeared first on Check Point Research .
+
 ### Cluster 53edc216c2 — score 10
 
 - Title: Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain
@@ -1951,6 +2243,86 @@ The times, they are a-changing: A look at evolving third-party testing in the ag
   - Published: 2026-12-01T11:00:00+00:00
   - Link: https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
   - Summary: Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.
+
+### Cluster 42678bc568 — score 10
+
+- Title: Threat Intelligence Lifecycle: 6 Phases
+- Source: Recorded Future (threat_research_primary)
+- Published: 2026-12-02T00:00:00+00:00
+- Link: https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+Learn the six phases of the cyber threat intelligence lifecycle and how the intelligence cycle turns threat data into actionable intelligence.
+```
+
+#### Full body
+
+```
+What Are the 6 Phases of the Threat Intelligence Lifecycle? Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions. Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program . What Is the Threat Intelligence Lifecycle? The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle , which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change. The 6 Phases of the Threat Intelligence Lifecycle Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need. 1. Direction Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose. 2. Collection Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence , human sources and closed forums . Collected material can include raw threat data , such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization. 3. Processing Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action. 4. Analysis Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take. 5. Dissemination Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside sec
+```
+
+#### Corroborating sources (1)
+
+- **Recorded Future** (threat_research_primary)
+  - Title: Threat Intelligence Lifecycle: 6 Phases
+  - Published: 2026-12-02T00:00:00+00:00
+  - Link: https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases
+  - Summary: Learn the six phases of the cyber threat intelligence lifecycle and how the intelligence cycle turns threat data into actionable intelligence.
+
+### Cluster 22f1e25ff6 — score 10
+
+- Title: Tracking the Evolving Infrastructure Behind AI-Assisted Attacks
+- Source: Recorded Future (threat_research_primary)
+- Published: 2026-12-01T00:00:00+00:00
+- Link: https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_industries: financial_services
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- affected_industries: financial_services
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+Explore Insikt Group research on AI-assisted attack infrastructure, tracking rapidly rotating hosting networks for ARTEX AI and CyberStrikeAI.
+```
+
+#### Full body
+
+```
+Tracking the Evolving Infrastructure Behind AI-Assisted Attacks Summary Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover. This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes. AI-Assisted Tools Remain in Use Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used. Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.) At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection. The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available. ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework. Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future) The Infrastructure Changes Quickly The total number of validated ARTEX AI and CyberStrikeAI hosts stayed relatively steady, but individual hosts frequently disappeared from view as new ones emerged. This means defenders relying on a fixed list of suspicious internet addresses could quickly lose sight of the activity. A list compiled in early November would have missed four in ten hosts validated on an average day at the end of the month. Insikt Group assesses that operators may be rapidly setting up and decommissioning these servers, potentially via automated deployment. The lifespan of individual panels was also short. Half of the new A
+```
+
+#### Corroborating sources (1)
+
+- **Recorded Future** (threat_research_primary)
+  - Title: Tracking the Evolving Infrastructure Behind AI-Assisted Attacks
+  - Published: 2026-12-01T00:00:00+00:00
+  - Link: https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure
+  - Summary: Explore Insikt Group research on AI-assisted attack infrastructure, tracking rapidly rotating hosting networks for ARTEX AI and CyberStrikeAI.
 
 ### Cluster 830007c903 — score 10
 
@@ -2038,180 +2410,6 @@ Content menu Close Subscribe Threat Response Table of Contents Statistics on reg
   - Link: https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/
   - Summary: This report covers statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026. We continue to describe noteworthy vulnerabilities observed during the quarter, including issues in AI tools.
 
-### Cluster 42678bc568 — score 10
-
-- Title: Threat Intelligence Lifecycle: 6 Phases
-- Source: Recorded Future (threat_research_primary)
-- Published: 2026-12-02T00:00:00+00:00
-- Link: https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-Learn the six phases of the cyber threat intelligence lifecycle and how the intelligence cycle turns threat data into actionable intelligence.
-```
-
-#### Full body
-
-```
-What Are the 6 Phases of the Threat Intelligence Lifecycle? Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions. Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program . What Is the Threat Intelligence Lifecycle? The threat intelligence lifecycle is a recurring process for translating security requirements and threat data into intelligence that supports decision-making. Teams define what they need to know, gather relevant information, prepare and analyze it, share the resulting intelligence with the right audience and use feedback to inform future work. The model draws from the traditional intelligence cycle , which has long been used to organize the process of turning information into intelligence. Feedback can create new questions and requirements, allowing the intelligence process to continue as needs change. The 6 Phases of the Threat Intelligence Lifecycle Recorded Future’s model organizes the threat intelligence lifecycle into six phases: direction, collection, processing, analysis, dissemination and feedback. Each addresses a different part of the intelligence process, from deciding what the organization needs to know to assessing whether the finished intelligence met that need. 1. Direction Direction sets the goals and intelligence requirements for the program. Teams identify the assets and business processes that matter most, consider the potential impact of disruption or loss and determine which risks deserve priority. They can then turn those priorities into questions the intelligence effort can answer. For example, an organization concerned about adversaries targeting its data might ask: “Which threat actors are actively showing interest in our organization or industry?” Clear requirements give the collection phase a defined purpose. 2. Collection Collection gathers the information needed to address the intelligence requirements. Sources can include internal security telemetry, threat feeds and reports, open source intelligence , human sources and closed forums . Collected material can include raw threat data , such as indicators or leaked credentials, as well as finished intelligence reports from trusted sources. The mix of sources depends on the question being investigated. Collection should stay tied to the requirement so analysts do not spend time processing information that has little relevance to the organization. 3. Processing Processing prepares collected information for analysis or use by security systems. This can include normalizing formats, removing duplicate information, extracting indicators, connecting related records and adding context from other sources. Automation can handle many repeatable processing tasks at scale. For example, indicators extracted from a threat report can be cross-referenced with other sources and fed into security tools for investigation or action. 4. Analysis Analysis determines what processed information means and why it matters to the organization. Analysts assess context, credibility and possible impact, then turn those findings into intelligence that can support a decision. Automated tools and AI can assist with tasks such as correlation, prioritization and summarization. Human judgment remains important when evidence is incomplete, findings conflict or the organization must decide what action to take. 5. Dissemination Dissemination gets finished intelligence to the people and systems that can use it. The format, level of detail and timing depend on the consumer. A SOC analyst may need technical context inside sec
-```
-
-#### Corroborating sources (1)
-
-- **Recorded Future** (threat_research_primary)
-  - Title: Threat Intelligence Lifecycle: 6 Phases
-  - Published: 2026-12-02T00:00:00+00:00
-  - Link: https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases
-  - Summary: Learn the six phases of the cyber threat intelligence lifecycle and how the intelligence cycle turns threat data into actionable intelligence.
-
-### Cluster 22f1e25ff6 — score 10
-
-- Title: Tracking the Evolving Infrastructure Behind AI-Assisted Attacks
-- Source: Recorded Future (threat_research_primary)
-- Published: 2026-12-01T00:00:00+00:00
-- Link: https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_industries: financial_services
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- affected_industries: financial_services
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-Explore Insikt Group research on AI-assisted attack infrastructure, tracking rapidly rotating hosting networks for ARTEX AI and CyberStrikeAI.
-```
-
-#### Full body
-
-```
-Tracking the Evolving Infrastructure Behind AI-Assisted Attacks Summary Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover. This means that up-to-date information on hosting infrastructure is critical to defending against these AI-assisted tools. A list of suspicious hosts can become stale within days, while new ones continue to appear. Insikt Group consistently validates these tools’ online management panels daily and tracks the networks where they are hosted. Customers can use Recorded Future’s Network Intelligence to identify communication between their own networks and validated infrastructure associated with these tools, even as that infrastructure changes. AI-Assisted Tools Remain in Use Insikt Group tracks AI-assisted cyber tools to help identify suspicious activity related to automated probing of security weaknesses. While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks. By tracking validated infrastructure associated with these tools, Insikt Group provides customers with indicators that alert them when the tools are being used. Between the first and last weeks of November 2026, the average daily number of internet-facing hosts running a validated management panel for ARTEX AI or CyberStrikeAI fell by 1.7%. (A management panel is the online interface used to operate a cyber tool. Insikt Group identifies a host when it confirms that one of these panels is running on internet-facing infrastructure.) At first glance, this finding suggests little movement in this space. But a closer look shows that the hosts themselves were turning over quickly. On an average day in the final week of November, approximately 40% of the hosts had not appeared at all during the first week, suggesting that threat actors are rapidly rotating infrastructure to avoid detection. The tools themselves remain available despite efforts to restrict access. ARTEX AI’s developer announced in October that the project would become closed-source after the tool was used in attacks on South Korean financial institutions, though public copies of the original code remain available. ThreatBook withdrew CyberStrikeAI’s open-source version on November 26, but its enterprise edition and public copies of the original code remain available. ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework. Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future) The Infrastructure Changes Quickly The total number of validated ARTEX AI and CyberStrikeAI hosts stayed relatively steady, but individual hosts frequently disappeared from view as new ones emerged. This means defenders relying on a fixed list of suspicious internet addresses could quickly lose sight of the activity. A list compiled in early November would have missed four in ten hosts validated on an average day at the end of the month. Insikt Group assesses that operators may be rapidly setting up and decommissioning these servers, potentially via automated deployment. The lifespan of individual panels was also short. Half of the new A
-```
-
-#### Corroborating sources (1)
-
-- **Recorded Future** (threat_research_primary)
-  - Title: Tracking the Evolving Infrastructure Behind AI-Assisted Attacks
-  - Published: 2026-12-01T00:00:00+00:00
-  - Link: https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure
-  - Summary: Explore Insikt Group research on AI-assisted attack infrastructure, tracking rapidly rotating hosting networks for ARTEX AI and CyberStrikeAI.
-
-### Cluster 31af6af96b — score 10
-
-- Title: Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players
-- Source: Check Point Research (threat_research_primary)
-- Published: 2026-12-04T14:00:48+00:00
-- Link: https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: ransomware_extortion
-- affected_industries: financial_services
-- affected_products: Android, OpenAI/ChatGPT
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion
-- affected_industries: financial_services
-- affected_products: Android, OpenAI/ChatGPT
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage […] The post Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players appeared first on Check Point Research .
-```
-
-#### Full body
-
-```
-CATEGORIES AI Research 24 Android Malware 23 Artificial Intelligence 6 ChatGPT 3 Check Point Research Publications 486 Cloud Security 1 CPRadio 44 Crypto 3 Data & Threat Intelligence 2 Data Analysis 0 Demos 22 Global Cyber Attack Reports 436 How To Guides 13 Ransomware 7 Russo-Ukrainian War 1 Security Report 1 Threat and data analysis 0 Threat Research 175 Web 3.0 Security 11 Wipers 0 Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players December 4, 2026 https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/ Research by: Alexey Bukhteyev Key Takeaways Check Point Research identified more more than a thousand YouTube videos across 334 channels, with 3.57 million views, directing users to malicious Roblox extensions. Some videos appeared on hijacked channels, while links rotated across lure domains. The extensions can steal session cookies and other authentication data from a wide range of online services, including email, messaging, social platforms, and AI services, as well as capture sensitive form data and execute C2-directed operations inside the browser. Additional components extend the attack beyond the browser. One analyzed variant adds a collector for cookies from other browsers and profiles and downloads an additional native payload. An accidentally packaged AGENTS.md file and website code comments suggest AI-assisted development, potentially helping multiple actors reproduce and adapt a common concept. Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13 . Like many gamers, Roblox players look for ways to gain an advantage over others. This creates demand for third-party tools, such as ones that let users play Roblox from several accounts at the same time. Check Point Research uncovered a malicious campaign on YouTube that turns this demand into a large-scale data theft operation targeting Roblox players. The videos advertise supposedly useful Chrome extensions for Roblox players. The largest group we encountered consists of “multi-account” extensions, which claim to let users run Roblox on multiple accounts at once. Other lures promise to enable shaders or let users copy games and character clothing. In reality, every extension we analyzed steals user data, and most of them are full-fledged infostealers. Some limit cookie theft to Roblox; others collect cookies from email services, social media, financial services, AI assistants, and AI developer and API platforms. The most capable samples can also extract Discord authentication tokens, Telegram Web session data, collect browsing history and data from webpage storage, capture login credentials, data entered into payment fields, and clipboard text. Some maintain a persistent command-and-control channel that gives attackers remote control over browser functions. In the videos, installation looks like a couple of simple steps: download an archive from the website, enable Developer mode, and drag the file onto the browser’s extensions page. An extension installed this way bypasses the Chrome Web Store and never goes through the review required for publication in the store. Most of these extensions also go undetected by antivirus products. Hijacked Channels, Millions of Views We identified 1075 videos linking to lure websites. They were published by 334 channels and had gathered 3.57 million views as of November 23, 2026. The first videos appeared in January 2026, but their number began to grow rapidly in May 2026, simultaneously with the emergence of new linked domains: Figure 1 – YouTube videos linking to malicious Roblox-themed websites. Many videos follow the same script: against a backdrop of Roblox gameplay footage, the creator demonstrates the advertised tool and then walks viewers through the process o
-```
-
-#### Corroborating sources (1)
-
-- **Check Point Research** (threat_research_primary)
-  - Title: Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players
-  - Published: 2026-12-04T14:00:48+00:00
-  - Link: https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/
-  - Summary: Research by: Alexey Bukhteyev Key Takeaways Introduction Roblox is one of the world’s largest online gaming platforms, where users can play games and create their own. It has 123 million daily active users. Among users who completed age checks, 35% are under 13. Like many gamers, Roblox players look for ways to gain an advantage […] The post Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players appeared first on Check Point Research .
-
-### Cluster 075047dc49 — score 10
-
-- Title: 30th November – Threat Intelligence Report
-- Source: Check Point Research (threat_research_primary)
-- Published: 2026-11-30T14:54:33+00:00
-- Link: https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, phishing_social_eng
-- affected_industries: critical_infrastructure, financial_services, government
-- affected_products: GitHub
-- cve_ids: CVE-2026-120705, CVE-2026-123903, CVE-2026-129243, CVE-2026-76466
-- urgency_signals: actively_exploited, critical_cvss, preauth_unauth
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng, active_exploitation
-- affected_industries: financial_services, government, critical_infrastructure
-- affected_products: GitHub
-- cve_ids: CVE-2026-76466, CVE-2026-123903, CVE-2026-120705, CVE-2026-129243
-- urgency_signals: actively_exploited, preauth_unauth, critical_cvss
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […] The post 30th November – Threat Intelligence Report appeared first on Check Point Research .
-```
-
-#### Full body
-
-```
-FILTER BY YEAR 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 30th November – Threat Intelligence Report November 30, 2026 https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin . TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and logistics data. US officials claimed that mission-critical and classified systems remained unaffected. The UK’s Department for Work and Pensions (DWP) has confirmed a cyberattack involving an attempt to gain unauthorized access to its systems. The incident prompted the department to suspend several online pension and welfare services. No evidence of personal data compromise has been identified, and regular benefit and pension payments remained unaffected. Password manager firm 1Password has disclosed a cyberattack involving a compromised employee GitHub account. The attacker accessed backend systems and exfiltrated private source code and customer information, including names, email addresses, account details, and certain invitation and recovery tokens. Customer password vaults and encryption keys reportedly remained unaffected. FIFA, the international governing body of football, has confirmed a cyberattack involving unauthorized access to personal and business information. The Handsome Boy Hacking Club has claimed responsibility for the attack and reportedly published stolen data online. The group claims to have exfiltrated over 12GB of information, which FIFA has not verified. AI THREATS Switzerland has reported five AI-assisted cyberattacks against Swiss organizations, four of which resulted in successful intrusions. Three attacks targeted critical infrastructure operators, with two resulting in successful compromises. The attacks involved autonomous AI agents capable of identifying vulnerabilities and executing multiple attacks simultaneously. Researchers have uncovered a cybercriminal operation involving a jailbroken AI agent that targeted more than 50 organizations across Europe. The attacker exploited known vulnerabilities to compromise an insurance provider and exfiltrate approximately 8.6GB of data from municipalities and public institutions, including financial records and personal information. Researchers have identified attackers abusing Hugging Face’s AI-powered website builder to create 42 phishing pages impersonating 28 brands, including Microsoft, Google, PayPal, and major financial institutions. The fraudulent websites were designed to collect credentials, authentication codes, and payment information. All identified pages have since been removed or suspended. VULNERABILITIES AND PATCHES Cisco Expressway is affected by CVE-2026-76466, a critical vulnerability rated CVSS 9.8 that allows remote attackers to execute operating system commands with root privileges. The flaw affects clustered Expressway Core and Edge deployments, including physical and virtual appliances. Active exploitation has been confirmed, and security updates are available. Broadcom has released security updates addressing 23 vulnerabilities across VMware products, including four critical flaws. CVE-2026-123903, rated CVSS 9.8, allows remote attackers to bypass authentication in vCenter Server. The updates also address critical vulnerabilities affecting VMware ESX that could allow attackers to execute arbitrary code remotely. GeoServer has disclosed multiple vulnerabilities, including two actively exploited flaws, CVE-2026-120705 (CVSS 8.6) and CVE-2026-129243 (CVSS 8.8). The vulnerabilities allow unauthenticated attackers to access sensitive files and bypass security restrictions. Chaining the vulnerabilities with additional flaws coul
-```
-
-#### Corroborating sources (1)
-
-- **Check Point Research** (threat_research_primary)
-  - Title: 30th November – Threat Intelligence Report
-  - Published: 2026-11-30T14:54:33+00:00
-  - Link: https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/
-  - Summary: For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability. The incident disrupted application migrations and software updates, potentially exposing sensitive military, personnel, and […] The post 30th November – Threat Intelligence Report appeared first on Check Point Research .
-
 ### Cluster 7dfe6d0f52 — score 10
 
 - Title: HyperText Mischief Language
@@ -2292,12 +2490,12 @@ Page content Anthropic’s recently posted quantum algorithms for module lattice
   - Link: https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/
   - Summary: Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. We recommend no immediate action for those deploying ML-KEM, ML-DSA, or FN-DSA. This FAQ explains our reasoning. Understanding the results What happened? Anthropic announced quantum algorithms that it claims can more efficiently solve abstract lattice cryptography problems that cryptographers previously believed were hard. Systems based on these problems are already deployed, so the new algorithms have cryptographers concerned about their quantum security. The results are asymptotic, meaning they improve performance for extremely large input sizes, but they do not immediately impact the security of deployed cryptography. Why should I care? If you are a cryptography researcher, this is a new line of attack that w
 
-### Cluster 5cf19e9913 — score 10
+### Cluster 5a12b42ce2 — score 10
 
-- Title: Liberty Mutual investigates data breach after hackers email customers
+- Title: NRG Energy discloses data breach exposing customer information
 - Source: BleepingComputer (cyber_news_breach_reporting)
-- Published: 2026-12-06T21:01:30+00:00
-- Link: https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+- Published: 2026-12-07T11:18:27+00:00
+- Link: https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
@@ -2305,180 +2503,82 @@ Page content Anthropic’s recently posted quantum algorithms for module lattice
 
 #### Cluster taxonomy (union across members)
 - threat_categories: data_breach, ransomware_extortion
-- affected_industries: education, financial_services, healthcare
+- affected_industries: critical_infrastructure, financial_services
+- affected_products: AWS
 - content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
 - threat_categories: ransomware_extortion, data_breach
-- affected_industries: healthcare, financial_services, education
+- affected_industries: financial_services, critical_infrastructure
+- affected_products: AWS
 - content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]
 ```
 
 #### Full body
 
 ```
-Liberty Mutual investigates data breach after hackers email customers By Lawrence Abrams December 6, 2026 04:01 PM 0 Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. The company is one of the largest property and casualty insurers in the United States, offering homeowners, auto, and commercial insurance. In emails sent to Liberty Mutual customers on Friday and seen by BleepingComputer, the threat actors claim to have stolen insurance records containing customers' names, home addresses, property details, conditions, and claim information. The hackers also claim to have stolen photographs of customers' homes, including interiors, exteriors, and roofs, taken during the insurer's home-scan process. "We contacted Liberty Mutual privately to contain this but they decided that your sensitive details are not worth some money," the email reads. "So now your records, among 165,000 other customer records and 257,000 home photos, are published on the dark web." Redwire email sent to Liberty Mutual customers Source: BleepingComputer The emails do not demand payment but instead direct recipients to Redwire's dark web extortion site, where the threat actors claim to have published 47 GB of data stolen from the insurer. The listing claims the leaked data consists of 165,014 insurance project records and 257,063 photographs of customers' homes. Liberty Mutual listed on Redwire's data leak site Source: BleepingComputer When contacted by BleepingComputer, Liberty Mutual confirmed it is investigating a security incident involving a third-party vendor customers use to submit photographs for homeowners insurance claims. "Safeguarding our company data is a critical priority we take seriously. We are aware of a situation affecting a third-party vendor used for photo submission in our mobile app's homeowners claims experience, and we are actively investigating," Liberty Mutual told BleepingComputer. "This is limited to customers who submitted photos for homeowners claims through that third-party service in the app. Photos shared through other channels, such as text message or email, are not affected." Liberty Mutual says the incident had no operational impact on its systems and that it suspended access to the third-party vendor in its mobile claims application after learning of the incident. BleepingComputer asked Liberty Mutual to identify the third-party vendor but received no response. The company has not confirmed how many customers were affected or the extent of the allegedly stolen data. Redwire is a new data-theft extortion gang that threatens to publicly release stolen data unless organizations pay a ransom. According to an FAQ on the group's dark web site, the threat actors claim that companies that pay will receive deletion logs containing SHA256 hashes and timestamps, a vulnerability report detailing how the hackers gained access, and, if needed, a copy of the stolen data. Redwire has also listed several healthcare organizations on its extortion site, claiming it stole millions of records. BleepingComputer has seen similar emails from the threat actors about an alleged breach at the University of Rochester Medical Center (URMC), in which the group claims to have leaked 3.4 million medical research and survey records. According to the emails, the stolen records relate to research into cancer, HIV and sexual health, mental health and depression, suicide, pregnancy and women's health, tobacco and alcohol use, and genetics. It is unclear whether the alleged healthcare breaches are linked to the compromise of a common third-party service provider. BleepingComputer contacted the healthcare organizations regarding Redwire's claims but has not received responses at the time of publication. The disclosure comes as another insurance giant, Principal Financial Group, confirmed it suffere
+NRG Energy discloses data breach exposing customer information By Sergiu Gatlan December 7, 2026 06:18 AM 0 Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. NRG Energy generates wholesale electricity and sells power and natural gas to eight million customers across the United States and Canada. In a Friday filing with the US Securities and Exchange Commission (SEC), the company said that the incident didn't affect its power plants or customer service and that no financial information was compromised. According to NRG, the exposed information includes the names, addresses, and dates of birth of a limited number of current and prospective customers. "NRG Energy, Inc.[..] recently became aware that an unauthorized third party had obtained company data, including certain customer information [..]. In response, the Company promptly activated its cybersecurity incident response protocols, initiated an investigation with the assistance of third-party cybersecurity experts, and took steps to further protect the Company's systems," NRG said . "The Company believes that other highly sensitive personal or financial information remains secure and was not compromised. The Company is continuing to work with third-party experts to assess the scope and impact of the Incident." NRG has reported the incident to law enforcement and regulatory authorities and is still investigating the breach's full scope and impact with the help of external forensic investigators, but has not said when the breach was detected or whether the attackers have made a ransom demand. "While the investigation remains ongoing, as of the date of this filing, the Company does not believe the Incident has had or is reasonably likely to have a material impact on the Company's business operations, financial condition or results of operations," it added. NRG didn't attribute the breach to a specific threat group, and no extortion gang or ransomware operation has claimed the attack before publication. An NRG spokesperson was not immediately available for comment when BleepingComputer reached out earlier for more details regarding the incident. This is the latest security breach disclosed targeting energy companies worldwide since the start of the year, with threat actors also breaching French energy giant ENGIE (one of the world's largest power and natural gas providers) in October and JERA (Japan's largest power generation company) in November to steal sensitive data. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question Related Articles: Japan's largest power company JERA hacked, operations unaffected easyDNS data breach exposes customer personal info, AWS keys McDonald's Japan data breach exposes customer location information Uber notifies drivers of data breach affecting nearly 150,000 people Energy giant ENGIE discloses data breach affecting customers
 ```
 
 #### Corroborating sources (1)
 
 - **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Liberty Mutual investigates data breach after hackers email customers
-  - Published: 2026-12-06T21:01:30+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
-  - Summary: Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+  - Title: NRG Energy discloses data breach exposing customer information
+  - Published: 2026-12-07T11:18:27+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/
+  - Summary: Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]
 
-### Cluster 2e1a6544cf — score 10
+### Cluster 77cbb6eed0 — score 10
 
-- Title: Monash IVF data breach exposes fertility, patient data
+- Title: Microsoft warns of Exchange Server zero-day exploited in attacks
 - Source: BleepingComputer (cyber_news_breach_reporting)
-- Published: 2026-12-06T15:13:25+00:00
-- Link: https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
+- Published: 2026-12-07T08:30:41+00:00
+- Link: https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
-- threat_categories: credential_theft, data_breach, phishing_social_eng, ransomware_extortion
-- affected_industries: financial_services, government, healthcare
-- content_type: incident_report
+- threat_categories: active_exploitation, zero_day
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, zero_day
+- content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: ransomware_extortion, phishing_social_eng, credential_theft, data_breach
-- affected_industries: healthcare, financial_services, government
-- content_type: incident_report
+- threat_categories: zero_day, active_exploitation
+- cve_ids: CVE-2026-145693, CVE-2026-42897
+- urgency_signals: actively_exploited, zero_day
+- content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]
+On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
 ```
 
 #### Full body
 
 ```
-Monash IVF data breach exposes fertility, patient data By Bill Toulas December 6, 2026 10:13 AM 0 Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. The firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used social engineering to access its systems. Monash IVF is one of Australia’s largest fertility providers, with reported annual revenue of AUD 269.5 million and 11,423 stimulated cycles across its Australian and international operations. It operates fertility clinics, labs and day hospitals, and its services include in vitro fertilization (IVF), where eggs are fertilized in a lab, as well as reproductive genetic testing and ultrasound. Although the investigation is in its early stages, Monash IVF found that the attacker accessed and copied "sensitive information including health and treatment information" associated with some patients. For some individuals, the set of compromised details includes the following data types: Names Contact details Dates of birth Government IDs Medicare numbers Bank account and financial details The company has yet to determine the number of impacted individuals. Monash IVF has notified the Office of the Australian Information Commissioner as well as the Australian Cyber Security Center, and has set up a dedicated support line for customers. The investigation is underway with the help of external cybersecurity and forensics experts, and Monash IVF said it will take time to determine the exact scope and impact for each client. After determining the impact, the company promised to contact affected individuals directly. In the meantime, the firm said its clinics, labs, and hospitals are operating normally without disruption, and there has been no impact on stored embryos, eggs, or sperm. The company said that treatment appointments are continuing as scheduled, and clients do not need to take any further action in relation to this incident. At the time of writing, no ransomware group has claimed the attack on Monash IVF. BleepingComputer has contacted the firm with questions about the incident, and we will update this post with any statements we receive. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question Related Articles: Woolworths discloses data breach affecting up to 14 million Australians Hackers steal data of 1.6 million SBC Medical Group customers Quest Diagnostics confirms data breach exposed patient records OpenEMR healthcare software bugs exploited for credential theft DoorDash discloses data breach caused by AI-powered cyberattack
+Microsoft warns of Exchange Server zero-day exploited in attacks By Sergiu Gatlan December 7, 2026 03:30 AM 0 On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. Described as a spoofing vulnerability and tracked as CVE-2026-145693 , this issue affects systems running Exchange Server Subscription Edition (SE). Previous versions, including Exchange 2016 or 2019, are also vulnerable but are no longer supported and will not receive a security patch. Microsoft says that the mitigation is identical to the one used to block attacks exploiting CVE-2026-42897 , another XSS vulnerability exploited in zero-day attacks and patched in June . "An attacker could exploit this issue by sending a specially crafted email to a user. If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed in the browser context. Exploitation has been detected," it said . "This is an emergency mitigation, not a permanent security update. It does not protect OWA sessions accessed through Internet Explorer or Microsoft Edge in Internet Explorer mode because those browsers do not support the Content Security Policy (CSP) protection used by the mitigation." Internet threat watchdog Shadowserver is now tracking nearly 5,000 Exchange Server instances vulnerable to CVE-2026-42897 attacks and exposed online, most of them in Europe (2,148) and North America (1,553). While Microsoft has not yet released security updates to address CVE-2026-145693, it said the Exchange Emergency Mitigation Service (EEMS) will automatically mitigate the vulnerability on Exchange SE servers. EEMS runs as a Windows service on Exchange Mailbox servers and is automatically enabled on servers with the Mailbox role. Microsoft introduced it in September 2021 to provide automated protection for on-premises Exchange servers by applying interim mitigations for high-risk (and likely actively exploited) vulnerabilities. Microsoft added this security feature after many hacking groups exploited ProxyShell and ProxyLogon zero-days that lacked patches or mitigation information to breach Internet-exposed Exchange servers. Admins who can't use EEMS or have servers in air-gapped environments can also mitigate CVE-2026-145693 by downloading the latest Exchange on-premises Mitigation Tool (EOMT) version and applying the mitigation by running the script via an elevated Exchange Management Shell (EMS) with one of the following commands: Single server: .\EOMT.ps1 -CVE "CVE-2026-42897" All servers: Get-ExchangeServer | Where-Object { $_.ServerRole -ne "Edge" } | .\EOMT.ps1 -CVE "CVE-2026-42897" However, applying the CVE-2026-145693 mitigation measures will cause issues, including: OWA Print Calendar functionality might not work. As a workaround, Microsoft suggested copying the data, taking a screenshot of the calendar you want to print, or using the Outlook Desktop client. Inline images might not display correctly in the recipients' OWA reading pane. As a workaround, users are advised to send images as email attachments or use the Outlook Desktop client. OWACalendar.Proxy healthset might start showing unhealthy once the mitigation is in effect. This can cause alerts if you use various monitoring solutions for your Exchange Server. If you see this problem, we recommend ignoring those alerts within your monitoring platform until the fix is out and mitigation is removed. Published calendars might not work with error 500. In October 2025, shortly after Exchange 2016 and 2019 reached the end of support , the National Security Agency (NSA) and the Cybersecurity and Infrastructure Security Agency (CISA) released guidance to help IT admins harden their Microsoft Exchange servers against attacks. Over the last 5 years, CISA has flagged 20 Exchange Server vulnerabilities as actively exploited, 14 of which were also abused by
 ```
 
 #### Corroborating sources (1)
 
 - **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Monash IVF data breach exposes fertility, patient data
-  - Published: 2026-12-06T15:13:25+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
-  - Summary: Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]
-
-### Cluster c56c120b69 — score 10
-
-- Title: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
-- Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-04T10:51:24+00:00
-- Link: https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
-- Fetch status: ok
-- Member count: 3
-- Corroborating source count: 3
-- Strong signals: CVE-2026-136858
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, apt_espionage, data_breach, zero_day
-- affected_industries: government
-- affected_products: GitHub, Palo Alto Networks
-- cve_ids: CVE-2026-136858
-- urgency_signals: actively_exploited, preauth_unauth, zero_day
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: zero_day, data_breach, apt_espionage, active_exploitation
-- affected_industries: government
-- affected_products: Palo Alto Networks, GitHub
-- cve_ids: CVE-2026-136858
-- urgency_signals: actively_exploited, zero_day, preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .
-```
-
-#### Full body
-
-```
-Threat actors started exploiting a new vulnerability in JetBrains TeamCity On-Premises, a widely used CI/CD server, one day after disclosure, preemptive security firm WatchTowr warns. Tracked as CVE-2026-136858 (CVSS score of 9.1), the bug is described as an authentication bypass that could allow an attacker to impersonate an existing build agent. This allows the attacker to intercept builds and access their secrets, and modify build results and artifacts. JetBrains disclosed the security defect on December 2, warning that all TeamCity On-Premises versions are affected and urging users to update their servers to versions 2026.1.7, 2026.2.3, and 2026.3. TeamCity Cloud instances have been automatically updated. The company also released a security patch plugin for customers running TeamCity 2021.2 and later who are unable to update. The plugin fixes this vulnerability and does not require a server restart. An unauthenticated attacker, JetBrains warned, could exploit the flaw over HTTP(S) to expose credentials and other secrets passed to a build agent. By modifying build artifacts, the attacker could achieve code execution on downstream builds that consume those artifacts. On December 2, the company said it was not aware of CVE-2026-136858 being exploited in the wild, but shared indicators of compromise (IOCs) to identify potential exploitation attempts. It also recommended restricting requests to /app/agents and its subpaths to trusted IP addresses. Advertisement. Scroll to continue reading. One day later, WatchTowr warned that threat actors had started exploiting the security defect in the wild. “The latest authentication bypass vulnerability in JetBrains TeamCity, tracked as CVE-2026-136858, was reverse engineered, reproduced, and exploited in the wild against the WatchTowr Attacker Eye honeypot network around a day after disclosure,” WatchTowr head of threat intelligence Jake Knott told SecurityWeek . As part of the observed attacks, the threat actors attempted to guess the ID numbers of established build agents, a prerequisite for exploitation. If the build agents are commonly numbered, the exploitation is rather easy, Knott points out. According to Knott, the same attacker previously successfully exploited PHP2Shell against a Palo Alto PAN-OS device in WatchTowr’s honeypot network, suggesting they are targeting high-impact vulnerabilities. WatchTowr recommends that organizations update their TeamCity On-Premises deployments as soon as possible, prioritizing servers accessible from the web and then those with builds that handle credentials. Related: Another Acronis Backup Plugin Zero-Day Exploited in Attacks Related: Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography Related: Django Patches ‘Django4Shell’ Flaw Leading to RCE Related: Telegram, WhatsApp Urge Users to Immediately Update Older iPhones Written By Ionut Arghire Ionut Arghire is an international correspondent for SecurityWeek. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Ionut Arghire GitHub History Exposes Two Years of Chinese Espionage Orders Django Patches ‘Django4Shell’ Flaw Leading to RCE HPE Patches Critical Flaws in Central On-Premises Platform Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Mint Security Emerges From Stealth With $35 Million in Funding Chrome 158 Update Patches 229 Vulnerabilities Telegram, WhatsApp Urge Users to Immediately Update Older iPhones Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance Latest News British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk UK Adv
-```
-
-#### Corroborating sources (3)
-
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: JetBrains TeamCity Vulnerability Exploited One Day After Disclosure
-  - Published: 2026-12-04T10:51:24+00:00
-  - Link: https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
-  - Summary: Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
-  - Published: 2026-12-03T06:44:42+00:00
-  - Link: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
-  - Summary: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. "If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Critical JetBrains TeamCity flaw exploited to hijack build agents
-  - Published: 2026-12-04T19:18:19+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
-  - Summary: Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]
-
-### Cluster 98ec3d6a3e — score 10
-
-- Title: DoorDash breached by attackers using AI, user data accessed
-- Source: Help Net Security (cyber_news_breach_reporting)
-- Published: 2026-12-04T09:35:54+00:00
-- Link: https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: data_breach, phishing_social_eng
-- affected_industries: critical_infrastructure, financial_services, government
-- content_type: threat_research
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng, data_breach
-- affected_industries: financial_services, government, critical_infrastructure
-- content_type: threat_research
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools … More → The post DoorDash breached by attackers using AI, user data accessed appeared first on Help Net Security .
-```
-
-#### Full body
-
-```
-Sinisa Markovic , Managing Editor, Help Net Security December 4, 2026 Share DoorDash breached by attackers using AI, user data accessed Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools to gain access to information about our users,” DoorDash wrote in a notice on its help center. “We shut down the unauthorized access, launched an investigation, and quickly patched the affected systems.” Contact details and courier data The majority of the exposed data consisted of contact information such as names, email addresses, phone numbers and delivery addresses or drop-off locations. Some couriers lost more than that. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed,” DoorDash noted. The company stresses that “no full bank account information, payment card information or passwords were accessed during this incident.” Its Q&A adds that no government-issued ID numbers or driver’s license information belonging to Dashers was accessed. Attackers unknown DoorDash has no indication at this point of who might be behind the attack or what their motive was, and it hasn’t shared how many users were affected. The company has contacted law enforcement, hired an independent cybersecurity firm and plans to lean more on AI for defense. “We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure,” the company explained. DoorDash gives users the usual advice after a breach like this and tells them to be on alert for phishing. “Be careful with emails, texts, and calls you weren’t expecting, especially any asking you to click on a link or share your password or sign-in code,” it warned . Similar incidents elsewhere DoorDash is the latest in a string of organizations to report AI-driven attacks in recent weeks. The European Commission acknowledged on November 19 that it had to take several applications offline for a time after being hit by what it described as “an AI generated cyber campaign.” Days later, Italy’s national computer security incident response team ( CSIRT Italia ) and Switzerland’s National Cyber Security Centre ( NCSC ) issued warnings about autonomous AI agents being used to break into organizations, including critical infrastructure operators. This week, the Canadian government said it had detected unauthorized activity on its networks that it believes involved AI-enabled tools , including a breach of NEXCOL, its online export controls system. Subscribe to our breaking news e-mail alert to never miss out on the latest breaches, vulnerabilities and cybersecurity threats. Subscribe here! More about AI breach cyberattack data breach Share
-```
-
-#### Corroborating sources (1)
-
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: DoorDash breached by attackers using AI, user data accessed
-  - Published: 2026-12-04T09:35:54+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/
-  - Summary: Attackers using automated AI tools broke into DoorDash systems and accessed users’ information, the company disclosed. DoorDash is the largest food delivery service in the United States, with an app that connects customers with local restaurants and stores and uses independent couriers, which it calls Dashers, to bring them their orders. The company also owns Wolt and Deliveroo and operates in more than 40 countries. “In November, we discovered that unauthorized actors used AI tools … More → The post DoorDash breached by attackers using AI, user data accessed appeared first on Help Net Security .
+  - Title: Microsoft warns of Exchange Server zero-day exploited in attacks
+  - Published: 2026-12-07T08:30:41+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+  - Summary: On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
 
 ### Cluster 0dce9ad871 — score 10
 
@@ -2523,102 +2623,6 @@ New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password R
   - Link: https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
   - Summary: An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the
 
-### Cluster 9135ff7266 — score 10
-
-- Title: M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations
-- Source: Huntress (detection_response_operations)
-- Published: 2026-12-03T14:00:00+00:00
-- Link: https://www.huntress.com/blog/device-code-phishing-m365-registrations
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: Microsoft Entra
-
-#### Cluster taxonomy (union across members)
-- threat_categories: phishing_social_eng
-- affected_products: Microsoft 365, Microsoft Entra, Microsoft SharePoint
-- content_type: news_report
-- confidence_tier: tier_2_operator, tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng
-- affected_products: Microsoft Entra, Microsoft 365, Microsoft SharePoint
-- content_type: news_report
-- confidence_tier: tier_2_operator
-
-#### Summary
-
-```
-Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments
-```
-
-#### Full body
-
-```
-Home Blog M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations Published: December 3, 2026 M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations By: Andrea Hatcher Matt Poto Andrew Schwartz Summarize with AI Summarize ChatGPT Claude Perplexity Google AI Key Takeaways Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in Microsoft 365 environments using a recognizable naming pattern: MH- followed by 16 uppercase hex characters. In November 2026, we observed 468 rogue device registrations tied to this campaign, across 326 identities in 305 organizations. After stealing session tokens via device code phishing, the threat actor appears to be leveraging the ROADtools public toolkit to register devices in victims' Entra ID environments. Once inside a compromised environment, the threat actor usually logged into Azure Active Directory and Microsoft Office, often pivoting to access resources such as OneDrive, SharePoint, or Exchange. Password resets alone do not remove the threat actor's access–the rogue device must be deleted from the M365 environment manually. We are simultaneously tracking two other clusters of rogue device registrations that may or may not be attributed to the same threat actor. Background Huntress is tracking an active device code phishing campaign wherein the threat actor registers their own Windows devices to compromise victims' Microsoft 365 environments. Throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations. The threat actor appears to work weekdays; very few registrations occurred during the weekends. Most devices follow the same naming pattern beginning with MH- , and report the same Windows build, which makes the campaign easy to hunt for. Figure 1: The number of rogue device registrations, identities compromised, and organizations affected in the first two weeks of the campaign we tracked. How we discovered the campaign Huntress Managed ITDR collects Microsoft 365 and Entra ID audit logs for our partners' tenants, including every device registration and the device details that come with it: name, reported Windows build, join type, and hardware identifiers. Huntress Managed EDR also ingests Microsoft Defender XDR incidents through its Microsoft Defender integration. The campaign surfaced where those two sources meet; Defender flagged accounts for device code phishing and suspicious device registration, and on the same accounts the Entra audit logs showed a new device that reported a tool's default Windows build and carried no hardware identifiers. Pivoting on those device details across every tenant we monitor turned single alerts into a pattern: the same MH- naming scheme, the same build, and in some cases the exact same device name, across hundreds of organizations. What the devices look like Most device names begin with MH- followed by 16 uppercase hex characters, such as MH-51FB898341CEA47A . Every registration we found was joined to Entra ID and reported Windows build 10.0.19041.928. That build is the default hardcoded in ROADtools , a public toolkit for Entra ID that can register devices. 10.0.19041.928 corresponds to Windows 10 version 2004, which left Microsoft servicing in 2021. A legitimate, patched Windows machine would not report this build. MH- registrations The same device names show up in unrelated organizations. 46 names beginning with MH- were registered in more than one organization. Some names stay in use for more than a week, while others hit several organizations within two hours. We don't know how the names are generated or why some get reused. Below is a list of MH- device names registered in more than one organization. Device name Organizations Days in use MH-51FB898341CEA47A 24 10 MH-AD72DAD766A59028 18 3 MH-4AE06D5094ABCAD7 17 7 MH-F80EA97CA5FB3E90 14 2 MH-0355F2C9C8243D00 6 1 MH-0A25978CCAE9BF67 6 9 MH-88FC3793D7
-```
-
-#### Corroborating sources (2)
-
-- **Huntress** (detection_response_operations)
-  - Title: M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations
-  - Published: 2026-12-03T14:00:00+00:00
-  - Link: https://www.huntress.com/blog/device-code-phishing-m365-registrations
-  - Summary: Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Hackers plant rogue devices in Microsoft Entra ID across 305 organizations
-  - Published: 2026-12-04T12:41:06+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/
-  - Summary: A device code phishing campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations, according to Huntress. The devices, registered in November, were tied to 326 user identities, and each carried a name made of the “MH-” prefix followed by 16 uppercase hexadecimal characters. Source: Huntress Device code phishing abuses a Microsoft sign-in method meant for devices that can’t easily handle a password prompt, such as smart TVs and printers. … More → The post Hackers plant rogue devices in Microsoft Entra ID across 305 organizations appeared first on Help Net Security .
-
-### Cluster b6e786106d — score 10
-
-- Title: Four AWS containment workflows that run on one analyst approval
-- Source: Elastic Security Labs (detection_response_operations)
-- Published: 2026-12-04T15:30:00+00:00
-- Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: AWS
-
-#### Cluster taxonomy (union across members)
-- affected_products: AWS
-- urgency_signals: preauth_unauth
-- content_type: news_report
-- confidence_tier: tier_2_operator, tier_4_news
-
-#### Primary article taxonomy
-- affected_products: AWS
-- urgency_signals: preauth_unauth
-- content_type: news_report
-- confidence_tier: tier_2_operator
-
-#### Summary
-
-```
-AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
-```
-
-#### Full body
-
-```
-Blog Four AWS containment workflows that run on one analyst approval AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change. December 04, 2026 Bryan Porras Blanch Tal Borenstein Cloud Security AI & Automation Integrations & Tools Jump to Share Elastic Workflows now signs its own AWS API requests. One step, aws.request , reaches AWS Identity and Access Management (IAM), Amazon Elastic Compute Cloud (EC2), Amazon Simple Storage Service (S3), AWS CloudTrail, Amazon CloudWatch Logs , Amazon GuardDuty, and AWS Security Hub in Elastic 9.7, with no AWS Lambda function to deploy or maintain. We used it to publish four AWS remediation workflows in the Elastic Workflows Template Library: Deactivate a compromised IAM access key. Quarantine an EC2 network interface. Restart a stopped CloudTrail. Apply all four S3 Block Public Access controls. Each one pulls its target from the alert and shows an analyst the exact action against current AWS state. Nothing changes until that analyst approves the action. The workflow then reads the target back from AWS, and the execution fails if the state is wrong. Key takeaways Elastic Security alerts can supply AWS resource context directly to a remediation workflow. A human-in-the-loop (HITL) gate keeps an analyst in control before a consequential cloud change. A dedicated, least-privilege connector limits what each workflow can modify. Approved mutations are followed by AWS read-back and explicit verification. Across IAM, EC2, CloudTrail, and S3, invalid targets and unsuccessful verification fail visibly instead of appearing as successful remediation. The AWS connector signs any AWS API call Until now, getting a workflow in Elastic Workflows to act in AWS meant one of two things: We had a connector for that specific service, like Lambda or CloudWatch. Or you deployed a Lambda function in your own account to make the call for you. The second option works, but it’s one more piece of code to deploy and secure, as well as maintain, before the workflow can do anything. The reason is request authentication; that is, AWS API requests made with IAM credentials must be signed with AWS Signature Version 4 (SigV4), using the credentials, request contents, and current time. An unauthenticated HTTP session cannot do that for you. The new AWS connector works by letting you store a valid AWS access key ID and secret access key once, and every request a workflow sends through the connector is signed for you. It isn't tied to one service; IAM, EC2, S3, CloudTrail, CloudWatch Logs, Security Hub, GuardDuty, or other AWS service APIs can be called through the same connector. To set it up, create an AWS connector in Kibana and paste in the keys. The Test button sends an AWS Security Token Service (STS) API call for GetCallerIdentity ( basically, AWS Who am I? ), so you know that the keys work before any workflow runs: Successful test execution of the AWS connector in Kibana showing STS GetCallerIdentity verification. In Workflows, the connector is a single step , aws.request , and it’s available starting with Elastic 9.7. The step is built in, so there’s nothing else to install or deploy. How do I call an AWS API from Workflows? You describe the AWS call in YAML, as an aws.request step in your workflow. If you’re new to Workflows, you can start with Building automation with Elastic Workflows . The step builds the URL and signs the request, and then it sends it. You can set the following fields: service : The AWS service, as it appears in its hostname; for example, iam , ec2 , s3 , or logs . region : For example, us-east-1 . Leave it out for global services, like IAM. method : GET (the default), POST , PUT , PATCH , DELETE , or HEAD . path : The request path. It defaults to / . query : Query string parameters. headers : Extra headers, such as
-```
-
-#### Corroborating sources (2)
-
-- **Elastic Security Labs** (detection_response_operations)
-  - Title: Four AWS containment workflows that run on one analyst approval
-  - Published: 2026-12-04T15:30:00+00:00
-  - Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
-  - Summary: AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
-  - Published: 2026-11-30T16:02:56+00:00
-  - Link: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
-  - Summary: A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in
-
 ### Cluster 983946d994 — score 9
 
 - Title: NCSC advises urgent action on migration to post-quantum cryptography
@@ -2657,6 +2661,92 @@ News Download & print article PDF Download & print article PDF NCSC advises urge
   - Published: 2026-12-02T12:00:00+00:00
   - Link: https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
   - Summary: US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.
+
+### Cluster 5cf19e9913 — score 9
+
+- Title: Liberty Mutual investigates data breach after hackers email customers
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-12-06T21:01:30+00:00
+- Link: https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: data_breach, ransomware_extortion
+- affected_industries: education, financial_services, healthcare
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, data_breach
+- affected_industries: healthcare, financial_services, education
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+```
+
+#### Full body
+
+```
+Liberty Mutual investigates data breach after hackers email customers By Lawrence Abrams December 6, 2026 04:01 PM 0 Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. The company is one of the largest property and casualty insurers in the United States, offering homeowners, auto, and commercial insurance. In emails sent to Liberty Mutual customers on Friday and seen by BleepingComputer, the threat actors claim to have stolen insurance records containing customers' names, home addresses, property details, conditions, and claim information. The hackers also claim to have stolen photographs of customers' homes, including interiors, exteriors, and roofs, taken during the insurer's home-scan process. "We contacted Liberty Mutual privately to contain this but they decided that your sensitive details are not worth some money," the email reads. "So now your records, among 165,000 other customer records and 257,000 home photos, are published on the dark web." Redwire email sent to Liberty Mutual customers Source: BleepingComputer The emails do not demand payment but instead direct recipients to Redwire's dark web extortion site, where the threat actors claim to have published 47 GB of data stolen from the insurer. The listing claims the leaked data consists of 165,014 insurance project records and 257,063 photographs of customers' homes. Liberty Mutual listed on Redwire's data leak site Source: BleepingComputer When contacted by BleepingComputer, Liberty Mutual confirmed it is investigating a security incident involving a third-party vendor customers use to submit photographs for homeowners insurance claims. "Safeguarding our company data is a critical priority we take seriously. We are aware of a situation affecting a third-party vendor used for photo submission in our mobile app's homeowners claims experience, and we are actively investigating," Liberty Mutual told BleepingComputer. "This is limited to customers who submitted photos for homeowners claims through that third-party service in the app. Photos shared through other channels, such as text message or email, are not affected." Liberty Mutual says the incident had no operational impact on its systems and that it suspended access to the third-party vendor in its mobile claims application after learning of the incident. BleepingComputer asked Liberty Mutual to identify the third-party vendor but received no response. The company has not confirmed how many customers were affected or the extent of the allegedly stolen data. Redwire is a new data-theft extortion gang that threatens to publicly release stolen data unless organizations pay a ransom. According to an FAQ on the group's dark web site, the threat actors claim that companies that pay will receive deletion logs containing SHA256 hashes and timestamps, a vulnerability report detailing how the hackers gained access, and, if needed, a copy of the stolen data. Redwire has also listed several healthcare organizations on its extortion site, claiming it stole millions of records. BleepingComputer has seen similar emails from the threat actors about an alleged breach at the University of Rochester Medical Center (URMC), in which the group claims to have leaked 3.4 million medical research and survey records. According to the emails, the stolen records relate to research into cancer, HIV and sexual health, mental health and depression, suicide, pregnancy and women's health, tobacco and alcohol use, and genetics. It is unclear whether the alleged healthcare breaches are linked to the compromise of a common third-party service provider. BleepingComputer contacted the healthcare organizations regarding Redwire's claims but has not received responses at the time of publication. The disclosure comes as another insurance giant, Principal Financial Group, confirmed it suffere
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Liberty Mutual investigates data breach after hackers email customers
+  - Published: 2026-12-06T21:01:30+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+  - Summary: Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+
+### Cluster 2e1a6544cf — score 9
+
+- Title: Monash IVF data breach exposes fertility, patient data
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-12-06T15:13:25+00:00
+- Link: https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: credential_theft, data_breach, phishing_social_eng, ransomware_extortion
+- affected_industries: financial_services, government, healthcare
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, phishing_social_eng, credential_theft, data_breach
+- affected_industries: healthcare, financial_services, government
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]
+```
+
+#### Full body
+
+```
+Monash IVF data breach exposes fertility, patient data By Bill Toulas December 6, 2026 10:13 AM 0 Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. The firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used social engineering to access its systems. Monash IVF is one of Australia’s largest fertility providers, with reported annual revenue of AUD 269.5 million and 11,423 stimulated cycles across its Australian and international operations. It operates fertility clinics, labs and day hospitals, and its services include in vitro fertilization (IVF), where eggs are fertilized in a lab, as well as reproductive genetic testing and ultrasound. Although the investigation is in its early stages, Monash IVF found that the attacker accessed and copied "sensitive information including health and treatment information" associated with some patients. For some individuals, the set of compromised details includes the following data types: Names Contact details Dates of birth Government IDs Medicare numbers Bank account and financial details The company has yet to determine the number of impacted individuals. Monash IVF has notified the Office of the Australian Information Commissioner as well as the Australian Cyber Security Center, and has set up a dedicated support line for customers. The investigation is underway with the help of external cybersecurity and forensics experts, and Monash IVF said it will take time to determine the exact scope and impact for each client. After determining the impact, the company promised to contact affected individuals directly. In the meantime, the firm said its clinics, labs, and hospitals are operating normally without disruption, and there has been no impact on stored embryos, eggs, or sperm. The company said that treatment appointments are continuing as scheduled, and clients do not need to take any further action in relation to this incident. At the time of writing, no ransomware group has claimed the attack on Monash IVF. BleepingComputer has contacted the firm with questions about the incident, and we will update this post with any statements we receive. 3,000 AI builds later, ask us anything On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way. Bring your questions and get candid insights! Register and ask your question Related Articles: Woolworths discloses data breach affecting up to 14 million Australians Hackers steal data of 1.6 million SBC Medical Group customers Quest Diagnostics confirms data breach exposed patient records OpenEMR healthcare software bugs exploited for credential theft DoorDash discloses data breach caused by AI-powered cyberattack
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Monash IVF data breach exposes fertility, patient data
+  - Published: 2026-12-06T15:13:25+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/
+  - Summary: Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]
 
 ### Cluster 549f6b0f60 — score 9
 
@@ -2916,6 +3006,49 @@ Home Blog Cybercrime is a business. So is stopping it. Operation Broken Ledger i
   - Link: https://www.huntress.com/blog/operation-broken-ledger
   - Summary: Operation Broke Ledger put 60+ scrambaiters, hackers, and law enforcement in Tampa for a week. See what Huntress learned fighting cybercrime as a network.
 
+### Cluster 9135ff7266 — score 8
+
+- Title: M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations
+- Source: Huntress (detection_response_operations)
+- Published: 2026-12-03T14:00:00+00:00
+- Link: https://www.huntress.com/blog/device-code-phishing-m365-registrations
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: Microsoft Entra
+
+#### Cluster taxonomy (union across members)
+- threat_categories: phishing_social_eng
+- affected_products: Microsoft 365, Microsoft Entra, Microsoft SharePoint
+- content_type: news_report
+- confidence_tier: tier_2_operator
+
+#### Primary article taxonomy
+- threat_categories: phishing_social_eng
+- affected_products: Microsoft Entra, Microsoft 365, Microsoft SharePoint
+- content_type: news_report
+- confidence_tier: tier_2_operator
+
+#### Summary
+
+```
+Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments
+```
+
+#### Full body
+
+```
+Home Blog M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations Published: December 3, 2026 M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations By: Andrea Hatcher Matt Poto Andrew Schwartz Summarize with AI Summarize ChatGPT Claude Perplexity Google AI Key Takeaways Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in Microsoft 365 environments using a recognizable naming pattern: MH- followed by 16 uppercase hex characters. In November 2026, we observed 468 rogue device registrations tied to this campaign, across 326 identities in 305 organizations. After stealing session tokens via device code phishing, the threat actor appears to be leveraging the ROADtools public toolkit to register devices in victims' Entra ID environments. Once inside a compromised environment, the threat actor usually logged into Azure Active Directory and Microsoft Office, often pivoting to access resources such as OneDrive, SharePoint, or Exchange. Password resets alone do not remove the threat actor's access–the rogue device must be deleted from the M365 environment manually. We are simultaneously tracking two other clusters of rogue device registrations that may or may not be attributed to the same threat actor. Background Huntress is tracking an active device code phishing campaign wherein the threat actor registers their own Windows devices to compromise victims' Microsoft 365 environments. Throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations. The threat actor appears to work weekdays; very few registrations occurred during the weekends. Most devices follow the same naming pattern beginning with MH- , and report the same Windows build, which makes the campaign easy to hunt for. Figure 1: The number of rogue device registrations, identities compromised, and organizations affected in the first two weeks of the campaign we tracked. How we discovered the campaign Huntress Managed ITDR collects Microsoft 365 and Entra ID audit logs for our partners' tenants, including every device registration and the device details that come with it: name, reported Windows build, join type, and hardware identifiers. Huntress Managed EDR also ingests Microsoft Defender XDR incidents through its Microsoft Defender integration. The campaign surfaced where those two sources meet; Defender flagged accounts for device code phishing and suspicious device registration, and on the same accounts the Entra audit logs showed a new device that reported a tool's default Windows build and carried no hardware identifiers. Pivoting on those device details across every tenant we monitor turned single alerts into a pattern: the same MH- naming scheme, the same build, and in some cases the exact same device name, across hundreds of organizations. What the devices look like Most device names begin with MH- followed by 16 uppercase hex characters, such as MH-51FB898341CEA47A . Every registration we found was joined to Entra ID and reported Windows build 10.0.19041.928. That build is the default hardcoded in ROADtools , a public toolkit for Entra ID that can register devices. 10.0.19041.928 corresponds to Windows 10 version 2004, which left Microsoft servicing in 2021. A legitimate, patched Windows machine would not report this build. MH- registrations The same device names show up in unrelated organizations. 46 names beginning with MH- were registered in more than one organization. Some names stay in use for more than a week, while others hit several organizations within two hours. We don't know how the names are generated or why some get reused. Below is a list of MH- device names registered in more than one organization. Device name Organizations Days in use MH-51FB898341CEA47A 24 10 MH-AD72DAD766A59028 18 3 MH-4AE06D5094ABCAD7 17 7 MH-F80EA97CA5FB3E90 14 2 MH-0355F2C9C8243D00 6 1 MH-0A25978CCAE9BF67 6 9 MH-88FC3793D7
+```
+
+#### Corroborating sources (1)
+
+- **Huntress** (detection_response_operations)
+  - Title: M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations
+  - Published: 2026-12-03T14:00:00+00:00
+  - Link: https://www.huntress.com/blog/device-code-phishing-m365-registrations
+  - Summary: Huntress is tracking an active device code phishing campaign resulting in hundreds of rogue device registrations in M365 environments
+
 ### Cluster 9856be7c55 — score 8
 
 - Title: Threat Hunting: What It Is, How It Works, & Why It Matters
@@ -2955,193 +3088,103 @@ Home Blog What Is Cyber Threat Hunting? Types, Tricks, and Tips Last Updated: De
   - Link: https://www.huntress.com/blog/what-is-threat-hunting
   - Summary: Huntress breaks down threat hunting, how the process works, which methodologies matter, and why human-led detection catches what automation misses.
 
-### Cluster 651ac3b23a — score 8
+### Cluster 82459b9d8c — score 8
 
-- Title: DoorDash User Information Compromised in AI-Assisted Attack
+- Title: US Power Giant NRG Reveals Customer Data Theft
 - Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-04T11:50:11+00:00
-- Link: https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+- Published: 2026-12-07T12:49:10+00:00
+- Link: https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
-- Strong signals: (none)
+- Strong signals: LockBit
 
 #### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, data_breach, phishing_social_eng, ransomware_extortion, zero_day
-- affected_industries: financial_services, government
-- affected_products: GitHub
+- threat_categories: apt_espionage, data_breach, ransomware_extortion, zero_day
+- actor_attribution: LockBit
+- affected_industries: critical_infrastructure, financial_services, government, manufacturing_industrial
+- affected_products: Anthropic/Claude, Azure, OpenAI/ChatGPT
+- tools_used: GitHub
 - urgency_signals: zero_day
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, phishing_social_eng, zero_day, data_breach, apt_espionage
-- affected_industries: financial_services, government
-- affected_products: GitHub
-- urgency_signals: zero_day
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .
-```
-
-#### Full body
-
-```
-DoorDash has disclosed a data breach impacting user information and stemming from an AI-assisted intrusion. The hack was discovered in November, but the attackers had access to DoorDash’s systems between October 22 and November 25. The incident impacted contact information such as names, email addresses, phone numbers, and delivery addresses. For Dashers, the affected information also includes the number of deliveries, the date of first delivery, and information on referral bonus amounts. The company underlines that the attackers did not access full bank account information, payment card details, government ID numbers, driver’s license numbers, or passwords. “Our investigation indicates unauthorized actors used automated AI tools to gain access. After identifying the incident, we responded immediately to contain it and quickly patched the affected systems. We’re continuing to monitor our systems,” DoorDash says in an incident notice . Advertisement. Scroll to continue reading. The breach affected users in the US, Australia, Canada, and New Zealand, but did not impact Deliveroo and Wolt. DoorDash notified law enforcement, engaged a cybersecurity firm to help with remediation, and is hardening its defenses against AI-powered attacks. “While we have no evidence the information has been used to cause harm to affected individuals, we always recommend people stay alert to phishing and suspicious activity. Be careful with emails, texts, and calls you weren’t expecting,” the company notes. DoorDash has notified the impacted users directly, but did not say how many people might have been affected. The company says it has no evidence to identify the threat actor behind it. SecurityWeek has emailed DoorDash for additional information on the data breach and will update this article if the company responds. Related: Acquia Data Breach Puts Customer Credentials at Risk Related: UK Advances Targeted Ransomware Payment Ban Related: Accenture Responds to INC Ransomware Group’s Data Theft Claims Related: Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million Written By Ionut Arghire Ionut Arghire is an international correspondent for SecurityWeek. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Ionut Arghire GitHub History Exposes Two Years of Chinese Espionage Orders Django Patches ‘Django4Shell’ Flaw Leading to RCE HPE Patches Critical Flaws in Central On-Premises Platform Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Mint Security Emerges From Stealth With $35 Million in Funding Chrome 158 Update Patches 229 Vulnerabilities Telegram, WhatsApp Urge Users to Immediately Update Older iPhones Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance Latest News British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday Acquia Data Breach Puts Customer Credentials at Risk JetBrains TeamCity Vulnerability Exploited One Day After Disclosure UK Advances Targeted Ransomware Payment Ban F5 Bets $700 Million on AI Agent Security With Zenity Deal Another Acronis Backup Plugin Zero-Day Exploited in Attacks Trending In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities GitHub History Exposes Two Years of Chinese Espionage Orders SAP Confirms Cyberattack, Source Code Reportedly Compromised DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk UK Advances Targeted Ransomware Payment Ban Accenture Responds to INC Ransomware Group’s Data Theft Claims Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing to stay informed on the la
-```
-
-#### Corroborating sources (1)
-
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: DoorDash User Information Compromised in AI-Assisted Attack
-  - Published: 2026-12-04T11:50:11+00:00
-  - Link: https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
-  - Summary: The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .
-
-### Cluster ae9345d6fe — score 8
-
-- Title: Acquia Data Breach Puts Customer Credentials at Risk
-- Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-04T11:34:01+00:00
-- Link: https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, data_breach, ransomware_extortion
-- affected_industries: government
-- affected_products: GitHub
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, data_breach, apt_espionage
-- affected_industries: government
-- affected_products: GitHub
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .
-```
-
-#### Full body
-
-```
-Acquia, which provides enterprises with a cloud platform for building and running Drupal websites, is urging customers to rotate their credentials after hackers may have stolen configuration data from their environments. The breach was discovered on November 21, but the malicious activity on the affected platforms and systems likely began on November 19, Acquia revealed in a series of incident updates . The company co-founded by Drupal creator Dries Buytaert immediately initiated incident response and, on November 22, it started temporarily taking services offline to remediate the attack. Live customer websites remained operational. The action impacted Cloud UI, Acquia AI, Acquia Source, Code Studio, Content Hub, and Web Governance, which were gradually brought online starting November 23. On November 27, the company identified renewed suspicious activity and suspended its restoration efforts for containment. The remediation resumed on November 28. Acquia warned that the attackers might have copied configuration data from its customers’ environments, including environment variables. Advertisement. Scroll to continue reading. As login information may have been included in the stolen configuration data, Acquia updated credentials across its services and revoked user-owned secret keys and API keys in Code Studio. It also prompted users to revoke and reissue credentials stored in their customer environments, reactivate pipelines, recreate Cloud IDEs and Cloud CD environments, and upgrade the Acquia DAM Drupal Module to version 1.1.21. By November 30, Acquia had restored major services and was working with its partners to update integrations. Some functions, however, were still unavailable as of December 2. The company says it traced the malicious activity to multiple IP addresses and urges users to block them and to reset credentials for third-party services connected to Acquia at the provider. It also urges customers to review provider access logs from November 19 and network traffic logs from November 16, implement least-access policies, and report any suspicious activity. The attack, Acquia says, was focused on credential harvesting from files (including secrets.settings.php and the nobackup directory), configurations, and databases. SAML private keys and certificates might have been affected as well. “Generate a new private key and certificate (do not reuse the old key). Register the new certificate with your certificate authority, confirm sign-in works, then delete the old key and certificate from your environment and from your certificate authority,” Acquia says. The company has published a comprehensive list of actions that customers should take in response to the incident. Related: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt Related: GitHub History Exposes Two Years of Chinese Espionage Orders Related: Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance Related: easyDNS Data Breach Impacts Customer Information Written By Ionut Arghire Ionut Arghire is an international correspondent for SecurityWeek. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Ionut Arghire GitHub History Exposes Two Years of Chinese Espionage Orders Django Patches ‘Django4Shell’ Flaw Leading to RCE HPE Patches Critical Flaws in Central On-Premises Platform Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Mint Security Emerges From Stealth With $35 Million in Funding Chrome 158 Update Patches 229 Vulnerabilities Telegram, WhatsApp Urge Users to Immediately Update Older iPhones Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance Latest News British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Industry Reactions to AI-Driven Encryption Warnings
-```
-
-#### Corroborating sources (1)
-
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Acquia Data Breach Puts Customer Credentials at Risk
-  - Published: 2026-12-04T11:34:01+00:00
-  - Link: https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
-  - Summary: The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .
-
-### Cluster 0e128722f8 — score 8
-
-- Title: Another Acronis Backup Plugin Zero-Day Exploited in Attacks
-- Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-04T08:02:45+00:00
-- Link: https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, apt_espionage, data_breach, ransomware_extortion, zero_day
-- affected_industries: government
-- affected_products: GitHub, cPanel
-- cve_ids: CVE-2026-87886, CVE-2026-87887
-- urgency_signals: actively_exploited, zero_day
 - content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: ransomware_extortion, zero_day, data_breach, apt_espionage, active_exploitation
-- affected_industries: government
-- affected_products: cPanel, GitHub
-- cve_ids: CVE-2026-87887, CVE-2026-87886
-- urgency_signals: actively_exploited, zero_day
+- threat_categories: ransomware_extortion, zero_day, data_breach, apt_espionage
+- actor_attribution: LockBit
+- affected_industries: financial_services, government, critical_infrastructure, manufacturing_industrial
+- affected_products: OpenAI/ChatGPT, Azure, Anthropic/Claude
+- tools_used: GitHub
+- urgency_signals: zero_day
 - content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .
+The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .
 ```
 
 #### Full body
 
 ```
-Acronis on Thursday rolled out emergency patches for a high-severity vulnerability in the Backup plugin for cPanel & WHM that has been exploited in the wild as a zero-day. Tracked as CVE-2026-87887 (CVSS score of 7.5), the security defect is described as an improper authorization issue that could lead to sensitive information disclosure. Acronis has not shared technical details on the flaw. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis warned . Per the advisory, the zero-day can be exploited by remote, unprivileged attackers. No user interaction is required, and attack complexity is low, but there is no impact on integrity or availability. Patches for the bug were included in Backup plugin version 1.9.3.1031 and Backup extension for Plesk version 1.8.12.659 for Linux. Plesk users should install the update manually if it does not show in the Plesk Extension Catalog yet. Backup plugin 1.9.4 releases through build 1.9.4.1022 are also affected, but Acronis is still working on patches for them. Until they are released, users are advised to downgrade to 1.9.3 to apply the available fixes as soon as possible. Advertisement. Scroll to continue reading. According to the company, users should also check for unexpected changes to protection plans and for unknown commands configured in Backup Options. On Thursday, the US cybersecurity agency CISA added CVE-2026-87887 to its Known Exploited Vulnerabilities ( KEV ) catalog, urging federal agencies to patch it by December 17, in line with BOD 26-04 requirements. This is the second zero-day Acronis has patched in the Backup plugin over the past three months. In September, it resolved CVE-2026-87886 , an insecure file permissions vulnerability leading to local privilege escalation, warning it had been exploited in the wild. Related: Django Patches ‘Django4Shell’ Flaw Leading to RCE Related: HPE Patches Critical Flaws in Central On-Premises Platform Related: Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Related: Chrome 158 Update Patches 229 Vulnerabilities Written By Ionut Arghire Ionut Arghire is an international correspondent for SecurityWeek. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Ionut Arghire GitHub History Exposes Two Years of Chinese Espionage Orders Django Patches ‘Django4Shell’ Flaw Leading to RCE HPE Patches Critical Flaws in Central On-Premises Platform Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections Mint Security Emerges From Stealth With $35 Million in Funding Chrome 158 Update Patches 229 Vulnerabilities Telegram, WhatsApp Urge Users to Immediately Update Older iPhones Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance Latest News British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk JetBrains TeamCity Vulnerability Exploited One Day After Disclosure UK Advances Targeted Ransomware Payment Ban F5 Bets $700 Million on AI Agent Security With Zenity Deal Trending In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities GitHub History Exposes Two Years of Chinese Espionage Orders SAP Confirms Cyberattack, Source Code Reportedly Compromised DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk UK Advances Targeted Ransomware Payment Ban Accenture Responds to INC Ransomware Group’s Data Theft Claims Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography Daily Briefing Newslett
+Houston-based NRG Energy has told the SEC that hackers stole company data, including the personal information of its customers and prospective customers. According to NRG, the compromised information may include names, addresses, and dates of birth. There is no evidence at this time that financial or other highly sensitive information has been stolen. “The Incident has not affected the Company’s power generation facilities or its ability to serve its customers,” the company said in a December 4 filing . NRG has not said how many people are affected by the cybersecurity incident. The company has informed law enforcement and regulators. It doesn’t expect the incident to have a material impact. NRG supplies electricity, natural gas, and smart home services to roughly 8 million customers in North America. Its brands include Reliant, Direct Energy, Green Mountain Energy, and Vivint. Advertisement. Scroll to continue reading. On November 30, a few days before NRG’s SEC disclosure, the LockBit ransomware group listed subsidiary Direct Energy on its leak website. The cybercrime group is threatening to publish stolen data on December 15. The listing on the LockBit site has no data samples, file details or other proof of a breach. NRG’s filing doesn’t mention ransomware or Direct Energy, and it’s unclear whether the two incidents are connected. SecurityWeek has reached out to NRG for clarifications and will update this article if the company responds. NRG is not the only Texas-based energy company to disclose a data breach in recent months. In October, CenterPoint Energy notified Texas authorities that the personal information of more than 1 million individuals had been compromised. Related : Mixpanel Resets Credentials in Response to Cyberattack Related : DoorDash User Information Compromised in AI-Assisted Attack Related : Acquia Data Breach Puts Customer Credentials at Risk Related : Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt Written By Eduard Kovacs Eduard Kovacs (@EduardKovacs) is senior managing editor at SecurityWeek. He worked as a high school IT teacher before starting a career in journalism in 2011. Eduard holds a bachelor’s degree in industrial informatics and a master’s degree in computer techniques applied in electrical engineering. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Eduard Kovacs Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday UK Advances Targeted Ransomware Payment Ban F5 Bets $700 Million on AI Agent Security With Zenity Deal Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography Accenture Responds to INC Ransomware Group’s Data Theft Claims Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round Latest News Method Security Hits $1.4 Billion Valuation With $140 Million Series B DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards Mixpanel Resets Credentials in Response to Cyberattack CISA Adds Exploited Azure API Management Vulnerability to KEV Critical PingIDM Vulnerabilities Exploited in Attacks OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 Microsoft Warns of Exploited Exchange Zero-Day British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead Trending Microsoft Warns of Exploited Exchange Zero-Day In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities SAP Confirms Cyberattack, Source Code Reportedly Compromised British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256 DoorDash User Information Compromised in AI-Assisted Attack GitHub History Exposes Two Years of Chinese Espionage Orders Telegram, WhatsA
 ```
 
 #### Corroborating sources (1)
 
 - **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Another Acronis Backup Plugin Zero-Day Exploited in Attacks
-  - Published: 2026-12-04T08:02:45+00:00
-  - Link: https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
-  - Summary: A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .
+  - Title: US Power Giant NRG Reveals Customer Data Theft
+  - Published: 2026-12-07T12:49:10+00:00
+  - Link: https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/
+  - Summary: The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .
 
-### Cluster 08824799e1 — score 8
+### Cluster 9c460436e6 — score 8
 
-- Title: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt
-- Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-03T16:51:28+00:00
-- Link: https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
+- Title: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2026-12-03T06:44:42+00:00
+- Link: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
-- Strong signals: (none)
+- Strong signals: CVE-2026-136858
 
 #### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, data_breach, ransomware_extortion
-- affected_industries: government, manufacturing_industrial
-- affected_products: Anthropic/Claude
-- tools_used: GitHub
-- content_type: incident_report
+- threat_categories: supply_chain
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-136858, CVE-2026-63077
+- urgency_signals: preauth_unauth
+- content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: ransomware_extortion, data_breach, apt_espionage
-- affected_industries: government, manufacturing_industrial
-- affected_products: Anthropic/Claude
-- tools_used: GitHub
-- content_type: incident_report
+- threat_categories: supply_chain
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-136858, CVE-2026-63077
+- urgency_signals: preauth_unauth
+- content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .
+JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. "If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server
 ```
 
 #### Full body
 
 ```
-Foxconn has confirmed a cyberattack affecting some of its systems after a cybercrime group claimed it stole gigabytes of data. Hon Hai Precision Industry, the Taiwanese electronics giant known internationally as Foxconn, disclosed the incident in a December 2 regulatory filing . “[Our security team] secured the compromised servers and patched the relevant security vulnerabilities. The team will continue to conduct thorough inspections and strengthen security protection measures,” the company said. “The company’s operations remain normal, with no material impact on its finances or business,” Foxconn stated. The filing does not say whether any information was stolen, but it does reference claims by a cybercrime group named WhiteArmor that it took 55GB of sensitive data. WhiteArmor listed Foxconn on its Tor-based leak website on November 29, claiming to hold over 30,000 files. According to the hackers, the stolen information includes over 200,000 job candidate records. Advertisement. Scroll to continue reading. The extortion group also claims to have nearly 20,000 supplier records, over 236,000 factory station-pass records, along with details on bidding sessions and employee vehicle records. An earlier version of the WhiteArmor listing put the data size at 12GB, but it has since been updated to 55GB. The hackers are asking for $15 million in Bitcoin, and a countdown timer on the site shows December 19 as the release date for the files. Sample files offered by the group appear to contain legitimate employee and recruitment records, though SecurityWeek could not independently confirm that the data was stolen from Foxconn. SecurityWeek has reached out to Foxconn for more details and will update this article if the company responds. In May, Foxconn said a cyberattack had affected several of its North American facilities. The Nitrogen ransomware group claimed responsibility for the attack, saying it stole 8TB of data. Related : Accenture Responds to INC Ransomware Group’s Data Theft Claims Related : Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million Related : Osaic Wealth Data Breach Affects 3.3 Million Individuals Written By Eduard Kovacs Eduard Kovacs (@EduardKovacs) is senior managing editor at SecurityWeek. He worked as a high school IT teacher before starting a career in journalism in 2011. Eduard holds a bachelor’s degree in industrial informatics and a master’s degree in computer techniques applied in electrical engineering. Daily Briefing Newsletter Subscribe to the SecurityWeek Email Briefing for the latest cybersecurity threats, trends, and expert insights. More from Eduard Kovacs Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography Accenture Responds to INC Ransomware Group’s Data Theft Claims Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round Osaic Wealth Data Breach Affects 3.3 Million Individuals Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC Hackers Exfiltrate Data From Japanese Power Giant JERA SAP Confirms Cyberattack, Source Code Reportedly Compromised Latest News British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Breach Puts Customer Credentials at Risk JetBrains TeamCity Vulnerability Exploited One Day After Disclosure UK Advances Targeted Ransomware Payment Ban F5 Bets $700 Million on AI Agent Security With Zenity Deal Trending In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities GitHub History Exposes Two Years of Chinese Espionage Orders SAP Confirms Cyberattack, Source Code Reportedly Compromised DoorDash User Information Compromised in AI-Assisted Attack Acquia Data Br
+Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication  Ravie Lakshmanan  Dec 03, 2026 DevOps / Vulnerability JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858 , carries a CVSS score of 9.1 out of a maximum of 10.0. "If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server over HTTP(S) to impersonate an existing authorized build agent," JetBrains said in an alert. "An attacker could intercept builds, access build secrets, and tamper with build results and artifacts." "A successful exploitation could displace a legitimate build agent and intercept builds assigned to it. This can expose credentials and other secrets passed to the agent. An attacker could also falsify build results or publish tampered artifacts. Downstream builds that consume those artifacts could execute attacker-supplied code." The attacker does not require authentication or a TeamCity user account, the company said. All TeamCity On-Premises versions are vulnerable to the flaw. It has been patched in versions 2026.1.7, 2026.2.3, and 2026.3. Customers are recommended to update their servers to one of the patched versions. JetBrains has also made a security patch plugin available for those who are unable to apply the update without restarting the TeamCity server. The plugin is available for TeamCity 2021.2 or later. No action is required for TeamCity Cloud users. As additional mitigation, the company is advising that users configure their reverse proxy to allow requests to /app/agents and its subpaths only from IP addresses where they expect legitimate build agents to originate. "Include the outbound addresses used by cloud agents and any NAT gateways they connect through," it noted. JetBrains also noted that there is no evidence of active exploitation of the flaw. It credited security researcher Jiawei Guo for responsibly disclosing the issue on November 24, 2026. The disclosure comes nearly four months after another critical vulnerability in the same product ( CVE-2026-63077 , CVSS score: 9.8), was weaponized in real-world attacks, according to the U.S. Cybersecurity and Infrastructure Security Agency (CISA). Update In a post shared on X, watchTowr said it's "already observing attempted exploitation of the latest JetBrains TeamCity Authentication Bypass, tracked as CVE-2026-136858," adding "exploitation requires the successful guess of an active build agent ID, but it's not a material barrier, as agents start at '1.'" "Successful exploitation allows an attacker to impersonate and take control over a build agent in as little as two HTTP requests, allowing them to intercept and see its builds, and secrets," watchTowr head of threat intelligence, Jake Knott, said in a statement. "The attackers we've captured so far trying their luck are trying to guess the ID numbers of long-running and commonly numbered build agents, which is the only real prerequisite for exploitation, and it’s not particularly hard, as they start at '1' and go upwards." The same attacker has been previously linked to successful exploitation of the PHP2Shell vulnerabilities against a Palo Alto Networks PAN-OS device in watchTowr's honeypot network, indicating that the attacker is going after high-impact vulnerabilities. "We recommend organizations update to the latest version where possible, or apply the security patch plugin released by JetBrains," Knott added. "If patching is not possible, restricting access to the '/app/agents/' endpoints is an effective mitigation." Found this article interesting? Follow us on Google News , Twitter and LinkedIn to read more exclusive content we post. SHARE      Tweet  Share  Share  Share SHARE  Authentication bypass , CI/CD Security , DevOps , JetBrains , Supply Chain Security , Vulner
 ```
 
 #### Corroborating sources (1)
 
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt
-  - Published: 2026-12-03T16:51:28+00:00
-  - Link: https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
-  - Summary: The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+  - Published: 2026-12-03T06:44:42+00:00
+  - Link: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
+  - Summary: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. "If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server
 
 ### Cluster 4f1a92a151 — score 8
 
@@ -3196,18 +3239,18 @@ Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
-- threat_categories: data_breach, phishing_social_eng
+- threat_categories: data_breach, phishing_social_eng, ransomware_extortion
 - actor_attribution: Black Basta
 - affected_industries: financial_services, telecommunications
-- affected_products: Anthropic/Claude, PyPI
+- affected_products: Anthropic/Claude, Microsoft 365, PyPI
 - content_type: incident_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: phishing_social_eng, data_breach
+- threat_categories: ransomware_extortion, phishing_social_eng, data_breach
 - actor_attribution: Black Basta
 - affected_industries: financial_services, telecommunications
-- affected_products: PyPI, Anthropic/Claude
+- affected_products: PyPI, Microsoft 365, Anthropic/Claude
 - content_type: incident_report
 - confidence_tier: tier_4_news
 
@@ -3220,7 +3263,7 @@ Food delivery giant DoorDash said customer contact details and some delivery inf
 #### Full body
 
 ```
-Infosecurity Magazine Home » News » DoorDash Hit by AI Attack, Customer Data Breached DoorDash Hit by AI Attack, Customer Data Breached News 4 December 2026 Written by James Coker Deputy Editor , Infosecurity Magazine Follow @ReporterCoker Food delivery giant DoorDash has been hit by an AI-enabled cyber-attack, resulting in customer data being compromised. The company revealed in an update on December 3 that the vast majority of impacted data was customer contact information, such as names, email addresses, phone numbers and delivery addresses or drop-off locations. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed,” DoorDash wrote. No “full” bank account information, payment card information or passwords were accessed by the attackers, the firm confirmed. No details have been provided on the number of customers whose data has been affected by the incident. Customers have been advised to be alert to phishing and other scam activity involving their data. Law enforcement has been informed of the data breach and DoorDash has engaged a cybersecurity company to assist with its response. The incident took place in November, although an exact timeframe was not provided AI Used to Compromise DoorDash Systems DoorDash said it found signs that attackers used automated tools to gain access to its systems. The online delivery service added that it has contained the incident and patched the affected systems – suggesting initial access was achieved via a compromised vulnerability. “AI is changing how attacks happen and how companies defend against them. We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure,” the company wrote. DoorDash added that it has no evidence to indicate the identity or motive of the unauthorized actors. DoorDash services are available in over 40 countries worldwide, including the US, Canada, Australia, and New Zealand. It expanded its reach to the UK in 2026 after acquiring food delivery firm Deliveroo in 2025. The firm reportedly holds a 56-65% share of the US food delivery market. You may also like DoorDash Confirms Data Breach Exposing Customer Personal Information News 18 November 2025 A Big Problem for Small Business: Why Companies of All Sizes must be Cybercrime Savvy Opinion 7 February 2017 Barts Health Seeks High Court Ban After Oracle EBS Breach News 8 December 2025 Southern Water Confirms Data Breach Following Black Basta Claims News 25 January 2024 Outbound Email Errors Cause 93% Increase in Breaches News 16 September 2020 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice NSA Calls for “Immediate” Transition to Post-Quantum Cryptography News 3 December 2026 1 Top 10 Cyber-Attacks of 2026 News Feature 3 December 2026 2 FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools News 1 December 2026 3 CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes News 2 December 2026 4 FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis News 2 December 2026 5 DevGating PyPI Malware Hides Until it Reaches Developers News 2 December 2026 6 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 1 FIFA Confirms Cyber-Attack, Personal and Business Information Compromised News 27 November 2026 2 Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors News 1 December 2026 3 The AI Exploit Race: Preparing for Faster Threats and Tougher Regulation Webinar 15:00 — 16:00, 2 December 2026 4 CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework News 27 November 2026 5 New Balance Japan Discloses Cyber Incident Affecting Online Store Customers News 30 November 2026 6 The AI Exploit Race: Preparing for Faster Threats and Tougher Regulation Webinar 15:00 — 16:00
+Infosecurity Magazine Home » News » DoorDash Hit by AI Attack, Customer Data Breached DoorDash Hit by AI Attack, Customer Data Breached News 4 December 2026 Written by James Coker Deputy Editor , Infosecurity Magazine Follow @ReporterCoker Food delivery giant DoorDash has been hit by an AI-enabled cyber-attack, resulting in customer data being compromised. The company revealed in an update on December 3 that the vast majority of impacted data was customer contact information, such as names, email addresses, phone numbers and delivery addresses or drop-off locations. “For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding certain referral bonus amounts may have been accessed,” DoorDash wrote. No “full” bank account information, payment card information or passwords were accessed by the attackers, the firm confirmed. No details have been provided on the number of customers whose data has been affected by the incident. Customers have been advised to be alert to phishing and other scam activity involving their data. Law enforcement has been informed of the data breach and DoorDash has engaged a cybersecurity company to assist with its response. The incident took place in November, although an exact timeframe was not provided AI Used to Compromise DoorDash Systems DoorDash said it found signs that attackers used automated tools to gain access to its systems. The online delivery service added that it has contained the incident and patched the affected systems – suggesting initial access was achieved via a compromised vulnerability. “AI is changing how attacks happen and how companies defend against them. We were already using AI to find and fix vulnerabilities, and we’re expanding that work and applying lessons from this incident to help make our systems more secure,” the company wrote. DoorDash added that it has no evidence to indicate the identity or motive of the unauthorized actors. DoorDash services are available in over 40 countries worldwide, including the US, Canada, Australia, and New Zealand. It expanded its reach to the UK in 2026 after acquiring food delivery firm Deliveroo in 2025. The firm reportedly holds a 56-65% share of the US food delivery market. You may also like DoorDash Confirms Data Breach Exposing Customer Personal Information News 18 November 2025 A Big Problem for Small Business: Why Companies of All Sizes must be Cybercrime Savvy Opinion 7 February 2017 Barts Health Seeks High Court Ban After Oracle EBS Breach News 8 December 2025 Southern Water Confirms Data Breach Following Black Basta Claims News 25 January 2024 Outbound Email Errors Cause 93% Increase in Breaches News 16 September 2020 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice Top 10 Cyber-Attacks of 2026 News Feature 3 December 2026 1 Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot News 4 December 2026 2 NSA Calls for “Immediate” Transition to Post-Quantum Cryptography News 3 December 2026 3 DevGating PyPI Malware Hides Until it Reaches Developers News 2 December 2026 4 CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes News 2 December 2026 5 FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools News 1 December 2026 6 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework News 26 November 2026 1 Experts Urge Firms to Continue PQC Transition Amid Anthropic Rumors News 1 December 2026 2 UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms News 3 December 2026 3 NSA Calls for “Immediate” Transition to Post-Quantum Cryptography News 3 December 2026 4 The AI Exploit Race: Preparing for Faster Threats and Tougher Regulation Webinar 15:00 — 16:00, 2 December 2026 5 New Balance Japan Discloses Cyber Incident Affecting Online Store Customers News 30 November 2026 6 The AI Exploit Race: Preparing for Faster Threats and Tougher Regulation Webinar 15:00 — 16:00, 2 De
 ```
 
 #### Corroborating sources (1)
@@ -3265,7 +3308,7 @@ Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increas
 #### Full body
 
 ```
-Infosecurity Magazine Home » News » Ransomware Attacks Hit Record Monthly High in November Ransomware Attacks Hit Record Monthly High in November News 3 December 2026 Written by James Coker Deputy Editor , Infosecurity Magazine Follow @ReporterCoker Ransomware attacks hit their highest ever monthly volume in November, overtaking the previous record set in October 2026, a new analysis by Comparitech has found. The researchers recorded 1122 claimed attacks in November, which represents a 7.4% rise on the 1040 attacks listed by ransomware groups in October. Of the 1122 claimed attacks, 74 have so far been confirmed by the victim organizations. Commenting on the findings, Rebecca Moody, head of data research at Comparitech, warned that there are no signs that the growth in ransomware attacks is abating. “As we head into the final month of the year, we already know that 2026 is going to be a record-breaking year for ransomware, but by just how big a margin remains to be seen. In just over a day, December has already seen over 120 claims from ransomware groups, including 31 named victims from N0n and 34 from The Gentlemen," she said. Read now: Q3 2026 Sets New Record for Ransomware Attacks Number of confirmed and unconfirmed ransomware attacks from January 2024 to November 2026. Source: Comparitech There was a significant jump in attacks affecting healthcare organizations during the month. This was comprised of an 8% month-on-month rise on attacks on healthcare providers and a 41% growth in attacks on healthcare businesses – companies operating in the health sector but not offering direct care. N0n Emerges as Most Active Ransomware Group The report , published on December 2, found that ransomware group N0n claimed the most ransomware attacks in November, at 124, overtaking Qilin and The Gentlemen who had dominated the preceding months . N0n is a relatively new ransomware group, which was first observed in September. The Comparitech researchers revealed that N0n actually made a total of 180 claims in the month, but have only named victims in 124 of those at the time of writing. “N0n tends to tease the release of a victim with a post that includes the victim’s industry and country location a week before it publishes the company’s full name. This is likely to put pressure on the victim to pay up before the full name and data is released. For example, on November 11 it posted an unnamed victim as “fashion and home retail · United Kingdom” before releasing the full name (Next plc) a week later,” they explained. The Gentlemen claimed the second highest number of attacks in November, at 116, which is an 18% drop compared with October. The actor also had the highest number of confirmed attacks, with victims including German manufacturer Sielke, Danish technology company MailMak A/S and Japanese technology company Eicoh Co., Ltd. In third place was INC with 82 attacks, up by 183% from October. Inc was followed by Qilin with 78 claimed attacks, which was a significant 40% decline compared to the previous month. A number of new ransomware groups also claimed attacks in November. These included PixelLeaks (43), Soul (29), Aoqin (20), Inception (14) and Curious Worm (13). Moody commented: “N0n's rapid entry into the threat landscape demonstrates how AI is enabling groups (new and old) to escalate their operations to an entirely different level. Groups are able to exploit vulnerabilities, find leaked credentials, and send phishing emails in next to no time.” You may also like Over 500 Critical Infrastructure Organizations Hit by Medusa Ransomware News 19 August 2026 Ransomware Surges in July After Q2 Lull News 7 August 2026 Medusa Ransomware Claims 40+ Victims in 2025, Confirmed Healthcare Attacks News 7 March 2025 14 Million Patients Impacted by US Healthcare Data Breaches in 2024 News 24 September 2024 Healthcare Hit by a Fifth of Ransomware Incidents News 21 August 2024 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice N
+Infosecurity Magazine Home » News » Ransomware Attacks Hit Record Monthly High in November Ransomware Attacks Hit Record Monthly High in November News 3 December 2026 Written by James Coker Deputy Editor , Infosecurity Magazine Follow @ReporterCoker Ransomware attacks hit their highest ever monthly volume in November, overtaking the previous record set in October 2026, a new analysis by Comparitech has found. The researchers recorded 1122 claimed attacks in November, which represents a 7.4% rise on the 1040 attacks listed by ransomware groups in October. Of the 1122 claimed attacks, 74 have so far been confirmed by the victim organizations. Commenting on the findings, Rebecca Moody, head of data research at Comparitech, warned that there are no signs that the growth in ransomware attacks is abating. “As we head into the final month of the year, we already know that 2026 is going to be a record-breaking year for ransomware, but by just how big a margin remains to be seen. In just over a day, December has already seen over 120 claims from ransomware groups, including 31 named victims from N0n and 34 from The Gentlemen," she said. Read now: Q3 2026 Sets New Record for Ransomware Attacks Number of confirmed and unconfirmed ransomware attacks from January 2024 to November 2026. Source: Comparitech There was a significant jump in attacks affecting healthcare organizations during the month. This was comprised of an 8% month-on-month rise on attacks on healthcare providers and a 41% growth in attacks on healthcare businesses – companies operating in the health sector but not offering direct care. N0n Emerges as Most Active Ransomware Group The report , published on December 2, found that ransomware group N0n claimed the most ransomware attacks in November, at 124, overtaking Qilin and The Gentlemen who had dominated the preceding months . N0n is a relatively new ransomware group, which was first observed in September. The Comparitech researchers revealed that N0n actually made a total of 180 claims in the month, but have only named victims in 124 of those at the time of writing. “N0n tends to tease the release of a victim with a post that includes the victim’s industry and country location a week before it publishes the company’s full name. This is likely to put pressure on the victim to pay up before the full name and data is released. For example, on November 11 it posted an unnamed victim as “fashion and home retail · United Kingdom” before releasing the full name (Next plc) a week later,” they explained. The Gentlemen claimed the second highest number of attacks in November, at 116, which is an 18% drop compared with October. The actor also had the highest number of confirmed attacks, with victims including German manufacturer Sielke, Danish technology company MailMak A/S and Japanese technology company Eicoh Co., Ltd. In third place was INC with 82 attacks, up by 183% from October. Inc was followed by Qilin with 78 claimed attacks, which was a significant 40% decline compared to the previous month. A number of new ransomware groups also claimed attacks in November. These included PixelLeaks (43), Soul (29), Aoqin (20), Inception (14) and Curious Worm (13). Moody commented: “N0n's rapid entry into the threat landscape demonstrates how AI is enabling groups (new and old) to escalate their operations to an entirely different level. Groups are able to exploit vulnerabilities, find leaked credentials, and send phishing emails in next to no time.” You may also like Over 500 Critical Infrastructure Organizations Hit by Medusa Ransomware News 19 August 2026 Ransomware Surges in July After Q2 Lull News 7 August 2026 Medusa Ransomware Claims 40+ Victims in 2025, Confirmed Healthcare Attacks News 7 March 2025 14 Million Patients Impacted by US Healthcare Data Breaches in 2024 News 24 September 2024 Healthcare Hit by a Fifth of Ransomware Incidents News 21 August 2024 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice T
 ```
 
 #### Corroborating sources (1)
@@ -3276,95 +3319,48 @@ Infosecurity Magazine Home » News » Ransomware Attacks Hit Record Monthly High
   - Link: https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/
   - Summary: Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group
 
-### Cluster 778454467f — score 8
+### Cluster b6e786106d — score 8
 
-- Title: AI-Linked Attack on College Board Disrupts Financial Aid Applications
-- Source: Infosecurity Magazine (cyber_news_breach_reporting)
-- Published: 2026-11-30T11:00:00+00:00
-- Link: https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/
+- Title: Four AWS containment workflows that run on one analyst approval
+- Source: Elastic Security Labs (detection_response_operations)
+- Published: 2026-12-04T15:30:00+00:00
+- Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
-- Strong signals: (none)
+- Strong signals: AWS
 
 #### Cluster taxonomy (union across members)
-- threat_categories: data_breach
-- affected_industries: education, financial_services, government, telecommunications
-- affected_products: PyPI
-- content_type: incident_report
-- confidence_tier: tier_4_news
+- affected_products: AWS
+- urgency_signals: preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_2_operator
 
 #### Primary article taxonomy
-- threat_categories: data_breach
-- affected_industries: financial_services, government, telecommunications, education
-- affected_products: PyPI
-- content_type: incident_report
-- confidence_tier: tier_4_news
+- affected_products: AWS
+- urgency_signals: preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_2_operator
 
 #### Summary
 
 ```
-College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid
+AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
 ```
 
 #### Full body
 
 ```
-Infosecurity Magazine Home » News » AI-Linked Attack on College Board Disrupts Financial Aid Applications AI-Linked Attack on College Board Disrupts Financial Aid Applications News 30 November 2026 Written by James Coker Deputy Editor , Infosecurity Magazine Follow @ReporterCoker A US non-profit responsible for administering college admission tests has been hit by a cyber-incident that involved the use of “sophisticated AI tools.” College Board revealed in an update on November 29 that unauthorized access was gained to the systems used by students and professionals to create new College Board accounts and submit applications for financial aid. “This access allowed the actors to access basic account information for a subset of users and to initiate password resets in some cases,” College Board confirmed. Accounts in which unauthorized activity has been detected have been disabled. There is currently no evidence that the hackers gained access to the body’s repository of test scores and content, although the investigation is ongoing in coordination with federal law enforcement authorities. College Board said it has temporarily disabled the creation of new accounts, while existing users can still access their accounts with reduced functionality. Such accounts are used by high school students for functions such as registering for exams and viewing and sending test scores. The College Scholarship Service Profile (CSS) Profile, used by students to apply for federal financial aid to attend college, is temporarily unavailable. Additional security measures for all online accounts have been implemented by College Board. All users will be required to reset their passwords. Going forward they will be prompted to enter a one-time security code sent to them by email or text message in addition to their password. The incident has occurred at a critical time for US college applications, with key deadlines and decisions usually taking place between November to February for the next academic year. College Board administers a range of exams and tools used by high school students to earn college places. These include the SAT and Advanced Placement exams. Its services reach more than seven million students every year. Attackers Leveraged AI Tools Used in Other Cyber Incidents AI tools “that have recently been leveraged to gain access to the systems of other major institutions worldwide” were deployed in the incident, according to College Board. No further details have been provided on the type of AI tool that may have been used, or the possible threat actors involved. Agentic Offensive Frameworks (AOFs), like ARTEX, have been extensively used in cyber-attacks over recent months. ARTEX has been linked to several high-profile attacks impacting the European Commission , South Korean financial services and ConnectWise cloud services . You may also like Half of Security Leaders Report Sensitive Data Exposure Through AI Tools News 6 November 2026 India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses News 5 November 2026 Employees Are Misusing AI tools at Work: Making ROI Hard to Measure and Risking Data Leaks Opinion 22 July 2026 Fifteen JetBrains Marketplace Plugins Found Stealing API Keys News 17 June 2026 AI Attacks Surge as Microsoft Process 100 Trillion Signals Daily News 16 October 2025 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice NSA Calls for “Immediate” Transition to Post-Quantum Cryptography News 3 December 2026 1 Top 10 Cyber-Attacks of 2026 News Feature 3 December 2026 2 FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools News 1 December 2026 3 CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes News 2 December 2026 4 FCA Chief Warns UK Financial Sector Not Ready for Cyber Crisis News 2 December 2026 5 DevGating PyPI Malware Hides Until it Reaches Developers News 2 December 2026 6 Chinese, North Korean Hackers Adopt ARTEX AI Offensive Frame
+Blog Four AWS containment workflows that run on one analyst approval AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change. December 04, 2026 Bryan Porras Blanch Tal Borenstein Cloud Security AI & Automation Integrations & Tools Jump to Share Elastic Workflows now signs its own AWS API requests. One step, aws.request , reaches AWS Identity and Access Management (IAM), Amazon Elastic Compute Cloud (EC2), Amazon Simple Storage Service (S3), AWS CloudTrail, Amazon CloudWatch Logs , Amazon GuardDuty, and AWS Security Hub in Elastic 9.7, with no AWS Lambda function to deploy or maintain. We used it to publish four AWS remediation workflows in the Elastic Workflows Template Library: Deactivate a compromised IAM access key. Quarantine an EC2 network interface. Restart a stopped CloudTrail. Apply all four S3 Block Public Access controls. Each one pulls its target from the alert and shows an analyst the exact action against current AWS state. Nothing changes until that analyst approves the action. The workflow then reads the target back from AWS, and the execution fails if the state is wrong. Key takeaways Elastic Security alerts can supply AWS resource context directly to a remediation workflow. A human-in-the-loop (HITL) gate keeps an analyst in control before a consequential cloud change. A dedicated, least-privilege connector limits what each workflow can modify. Approved mutations are followed by AWS read-back and explicit verification. Across IAM, EC2, CloudTrail, and S3, invalid targets and unsuccessful verification fail visibly instead of appearing as successful remediation. The AWS connector signs any AWS API call Until now, getting a workflow in Elastic Workflows to act in AWS meant one of two things: We had a connector for that specific service, like Lambda or CloudWatch. Or you deployed a Lambda function in your own account to make the call for you. The second option works, but it’s one more piece of code to deploy and secure, as well as maintain, before the workflow can do anything. The reason is request authentication; that is, AWS API requests made with IAM credentials must be signed with AWS Signature Version 4 (SigV4), using the credentials, request contents, and current time. An unauthenticated HTTP session cannot do that for you. The new AWS connector works by letting you store a valid AWS access key ID and secret access key once, and every request a workflow sends through the connector is signed for you. It isn't tied to one service; IAM, EC2, S3, CloudTrail, CloudWatch Logs, Security Hub, GuardDuty, or other AWS service APIs can be called through the same connector. To set it up, create an AWS connector in Kibana and paste in the keys. The Test button sends an AWS Security Token Service (STS) API call for GetCallerIdentity ( basically, AWS Who am I? ), so you know that the keys work before any workflow runs: Successful test execution of the AWS connector in Kibana showing STS GetCallerIdentity verification. In Workflows, the connector is a single step , aws.request , and it’s available starting with Elastic 9.7. The step is built in, so there’s nothing else to install or deploy. How do I call an AWS API from Workflows? You describe the AWS call in YAML, as an aws.request step in your workflow. If you’re new to Workflows, you can start with Building automation with Elastic Workflows . The step builds the URL and signs the request, and then it sends it. You can set the following fields: service : The AWS service, as it appears in its hostname; for example, iam , ec2 , s3 , or logs . region : For example, us-east-1 . Leave it out for global services, like IAM. method : GET (the default), POST , PUT , PATCH , DELETE , or HEAD . path : The request path. It defaults to / . query : Query string parameters. headers : Extra headers, such as
 ```
 
 #### Corroborating sources (1)
 
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - Title: AI-Linked Attack on College Board Disrupts Financial Aid Applications
-  - Published: 2026-11-30T11:00:00+00:00
-  - Link: https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/
-  - Summary: College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid
-
-### Cluster d0b7674c24 — score 8
-
-- Title: Boston Scientific Notifies Customers About Personal Data Breach
-- Source: Infosecurity Magazine (cyber_news_breach_reporting)
-- Published: 2026-11-30T10:00:00+00:00
-- Link: https://www.infosecurity-magazine.com/news/boston-scientific-customers/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: data_breach, phishing_social_eng, ransomware_extortion
-- actor_attribution: ShinyHunters
-- affected_industries: government, healthcare, manufacturing_industrial
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, phishing_social_eng, data_breach
-- actor_attribution: ShinyHunters
-- affected_industries: healthcare, government, manufacturing_industrial
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack
-```
-
-#### Full body
-
-```
-Infosecurity Magazine Home » News » Boston Scientific Notifies Customers About Personal Data Breach Boston Scientific Notifies Customers About Personal Data Breach News 30 November 2026 Written by Phil Muncaster UK / EMEA News Reporter , Infosecurity Magazine Email Phil Follow @philmuncaster A major medical device manufacturer has disclosed a customer data breach that occurred earlier in 2026, with a notification letter published following a six-month investigation into the incident. Boston Scientific said it first became aware of the incident on May 12, when its incident response processes were triggered and the firm began an investigation in concert with its cybersecurity partners. “Our investigation determined that the unauthorized parties gained access to certain cloud-based IT business applications through social engineering ( vishing ) tactics and downloaded data between May 7 and May 12, 2026,” it explained in a breach notification posted by California’s attorney general. “Social engineering is a growing trend of cyber-attacks across the globe that includes tricking individuals into providing their log-in credentials, such as calling and pretending to be a customer or member of the IT department. ” Read more on medtech breaches: Iran Claims Massive Cyber-Attack on MedTech Firm Stryker The Massachusetts-headquartered firm said its operations, manufacturing, ordering and distribution processes were not affected and nor was its ability to serve patients and healthcare providers. There also was no impact on the operation or safety of Boston Scientific products or medical devices. However, the personal information of over 117,000 individuals was taken in the incident. According to a filing with the Texas attorney general, it included: names, addresses, dates of birth, Social Security numbers, government-issued ID numbers (eg passport, state ID card), medical information, and health insurance information. Boston Scientific claimed to have taken “prompt action to contain and investigate the incident, identify the affected systems and data, and notify and cooperate with law enforcement.” However, its notification letter wasn’t published to the Texas attorney general’s website until November 19, over six months after the incident was first discovered. Another Medtech Victim This is the second reported cybersecurity incident to affect Boston Scientific this year. The medical device maker said it identified an incident impacting “certain information technology systems” on August 25, resulting in “a network outage and disruption to the company’s operations.” It added at the time: “The incident has impacted access to certain operating systems and business applications, including the ability to process and ship customer orders.” Boston Scientific is one of the world’s largest manufacturers of medical devices, boasting 59,000 staff, a commercial presence in 127 countries and net sales of around $20bn. The firm claims that its products help treat over 48 million patients every year. It’s an industry which threat actors have singled out a number of times this year. Most notable was a cyber-attack on Stryker by alleged Iranian hackers which led to a company-wide office shutdown after they hijacked an Intune account to wipe a large number of enrolled devices. In August, healthcare distribution giant McKesson revealed it was investigating an incident “involving third-party applications and unauthorized access and exfiltration of data.” Notorious extortion group ShinyHunters claimed responsibility. You may also like Boston Scientific Reveals Global Disruption After Cyber Incident News 27 August 2026 Iran Claims Massive Cyber-Attack on MedTech Firm Stryker News 12 March 2026 A Quarter of Healthcare Organizations Report Medical Device Cyber-Attacks News 29 April 2026 Heartland takes US$12.6m hit for breach News 8 May 2009 Someone’s got to pay Magazine Feature 1 July 2008 What’s Hot on Infosecurity Magazine? Read Shared Watched Editor's Choice
-```
-
-#### Corroborating sources (1)
-
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - Title: Boston Scientific Notifies Customers About Personal Data Breach
-  - Published: 2026-11-30T10:00:00+00:00
-  - Link: https://www.infosecurity-magazine.com/news/boston-scientific-customers/
-  - Summary: Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack
+- **Elastic Security Labs** (detection_response_operations)
+  - Title: Four AWS containment workflows that run on one analyst approval
+  - Published: 2026-12-04T15:30:00+00:00
+  - Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
+  - Summary: AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
 
 ### Cluster d72e8c9c7d — score 8
 
