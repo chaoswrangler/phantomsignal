@@ -25,7 +25,7 @@
 
   let S = null; // site.json
   let M = null; // market.json
-  const state = { lens: "seller", vendor: null, kev: null, pq: "", pf: "all", q: "", threat: null, industry: null, cohort: null, theme: null, limit: 60, deskTab: "segment", off: new Set(), sel: 0 };
+  const state = { win: 7, lens: "seller", vendor: null, kev: null, pq: "", pf: "all", q: "", threat: null, industry: null, cohort: null, theme: null, limit: 60, deskTab: "segment", off: new Set(), sel: 0 };
 
   function toast(msg) { const t = $("#toast"); t.textContent = msg; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 1800); }
   async function copy(text) {
@@ -34,6 +34,49 @@
   }
   const head = (n, label, title, sub, meta = "") => `
     <div class="head"><div class="idx"><i>${n}</i>${esc(label)}</div><h2>${esc(title)}</h2>${sub ? `<p>${sub}</p>` : ""}${meta ? `<div class="meta">${meta}</div>` : ""}</div>`;
+
+  /* ------------------------------------------------------------------ lookback window */
+  const WIN_LABEL = { 1: "24 hours", 7: "7 days", 30: "30 days" };
+  const WI = () => (S.windows && S.windows[state.win]) || { ids: S.items.map((i) => i.id), top: S.top, threat_counts: {}, industry_counts: {} };
+  let _wc = {};
+  function winItems() {
+    if (_wc.k === state.win) return _wc.v;
+    const set = new Set(WI().ids);
+    _wc = { k: state.win, v: S.items.filter((i) => set.has(i.id)) };
+    return _wc.v;
+  }
+  const winTop = () => WI().top || [];
+  const winLabel = () => WIN_LABEL[state.win] || `${state.win} days`;
+  const winCut = () => Date.now() - state.win * 864e5;
+  const inWin = (iso) => new Date(iso).getTime() >= winCut();
+  const mStories = () => (M ? M.stories.filter((x) => inWin(x.first_seen)) : []);
+  function mKpis() {
+    const ss = mStories(), c = (t) => ss.filter((x) => x.type === t);
+    const sum = (arr) => arr.reduce((a, x) => a + (x.amount_musd || 0), 0);
+    return { deals: c("acquisition").length, deal_value: sum(c("acquisition")), rounds: c("funding").length, raised: sum(c("funding")),
+      earnings: c("earnings").length + c("stock").length, launches: c("product").length, incidents: c("incident").length, stories: ss.length };
+  }
+  function setWin(w) {
+    state.win = w; _wc = {};
+    try { localStorage.setItem("ps-win", String(w)); } catch (e) { /* storage unavailable */ }
+    frameWin(); route();
+  }
+
+  /* ------------------------------------------------------------------ tiles */
+  const ICONS = {
+    pulse: '<path d="M3 12h4l2-6 4 12 2-6h6"/>', alert: '<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17v.5"/>',
+    layers: '<path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/>', spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
+    dollar: '<path d="M12 3v18"/><path d="M17 7.5C17 5.6 14.8 5 12 5s-5 1-5 3 2 2.6 5 3.2 5 1.4 5 3.4-2.2 3.4-5 3.4-5-.8-5-2.6"/>',
+    merge: '<circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5v7M8.5 6c5 0 7 2 7 6"/>',
+    rocket: '<path d="M5 19c1-3 3-5 5-6M14 4c4 0 6 2 6 6-3 4-6 6-9 7l-4-4c1-3 3-6 7-9z"/><circle cx="14.5" cy="9.5" r="1.5"/>',
+    chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14c2.4.2 4 1.8 4.5 4.5"/>',
+    shield: '<path d="M12 3 4 6v6c0 4.5 3.4 7.8 8 9 4.6-1.2 8-4.5 8-9V6l-8-3z"/>', filter: '<path d="M3 5h18l-7 8v6l-4 1v-7L3 5z"/>',
+    check: '<path d="m4 12 5 5L20 6"/>', mic: '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
+  };
+  const icon = (k) => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICONS[k] || ICONS.pulse}</svg>`;
+  const tile = (ic, label, value, ctx = "", ctxCls = "") =>
+    `<div class="tile">${icon(ic)}<small>${esc(label)}</small><b>${value}</b>${ctx ? `<em class="${ctxCls}">${ctx}</em>` : ""}</div>`;
 
   /* ------------------------------------------------------------------ data helpers */
   const byId = () => Object.fromEntries(S.items.map((i) => [i.id, i]));
@@ -55,13 +98,27 @@
     const ageH = (Date.now() - gen) / 36e5;
     $("#ro-data").innerHTML = `<i class="dot ${ageH > 3 ? "stale" : ""}"></i>${ageH > 3 ? "STALE" : "FRESH"}`;
     $("#ro-upd").textContent = fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
-    $("#ro-win").textContent = `LAST ${S.lookback_days} DAYS`;
+    frameWin();
+    const menu = (open) => { $("#snap-menu").classList.toggle("on", open); $("#snap-btn").setAttribute("aria-expanded", String(open)); };
+    $("#snap-btn").onclick = (e) => { e.stopPropagation(); menu(!$("#snap-menu").classList.contains("on")); };
+    $("#snap-menu").onclick = (e) => e.stopPropagation();
+    document.addEventListener("click", () => menu(false));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") menu(false); });
+    $$("#snap-menu button").forEach((b) => b.onclick = () => { menu(false); EXPORTS[b.dataset.x](); });
     $("#ro-src").textContent = `${S.sources.ok}/${S.sources.total} OK`;
-    $("#ro-items").textContent = `${S.items.length} SIGNALS`;
+
     const tick = () => { $("#ro-clock").textContent = new Date().toLocaleTimeString("en-US", { hour12: false }); };
     tick(); setInterval(tick, 1000);
-    $("#bar-main").textContent = `CTI · ${S.items.length} deduplicated signals · ${S.themes.length} themes · live from ${S.sources.total} sources`;
-    $("#rail-fill").innerHTML = `SIG ${S.items.length}<br>THM ${S.themes.length}<br>SRC ${S.sources.ok}/${S.sources.total}${M ? `<br>MKT ${M.stories.length}` : ""}`;
+
+  }
+
+  function frameWin() {
+    $("#ro-win").innerHTML = Object.entries(WIN_LABEL).map(([w, l]) => `<button class="wbtn ${+w === state.win ? "on" : ""}" data-w="${w}" title="Show the last ${l}">${w === "1" ? "24H" : `${w}D`}</button>`).join("");
+    $$("#ro-win .wbtn").forEach((b) => b.onclick = () => setWin(+b.dataset.w));
+    const n = winItems().length;
+    $("#ro-items").textContent = `${n} SIGNALS`;
+    $("#bar-main").textContent = `CTI · last ${winLabel()} · ${n} deduplicated signals · ${S.themes.length} themes · ${S.sources.total} sources`;
+    $("#rail-fill").innerHTML = `WIN ${state.win === 1 ? "24H" : state.win + "D"}<br>SIG ${n}<br>THM ${S.themes.length}<br>SRC ${S.sources.ok}/${S.sources.total}${M ? `<br>MKT ${mStories().length}` : ""}`;
   }
 
   /* ------------------------------------------------------------------ 01 brief */
@@ -71,21 +128,26 @@
     const wkAgo = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
     const kwk = kr.filter((k) => (k.added || "") >= wkAgo);
     if (kwk.length) {
-      const due = kwk.slice().sort((a, b) => (a.due || "").localeCompare(b.due || ""))[0];
+      const today = new Date().toISOString().slice(0, 10);
+      const upcoming = kwk.filter((k) => (k.due || "") >= today).sort((a, b) => a.due.localeCompare(b.due));
+      const pastDue = kwk.filter((k) => (k.due || "") < today).length;
       const vendors = [...new Set(kwk.map((k) => k.vendor))].slice(0, 4);
-      const inFeed = S.items.filter((i) => i.kev && (i.kev.added || "") >= wkAgo).length;
+      const inFeed = winItems().filter((i) => i.kev && (i.kev.added || "") >= wkAgo).length;
       rows.push({ stat: kwk.length, sl: "added to CISA's Known Exploited list this week",
         h: `Confirmed exploitation: ${vendors.join(", ")}`,
-        b: `${kwk.slice(0, 4).map((k) => `${k.cve} (${k.vendor} ${k.product})`).join("; ")}${kwk.length > 4 ? "…" : ""}. Earliest federal deadline: ${due.cve}, due ${fmtDay(due.due)}.${inFeed ? ` ${plural(inFeed, "story")} in this week's feed cover them.` : ""}`,
+        b: `${kwk.slice(0, 4).map((k) => `${k.cve} (${k.vendor} ${k.product})`).join("; ")}${kwk.length > 4 ? `, and ${kwk.length - 4} more` : ""}.`
+          + (upcoming.length ? ` Next federal deadline: ${upcoming[0].cve}, due ${fmtDay(upcoming[0].due)}.` : "")
+          + (pastDue ? ` ${pastDue} already past the federal deadline.` : "")
+          + (inFeed ? ` ${plural(inFeed, "story")} in the feed cover them.` : ""),
         sw: `KEV is proof, not prediction: patch these ahead of everything scored by severity alone.${kwk.some((k) => k.ransomware) ? " At least one is used in ransomware campaigns." : ""}` });
     }
-    const hot = S.items.filter(urgent);
+    const hot = winItems().filter(urgent);
     if (hot.length) {
       const cves = counts(hot, (i) => i.cves).slice(0, 4).map(([c]) => c);
       const prods = counts(hot, (i) => i.products).slice(0, 3).map(([p]) => p);
       rows.push({ stat: hot.length, sl: "stories flag active exploitation or a zero-day",
         h: prods.length ? `Exploitation is concentrated on ${prods.slice(0, 2).join(" and ")}` : "Active exploitation in the window",
-        b: `${plural(hot.length, "story")} out of ${S.items.length} carry an actively-exploited or zero-day flag${cves.length ? `, most often naming ${cves.join(", ")}` : ""}.`,
+        b: `${plural(hot.length, "story")} out of ${winItems().length} in the last ${winLabel()} carry an actively-exploited or zero-day flag${cves.length ? `, most often naming ${cves.join(", ")}` : ""}.`,
         sw: cves.length ? `Patch-now list for the week: ${cves.join(", ")}.` : "Check the Priority view for affected products." });
     }
     const t = S.themes[0];
@@ -121,28 +183,30 @@
   const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` So what: ${r.sw}` : ""}`).join("\n");
 
   function viewBrief() {
-    const hot = S.items.filter(urgent).length;
+    const items = winItems();
+    const hot = items.filter(urgent).length;
+    const kevN = items.filter((i) => i.kev).length;
     const novel = ((S.forward_signals.novelty || {}).cves || []).length;
     const rows = ctiBrief();
     const ids = byId();
-    const top3 = S.top.slice(0, 3).map((id) => ids[id]).filter(Boolean);
-    const wk = M ? M.kpis.this_week : null;
+    const top3 = winTop().slice(0, 3).map((id) => ids[id]).filter(Boolean);
+    const mk = M ? mKpis() : null;
     $("#v-brief").innerHTML = head("01", "Brief", "Signal Brief",
-      "Threat signal, not threat noise. The week in cyber threat intelligence, rebuilt every hour from public sources, filtered for CTI relevance and deduplicated.",
-      `<span>Updated ${esc(fmtTime(S.generated_at, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET</span><span>${S.funnel.collected} collected → ${S.funnel.rendered} kept</span>`) + `
+      "Threat signal, not threat noise. Cyber threat intelligence rebuilt every hour from public sources, filtered for CTI relevance and deduplicated.",
+      `<span>Showing the last ${winLabel()}</span><span>Updated ${esc(fmtTime(S.generated_at, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET</span><span>${WI().collected || S.funnel.collected} collected → ${items.length} kept</span>`) + `
       <div class="wrap">
         <div class="tiles" style="margin-bottom:26px">
-          <div class="tile"><b>${S.items.length}</b><span>deduplicated CTI signals, last ${S.lookback_days} days</span></div>
-          <div class="tile"><b>${hot}</b><span>actively exploited or zero-day</span></div>
-          <div class="tile"><b>${S.themes.length}</b><span>detected themes across sources</span></div>
-          <div class="tile"><b>${novel}</b><span>CVEs seen for the first time</span></div>
-          ${wk ? `<div class="tile"><b>${money(M.kpis.window.deal_value_musd)}</b><span>security M&amp;A disclosed, last ${M.lookback_days} days</span></div>` : ""}
+          ${tile("pulse", "Signals", items.length, `deduplicated · last ${winLabel()}`)}
+          ${tile("alert", "Exploited now", hot, `actively exploited or zero-day${kevN ? ` · ${kevN} on CISA KEV` : ""}`, hot ? "down" : "")}
+          ${tile("layers", "Themes", S.themes.length, "clusters across sources (7 days)")}
+          ${tile("spark", "New CVEs", novel, "seen for the first time")}
+          ${mk ? tile("dollar", "Security M&A", money(mk.deal_value), `${plural(mk.deals, "deal")} disclosed · last ${winLabel()}`) : ""}
         </div>
-        <div class="panel"><div class="ptitle"><span class="pill">This week</span>What matters<small><button class="btn copy" id="copy-brief">Copy talking points</button></small></div>${briefRows(rows)}</div>
-        <div class="panel"><div class="ptitle"><span class="pill">Priority</span>Top signals<small><a href="#/priority">All 10 →</a></small></div>
-          <div class="items">${top3.map((i, n) => itemCard(i, n)).join("")}</div></div>
+        <div class="panel"><div class="ptitle"><span class="pill">${state.win === 1 ? "Today" : state.win === 7 ? "This week" : "This month"}</span>Key developments<small><button class="btn copy" id="copy-brief">Copy talking points</button></small></div>${briefRows(rows)}</div>
+        <div class="panel"><div class="ptitle"><span class="pill">Priority</span>Top signals<small><a href="#/priority">All ${winTop().length} →</a></small></div>
+          <div class="items">${top3.map((i, n) => itemCard(i, n)).join("") || `<div class="empty">No priority signals in this window yet.</div>`}</div></div>
       </div>`;
-    $("#copy-brief").onclick = () => copy(briefText(rows, `PHANTOMSignal brief — ${fmtTime(S.generated_at, { month: "short", day: "numeric" })}`));
+    $("#copy-brief").onclick = () => copy(briefText(rows, `PHANTOMSignal brief — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric" })}`));
   }
   function itemCard(i, n) {
     return `<article class="item"><div class="rk ${n < 3 ? "top" : ""}">${String(n + 1).padStart(2, "0")}</div><div>
@@ -151,72 +215,34 @@
       <div class="tags">${tagsFor(i)}</div></div></article>`;
   }
 
-  /* ------------------------------------------------------------------ 02 priority (running log) */
+  /* ------------------------------------------------------------------ 02 priority */
   function viewPriority() {
-    const log = S.priority_log || [];
+    const ids = byId();
+    const top = winTop().map((id) => ids[id]).filter(Boolean);
     const days = S.priority_keep_days || 30;
-    const wk = Date.now() - 7 * 864e5;
-    const thisWeek = log.filter((x) => new Date(x.first_prioritized) >= wk).length;
-    const perDay = log.length ? (log.length / days).toFixed(1) : "0";
-    $("#v-priority").innerHTML = head("02", "Priority", "Priority Log",
-      `Every signal that has made the top 10 in the last ${days} days, in priority order: what's on the board now first, then by the highest rank each signal reached. The board is re-ranked hourly, with anything newly added to CISA's Known Exploited Vulnerabilities list ranked first. Click any column to sort.`) + `
-      <div class="wrap"><div class="tiles" style="margin-bottom:24px">
-        <div class="tile"><b>${log.filter((x) => x.live).length}</b><span>on the board right now</span></div>
-        <div class="tile"><b>${thisWeek}</b><span>prioritized in the last 7 days</span></div>
-        <div class="tile"><b>${log.length}</b><span>prioritized in the last ${days} days</span></div>
-        <div class="tile"><b>${perDay}</b><span>new priority signals per day</span></div>
-      </div>
-      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:6px">
-        <label class="search" style="flex:1;min-width:260px"><span class="sr">Search the log</span><input id="pq" type="search" placeholder="Search the priority log" value="${esc(state.pq || "")}"></label>
-        <div class="chips">${[["all", "All"], ["live", "On the board"], ["off", "Rolled off"]].map(([k, l]) => `<button class="chip ${(state.pf || "all") === k ? "on" : ""}" data-pf="${k}">${l}</button>`).join("")}</div>
-      </div>
-      <div id="plog"></div></div>`;
-    $("#pq").oninput = (e) => { state.pq = e.target.value; drawLog(); };
-    $$("[data-pf]", $("#v-priority")).forEach((b) => b.onclick = () => { state.pf = b.dataset.pf; viewPriority(); });
-    drawLog();
+    const earlier = (S.priority_log || []).filter((x) => !x.live)
+      .sort((a, b) => (b.last_prioritized || "").localeCompare(a.last_prioritized || "") || a.best_rank - b.best_rank);
+    $("#v-priority").innerHTML = head("02", "Priority", "Top 10 Signals",
+      `Breaches, active exploitation, malware, intrusions and credential theft from the last ${winLabel()}, ranked. Anything newly added to CISA's Known Exploited Vulnerabilities list goes to the top. Product announcements and marketing are left out, and no more than three items per threat category or two per theme make the list.`) +
+      `<div class="wrap"><div class="items">${top.map(itemCard).join("") || `<div class="empty">No priority signals in the last ${winLabel()}.</div>`}</div>
+      ${earlier.length ? `<div class="head" style="margin:44px 0 10px"><div class="idx"><i>02.2</i>Earlier priorities</div>
+        <p style="margin-top:12px">Signals that made the top 10 in the last ${days} days and have since dropped off, most recent first.</p></div>
+        <div class="items">${earlier.slice(0, state.plimit || 25).map(pastCard).join("")}</div>
+        ${earlier.length > (state.plimit || 25) ? `<button class="btn more" id="pmore">Show more (${earlier.length - (state.plimit || 25)} left)</button>` : ""}` : ""}</div>`;
+    const m = $("#pmore"); if (m) m.onclick = () => { state.plimit = (state.plimit || 25) + 25; viewPriority(); };
   }
-  // Priority order: on the board now (by current rank) first, then by best rank reached, then most recent.
-  const prioKey = (x) => [x.live ? 0 : 1, x.live ? x.rank : x.best_rank, -new Date(x.last_prioritized).getTime()];
-  const boardHours = (x) => Math.max(0, (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5);
-  const exploitScore = (x) => (x.kev ? 2 : 0) + (x.epss || 0);
-  const LOG_COLS = [
-    { k: "signal", h: "Signal", sort: (x) => x.title.toLowerCase() },
-    { k: "prio", h: "Rank", sort: prioKey, n: 1 },
-    { k: "exploit", h: "Exploited", sort: (x) => -exploitScore(x) },
-    { k: "threat", h: "Category", sort: (x) => (x.threat || "").toLowerCase() },
-    { k: "source", h: "Source", sort: (x) => (x.source || "").toLowerCase() },
-    { k: "first", h: "Flagged", sort: (x) => -new Date(x.first_prioritized).getTime(), n: 1 },
-    { k: "board", h: "On board", sort: (x) => -boardHours(x), n: 1 },
-  ];
-  function cmp(a, b) {
-    if (Array.isArray(a)) { for (let i = 0; i < a.length; i++) { const c = cmp(a[i], b[i]); if (c) return c; } return 0; }
-    return a < b ? -1 : a > b ? 1 : 0;
-  }
-  function drawLog() {
-    const q = (state.pq || "").toLowerCase().trim(), f = state.pf || "all";
-    const col = LOG_COLS.find((c) => c.k === (state.psort || "prio")) || LOG_COLS[1];
-    const dir = state.pdir || 1;
-    const list = (S.priority_log || []).filter((x) => (f === "all" || (f === "live" ? x.live : !x.live))
-      && (!q || [x.title, x.source, x.threat, x.theme, ...(x.cves || [])].join(" ").toLowerCase().includes(q)))
-      .sort((a, b) => dir * cmp(col.sort(a), col.sort(b)) || cmp(prioKey(a), prioKey(b)));
-    const dur = (x) => { const h = boardHours(x); return h < 1 ? "1 build" : h < 48 ? `${Math.round(h)}h` : `${Math.round(h / 24)}d`; };
-    const exploit = (x) => [x.kev ? `<span class="tag hot" title="CISA KEV, added ${esc(x.kev.added)}">KEV · due ${esc(fmtDay(x.kev.due))}</span>` : "",
-      x.epss ? `<span class="tag ${x.epss >= 0.5 ? "hot" : "cy"}">EPSS ${Math.round(x.epss * 100)}%</span>` : ""].join("") || `<span class="dim">—</span>`;
-    $("#plog").innerHTML = list.length ? `<div class="meta" style="margin:10px 0 8px">${plural(list.length, "signal")} · sorted by ${esc(col.k === "prio" ? "priority" : col.h.toLowerCase())}${dir < 0 ? " (reversed)" : ""} · click a column to sort</div>
-      <div class="tablewrap"><table class="t ptable"><colgroup><col style="width:38%"><col style="width:9%"><col style="width:13%"><col style="width:13%"><col style="width:11%"><col style="width:8%"><col style="width:8%"></colgroup><thead><tr>${LOG_COLS.map((c) => `<th class="${c.n ? "n" : ""} ${c.k === col.k ? "sorted" : ""}" data-sort="${c.k}" aria-sort="${c.k === col.k ? (dir > 0 ? "ascending" : "descending") : "none"}"><button>${c.h}${c.k === col.k ? (dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}</tr></thead><tbody>
-      ${list.map((x) => `<tr class="${x.live ? "live" : ""}">
-        <td class="sigcell"><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a>${x.summary ? `<div class="sum">${esc(x.summary.slice(0, 260))}</div>` : ""}${(x.cves || []).length ? `<div class="cv">${x.cves.slice(0, 3).map(esc).join(" · ")}</div>` : ""}</td>
-        <td class="n">${x.live ? `<span class="prio live">#${x.rank}</span><span class="st">live</span>` : `<span class="prio">#${x.best_rank}</span><span class="st">best · rolled off</span>`}</td>
-        <td>${exploit(x)}</td>
-        <td>${esc(x.threat || "—")}${x.theme ? `<div class="dim">${esc(x.theme)}</div>` : ""}</td>
-        <td>${esc(x.source || "")}</td>
-        <td class="n">${esc(fmtTime(x.first_prioritized, { month: "short", day: "numeric" }))}<div class="dim">${esc(fmtTime(x.first_prioritized, { hour: "numeric", minute: "2-digit" }))}</div></td>
-        <td class="n">${dur(x)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty">Nothing in the log matches.</div>`;
-    $$("th[data-sort]", $("#plog")).forEach((th) => th.onclick = () => {
-      const k = th.dataset.sort;
-      state.pdir = state.psort === k ? -(state.pdir || 1) : 1;
-      state.psort = k; drawLog();
-    });
+  function pastCard(x) {
+    const peakDay = fmtTime(x.last_prioritized, { month: "short", day: "numeric" });
+    const h = (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5;
+    const stay = h < 1 ? "" : h < 48 ? ` · on the list ${Math.round(h)} hours` : ` · on the list ${Math.round(h / 24)} days`;
+    const tags = [x.threat ? `<span class="tag">${esc(x.threat)}</span>` : "",
+      x.kev ? `<span class="tag hot">KEV · due ${esc(fmtDay(x.kev.due))}</span>` : "",
+      ...(x.cves || []).slice(0, 2).map((c) => `<span class="tag cy">${esc(c)}</span>`),
+      ...(x.industries || []).slice(0, 2).map((i) => `<span class="tag">${esc(i)}</span>`)].join("");
+    return `<article class="item past"><div class="rk">#${x.best_rank}</div><div>
+      <div class="im"><span>Peaked at #${x.best_rank}</span><span>last on the list ${esc(peakDay)}${esc(stay)}</span><span>${esc(x.source)}</span></div>
+      <h3><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a></h3>${x.summary ? `<p>${esc(x.summary.slice(0, 260))}${x.summary.length > 260 ? "…" : ""}</p>` : ""}
+      <div class="tags">${tags}</div></div></article>`;
   }
 
   /* ------------------------------------------------------------------ 03 themes */
@@ -250,17 +276,17 @@
 
   /* ------------------------------------------------------------------ 04 feed */
   function viewFeed() {
-    const chipRow = (type, arr, labelOf) => arr.map(([k, label, n]) => `<button class="chip ${state[type] === k ? "on" : ""}" data-t="${type}" data-k="${esc(k)}">${esc(labelOf ? labelOf(label) : label)} <i>${n}</i></button>`).join("");
+    const chipRow = (type, arr, labelOf) => arr.filter(([, , n]) => n).map(([k, label, n]) => `<button class="chip ${state[type] === k ? "on" : ""}" data-t="${type}" data-k="${esc(k)}">${esc(labelOf ? labelOf(label) : label)} <i>${n}</i></button>`).join("");
     const themeOpts = S.themes.map((t) => [t.key, t.label, t.articles]);
-    $("#v-feed").innerHTML = head("04", "Feed", "Signal Feed", "Every kept item, newest first. Search, or narrow by threat category, industry, source cohort or theme.") + `
+    $("#v-feed").innerHTML = head("04", "Feed", "Signal Feed", `Every kept item from the last ${winLabel()}, newest first. Search, or narrow by threat category, industry, source cohort, theme or known exploitation.`) + `
       <div class="wrap"><label class="search"><span class="sr">Search</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--t3)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="q" type="search" placeholder="Search titles, summaries, CVEs, actors, sources" value="${esc(state.q)}"><kbd>Ctrl K</kbd></label>
       <div class="filters">
-        <div class="fl"><b>Threat</b><div class="chips">${chipRow("threat", S.threat_categories.map((x) => [x.key, x.label, x.count]))}</div></div>
-        <div class="fl"><b>Industry</b><div class="chips">${chipRow("industry", S.industries.map((x) => [x.key, x.label, x.count]))}</div></div>
-        <div class="fl"><b>Cohort</b><div class="chips">${chipRow("cohort", Object.entries(S.cohorts).filter(([, c]) => c.items).map(([k, c]) => [k, c.label, c.items]))}</div></div>
+        <div class="fl"><b>Threat</b><div class="chips">${chipRow("threat", S.threat_categories.map((x) => [x.key, x.label, WI().threat_counts[x.key] || 0]))}</div></div>
+        <div class="fl"><b>Industry</b><div class="chips">${chipRow("industry", S.industries.map((x) => [x.key, x.label, WI().industry_counts[x.key] || 0]))}</div></div>
+        <div class="fl"><b>Cohort</b><div class="chips">${chipRow("cohort", Object.entries(S.cohorts).map(([k, c]) => [k, c.label, winItems().filter((i) => i.cohort === k).length]))}</div></div>
         <div class="fl"><b>Theme</b><div class="chips">${chipRow("theme", themeOpts)}</div></div>
-        <div class="fl"><b>Exploited</b><div class="chips"><button class="chip ${state.kev ? "on" : ""}" data-t="kev" data-k="1">On CISA KEV <i>${S.items.filter((i) => i.kev).length}</i></button></div></div>
+        <div class="fl"><b>Exploited</b><div class="chips"><button class="chip ${state.kev ? "on" : ""}" data-t="kev" data-k="1">On CISA KEV <i>${winItems().filter((i) => i.kev).length}</i></button></div></div>
       </div><div class="meta" id="feed-count"></div><div id="feed-list"></div></div>`;
     $("#q").oninput = (e) => { state.q = e.target.value; state.limit = 60; renderFeedList(); };
     $$(".chip", $("#v-feed")).forEach((c) => c.onclick = () => { const t = c.dataset.t; state[t] = state[t] === c.dataset.k ? null : c.dataset.k; state.limit = 60; viewFeed(); });
@@ -268,7 +294,7 @@
   }
   function filtered() {
     const q = state.q.trim().toLowerCase();
-    return S.items.filter((i) => (!state.threat || i.threat.key === state.threat)
+    return winItems().filter((i) => (!state.threat || i.threat.key === state.threat)
       && (!state.industry || i.industries.some((x) => x.key === state.industry))
       && (!state.cohort || i.cohort === state.cohort)
       && (!state.theme || i.themes.includes(state.theme))
@@ -278,7 +304,7 @@
   function renderFeedList() {
     const list = filtered();
     const active = ["threat", "industry", "cohort", "theme", "kev"].filter((k) => state[k]);
-    $("#feed-count").innerHTML = `<span>${list.length} of ${S.items.length} signals</span>${active.length || state.q ? `<button class="btn" id="clr" style="min-height:28px">Clear filters</button>` : ""}`;
+    $("#feed-count").innerHTML = `<span>${list.length} of ${winItems().length} signals · last ${winLabel()}</span>${active.length || state.q ? `<button class="btn" id="clr" style="min-height:28px">Clear filters</button>` : ""}`;
     const c = $("#clr"); if (c) c.onclick = () => { Object.assign(state, { q: "", threat: null, industry: null, cohort: null, theme: null, kev: null }); viewFeed(); };
     $("#feed-list").innerHTML = list.length ? `<div class="items" style="border:0">${list.slice(0, state.limit).map((i) => `
       <div class="row"><time datetime="${esc(i.published)}">${esc(fmtTime(i.published, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))}</time>
@@ -292,17 +318,17 @@
     const v = $("#v-market");
     if (!M) { v.innerHTML = head("05", "Market", "Market Desk", "Market data has not been generated yet. It appears after the next pipeline run."); return; }
     const tabs = [["segment", "Segment"], ["brief", "Market brief"], ["deals", "Deal tape"], ["earnings", "Earnings & tape"], ["themes", "Theme momentum"], ["risk", "Headline risk"], ["method", "Method"]];
-    const k = M.kpis;
+    const k = M.kpis, mk = mKpis();
     const d = (a, b) => `<em class="${cls(a - b)}">${sign(a - b)} vs prior week</em>`;
     v.innerHTML = head("05", "Market", "Market Desk",
       "The security market as a broadcast console: deals, funding, earnings, launches and the stocks behind them, with a segment rundown ready to read on air.",
-      `<span>Updated ${esc(fmtTime(M.generated_at, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET</span><span>${M.stories.length} stories · ${M.lookback_days}-day window</span>${M.kpis.window.stories < 40 ? `<span class="note">Early data: read directions, not exact sizes</span>` : ""}`) + `
+      `<span>Showing the last ${winLabel()}</span><span>Updated ${esc(fmtTime(M.generated_at, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET</span><span>${mk.stories} stories</span>${M.kpis.window.stories < 40 ? `<span class="note">Early data: read directions, not exact sizes</span>` : ""}`) + `
       <div class="wrap"><div class="tiles" style="margin-bottom:24px">
-        <div class="tile"><b>${k.this_week.deals}</b><span>M&amp;A deals this week</span>${d(k.this_week.deals, k.prior_week.deals)}</div>
-        <div class="tile"><b>${money(k.window.deal_value_musd)}</b><span>disclosed M&amp;A, ${M.lookback_days} days</span><em>${k.window.deals} deals</em></div>
-        <div class="tile"><b>${k.this_week.rounds}</b><span>funding rounds this week</span>${d(k.this_week.rounds, k.prior_week.rounds)}</div>
-        <div class="tile"><b>${money(k.window.funding_musd)}</b><span>raised, ${M.lookback_days} days</span><em>${k.window.rounds} rounds</em></div>
-        <div class="tile"><b>${k.window.earnings}</b><span>earnings stories, ${M.lookback_days} days</span><em>${k.window.launches} product launches</em></div>
+        ${tile("merge", "M&A deals", mk.deals, state.win === 7 ? `${sign(k.this_week.deals - k.prior_week.deals)} vs prior week` : `last ${winLabel()}`, state.win === 7 ? cls(k.this_week.deals - k.prior_week.deals) : "")}
+        ${tile("dollar", "Disclosed M&A", money(mk.deal_value), `${plural(mk.deals, "deal")} · last ${winLabel()}`)}
+        ${tile("rocket", "Funding rounds", mk.rounds, `${money(mk.raised)} raised`)}
+        ${tile("chart", "Earnings stories", mk.earnings, `${plural(mk.launches, "launch").replace("launchs", "launches")}`)}
+        ${tile("shield", "SEC cyber incidents", mk.incidents, "8-K Item 1.05 disclosures")}
       </div>
       <div class="tabs" role="tablist">${tabs.map(([key, l]) => `<button role="tab" data-tab="${key}" class="${state.deskTab === key ? "on" : ""}">${l}</button>`).join("")}</div>
       <div id="desk-body"></div></div>`;
@@ -366,7 +392,7 @@
   const storyLink = (s) => `<a href="${esc(safe((s.sources[0] || {}).link || "#"))}" ${ext}>${esc(s.headline)}</a><div class="meta" style="margin-top:4px">${s.sources.slice(0, 3).map((x) => esc(x.source)).join(" · ")}${s.source_count > 1 ? ` · ${s.source_count} outlets` : ""}</div>`;
   const when = (s) => `<span class="mono" style="font-size:12px;color:var(--t3)">${esc(fmtTime(s.first_seen, { month: "short", day: "numeric" }))}</span>`;
   function deskDeals() {
-    $("#desk-body").innerHTML = storyTable(M.deals, [
+    $("#desk-body").innerHTML = storyTable(M.deals.filter((x) => inWin(x.first_seen)), [
       { h: "Date", f: when }, { h: "Type", f: (s) => `<span class="tag">${esc(s.type_label)}</span>` },
       { h: "Story", f: storyLink },
       { h: "Parties", f: (s) => esc(s.acquirer && s.target ? `${s.acquirer} → ${s.target}` : s.primary || s.companies.slice(0, 2).join(", ")) },
@@ -380,7 +406,7 @@
       <table class="t"><thead><tr><th>Ticker</th><th class="n">Close</th><th class="n">1 day</th><th class="n">5 days</th><th class="n">1 month</th><th class="n">1 year</th></tr></thead><tbody>
       ${Object.entries(q).sort((a, b) => (b[1].m1 ?? -999) - (a[1].m1 ?? -999)).map(([t, x]) => `<tr><td><b style="color:var(--ink)">${esc(t)}</b></td><td class="n">${x.close}</td>${["d1", "d5", "m1", "y1"].map((f) => `<td class="n ${cls(x[f])}">${sign(x[f], 1)}%</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
       : `<div class="panel"><div class="ptitle"><span class="pill">Tape</span>Security stocks</div><p style="margin:0;color:var(--t2)">Prices are fetched from Stooq on each pipeline run. None are available in this build.</p></div>`;
-    $("#desk-body").innerHTML = storyTable(M.earnings, [
+    $("#desk-body").innerHTML = storyTable(M.earnings.filter((x) => inWin(x.first_seen)), [
       { h: "Date", f: when }, { h: "Company", f: (s) => `<b style="color:var(--ink)">${esc(s.primary || "Sector")}</b>${s.tickers.length ? ` <span class="mono" style="color:var(--t3);font-size:12px">${esc(s.tickers.join(" "))}</span>` : ""}` },
       { h: "Story", f: storyLink },
       { h: "Growth", n: 1, f: (s) => s.growth_pct != null ? `+${s.growth_pct}%` : "—" },
@@ -421,32 +447,35 @@
     const C = M && M.compete;
     if (!C || !C.bench.length) { v.innerHTML = head("06", "Compete", "Compete Bench", "Competitor data appears after the next pipeline run."); return; }
     const lens = state.lens || "seller";
-    const vend = C.bench.find((b) => b.name === state.vendor) || C.bench[0];
-    const active = C.bench.filter((b) => b.moves).length;
-    const top = C.bench.slice().sort((a, b) => b.moves - a.moves)[0];
+    const moves = C.moves.filter((m) => inWin(m.date));
+    const mc = {}; moves.forEach((m) => mc[m.vendor] = (mc[m.vendor] || 0) + 1);
+    const bench = C.bench.map((b) => ({ ...b, moves: mc[b.name] || 0 }));
+    const vend = bench.find((b) => b.name === state.vendor) || bench.slice().sort((a, b) => b.moves - a.moves)[0];
+    const active = bench.filter((b) => b.moves).length;
+    const top = bench.slice().sort((a, b) => b.moves - a.moves)[0];
     const loud = C.bench.slice().sort((a, b) => b.research - a.research)[0];
     const lensBar = `<div class="chips lens" role="tablist" aria-label="Lens">${Object.entries(LENS_LABEL).map(([k, l]) => `<button class="chip ${lens === k ? "on" : ""}" data-lens="${k}">${l} lens</button>`).join("")}</div>`;
     const mx = Math.max(1, ...C.matrix.rows.flatMap((r) => Object.values(r.cells)));
     v.innerHTML = head("06", "Compete", "Compete Bench",
       `${C.bench.length} competitors tracked across deals, launches, partnerships, earnings, leadership, pricing and channel moves, plus the research they publish. Switch the lens to read every move as a seller, a customer, or a marketer.`,
-      `<span>Window: last ${M.lookback_days} days</span><span>${C.moves.length} competitor moves</span>`) + `
+      `<span>Showing the last ${winLabel()}</span><span>${plural(moves.length, "competitor move")}</span>`) + `
       <div class="wrap">
         <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px">${lensBar}<button class="btn" id="copy-bc">Copy ${esc(vend.name)} battlecard</button></div>
         <div class="tiles" style="margin-bottom:24px">
-          <div class="tile"><b>${active}/${C.bench.length}</b><span>competitors made a move this month</span></div>
-          <div class="tile"><b>${C.moves.length}</b><span>moves logged, last ${M.lookback_days} days</span></div>
-          <div class="tile"><b>${esc(top.name)}</b><span>most active (${plural(top.moves, "move")})</span></div>
-          <div class="tile"><b>${esc(loud.name)}</b><span>loudest researcher (${loud.voice_pct}% share of voice)</span></div>
+          ${tile("users", "Active competitors", `${active}/${bench.length}`, `made a move · last ${winLabel()}`)}
+          ${tile("target", "Moves logged", moves.length, `last ${winLabel()}`)}
+          ${tile("rocket", "Most active", esc(top.moves ? top.name : "—"), top.moves ? plural(top.moves, "move") : "no moves in window")}
+          ${tile("mic", "Loudest researcher", esc(loud.name), `${loud.voice_pct}% share of voice (30 days)`)}
         </div>
-        ${C.shifts.length ? `<div class="panel"><div class="ptitle"><span class="pill">Market shifts</span>How the field is moving<small>${LENS_LABEL[lens]} lens</small></div>
+        ${C.shifts.length ? `<div class="panel"><div class="ptitle"><span class="pill">Market shifts</span>How the field is moving<small>${LENS_LABEL[lens]} lens · last 30 days</small></div>
           ${briefRows(C.shifts.map((x) => ({ stat: x.stat, sl: x.stat_label, h: x.headline, b: x.body, sw: x.lens[lens] })))}</div>` : ""}
         <div class="panel"><div class="ptitle"><span class="pill">Bench</span>Competitors<small>click a vendor for its moves</small></div>
-          <div class="bench">${C.bench.map((b) => `<button class="vcard ${b.name === vend.name ? "sel" : ""} ${b.home ? "home" : ""}" data-v="${esc(b.name)}">
+          <div class="bench">${bench.map((b) => `<button class="vcard ${b.name === vend.name ? "sel" : ""} ${b.home ? "home" : ""}" data-v="${esc(b.name)}">
             <div class="vh"><b>${esc(b.name)}</b>${b.ticker ? `<span class="mono">${esc(b.ticker)}${b.quote && b.quote.d5 != null ? ` <i class="${cls(b.quote.d5)}">${sign(b.quote.d5, 1)}%</i>` : ""}</span>` : ""}</div>
             <div class="vs"><div><b>${b.moves}</b><span>moves</span></div><div><b>${b.research}</b><span>research</span></div><div><b class="${b.risk_urgent ? "down" : ""}">${b.risk}</b><span>threat news</span></div></div>
             <div class="vt">${esc(b.themes.slice(0, 2).join(" · ") || "No moves logged this window")}</div></button>`).join("")}</div></div>
         <div class="panel"><div class="ptitle"><span class="pill">${esc(vend.name)}</span>Moves &amp; what they mean<small>${LENS_LABEL[lens]} lens</small></div>
-          ${vend.latest.length || C.moves.some((m) => m.vendor === vend.name) ? `<div class="zebra">${C.moves.filter((m) => m.vendor === vend.name).map((m) => `
+          ${moves.some((m) => m.vendor === vend.name) ? `<div class="zebra">${moves.filter((m) => m.vendor === vend.name).map((m) => `
             <div class="mv"><div class="mvh"><span class="tag cy">${esc(m.play_label)}</span><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time>${m.theme ? `<span class="mono" style="color:var(--t3);font-size:12px">${esc(m.theme)}</span>` : ""}${m.amount ? `<span class="mono" style="color:var(--ink);font-size:12px">${esc(m.amount)}</span>` : ""}</div>
             <a href="${esc(safe(m.link))}" ${ext}>${esc(m.headline)}</a>${m.source ? `<span class="mono" style="color:var(--t3);font-size:12px"> · ${esc(m.source)}</span>` : ""}
             <p class="take"><b>${LENS_LABEL[lens].toUpperCase()}</b>${esc(m.lens[lens])}</p></div>`).join("")}</div>`
@@ -457,16 +486,16 @@
           <table class="t heat"><thead><tr><th>Vendor</th>${C.matrix.themes.map((t) => `<th class="n">${esc(t.label)}</th>`).join("")}</tr></thead><tbody>
           ${C.matrix.rows.map((r) => `<tr class="${r.home ? "home" : ""}"><td><b style="color:var(--ink)">${esc(r.name)}</b></td>${C.matrix.themes.map((t) => { const n = r.cells[t.key] || 0; return `<td class="n"><span class="cell" style="background:rgba(63,216,245,${n ? 0.12 + 0.6 * n / mx : 0})">${n || "·"}</span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
         <div class="panel"><div class="ptitle"><span class="pill">Feed</span>All competitor moves<small>newest first</small></div>
-          <div class="zebra">${C.moves.slice(0, 60).map((m) => `<div class="lrow"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time><div class="lst"><b style="color:var(--ink);font-size:13.5px">${esc(m.vendor)}</b><span class="best">${esc(m.play_label)}</span></div>
+          <div class="zebra">${moves.slice(0, 60).map((m) => `<div class="lrow"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time><div class="lst"><b style="color:var(--ink);font-size:13.5px">${esc(m.vendor)}</b><span class="best">${esc(m.play_label)}</span></div>
             <div><a href="${esc(safe(m.link))}" ${ext}>${esc(m.headline)}</a><div class="lm"><span>${esc(m.lens[lens])}</span></div></div></div>`).join("")}</div></div>
       </div>`;
     $$("[data-lens]", v).forEach((b) => b.onclick = () => { state.lens = b.dataset.lens; viewCompete(); });
     $$(".vcard", v).forEach((b) => b.onclick = () => { state.vendor = b.dataset.v; viewCompete(); });
-    $("#copy-bc").onclick = () => copy(battlecard(vend, C, lens));
+    $("#copy-bc").onclick = () => copy(battlecard(vend, { ...C, moves }, lens));
   }
   function battlecard(b, C, lens) {
     const mv = C.moves.filter((m) => m.vendor === b.name);
-    let t = `BATTLECARD — ${b.name}${b.ticker ? ` (${b.ticker})` : ""} — ${LENS_LABEL[lens]} lens — last ${M.lookback_days} days\n`;
+    let t = `BATTLECARD — ${b.name}${b.ticker ? ` (${b.ticker})` : ""} — ${LENS_LABEL[lens]} lens — last ${winLabel()}\n`;
     t += `Moves: ${b.moves} · Research posts: ${b.research} (${b.voice_pct}% of bench) · Threat-story mentions this week: ${b.risk}${b.risk_urgent ? ` (${b.risk_urgent} exploited/zero-day)` : ""}\n`;
     if (b.themes.length) t += `Showing up in: ${b.themes.join(", ")}\n`;
     mv.forEach((m) => { t += `\n• ${m.play_label} — ${m.headline}${m.amount ? ` (${m.amount})` : ""}\n  ${m.link || ""}\n  ${LENS_LABEL[lens]}: ${m.lens[lens]}\n`; });
@@ -482,11 +511,11 @@
     $("#v-sources").innerHTML = head("07", "Sources", "Sources & Health", `${S.sources.ok} of ${S.sources.total} sources returned data on the last run. Every source sits in a cohort, and every item can be traced back to where it came from.`) + `
       <div class="wrap"><div class="panel"><div class="ptitle"><span class="pill">Funnel</span>From collected to kept</div><div class="funnel tiles">
         ${[["collected", "collected"], ["non_english", "not English"], ["out_of_window", "older than window"], ["not_cti", "not CTI-relevant"], ["duplicates", "duplicates"], ["rendered", "kept"]]
-          .map(([k, l]) => `<div class="tile"><b>${f[k]}</b><span>${l}</span></div>`).join("")}</div></div>
+          .map(([k, l], i) => tile(["pulse", "filter", "clock", "filter", "layers", "check"][i], l, f[k])).join("")}</div></div>
       ${S.vuln_status ? `<div class="panel"><div class="ptitle"><span class="pill">Enrichment</span>Exploitation data joined by CVE</div><div class="tiles">
-        <div class="tile"><b>${S.vuln_status.cves_seen || 0}</b><span>CVEs mentioned in collected items</span></div>
-        <div class="tile"><b>${S.vuln_status.kev_matched || 0}</b><span>on CISA KEV${S.vuln_status.kev && S.vuln_status.kev.catalog_version ? ` · catalog ${esc(S.vuln_status.kev.catalog_version)}` : ""}</span></div>
-        <div class="tile"><b>${(S.vuln_status.epss && S.vuln_status.epss.scored) || 0}</b><span>scored by FIRST EPSS${S.vuln_status.epss && S.vuln_status.epss.status !== "ok" ? " (partial this run)" : ""}</span></div>
+        ${tile("spark", "CVEs seen", S.vuln_status.cves_seen || 0, "mentioned in collected items")}
+        ${tile("alert", "On CISA KEV", S.vuln_status.kev_matched || 0, S.vuln_status.kev && S.vuln_status.kev.catalog_version ? `catalog ${esc(S.vuln_status.kev.catalog_version)}` : "")}
+        ${tile("chart", "EPSS scored", (S.vuln_status.epss && S.vuln_status.epss.scored) || 0, S.vuln_status.epss && S.vuln_status.epss.status !== "ok" ? "partial this run" : "FIRST exploit probability")}
       </div></div>` : ""}
       <div class="cgrid">${Object.entries(S.cohorts).map(([k, c]) => `<div class="cbox"><h4>${esc(c.label)}</h4><p>${esc(c.description)}</p>
         <ul>${(by[k] || []).sort((a, b) => a.name.localeCompare(b.name)).map((s) => `<li><a href="${esc(safe(s.url))}" ${ext}>${esc(s.name)}</a><span class="st ${s.status === "ok" ? "ok" : "bad"}">${s.status === "ok" ? `${s.in_window} new` : esc(s.status)}</span></li>`).join("")}</ul></div>`).join("")}</div></div>`;
@@ -507,7 +536,7 @@
     let res = [], sel = 0;
     const run = () => {
       const q = inp.value.trim().toLowerCase();
-      const pool = S.items.map((i) => ({ t: i.title, s: `${i.source} · ${i.threat.label}`, href: safe(i.link), ext: true }))
+      const pool = winItems().map((i) => ({ t: i.title, s: `${i.source} · ${i.threat.label}`, href: safe(i.link), ext: true }))
         .concat(M ? M.stories.map((s) => ({ t: s.headline, s: `Market · ${s.type_label}`, href: safe((s.sources[0] || {}).link), ext: true })) : [])
         .concat([["Brief", "#/brief"], ["Priority", "#/priority"], ["Themes", "#/themes"], ["Feed", "#/feed"], ["Market Desk", "#/market"], ["Compete Bench", "#/compete"], ["Sources", "#/sources"]].map(([t, h]) => ({ t, s: "View", href: h })));
       res = (q ? pool.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)) : pool.filter((x) => x.s === "View")).slice(0, 12);
@@ -590,6 +619,117 @@
     document.addEventListener("visibilitychange", () => { cancelAnimationFrame(raf); if (!document.hidden) frame(); });
   }
 
+
+  /* ------------------------------------------------------------------ snapshot & export */
+  const stamp = () => new Date().toLocaleString("en-CA", { timeZone: ET, hour12: false }).replace(/[^\d]+/g, "").slice(0, 12);
+  const fileTag = () => `${state.win === 1 ? "24h" : state.win + "d"}-${stamp().slice(0, 8)}-${stamp().slice(8, 12)}`;
+  function download(name, text, type) {
+    const blob = new Blob([text], { type });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast(`Saved ${name}`);
+  }
+  const csvCell = (v) => { const t = v == null ? "" : String(v); return /[",\n\r]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
+  const toCsv = (cols, rows) => "﻿" + [cols.map((c) => csvCell(c[0])).join(","), ...rows.map((r) => cols.map((c) => csvCell(c[1](r))).join(","))].join("\r\n");
+  function signalsCsv() {
+    const rank = Object.fromEntries(winTop().map((id, i) => [id, i + 1]));
+    const rows = winItems().slice().sort((a, b) => (rank[a.id] || 99) - (rank[b.id] || 99) || (b.published || "").localeCompare(a.published || ""));
+    return toCsv([
+      ["Priority rank", (i) => rank[i.id] || ""], ["Published (ET)", (i) => fmtTime(i.published, { year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" })],
+      ["Title", (i) => i.title], ["Source", (i) => i.source], ["Threat category", (i) => i.threat.label], ["Theme", (i) => i.theme.label],
+      ["Industries", (i) => i.industries.map((x) => x.label).join("; ")], ["CVEs", (i) => i.cves.join("; ")],
+      ["Actively exploited / zero-day", (i) => urgent(i) ? "yes" : ""], ["CISA KEV due", (i) => i.kev ? i.kev.due : ""],
+      ["KEV ransomware use", (i) => i.kev && i.kev.ransomware ? "known" : ""], ["EPSS", (i) => i.epss != null ? i.epss : ""],
+      ["Actors", (i) => i.actors.join("; ")], ["Products", (i) => i.products.join("; ")], ["Link", (i) => i.link], ["Summary", (i) => i.summary],
+    ], rows);
+  }
+  function marketCsv() {
+    return toCsv([
+      ["First seen (ET)", (x) => fmtTime(x.first_seen, { year: "numeric", month: "2-digit", day: "2-digit" })], ["Type", (x) => x.type_label],
+      ["Headline", (x) => x.headline], ["Company", (x) => x.primary || ""], ["Acquirer", (x) => x.acquirer || ""], ["Target", (x) => x.target || ""],
+      ["Tickers", (x) => (x.tickers || []).join("; ")], ["Amount (USD M)", (x) => x.amount_musd ?? ""], ["Valuation (USD M)", (x) => x.valuation_musd ?? ""],
+      ["Round", (x) => x.round || ""], ["Revenue growth %", (x) => x.growth_pct ?? ""], ["Guidance", (x) => x.guidance || ""], ["Share move %", (x) => x.move_pct ?? ""],
+      ["Themes", (x) => (x.themes || []).map((t) => (M.theme_labels || {})[t] || t).join("; ")], ["Outlets", (x) => x.source_count],
+      ["Sources", (x) => (x.sources || []).map((s) => `${s.source}: ${s.link}`).join(" | ")],
+    ], mStories());
+  }
+  function competeCsv() {
+    const C = M && M.compete; if (!C) return toCsv([["Note", () => "No competitor data yet"]], [{}]);
+    return toCsv([
+      ["Date (ET)", (m) => fmtTime(m.date, { year: "numeric", month: "2-digit", day: "2-digit" })], ["Vendor", (m) => m.vendor], ["Move", (m) => m.play_label],
+      ["Segment", (m) => m.theme], ["Amount", (m) => m.amount || ""], ["Headline", (m) => m.headline], ["Source", (m) => m.source || ""], ["Link", (m) => m.link || ""],
+      ["Seller lens", (m) => m.lens.seller], ["Customer lens", (m) => m.lens.customer], ["Marketing lens", (m) => m.lens.marketing],
+    ], C.moves.filter((m) => inWin(m.date)));
+  }
+
+  function reportHtml() {
+    const ids = byId(), items = winItems(), top = winTop().map((id) => ids[id]).filter(Boolean);
+    const now = new Date().toLocaleString("en-US", { timeZone: ET, weekday: "long", month: "long", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" });
+    const mk = M ? mKpis() : null, rows = ctiBrief();
+    const e = esc, d = (iso) => fmtTime(iso, { month: "short", day: "numeric" });
+    const kpi = (v, l) => `<div class="k"><b>${v}</b><span>${e(l)}</span></div>`;
+    const deals = M ? M.deals.filter((x) => inWin(x.first_seen)) : [], earn = M ? M.earnings.filter((x) => inWin(x.first_seen)) : [];
+    const C = M && M.compete, moves = C ? C.moves.filter((m) => inWin(m.date)) : [];
+    const kr = (S.kev_recent || []).filter((k) => new Date(k.added + "T23:59:59Z").getTime() >= winCut());
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>PHANTOMSignal snapshot · last ${winLabel()} · ${stamp().slice(0, 8)}</title>
+<style>
+@page{size:Letter;margin:16mm 14mm}
+*{box-sizing:border-box}body{margin:0;font:400 10.5pt/1.5 Inter,"Segoe UI",system-ui,sans-serif;color:#12212b;background:#fff}
+.wrap{max-width:900px;margin:0 auto;padding:28px 24px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 24px;background:#04141F;color:#DDF2F9;position:sticky;top:0}
+.bar button{font:600 13px Inter,system-ui,sans-serif;background:#3FD8F5;color:#021018;border:0;border-radius:18px;padding:8px 16px;cursor:pointer}
+header{border-bottom:2px solid #0B4F6C;padding-bottom:14px;margin-bottom:20px}
+header .brand{font:700 26pt/1 Antonio,"Arial Narrow",sans-serif;letter-spacing:.05em;color:#0B4F6C}
+header .sub{margin-top:6px;color:#4a6472;font-size:10pt}
+h2{font:700 13pt Inter,system-ui,sans-serif;color:#0B4F6C;margin:26px 0 10px;padding-bottom:6px;border-bottom:1px solid #d5e3ea;page-break-after:avoid}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.k{border:1px solid #d5e3ea;border-radius:6px;padding:10px 12px}.k b{display:block;font:700 18pt/1.1 Inter,system-ui,sans-serif;color:#0B4F6C}.k span{font-size:8.5pt;color:#4a6472}
+.row{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:10px 0;border-bottom:1px solid #e6eef2;page-break-inside:avoid}
+.row .s{font:700 16pt/1 Inter,system-ui,sans-serif;color:#0B4F6C}.row .sl{font-size:8.5pt;color:#4a6472}
+.row h3{margin:0 0 3px;font-size:11pt}.row p{margin:0;color:#304854}.row .sw{margin-top:5px;font-size:9.5pt}.row .sw b{color:#0B4F6C;letter-spacing:.06em;font-size:8pt;margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:9.5pt}th{text-align:left;font-size:8pt;letter-spacing:.06em;text-transform:uppercase;color:#4a6472;border-bottom:1.5px solid #9fb9c6;padding:6px}
+td{padding:7px 6px;border-bottom:1px solid #e6eef2;vertical-align:top}tbody tr:nth-child(even) td{background:#f3f8fa}tr{page-break-inside:avoid}
+td.n{text-align:right;white-space:nowrap}a{color:#0B5E80;text-decoration:none}
+.t{font-weight:600;color:#12212b}.sm{font-size:8.5pt;color:#4a6472;margin-top:2px}
+.tag{display:inline-block;border:1px solid #c9dbe3;border-radius:9px;padding:0 6px;font-size:7.5pt;margin:2px 3px 0 0;color:#304854}.tag.hot{border-color:#e7a3b1;color:#9c1f3c}
+.blk{border:1px solid #d5e3ea;border-radius:6px;padding:10px 12px;margin-bottom:8px;page-break-inside:avoid}.chy{font:700 11pt Inter,system-ui,sans-serif;letter-spacing:.02em}
+.blk ul{margin:6px 0 0;padding-left:18px}.foot{margin-top:30px;padding-top:10px;border-top:1px solid #d5e3ea;font-size:8pt;color:#6b8592}
+@media print{.bar{display:none}.wrap{padding:0;max-width:none}}
+</style></head><body>
+<div class="bar"><span>PHANTOMSignal snapshot · last ${e(winLabel())}</span><button onclick="window.print()">Print / Save as PDF</button></div>
+<div class="wrap">
+<header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
+<div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
+<h2>Key developments</h2>${rows.map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw"><b>SO WHAT</b>${e(r.sw)}</div>` : ""}</div></div>`).join("")}
+<h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
+${top.map((i, n) => `<tr><td class="n">${n + 1}</td><td><a class="t" href="${e(safe(i.link))}">${e(i.title)}</a><div class="sm">${e(i.summary.slice(0, 240))}</div><div><span class="tag ${urgent(i) ? "hot" : ""}">${e(i.threat.label)}</span>${i.kev ? `<span class="tag hot">KEV · due ${e(fmtDay(i.kev.due))}</span>` : ""}${i.epss ? `<span class="tag">EPSS ${Math.round(i.epss * 100)}%</span>` : ""}${i.cves.slice(0, 3).map((c) => `<span class="tag">${e(c)}</span>`).join("")}</div></td><td>${e(i.source)}</td><td class="n">${e(d(i.published))}</td></tr>`).join("")}</tbody></table>
+${kr.length ? `<h2>Added to CISA KEV</h2><table><thead><tr><th>CVE</th><th>Vendor / product</th><th>Added</th><th>Due</th></tr></thead><tbody>${kr.map((k) => `<tr><td>${e(k.cve)}</td><td>${e(k.vendor)} ${e(k.product)}${k.ransomware ? ' <span class="tag hot">ransomware</span>' : ""}</td><td class="n">${e(fmtDay(k.added))}</td><td class="n">${e(fmtDay(k.due))}</td></tr>`).join("")}</tbody></table>` : ""}
+${M ? `<h2>Market: deals &amp; funding</h2>${deals.length ? `<table><thead><tr><th>Date</th><th>Story</th><th>Parties</th><th>Value</th></tr></thead><tbody>${deals.map((x) => `<tr><td class="n">${e(d(x.first_seen))}</td><td><a class="t" href="${e(safe((x.sources[0] || {}).link))}">${e(x.headline)}</a><div class="sm">${e(x.type_label)} · ${x.sources.slice(0, 2).map((y) => e(y.source)).join(", ")}</div></td><td>${e(x.acquirer && x.target ? `${x.acquirer} → ${x.target}` : x.primary || "")}</td><td class="n">${x.amount_musd ? money(x.amount_musd) : "undisclosed"}</td></tr>`).join("")}</tbody></table>` : "<p>No deals in this window.</p>"}
+<h2>Market: earnings &amp; stocks</h2>${earn.length ? `<table><thead><tr><th>Date</th><th>Company</th><th>Story</th><th>Growth</th><th>Guidance</th><th>Shares</th></tr></thead><tbody>${earn.map((x) => `<tr><td class="n">${e(d(x.first_seen))}</td><td>${e(x.primary || "Sector")}</td><td><a href="${e(safe((x.sources[0] || {}).link))}">${e(x.headline)}</a></td><td class="n">${x.growth_pct != null ? `+${x.growth_pct}%` : "—"}</td><td>${e(x.guidance || "—")}</td><td class="n">${x.move_pct != null ? `${sign(x.move_pct)}%` : "—"}</td></tr>`).join("")}</tbody></table>` : "<p>No earnings stories in this window.</p>"}
+<h2>Segment rundown</h2>${M.segment.blocks.map((b) => `<div class="blk"><div class="sm">${e(b.slot)} · ${b.seconds}s · ${e(b.type)}</div><div class="chy">${e(b.chyron)}</div>${b.on_screen.length ? `<div class="sm">${b.on_screen.map((o) => `${e(o.label)}: <b>${e(o.value)}</b>`).join(" · ")}</div>` : ""}${b.talking_points.length ? `<ul>${b.talking_points.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}</div>`).join("")}` : ""}
+${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><div><div class="s">${e(x.stat)}</div><div class="sl">${e(x.stat_label)}</div></div><div><h3>${e(x.headline)}</h3><p>${e(x.body)}</p><div class="sw"><b>SELLER</b>${e(x.lens.seller)}</div><div class="sw"><b>CUSTOMER</b>${e(x.lens.customer)}</div><div class="sw"><b>MARKETING</b>${e(x.lens.marketing)}</div></div></div>`).join("")}
+<h2>Compete: competitor moves</h2>${moves.length ? `<table><thead><tr><th>Date</th><th>Vendor</th><th>Move</th><th>Story</th></tr></thead><tbody>${moves.map((m) => `<tr><td class="n">${e(d(m.date))}</td><td>${e(m.vendor)}</td><td>${e(m.play_label)}</td><td><a href="${e(safe(m.link))}">${e(m.headline)}</a><div class="sm">${e(m.lens[state.lens || "seller"])}</div></td></tr>`).join("")}</tbody></table>` : "<p>No competitor moves in this window.</p>"}` : ""}
+<div class="foot">PHANTOMSignal rebuilds hourly from public sources. Rankings, classifications and talking points are generated by fixed rules from headlines, filings and feeds; verify against the linked sources before acting or going on air. Themes and forward signals cover the last 7 days; share of voice and market shifts cover the last 30 days.</div>
+</div></body></html>`;
+  }
+  function openReport() {
+    const html = reportHtml();
+    const url = URL.createObjectURL(new Blob([html], { type: "text/html" }));
+    const w = window.open(url, "_blank");
+    if (!w) download(`phantomsignal-snapshot-${fileTag()}.html`, html, "text/html");
+    else toast("Snapshot opened: use Print / Save as PDF");
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
+  const EXPORTS = {
+    report: openReport,
+    reportfile: () => download(`phantomsignal-snapshot-${fileTag()}.html`, reportHtml(), "text/html"),
+    signals: () => download(`phantomsignal-signals-${fileTag()}.csv`, signalsCsv(), "text/csv"),
+    market: () => download(`phantomsignal-market-${fileTag()}.csv`, marketCsv(), "text/csv"),
+    compete: () => download(`phantomsignal-compete-${fileTag()}.csv`, competeCsv(), "text/csv"),
+  };
+
   /* ------------------------------------------------------------------ router */
   const views = { brief: viewBrief, priority: viewPriority, themes: viewThemes, feed: viewFeed, market: viewMarket, compete: viewCompete, sources: viewSources, about: viewAbout };
   function route() {
@@ -607,6 +747,8 @@
       const [s, m] = await Promise.all([fetch("./site.json", { cache: "no-cache" }).then((r) => r.json()), fetch("./market.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).catch(() => null)]);
       S = s; M = m;
     }
+    let saved = null; try { saved = +localStorage.getItem("ps-win"); } catch (e) { /* storage unavailable */ }
+    state.win = (S.windows && S.windows[saved]) ? saved : (S.default_window || 7);
     frame(); palette();
     window.addEventListener("hashchange", route);
     route();

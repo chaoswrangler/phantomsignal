@@ -2216,10 +2216,34 @@ function exportSiteData() {
       features: g.dominant_features || {}, member_cves: g.member_cves || [], also_targets: g.also_targets || [],
     })),
     forward_signals: feed.forward_signals || {},
-    items: dedupedLatestItems.map(slimItem),
+    items: [], // filled below with the union of every window
+    windows: {},
     kev_recent: (vulnIntel.kev_recent || []).slice(0, 20).map((k) => ({ ...k, epss: (vulnIntel.epss[k.cve] || {}).epss || null })),
     vuln_status: { ...(vulnIntel.status || {}), generated_at: vulnIntel.generated_at || null, cves_seen: vulnIntel.cves_seen || 0, kev_matched: Object.keys(vulnIntel.kev || {}).length },
   };
+
+  // ---- Lookback windows: rank each window on its own so 24h / 7d / 30d each get a real top 10 ----
+  const WINDOWS = [1, 7, 30];
+  const master = new Map();
+  for (const days of WINDOWS) {
+    const inWin = languageFilteredItems
+      .filter((item) => isWithinLookbackWindow(item, days))
+      .filter(isThreatIntelRelevant)
+      .sort((a, b) => getItemTime(b) - getItemTime(a));
+    const deduped = days === LOOKBACK_DAYS ? dedupedLatestItems : dedupeItems(inWin);
+    const top = days === LOOKBACK_DAYS ? topInsights : selectTopUniqueInsights(deduped, 10);
+    const slim = deduped.map(slimItem);
+    slim.forEach((it) => { if (!master.has(it.id)) master.set(it.id, it); });
+    const byThreat = {}; const byIndustry = {};
+    slim.forEach((it) => { byThreat[it.threat.key] = (byThreat[it.threat.key] || 0) + 1; it.industries.forEach((x) => byIndustry[x.key] = (byIndustry[x.key] || 0) + 1); });
+    data.windows[days] = {
+      days, ids: slim.map((it) => it.id), top: top.map(idOf),
+      collected: languageFilteredItems.filter((item) => isWithinLookbackWindow(item, days)).length,
+      threat_counts: byThreat, industry_counts: byIndustry,
+    };
+  }
+  data.items = Array.from(master.values()).sort((a, b) => (b.published || "").localeCompare(a.published || ""));
+  data.default_window = LOOKBACK_DAYS;
 
   // ---- Priority ledger: a running list of everything that has made the top 10 ----
   // Each build stamps the current picks; entries stay for PRIORITY_KEEP_DAYS after

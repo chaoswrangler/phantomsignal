@@ -58,13 +58,13 @@
         <div class="ro" aria-label="Status">
           <div><b>DATA</b><span id="ro-data">—</span></div>
           <div><b>UPDATED</b><span id="ro-upd">—</span></div>
-          <div><b>WINDOW</b><span id="ro-win">—</span></div>
+          <div class="wsel"><b>WINDOW</b><span id="ro-win" role="group" aria-label="Lookback window">—</span></div>
           <div><b>SOURCES</b><span id="ro-src">—</span></div>
           <div class="live"><b>LOCAL</b><span id="ro-clock">—</span></div>
           <div class="live"><b>FEED</b><span id="ro-items">—</span></div>
         </div>
       </div>
-      <div class="bars" aria-hidden="true"><i class="s1"></i><i class="s2"><button id="open-pal" style="all:unset;cursor:pointer">SEARCH · CTRL K</button></i><i class="s3" id="bar-main"></i><i class="s4">LIVE</i><i class="cap"></i></div>
+      <div class="bars" aria-hidden="true"><i class="s1"></i><i class="s2"><button id="open-pal" style="all:unset;cursor:pointer">SEARCH · CTRL K</button></i><i class="s3" id="bar-main"></i><i class="s4 snap"><button id="snap-btn" aria-haspopup="menu" aria-expanded="false">SNAPSHOT ▾</button></i><i class="cap"></i></div>
     </header>
 
     <section class="view" id="v-brief"></section>
@@ -86,6 +86,15 @@
   </main>
 
   <div class="pal" id="pal" role="dialog" aria-label="Search"><div class="box"><input id="pal-q" placeholder="Search signals, market stories, views…" autocomplete="off"><ul id="pal-list"></ul></div></div>
+  <div class="snapmenu" id="snap-menu" role="menu" aria-label="Snapshot and export">
+    <div class="smh">Snapshot of the current window</div>
+    <button role="menuitem" data-x="report"><b>Report</b><span>Open a clean, printable report · save as PDF</span></button>
+    <button role="menuitem" data-x="reportfile"><b>Report file</b><span>Download the report as an HTML file</span></button>
+    <div class="smh">Export data (CSV)</div>
+    <button role="menuitem" data-x="signals"><b>Signals</b><span>Every CTI signal in the window, ranked, with KEV / EPSS</span></button>
+    <button role="menuitem" data-x="market"><b>Market stories</b><span>Deals, funding, earnings, launches in the window</span></button>
+    <button role="menuitem" data-x="compete"><b>Competitor moves</b><span>Every move with seller, customer and marketing lenses</span></button>
+  </div>
   <div class="toast" id="toast" role="status"></div>
   <!--INLINE-DATA-->
   <script src="./assets/console.js" defer></script>
