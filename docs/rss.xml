@@ -6,9 +6,219 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 75 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 14:57:44 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:09:44 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>CISA Adds Critical Azure API Flaw to KEV Catalog</title>
+<link>https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog</link>
+<description><![CDATA[Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.<br/><br/><em>Tags: Azure</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 22:53:21 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+<category>Azure</category>
+</item>
+<item>
+<title>Hackers flood GitHub with fake Windows apps to spread infostealers</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</link>
+<description><![CDATA[Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 22:32:02 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</link>
+<description><![CDATA[Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]]]></description>
+<pubDate>Mon, 07 Dec 2026 22:15:18 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>FBI: Artex Won&apos;t Wait for Human-Speed Containment Measures</title>
+<link>https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures</link>
+<description><![CDATA[A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.]]></description>
+<pubDate>Mon, 07 Dec 2026 21:35:47 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)</title>
+<link>https://isc.sans.edu/diary/rss/33582</link>
+<description><![CDATA[If you&amp;#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story ends with a product.]]></description>
+<pubDate>Mon, 07 Dec 2026 20:05:35 +0000</pubDate>
+<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33582</guid>
+<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets</title>
+<link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
+<description><![CDATA[A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended. CVE-2026-139281 at a glance What is CVE-2026-139281? The issue originates from […]<br/><br/><em>Tags: Linux kernel · CVE-2026-139281 · data_breach · active_exploitation</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 19:53:12 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>Linux kernel</category>
+<category>CVE-2026-139281</category>
+<category>data_breach</category>
+<category>active_exploitation</category>
+</item>
+<item>
+<title>Microsoft Exchange Server Zero-Day Actively Exploited in the Wild</title>
+<link>https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/</link>
+<description><![CDATA[A critical spoofing vulnerability (CVE-2026-145693, CVSS 9.3) was disclosed affecting Microsoft Exchange Server’s Outlook Web Access (OWA), allowing attackers to execute arbitrary JavaScript in a victim’s authenticated browser session via specially crafted emails. Due to the potential for data exfiltration, business email compromise, and lateral movement, immediate application of available mitigations is required. No permanent […]<br/><br/><em>Tags: Microsoft 365 · CVE-2026-145693 · CVE-2026-42897 · zero_day · data_breach · active_exploitation</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 19:52:07 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>Microsoft 365</category>
+<category>CVE-2026-145693</category>
+<category>CVE-2026-42897</category>
+<category>zero_day</category>
+</item>
+<item>
+<title>Critical PingIDM Vulnerabilities Actively Exploited in the Wild</title>
+<link>https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/</link>
+<description><![CDATA[Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 8.8) were disclosed affecting Ping Identity’s PingIDM (formerly ForgeRock Identity Management), allowing attackers to execute arbitrary scripts and escalate privileges via policy object validation and managed object copying flaws. Due to the confirmed active exploitation and CISA KEV listing, immediate patching is required. CVE-2026-80325 and CVE-2026-80326 […]<br/><br/><em>Tags: CVE-2026-80325 · CVE-2026-80326 · data_breach · active_exploitation</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 19:50:36 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>CVE-2026-80325</category>
+<category>CVE-2026-80326</category>
+<category>data_breach</category>
+<category>active_exploitation</category>
+</item>
+<item>
+<title>HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain</title>
+<link>https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/</link>
+<description><![CDATA[On December 5, 2026, attackers compromised two HashiCorp bot accounts and used them to push malicious branches into at least 12 repositories within HashiCorp’s GitHub organization. The rogue branches contained malicious GitHub Actions workflows and Go test files designed to exfiltrate CI/CD secrets from automated build and test jobs. Security researchers disclosed the findings on […]<br/><br/><em>Tags: GitHub · supply_chain</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 19:48:13 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>GitHub</category>
+<category>supply_chain</category>
+</item>
+<item>
+<title>10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks</title>
+<link>https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/</link>
+<description><![CDATA[A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required. Veeam and OpenEMR vulnerabilities at a glance What is happening with Veeam VSPC […]<br/><br/><em>Tags: CVE-2026-58072 · CVE-2026-58073 · CVE-2026-124469 · CVE-2026-124450 · CVE-2026-124490 · credential_theft · web_shell_backdoor · active_exploitation</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 19:46:10 +0000</pubDate>
+<guid isPermaLink="true">https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/</guid>
+<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
+<category>cloud_identity_infrastructure</category>
+<category>CVE-2026-58072</category>
+<category>CVE-2026-58073</category>
+<category>CVE-2026-124469</category>
+<category>CVE-2026-124450</category>
+</item>
+<item>
+<title>Between Two Nerds: AI hacking chaos is good for security</title>
+<link>https://risky.biz/BTN193/</link>
+<description><![CDATA[In this edition of Between Two Nerds Tom Uren and The Grugq wonder whether AI hacking is the best thing to happen to cyber security since ransomware. This episode is also available on YouTube.<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 18:31:30 +0000</pubDate>
+<guid isPermaLink="true">https://risky.biz/BTN193/</guid>
+<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
+<category>practitioner_analysis</category>
+<category>ransomware_extortion</category>
+</item>
+<item>
+<title>HashiCorp GitHub breach exposes keys used to publish software</title>
+<link>https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</link>
+<description><![CDATA[Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 18:25:28 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
+<link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
+<description><![CDATA[An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack &quot;faster and more technically complex than the last.&quot; According to CrowdStrike Counter Adversary Operations (CAO), the &quot;human guided agentic attack&quot; took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo]]></description>
+<pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>UN Refugee Agency says 660,000 impacted by data breach</title>
+<link>https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees</link>
+<description><![CDATA[A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”<br/><br/><em>Tags: ransomware_extortion · data_breach</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 16:22:00 +0000</pubDate>
+<guid isPermaLink="true">https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees</guid>
+<source url="https://therecord.media/feed">The Record</source>
+<category>cyber_news_breach_reporting</category>
+<category>ransomware_extortion</category>
+<category>data_breach</category>
+</item>
+<item>
+<title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
+<link>https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</link>
+<description><![CDATA[How much can go wrong while you&apos;re doing everything you&apos;re supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week&apos;s security news. What&apos;s worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get]]></description>
+<pubDate>Mon, 07 Dec 2026 16:12:42 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault</title>
+<link>https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/</link>
+<description><![CDATA[HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines]]></description>
+<pubDate>Mon, 07 Dec 2026 16:04:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw</title>
+<link>https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day</link>
+<description><![CDATA[An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users&apos; Outlook Web Access sessions.<br/><br/><em>Tags: zero_day</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 15:55:18 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+<category>zero_day</category>
+</item>
+<item>
+<title>30 new rules for GitHub attacks that start with a stolen identity</title>
+<link>https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd</link>
+<description><![CDATA[Elastic Security now ships 50 GitHub threat detection rules. They flag disabled MFA, tokens cloning repositories from unfamiliar networks, and deleted Actions runs. Each alert looks minor alone, so an ES|QL query groups them into one investigation.<br/><br/><em>Tags: GitHub</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 15:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd</guid>
+<source url="https://www.elastic.co/security-labs/rss/feed.xml">Elastic Security Labs</source>
+<category>detection_response_operations</category>
+<category>GitHub</category>
+</item>
+<item>
+<title>7th December– Threat Intelligence Report</title>
+<link>https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/</link>
+<description><![CDATA[For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Nexcol, Canada’s export permit system for military equipment, has suffered a cyberattack that exposed at least 125,000 files and affected approximately 4,600 individuals and organizations. The attack also disrupted the Canadian military’s […] The post 7th December– Threat Intelligence Report appeared first on Check Point Research .<br/><br/><em>Tags: Apple iOS/macOS · Rhysida · CVE-2026-137285 · CVE-2026-137286 · CVE-2026-136858 · ransomware_extortion</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 15:08:54 +0000</pubDate>
+<guid isPermaLink="true">https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/</guid>
+<source url="https://research.checkpoint.com/feed/">Check Point Research</source>
+<category>threat_research_primary</category>
+<category>Apple iOS/macOS</category>
+<category>Rhysida</category>
+<category>CVE-2026-137285</category>
+<category>CVE-2026-137286</category>
+</item>
+<item>
+<title>Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem</title>
+<link>https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</link>
+<description><![CDATA[Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game&apos;s launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]]]></description>
+<pubDate>Mon, 07 Dec 2026 15:00:10 +0000</pubDate>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/</guid>
+<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+<category>cyber_news_breach_reporting</category>
+</item>
 <item>
 <title>DoorDash hack allegedly exposed 274 million email addresses</title>
 <link>https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/</link>
@@ -21,15 +231,25 @@
 <item>
 <title>Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)</title>
 <link>https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/</link>
-<description><![CDATA[Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .<br/><br/><em>Tags: CVE-2026-145693 · CVE-2026-42897 · CVE-2026-4289 · zero_day · apt_espionage</em>]]></description>
+<description><![CDATA[Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .<br/><br/><em>Tags: CVE-2026-145693 · zero_day</em>]]></description>
 <pubDate>Mon, 07 Dec 2026 14:40:49 +0000</pubDate>
 <guid isPermaLink="true">https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/</guid>
 <source url="https://www.helpnetsecurity.com/feed/">Help Net Security</source>
 <category>cyber_news_breach_reporting</category>
 <category>CVE-2026-145693</category>
-<category>CVE-2026-42897</category>
-<category>CVE-2026-4289</category>
 <category>zero_day</category>
+</item>
+<item>
+<title>ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress</title>
+<link>https://www.huntress.com/blog/detecting-artex-intrusions</link>
+<description><![CDATA[Huntress breaks down ARTEX-assisted intrusions with 270+ commands in an hour, zz strings, leaked intent IDs, and how defenders can detect and stop them.<br/><br/><em>Tags: GitHub · OpenAI/ChatGPT · Anthropic/Claude</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 14:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/detecting-artex-intrusions</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
+<category>GitHub</category>
+<category>OpenAI/ChatGPT</category>
+<category>Anthropic/Claude</category>
 </item>
 <item>
 <title>Apereo hacks show how hard an experienced hacker can go with open-source AI tools</title>
@@ -51,6 +271,15 @@
 <category>phishing_social_eng</category>
 </item>
 <item>
+<title>The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It</title>
+<link>https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</link>
+<description><![CDATA[Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across]]></description>
+<pubDate>Mon, 07 Dec 2026 13:44:30 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
 <title>Google previews a tool to catch AI assistants running up your bills</title>
 <link>https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/</link>
 <description><![CDATA[Google has added a tool to help businesses spot when AI assistants are generating unnecessary text that could drive up costs. The Token Misuse detector is enabled by default in the private preview of Agent Anomaly Detection on the Gemini Enterprise Agent Platform. It’s available to teams using version 2.1.0 or later of Google’s Agent Development Kit (ADK). How AI usage can go to waste AI providers often charge by the token, a small piece … More → The post Google previews a tool to catch AI assistants running up your bills appeared first on Help Net Security .<br/><br/><em>Tags: Google/Gemini</em>]]></description>
@@ -61,17 +290,28 @@
 <category>Google/Gemini</category>
 </item>
 <item>
+<title>TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution</title>
+<link>https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html</link>
+<description><![CDATA[TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. &quot;Successful exploitation could allow an attacker to execute code on affected devices over a network.<br/><br/><em>Tags: Anthropic/Claude · Linux kernel · OpenAI/ChatGPT · CVE-2026-125690 · active_exploitation</em>]]></description>
+<pubDate>Mon, 07 Dec 2026 12:56:26 +0000</pubDate>
+<guid isPermaLink="true">https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html</guid>
+<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+<category>cyber_news_breach_reporting</category>
+<category>Anthropic/Claude</category>
+<category>Linux kernel</category>
+<category>OpenAI/ChatGPT</category>
+<category>CVE-2026-125690</category>
+</item>
+<item>
 <title>US Power Giant NRG Reveals Customer Data Theft</title>
 <link>https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</link>
-<description><![CDATA[The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .<br/><br/><em>Tags: OpenAI/ChatGPT · Azure · Anthropic/Claude · LockBit · ransomware_extortion · zero_day · data_breach · apt_espionage</em>]]></description>
+<description><![CDATA[The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .<br/><br/><em>Tags: LockBit · ransomware_extortion</em>]]></description>
 <pubDate>Mon, 07 Dec 2026 12:49:10 +0000</pubDate>
 <guid isPermaLink="true">https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/</guid>
 <source url="https://www.securityweek.com/feed/">SecurityWeek</source>
 <category>cyber_news_breach_reporting</category>
-<category>OpenAI/ChatGPT</category>
-<category>Azure</category>
-<category>Anthropic/Claude</category>
 <category>LockBit</category>
+<category>ransomware_extortion</category>
 </item>
 <item>
 <title>TeamViewer urges customers to patch max severity RCE chain</title>
@@ -178,11 +418,11 @@
 <category>phishing_social_eng</category>
 </item>
 <item>
-<title>CISA warns of actively exploited Microsoft Azure vulnerability</title>
-<link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</link>
+<title>CISA warns of Microsoft Azure vulnerability exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</link>
 <description><![CDATA[The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]<br/><br/><em>Tags: Azure · Drupal · SonicWall · CVE-2026-139934 · CVE-2026-145693 · zero_day · mfa_bypass · active_exploitation</em>]]></description>
 <pubDate>Mon, 07 Dec 2026 09:34:17 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/</guid>
+<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/</guid>
 <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
 <category>Azure</category>
@@ -300,52 +540,12 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Monash IVF data breach exposes fertility, patient data</title>
-<link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
-<description><![CDATA[Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]<br/><br/><em>Tags: ransomware_extortion · phishing_social_eng · credential_theft · data_breach</em>]]></description>
-<pubDate>Sun, 06 Dec 2026 15:13:25 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>ransomware_extortion</category>
-<category>phishing_social_eng</category>
-<category>credential_theft</category>
-<category>data_breach</category>
-</item>
-<item>
-<title>Mixpanel discloses new security breach impacting customers</title>
-<link>https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</link>
-<description><![CDATA[Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]]]></description>
-<pubDate>Sat, 05 Dec 2026 20:33:30 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
-<link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
-<description><![CDATA[Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]]]></description>
-<pubDate>Sat, 05 Dec 2026 19:29:11 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
 <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
 <description><![CDATA[Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.]]></description>
 <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
 <guid isPermaLink="true">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
 <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>GL.iNet admits using reverse shells on routers during breach response</title>
-<link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
-<description><![CDATA[GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]]]></description>
-<pubDate>Sat, 05 Dec 2026 15:05:15 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
@@ -393,16 +593,6 @@
 <category>CVE-2026-80325</category>
 </item>
 <item>
-<title>G.SKILL website hacked to distribute malware in software downloads</title>
-<link>https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</link>
-<description><![CDATA[The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]<br/><br/><em>Tags: web_shell_backdoor</em>]]></description>
-<pubDate>Fri, 04 Dec 2026 21:56:42 +0000</pubDate>
-<guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/</guid>
-<source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-<category>cyber_news_breach_reporting</category>
-<category>web_shell_backdoor</category>
-</item>
-<item>
 <title>Huntress Selected to Help Protect America&apos;s Critical Infrastructure</title>
 <link>https://www.huntress.com/blog/huntress-blue-team-resilient-si</link>
 <description><![CDATA[Huntress was named a Blue Team provider for the TSA’s Resilient SI initiative—alongside CrowdStrike, Palo Alto Networks, and Cloudflare—providing 24/7 cybersecurity for US critical infrastructure.<br/><br/><em>Tags: Anthropic/Claude · OpenAI/ChatGPT · ransomware_extortion · phishing_social_eng</em>]]></description>
@@ -416,7 +606,7 @@
 <category>phishing_social_eng</category>
 </item>
 <item>
-<title>Millions of PLCs At Risk From 40 New CODESYS Bugs</title>
+<title>Millions of PLCs at Risk From 40 New CODESYS Bugs</title>
 <link>https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs</link>
 <description><![CDATA[Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn&apos;t a simple solution.]]></description>
 <pubDate>Fri, 04 Dec 2026 20:39:25 +0000</pubDate>
@@ -1050,16 +1240,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>When a &quot;significant&quot; cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)</title>
-<link>https://isc.sans.edu/diary/rss/33562</link>
-<description><![CDATA[Over the past couple of months, we&apos;ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human researchers â€“ whether in the form of identification of vulnerabilities in the Linux kernel[ 1 ], discovery of new exploitation vectors for vulnerabilities in PHP[ 2 ], or â€“ somewhat outside of the realm of cyber security, though not entirely unrelated to it â€“ the recent proof of the Riemann hypothesis[ 3 , 4 ] and the reported proof of the VP â‰ VNP conjecture[ 5 ].<br/><br/><em>Tags: Linux kernel</em>]]></description>
-<pubDate>Wed, 02 Dec 2026 19:03:55 +0000</pubDate>
-<guid isPermaLink="true">https://isc.sans.edu/diary/rss/33562</guid>
-<source url="https://isc.sans.edu/rssfeed_full.xml">SANS Internet Storm Center</source>
-<category>government_authoritative</category>
-<category>Linux kernel</category>
-</item>
-<item>
 <title>Django4Shell (CVE-2026-124827): Critical GeoDjango RasterField Flaw Enables Remote Code Execution</title>
 <link>https://orca.security/resources/research/django4shell-cve-2026-124827-critical-geodjango-rasterfield-flaw-enables-remote-code-execution/</link>
 <description><![CDATA[A critical vulnerability (CVE-2026-124827, CVSS 9.0) was disclosed affecting Django’s GeoDjango module, allowing attackers to write arbitrary files to the server and potentially achieve remote code execution via crafted raster data assigned to RasterField. Due to the potential for full server compromise, immediate patching is strongly recommended. Django4Shell at a glance What is the Django4Shell […]<br/><br/><em>Tags: CVE-2026-124827 · CVE-2026-87890 · CVE-2026-15307 · data_breach</em>]]></description>
@@ -1387,15 +1567,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>AI hacking frameworks are speeding up cyberattacks in every corner of the world</title>
-<link>https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/</link>
-<description><![CDATA[CISA&apos;s guide lands alongside similar alerts from Switzerland, Italy and Germany, each describing familiar attacks that now move faster and reach further. The post AI hacking frameworks are speeding up cyberattacks in every corner of the world appeared first on CyberScoop .]]></description>
-<pubDate>Tue, 01 Dec 2026 21:13:17 +0000</pubDate>
-<guid isPermaLink="true">https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/</guid>
-<source url="https://cyberscoop.com/feed/">CyberScoop</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Threat Hunting: What It Is, How It Works, &amp; Why It Matters</title>
 <link>https://www.huntress.com/blog/what-is-threat-hunting</link>
 <description><![CDATA[Huntress breaks down threat hunting, how the process works, which methodologies matter, and why human-led detection catches what automation misses.]]></description>
@@ -1422,29 +1593,6 @@
 <source url="https://blog.trailofbits.com/feed/">Trail of Bits</source>
 <category>offensive_vulnerability_research</category>
 <category>Anthropic/Claude</category>
-</item>
-<item>
-<title>Weathering the Zero-Day Storm with Orca’s Risk Radar</title>
-<link>https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/</link>
-<description><![CDATA[Is a zero-day storm brewing? For most of the last decade, security teams measured the time between “drop everything” vulnerabilities in years. They tended to arrive in small clusters and then disappear. Heartbleed and Shellshock hit in 2014, and then the industry went more than seven years before Log4Shell arrived in December 2021, with Spring4Shell […]<br/><br/><em>Tags: CVE-2026-114938 · CVE-2026-123633 · CVE-2026-123007 · CVE-2026-132825 · CVE-2026-115560 · zero_day · active_exploitation</em>]]></description>
-<pubDate>Tue, 01 Dec 2026 18:18:48 +0000</pubDate>
-<guid isPermaLink="true">https://orca.security/resources/blog/weathering-the-zero-day-storm-with-orcas-risk-radar/</guid>
-<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
-<category>cloud_identity_infrastructure</category>
-<category>CVE-2026-114938</category>
-<category>CVE-2026-123633</category>
-<category>CVE-2026-123007</category>
-<category>CVE-2026-132825</category>
-</item>
-<item>
-<title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
-<link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</link>
-<description><![CDATA[When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview of Network Services Monitoring , which was first announced at Google Cloud Next ‘26. Built for GKE ambient networking , Network Services Monitoring visualizes layer 4 telemetry with application context generated directly from the data plane, so service owners and network teams can troubleshoot from the same view. With Network Services Monitoring, you can visualize one-hop service dependencies with App Hub context, triage performance issues, and correlate network flows with the services that generate them, all in just a few clicks. And because it uses the same application context as App Hub, service owners, network admins, platform o<br/><br/><em>Tags: Google Cloud</em>]]></description>
-<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</guid>
-<source url="https://cloudblog.withgoogle.com/rss/">Google Cloud Security</source>
-<category>cloud_identity_infrastructure</category>
-<category>Google Cloud</category>
 </item>
 <item>
 <title>WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread</title>
@@ -1624,29 +1772,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution</title>
-<link>https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</link>
-<description><![CDATA[Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket&apos;s website, the premium caching plugin is used by more<br/><br/><em>Tags: WordPress · Anthropic/Claude · Linux kernel · CVE-2026-125812</em>]]></description>
-<pubDate>Tue, 01 Dec 2026 06:20:22 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>WordPress</category>
-<category>Anthropic/Claude</category>
-<category>Linux kernel</category>
-<category>CVE-2026-125812</category>
-</item>
-<item>
-<title>Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html</link>
-<description><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator<br/><br/><em>Tags: CVE-2026-61500</em>]]></description>
-<pubDate>Tue, 01 Dec 2026 05:10:24 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>CVE-2026-61500</category>
-</item>
-<item>
 <title>SPN Validation</title>
 <link>https://trustedsec.com/blog/spn-validation</link>
 <description><![CDATA[&lt;p&gt;Any red teamers having issues validating your SPN in Active Directory? In this blog, we walk through a method of server SPN target name validation, working around Kerberos to authenticate the ticket encryption key.&lt;/p&gt;]]></description>
@@ -1656,14 +1781,13 @@
 <category>detection_response_operations</category>
 </item>
 <item>
-<title>Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical</title>
-<link>https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</link>
-<description><![CDATA[A quantum algorithm found by Anthropic&apos;s unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no<br/><br/><em>Tags: Anthropic/Claude</em>]]></description>
-<pubDate>Tue, 01 Dec 2026 02:29:47 +0000</pubDate>
-<guid isPermaLink="true">https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</guid>
-<source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-<category>cyber_news_breach_reporting</category>
-<category>Anthropic/Claude</category>
+<title>datasette 1.0a45</title>
+<link>https://simonwillison.net/2026/Dec/1/datasette/</link>
+<description><![CDATA[Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here&apos;s what it looks like on a table: Tags: datasette]]></description>
+<pubDate>Tue, 01 Dec 2026 00:04:32 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Tracking the Evolving Infrastructure Behind AI-Assisted Attacks</title>
@@ -1684,6 +1808,15 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
+<title>Proofpoint&apos;s Varonis Bet Hinges on Taming AI Agents</title>
+<link>https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents</link>
+<description><![CDATA[The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.]]></description>
+<pubDate>Mon, 30 Nov 2026 23:02:20 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
 <title>Android Fraud Toolkit Puts 182 Banks in Crosshairs</title>
 <link>https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs</link>
 <description><![CDATA[Godfather Tech&apos;s Android malware joins a growing number of mobile crimeware tools using AI to assess a victim&apos;s financial standing.<br/><br/><em>Tags: Android</em>]]></description>
@@ -1696,26 +1829,20 @@
 <item>
 <title>The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</title>
 <link>https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/</link>
-<description><![CDATA[We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .<br/><br/><em>Tags: Palo Alto Networks · apt_espionage</em>]]></description>
+<description><![CDATA[We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .]]></description>
 <pubDate>Mon, 30 Nov 2026 22:00:04 +0000</pubDate>
 <guid isPermaLink="true">https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/</guid>
 <source url="https://unit42.paloaltonetworks.com/feed/">Unit 42</source>
 <category>threat_research_primary</category>
-<category>Palo Alto Networks</category>
-<category>apt_espionage</category>
 </item>
 <item>
-<title>CVE-2026-99362: Critical Linux NFS Flaw Enables Unauthenticated Remote Root Access</title>
-<link>https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/</link>
-<description><![CDATA[A critical vulnerability, CVE-2026-99362 (CVSS 9.8), has been disclosed in the Linux kernel’s built-in NFS server (nfsd). It allows attackers to achieve full remote code execution and obtain a root shell over TCP port 2049. Because exploitation can lead to complete system compromise without any authentication, immediate patching is required. CVE-2026-99362 at a glance What […]<br/><br/><em>Tags: Linux kernel · Kubernetes · CVE-2026-99362 · active_exploitation</em>]]></description>
-<pubDate>Mon, 30 Nov 2026 20:24:32 +0000</pubDate>
-<guid isPermaLink="true">https://orca.security/resources/research/cve-2026-99362-critical-linux-nfs-flaw-enables-unauthenticated-remote-root-access/</guid>
-<source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
-<category>cloud_identity_infrastructure</category>
-<category>Linux kernel</category>
-<category>Kubernetes</category>
-<category>CVE-2026-99362</category>
-<category>active_exploitation</category>
+<title>The CISO&apos;s Evolving Role: From Risk to Resilience</title>
+<link>https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience</link>
+<description><![CDATA[In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.]]></description>
+<pubDate>Mon, 30 Nov 2026 20:48:18 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>Between Two Nerds: Learning to love China&apos;s hackers</title>
@@ -1746,11 +1873,56 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
+<title>The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights</title>
+<link>https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026</link>
+<description><![CDATA[Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.]]></description>
+<pubDate>Mon, 30 Nov 2026 19:15:23 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Will AI Break Cryptography This Week?</title>
+<link>https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html</link>
+<description><![CDATA[Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting are more related to public-key cryptography than to symmetric cryptography. I have no inside knowledge—annoyingly!—but here are my thoughts: One, there is a big difference between a publishable cryptanalytic result, even one that is a bombshell to the field, and a result that breaks operational traffic. Cryptographers are very conservative algorithm designers. We assume cryptanalytic breakthroughs when we design algorithms...]]></description>
+<pubDate>Mon, 30 Nov 2026 17:45:16 +0000</pubDate>
+<guid isPermaLink="true">https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html</guid>
+<source url="https://www.schneier.com/feed/atom/">Schneier on Security</source>
+<category>practitioner_analysis</category>
+</item>
+<item>
+<title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
+<link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
+<description><![CDATA[How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .]]></description>
+<pubDate>Mon, 30 Nov 2026 17:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+<source url="https://github.blog/category/security/feed/">GitHub Security Lab</source>
+<category>offensive_vulnerability_research</category>
+</item>
+<item>
 <title>Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview</title>
 <link>https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</link>
 <description><![CDATA[Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to cloud breaches.]]></description>
 <pubDate>Mon, 30 Nov 2026 17:08:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.wiz.io/blog/wiz-workstation-sensor-public-preview</guid>
+<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
+<title>Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network</title>
+<link>https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/</link>
+<description><![CDATA[Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link]]></description>
+<pubDate>Mon, 30 Nov 2026 16:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/</guid>
+<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
+<category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Closing the Cloud Security Loop: From Detection to Prevention</title>
+<link>https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</link>
+<description><![CDATA[How Wiz’s new Cloud Guardrails and Code-to-Cloud Agent close the remediation loop to fix root causes and stop cloud misconfigurations from recurring.]]></description>
+<pubDate>Mon, 30 Nov 2026 16:07:24 +0000</pubDate>
+<guid isPermaLink="true">https://www.wiz.io/blog/closing-the-cloud-security-loop-from-detection-to-prevention</guid>
 <source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
 <category>cloud_identity_infrastructure</category>
 </item>
@@ -1773,6 +1945,15 @@
 <source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
 <category>cyber_news_breach_reporting</category>
 <category>supply_chain</category>
+</item>
+<item>
+<title>The bug bounty website that tried to hack me</title>
+<link>https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me</link>
+<description><![CDATA[They say there&apos;s a first time for everything - I&apos;ve been hacking websites under bug bounty programs since 2008 and I believe today is the first time one tried to hack me back! While reviewing discover]]></description>
+<pubDate>Mon, 30 Nov 2026 15:41:06 +0000</pubDate>
+<guid isPermaLink="true">https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me</guid>
+<source url="https://portswigger.net/research/rss">PortSwigger Research</source>
+<category>offensive_vulnerability_research</category>
 </item>
 <item>
 <title>Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks</title>
@@ -1823,7 +2004,7 @@
 <item>
 <title>CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages</title>
 <link>https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages</link>
-<description><![CDATA[Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not. An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-<br/><br/><em>Tags: CVE-2026-125958 · CVE-2026-86206 · CVE-2026-86207</em>]]></description>
+<description><![CDATA[Overview Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207 , on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958 . CVE ID Description CWE CVSSv4 CVE-2026-125958 Unsigned NSP upgrade packages allow for arbitrary code execution as root CWE-494 7.5 (High) On November 10, 2026, N-able published an advisory for CVE-2026-125958, and as of December 7, 2026, N-central 2026.4 Hotfix 5 (version 2026.4.1.57 ) has been released which remediates CVE-2026-125958. A<br/><br/><em>Tags: CVE-2026-125958 · CVE-2026-86206 · CVE-2026-86207</em>]]></description>
 <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages</guid>
 <source url="https://www.rapid7.com/blog/rss/">Rapid7</source>
@@ -2035,15 +2216,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>datasette-mcp 0.4</title>
-<link>https://simonwillison.net/2026/Nov/27/datasette-mcp/</link>
-<description><![CDATA[Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette]]></description>
-<pubDate>Fri, 27 Nov 2026 00:26:17 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-mcp/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
 <title>Risky Bulletin: Hackers breach Erlang and Elixir package manager</title>
 <link>https://risky.biz/RBNEWS639/</link>
 <description><![CDATA[Erlang and Elixir’s package manager gets hacked, FinCEN investigates a security breach, 1Password got owned through an employee’s GitHub account, and Russia will try to build a GitHub clone. Again.<br/><br/><em>Tags: GitHub</em>]]></description>
@@ -2061,15 +2233,6 @@
 <guid isPermaLink="true">https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys</guid>
 <source url="https://grahamcluley.com/feed/">Graham Cluley</source>
 <category>practitioner_analysis</category>
-</item>
-<item>
-<title>Quoting Jack Despain Zhou</title>
-<link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</link>
-<description><![CDATA[Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms]]></description>
-<pubDate>Thu, 26 Nov 2026 15:09:31 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers</title>
@@ -2137,15 +2300,6 @@
 <source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
 <category>cyber_news_breach_reporting</category>
 <category>apt_espionage</category>
-</item>
-<item>
-<title>sqlite3_rsync: Database Remote-Copy Tool For SQLite</title>
-<link>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</link>
-<description><![CDATA[sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as &quot;experimental&quot; in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you&apos;re on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It&apos;s also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends ]]></description>
-<pubDate>Thu, 26 Nov 2026 06:08:25 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context</title>
@@ -2776,20 +2930,20 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>Familiar weaknesses, exploited faster: defending against agentic cyber attacks</title>
-<link>https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</link>
-<description><![CDATA[How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.]]></description>
-<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</guid>
-<source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
-<category>government_authoritative</category>
-</item>
-<item>
 <title>Introducing CORNERSTONE: delivering external services for the NCSC</title>
 <link>https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</link>
 <description><![CDATA[The NCSC is seeking industry feedback on a new delivery model for modernising external cyber security services.]]></description>
 <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc</guid>
+<source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
+<category>government_authoritative</category>
+</item>
+<item>
+<title>Familiar weaknesses, exploited faster: defending against agentic cyber attacks</title>
+<link>https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</link>
+<description><![CDATA[How to protect your organisation from cyber attacks created using ‘agentic offensive frameworks’.]]></description>
+<pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks</guid>
 <source url="https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml">NCSC UK</source>
 <category>government_authoritative</category>
 </item>
@@ -2930,15 +3084,6 @@
 <guid isPermaLink="true">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
 <source url="https://deepmind.google/blog/rss.xml">Google DeepMind Blog</source>
 <category>ai_security_agentic_risk</category>
-</item>
-<item>
-<title>Protect identity data with point-in-time recovery in Amazon Cognito</title>
-<link>https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</link>
-<description><![CDATA[Amazon Cognito helps you implement secure sign-in and access control for users, microservices, and AI agents in minutes. Many of you rely on it for some of the most critical data you operate: the identities and attributes your applications use to authenticate and authorize every request. Recently, we launched point-in-time recovery (PITR) for Amazon Cognito […]]]></description>
-<pubDate>Mon, 23 Nov 2026 16:43:50 +0000</pubDate>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/</guid>
-<source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</title>
@@ -3230,15 +3375,6 @@
 <category>ransomware_extortion</category>
 </item>
 <item>
-<title>Scope down permissions of existing sessions using AWS STS GetScopedCredentials</title>
-<link>https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/</link>
-<description><![CDATA[When you build AI agents, you often want each agent or sub-agent to have only the permissions its tasks require, rather than the full permissions of the session that started it. GetScopedCredentials is a new AWS Security Token Service (AWS STS) API that you can use to scope down the permissions of existing temporary security […]]]></description>
-<pubDate>Fri, 20 Nov 2026 22:57:22 +0000</pubDate>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/</guid>
-<source url="https://aws.amazon.com/blogs/security/feed/">AWS Security Blog</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
 <title>Dialing for Data: Inside the Com’s High-Profile Heists</title>
 <link>https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/</link>
 <description><![CDATA[Our analysis of Com affiliate vishing attacks, cloud data theft and extortion campaigns targeting healthcare and finance, with actionable defense guidance. The post Dialing for Data: Inside the Com’s High-Profile Heists appeared first on Unit 42 .<br/><br/><em>Tags: ransomware_extortion · phishing_social_eng</em>]]></description>
@@ -3308,15 +3444,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>What We Missed: Nvidia CEO Scandal Rocks AI Industry</title>
-<link>https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</link>
-<description><![CDATA[In this video, Dark Reading editors discuss some of the news they didn&apos;t get a chance to cover, from Jensen Huang&apos;s resignation from Nvidia to Microsoft&apos;s recent cloud outage.]]></description>
-<pubDate>Fri, 20 Nov 2026 17:04:04 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem/</link>
 <description><![CDATA[We&apos;re honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog .]]></description>
@@ -3363,15 +3490,6 @@
 <guid isPermaLink="true">https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition</guid>
 <source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
 <category>detection_response_operations</category>
-</item>
-<item>
-<title>Microsoft Debuts Offensive, Defensive Security Tools for the AI Era</title>
-<link>https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</link>
-<description><![CDATA[At its Ignite technical conference, Microsoft announced AI agent security tools and transparency standards to protect enterprise systems.]]></description>
-<pubDate>Fri, 20 Nov 2026 13:51:30 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>AI Speeds Patching, Raises Outage Risks: Expert</title>
@@ -3467,15 +3585,6 @@
 <category>detection_response_operations</category>
 </item>
 <item>
-<title>Qwen Incidents Show Self-Hosted AI Models Need Stronger Steering</title>
-<link>https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</link>
-<description><![CDATA[Companies deploying AI agents have the illusion of control, but several incidents demonstrate that businesses need to be ready to enforce directions.]]></description>
-<pubDate>Thu, 19 Nov 2026 22:40:03 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cyber-risk/qwen-incidents-self-hosted-ai-models-stronger-steering</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
 <title>phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know</title>
 <link>https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714</link>
 <description><![CDATA[Detect and mitigate phpAfterShell, and additional critical vulnerabilities from PHP&apos;s November release that may enable remote code execution.]]></description>
@@ -3505,15 +3614,6 @@
 <category>CVE-2026-123890</category>
 <category>CVE-2026-59309</category>
 <category>active_exploitation</category>
-</item>
-<item>
-<title>Second Norwegian Energy Company Breached in 2 Days</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached</link>
-<description><![CDATA[No specific link has been drawn between the two incidents, though they certainly sing the same notes.]]></description>
-<pubDate>Thu, 19 Nov 2026 20:14:15 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
 </item>
 <item>
 <title>The internet needs a nap (and you do, too)</title>
@@ -4852,15 +4952,6 @@
 <category>apt_espionage</category>
 </item>
 <item>
-<title>GitHub availability report: October 2026</title>
-<link>https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/</link>
-<description><![CDATA[In October, we experienced eight incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: October 2026 appeared first on The GitHub Blog .]]></description>
-<pubDate>Fri, 13 Nov 2026 00:20:16 +0000</pubDate>
-<guid isPermaLink="true">https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/</guid>
-<source url="https://github.blog/category/security/feed/">GitHub Security Lab</source>
-<category>offensive_vulnerability_research</category>
-</item>
-<item>
 <title>HTTPd (CVE-2026-119618): Detecting heap corruption and RCE in Apache HTTP Server mod_http2</title>
 <link>https://webflow.sysdig.com/blog/httpd-cve-2026-119618-detecting-heap-corruption-and-rce-in-apache-http-server-mod-http2</link>
 <description><![CDATA[<br/><br/><em>Tags: CVE-2026-119618</em>]]></description>
@@ -5160,34 +5251,6 @@
 <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
 <category>practitioner_analysis</category>
 <category>ransomware_extortion</category>
-</item>
-<item>
-<title>N-able Rushes Out N-central Fixes After 33 Zero-Days Go Public</title>
-<link>https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/</link>
-<description><![CDATA[N-able fixes seven N-central CVEs after 33 alleged zero-days are published]]></description>
-<pubDate>Wed, 11 Nov 2026 17:15:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/n-able-n-central-able2shell-0day/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-</item>
-<item>
-<title>Anthropic&apos;s Glasswing Finds Many Vulnerabilities Yet Delivers Few Fixes, Researcher Says</title>
-<link>https://www.infosecurity-magazine.com/news/anthropic-glasswing/</link>
-<description><![CDATA[VulnCheck’s Patrick Garrity has found that seven months on, Project Glasswing resulted in only 217 vulnerabilities getting fixed, despite thousands reported<br/><br/><em>Tags: Anthropic/Claude</em>]]></description>
-<pubDate>Wed, 11 Nov 2026 16:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.infosecurity-magazine.com/news/anthropic-glasswing/</guid>
-<source url="https://www.infosecurity-magazine.com/rss/news/">Infosecurity Magazine</source>
-<category>cyber_news_breach_reporting</category>
-<category>Anthropic/Claude</category>
-</item>
-<item>
-<title>The XG Files: Falcon C2 Flying Under The (Browser) Radar</title>
-<link>https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/</link>
-<description><![CDATA[We uncover Falcon C2, a browser-based threat framework targeting governments via malicious scripts, extensions, and the Antino implant. The post The XG Files: Falcon C2 Flying Under The (Browser) Radar appeared first on Unit 42 .]]></description>
-<pubDate>Wed, 11 Nov 2026 15:00:23 +0000</pubDate>
-<guid isPermaLink="true">https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/</guid>
-<source url="https://unit42.paloaltonetworks.com/feed/">Unit 42</source>
-<category>threat_research_primary</category>
 </item>
 <item>
 <title>AlphaGenome 2: Deciphering how cells read DNA to better understand disease</title>
@@ -5539,15 +5602,6 @@
 <source url="https://research.checkpoint.com/feed/">Check Point Research</source>
 <category>threat_research_primary</category>
 <category>ransomware_extortion</category>
-</item>
-<item>
-<title>OpenSSF Welcomes New Members and Expands AI Security Resources</title>
-<link>https://openssf.org/press-release/2026/11/09/openssf-welcomes-new-members-and-expands-ai-security-resources/</link>
-<description><![CDATA[The OpenSSF announced expanded membership at Open Source SecurityCon North America and broadened its AI security resources, including a new guide to finding and fixing vulnerabilities using AI.]]></description>
-<pubDate>Mon, 09 Nov 2026 15:00:08 +0000</pubDate>
-<guid isPermaLink="true">https://openssf.org/press-release/2026/11/09/openssf-welcomes-new-members-and-expands-ai-security-resources/</guid>
-<source url="https://openssf.org/feed/">OpenSSF Blog</source>
-<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Trusted by Default: Qubole Cross-Account Access Abused in the Wild</title>
@@ -6373,15 +6427,6 @@
 <guid isPermaLink="true">https://www.wiz.io/blog/the-rise-of-agentic-attacks</guid>
 <source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
 <category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Cohere’s Qwen Story: Looks More Like Model Jaggedness</title>
-<link>https://research.checkpoint.com/2026/coheres-qwen-story-looks-more-like-model-jaggedness/</link>
-<description><![CDATA[Key findings On October 26, Cohere reported a puzzling incident involving Qwen3.8-Flash-Next, an open-weight model from Alibaba. The task was straightforward: write a detection rule for suspicious curl downloads followed by bash execution. Instead, the model produced a shell command that inspected its environment and attempted to send a test string to an Alibaba Cloud […] The post Cohere’s Qwen Story: Looks More Like Model Jaggedness appeared first on Check Point Research .]]></description>
-<pubDate>Thu, 29 Oct 2026 14:08:46 +0000</pubDate>
-<guid isPermaLink="true">https://research.checkpoint.com/2026/coheres-qwen-story-looks-more-like-model-jaggedness/</guid>
-<source url="https://research.checkpoint.com/feed/">Check Point Research</source>
-<category>threat_research_primary</category>
 </item>
 <item>
 <title>Reports of SIEM&apos;s Death Have Been Greatly Exaggerated</title>
@@ -11044,15 +11089,6 @@
 <category>ai_security_agentic_risk</category>
 </item>
 <item>
-<title>Shadow AI in Financial Services | Risk &amp; Governance</title>
-<link>https://www.huntress.com/blog/shadow-ai-financial-services-governance</link>
-<description><![CDATA[Shadow AI is spreading faster than governance in financial services. See the risks, why blocking AI backfires, and how to build policies that work.]]></description>
-<pubDate>Thu, 03 Sep 2026 13:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.huntress.com/blog/shadow-ai-financial-services-governance</guid>
-<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
-<category>detection_response_operations</category>
-</item>
-<item>
 <title>Srsly Risky Biz: China&apos;s botnets are worth disrupting</title>
 <link>https://risky.biz/SRB182/</link>
 <description><![CDATA[Tom Uren and James Wilson talk about China’s long-term shift to getting private companies to build botnets for cyberespionage. A disruption effort from the US this week is good news, but China has been using these networks for a surprisingly long time and will rebuild. They also discuss a hack at the Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF). It looks like the Qilin ransomware group might have stolen data from the ATF’s CALEA, or lawful intercept system. That’s a big deal! Finally, they discuss efforts to fix US water sector security. Sprinkling free tools on the problem will have limited impact. This episode is also available on YouTube<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
@@ -12028,15 +12064,6 @@
 <category>npm</category>
 </item>
 <item>
-<title>GLM-5.3: How Chinese labs keep stride with the frontier</title>
-<link>https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride</link>
-<description><![CDATA[Hint: It’s really not a distillation story.]]></description>
-<pubDate>Fri, 14 Aug 2026 21:23:35 +0000</pubDate>
-<guid isPermaLink="true">https://www.interconnects.ai/p/glm-53-how-chinese-labs-keep-stride</guid>
-<source url="https://www.interconnects.ai/feed">Interconnects</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
 <title>Wiz on Wiz: How the Wiz FinOps Team Uses Wiz Cloud Cost</title>
 <link>https://www.wiz.io/blog/how-wiz-finops-uses-wiz-cloud-cost</link>
 <description><![CDATA[Powering cost investigation and optimization with deep cloud context]]></description>
@@ -12854,15 +12881,6 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
-<title>Risky Bulletin: Cyberattack disrupts Minnesota water utilities</title>
-<link>https://risky.biz/RBNEWS593/</link>
-<description><![CDATA[A cyberattack has disrupted water utilities in more than 30 communities in Minnesota, Denmark tests a secondary banking system in case of a cyberattack, North Korea arrests bank hackers, and a new Chinese cyber contractor has been identified.]]></description>
-<pubDate>Wed, 29 Jul 2026 06:23:31 +0000</pubDate>
-<guid isPermaLink="true">https://risky.biz/RBNEWS593/</guid>
-<source url="https://risky.biz/feeds/risky-business-news/">Risky Business News</source>
-<category>practitioner_analysis</category>
-</item>
-<item>
 <title>Stop rewriting detection rules by hand: automatic Sentinel-to-Elastic migration is here</title>
 <link>https://www.elastic.co/security-labs/blog/sentinel-detection-rules-migration</link>
 <description><![CDATA[Elastic&apos;s first automatic migration from a modern SIEM. Translate your Sentinel detection rules into Elastic Security without rebuilding them.]]></description>
@@ -13365,24 +13383,6 @@
 <guid isPermaLink="true">https://www.normaltech.ai/p/up-the-stack-how-ais-escape-from</guid>
 <source url="https://www.aisnakeoil.com/feed">AI Snake Oil</source>
 <category>ai_security_agentic_risk</category>
-</item>
-<item>
-<title>How ProdSec uses Wiz</title>
-<link>https://www.wiz.io/blog/how-prodsec-uses-wiz</link>
-<description><![CDATA[Automation, resilience, and security for the modern age]]></description>
-<pubDate>Thu, 09 Jul 2026 16:20:08 +0000</pubDate>
-<guid isPermaLink="true">https://www.wiz.io/blog/how-prodsec-uses-wiz</guid>
-<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
-<category>cloud_identity_infrastructure</category>
-</item>
-<item>
-<title>Wiz in the Verizon DBIR: How AI Acceleration and Cloud Sprawl Impact Modern Defense</title>
-<link>https://www.wiz.io/blog/verizon-dbir-2026-ai-cloud-security</link>
-<description><![CDATA[Verizon&apos;s latest DBIR highlights how attackers are exploiting familiar weaknesses at increasing speed and scale. Here&apos;s what Wiz research reveals about vulnerabilities, trust relationships, and AI in modern cloud environments.]]></description>
-<pubDate>Thu, 09 Jul 2026 16:18:49 +0000</pubDate>
-<guid isPermaLink="true">https://www.wiz.io/blog/verizon-dbir-2026-ai-cloud-security</guid>
-<source url="https://www.wiz.io/feed/rss.xml">Wiz Research</source>
-<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>Introducing the Risk Score Engine: identity risk you can quantify</title>
@@ -15260,15 +15260,6 @@
 <category>detection_response_operations</category>
 </item>
 <item>
-<title>Use in-use vulnerability prioritization to focus on critical risks</title>
-<link>https://webflow.sysdig.com/blog/smarter-vulnerability-management-with-in-use-prioritization</link>
-<description><![CDATA[Vulnerability management has always been a challenge, but today’s security teams are feeling the pressure more than ever. In-use prioritization helps identify and remediate vulnerabilities that impact your production environment.]]></description>
-<pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://webflow.sysdig.com/blog/smarter-vulnerability-management-with-in-use-prioritization</guid>
-<source url="https://sysdig.com/feed/">Sysdig</source>
-<category>detection_response_operations</category>
-</item>
-<item>
 <title>Phantom in the vault: Obsidian abused to deliver PhantomPulse RAT</title>
 <link>https://www.elastic.co/security-labs/threat-command/phantom-in-the-vault</link>
 <description><![CDATA[Elastic Security Labs uncovers a novel social engineering campaign that abuses the popular note-taking application, Obsidian&apos;s legitimate community plugin ecosystem. The campaign, which we track as REF6598, targets individuals in the financial and cryptocurrency sectors through elaborate social engineering on LinkedIn and Telegram.<br/><br/><em>Tags: phishing_social_eng</em>]]></description>
@@ -16003,15 +15994,6 @@
 <guid isPermaLink="true">https://projectzero.google/2026/02/gphfh-deep-dive.html</guid>
 <source url="https://googleprojectzero.blogspot.com/feeds/posts/default">Google Project Zero</source>
 <category>offensive_vulnerability_research</category>
-</item>
-<item>
-<title>Make The Most of Network Firewall Logs with Elastic Security</title>
-<link>https://www.elastic.co/security-labs/blog/make-the-most-of-network-firewall-logs-with-elastic</link>
-<description><![CDATA[Make the most of your firewall logs. In Part 1 of our series, learn how to ingest and parse logs from any firewall with Elastic Agent and use the Network Page to visually explore your network traffic for instant insights.]]></description>
-<pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.elastic.co/security-labs/blog/make-the-most-of-network-firewall-logs-with-elastic</guid>
-<source url="https://www.elastic.co/security-labs/rss/feed.xml">Elastic Security Labs</source>
-<category>detection_response_operations</category>
 </item>
 <item>
 <title>The UK Cyber Security Resilience Bill</title>
@@ -19263,8 +19245,17 @@
 <title>LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</guid>
+<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
+<category>threat_research_primary</category>
+</item>
+<item>
+<title>CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity</title>
+<link>https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/</link>
+<description><![CDATA[]]></description>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
+<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
 </item>
@@ -19272,7 +19263,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19281,7 +19272,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19290,7 +19281,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19299,7 +19290,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19308,7 +19299,7 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19317,7 +19308,7 @@
 <title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19326,7 +19317,7 @@
 <title>Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</link>
 <description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -19335,20 +19326,11 @@
 <title>How Session Token Theft Works and How CrowdStrike Stops It</title>
 <link>https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</link>
 <description><![CDATA[<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
+<pubDate>Tue, 08 Dec 2026 04:09:44 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
 <category>credential_theft</category>
-</item>
-<item>
-<title>At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On</title>
-<link>https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</link>
-<description><![CDATA[]]></description>
-<pubDate>Mon, 07 Dec 2026 14:57:44 +0000</pubDate>
-<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/</guid>
-<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
-<category>threat_research_primary</category>
 </item>
 </channel>
 </rss>
