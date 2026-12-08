@@ -2363,6 +2363,8 @@ function exportSiteData() {
       link: slim.link, title: slim.title, source: slim.source, published: slim.published,
       summary: slim.summary.slice(0, 360), threat: slim.threat.label, threat_key: slim.threat.key, theme: slim.theme.label,
       industries: slim.industries.map((i) => i.label), cves: slim.cves, urgency: slim.urgency, kev: slim.kev, epss: slim.epss,
+      primary_cve: slim.primary_cve, remediation: slim.remediation, audience: (slim.kev || slim.cves.length) ? slim.audience : null,
+      authority: slim.authority, evidence: (slim.evidence || []).map((e) => ({ source: e.source, link: e.link })),
       first_prioritized: prev.first_prioritized || stamp,
       last_prioritized: stamp,
       best_rank: Math.min(prev.best_rank || 99, idx + 1),

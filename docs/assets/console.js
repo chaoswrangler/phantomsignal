@@ -180,11 +180,12 @@
       const changed = k
         ? `CISA added ${k.cve} to its Known Exploited Vulnerabilities list on ${fmtDay(k.added)}. Federal deadline: ${fmtDay(k.due)}.`
         : `${i.source} reported this on ${fmtTime(i.published, { month: "short", day: "numeric" })}.${urgent(i) ? " The source reports active exploitation; it is not on CISA's KEV list." : ""}`;
-      const why = k ? `Exploitation is confirmed by CISA${k.ransomware ? ", including use in ransomware campaigns" : ""}.`
-        : urgent(i) ? "Reported exploitation means exposure is real, but confirm it against a vendor or government advisory."
-        : i.primary_cve ? "Exploitation status unknown in reviewed sources." : `${i.threat.label} activity reported by ${i.source}.`;
+      const exploit = k ? `Confirmed by CISA (Known Exploited Vulnerabilities)${k.ransomware ? "; known use in ransomware campaigns" : ""}.`
+        : urgent(i) ? "Reported by the source; not on CISA's KEV list. Confirm against a vendor or government advisory."
+        : i.primary_cve ? "Unknown in reviewed sources." : null;
+      const category = `${i.threat.label} · ${i.theme.label}`;
       return { i, head, changed, who: (i.cves.length || k) ? i.audience : null, action: rem.action || null, remLabel: REM_LABEL[rem.state] || null,
-        why, exploited, context: (i.related_cves || []).filter((r) => r.kev_added).map((r) => `${r.cve} is on CISA KEV (added ${fmtDay(r.kev_added)})`) };
+        exploit, category, exploited, context: (i.related_cves || []).filter((r) => r.kev_added).map((r) => `${r.cve} is on CISA KEV (added ${fmtDay(r.kev_added)})`) };
     });
   }
   function evidenceLinks(i) {
@@ -200,7 +201,7 @@
       <dl><dt>What changed</dt><dd>${esc(d.changed)}</dd>
       ${d.who ? `<dt>Who should act</dt><dd>${esc(d.who)}</dd>` : ""}
       ${d.action ? `<dt>Action</dt><dd>${d.remLabel ? `<span class="tag ${d.exploited ? "hot" : "cy"}">${esc(d.remLabel)}</span> ` : ""}${esc(d.action)}</dd>` : ""}
-      <dt>Why it matters</dt><dd>${esc(d.why)}</dd>
+      ${d.exploit ? `<dt>Exploitation</dt><dd>${esc(d.exploit)}</dd>` : `<dt>Category</dt><dd>${esc(d.category)}</dd>`}
       ${d.context.length ? `<dt>Context</dt><dd>${esc(d.context.join("; "))}</dd>` : ""}
       <dt>Evidence</dt><dd class="evd">${evidenceLinks(d.i)}</dd></dl>
       </div></article>`).join("")}</div>` : `<div class="empty">No distinct developments in the last ${winLabel()}.</div>`;
@@ -210,7 +211,7 @@
     let t = `PHANTOMSignal — ${when} — last ${winLabel()}\n\n`;
     t += devs.length ? `${devs.length === 1 ? "One development" : `${devs.length} developments`} worth your attention.\n\n` : "No new developments worth briefing.\n";
     devs.forEach((d, n) => {
-      t += `${n + 1}. ${d.head}.\n${d.changed}${d.who ? ` This affects ${d.who.replace(/^Teams running /, "teams running ")}.` : ""}${d.action ? ` What to do: ${d.action}` : ""} ${d.why}\n`;
+      t += `${n + 1}. ${d.head}.\n${d.changed}${d.who ? ` This affects ${d.who.replace(/^Teams running /, "teams running ")}.` : ""}${d.action ? ` What to do: ${d.action}` : ""}${d.exploit ? ` Exploitation: ${d.exploit}` : ""}\n`;
       t += `Sources: ${[d.i, ...(d.i.evidence || [])].map((x) => `${x.source} ${x.link}`).join(" ; ")}\n\n`;
     });
     return t.trim() + "\n";
@@ -225,17 +226,17 @@
     const nov = ((S.forward_signals.novelty || {}).cves || []).filter((n) => inWin(n.first_published));
     if (nov.length) rows.push({ stat: nov.length, sl: "CVEs first seen by our feeds", h: "Newly seen in coverage",
       b: nov.slice(0, 3).map((n) => `${n.value} (first in ${n.first_source}, ${fmtTime(n.first_published, { month: "short", day: "numeric" })})`).join("; ") + ".",
-      sw: "First seen by our feeds, not necessarily newly disclosed. Exploitation status unknown in reviewed sources unless flagged above." });
+      sw: "First seen by our feeds, not necessarily newly disclosed. Exploitation status unknown in reviewed sources unless flagged above.", swl: "NOTE" });
     (S.forward_signals.persistence || []).slice().sort((a, b) => b.weeks_observed - a.weeks_observed).slice(0, 2).forEach((p) =>
       rows.push({ stat: `${p.weeks_observed} wks`, sl: "in consecutive weekly coverage", h: `Ongoing: ${p.value}`, b: `${humanize(p.axis).replace(/_/g, " ")} seen in coverage for ${p.weeks_observed} straight weeks.`, sw: "" }));
     return rows;
   }
-  function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.why })); }
+  function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.exploit || "", swl: d.action ? "ACTION" : "EXPLOITATION" })); }
   function briefRows(rows) {
     return `<div class="brief">${rows.map((r) => `<div class="brow"><div><div class="stat">${esc(r.stat)}</div><div class="sl">${esc(r.sl)}</div></div>
-      <div><h4>${esc(r.h)}</h4><p>${esc(r.b)}</p>${r.sw ? `<div class="sw"><b>SO WHAT</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
+      <div><h4>${esc(r.h)}</h4><p>${esc(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
   }
-  const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` So what: ${r.sw}` : ""}`).join("\n");
+  const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` ${(r.swl || "Note").charAt(0) + (r.swl || "Note").slice(1).toLowerCase()}: ${r.sw}` : ""}`).join("\n");
 
   function viewBrief() {
     const items = winItems();
@@ -280,34 +281,120 @@
   }
 
   /* ------------------------------------------------------------------ 02 priority */
+  // Still open: anything that made the priority list in the last 30 days and still needs action,
+  // one entry per vulnerability, ordered by how soon the federal deadline lands.
+  function stillOpen() {
+    const today = new Date(new Date().toLocaleDateString("en-CA", { timeZone: ET }) + "T00:00:00Z");
+    const dayDiff = (d) => Math.round((new Date(d + "T00:00:00Z") - today) / 864e5);
+    const recent = (x, days) => Date.now() - new Date(x.last_prioritized) <= days * 864e5;
+    const groups = new Map();
+    (S.priority_log || []).forEach((x) => {
+      const rem = (x.remediation || {}).state;
+      const exploited = (x.urgency || []).some((u) => u === "actively_exploited" || u === "zero_day");
+      const due = x.kev && x.kev.due ? dayDiff(x.kev.due) : null;
+      const open = (x.kev && due >= -14) || ((rem === "mitigation_only" || rem === "vendor_managed_or_mitigate") && recent(x, 30)) || (exploited && !x.kev && recent(x, 14));
+      if (!open) return;
+      const key = (x.kev && x.kev.cve) || x.primary_cve || x.link;
+      const g = groups.get(key) || { key, items: [], due, kev: x.kev, rem, exploited: false };
+      g.items.push(x); g.exploited = g.exploited || exploited || !!x.kev;
+      if (x.kev && !g.kev) { g.kev = x.kev; g.due = due; }
+      if (!g.rem && rem) g.rem = rem;
+      groups.set(key, g);
+    });
+    return [...groups.values()].map((g) => {
+      const lead = g.items.slice().sort((a, b) => (a.authority ?? 9) - (b.authority ?? 9) || a.best_rank - b.best_rank)[0];
+      const live = g.items.some((x) => x.live);
+      const first = g.items.map((x) => x.first_prioritized).sort()[0];
+      const last = g.items.map((x) => x.last_prioritized).sort().pop();
+      const prod = g.kev ? `${g.kev.vendor || ""}${g.kev.product && g.kev.product !== g.kev.vendor ? " " + g.kev.product : ""}`.trim() : "";
+      let status, cls2;
+      if (g.due != null && g.due < 0) { status = `${-g.due}d overdue`; cls2 = "over"; }
+      else if (g.due != null && g.due <= 2) { status = g.due === 0 ? "Due today" : `Due in ${g.due}d`; cls2 = "soon"; }
+      else if (g.due != null) { status = `Due in ${g.due}d`; cls2 = "later"; }
+      else { status = g.rem === "mitigation_only" ? "No fix yet" : "Exploited"; cls2 = "nofix"; }
+      const head = g.kev ? `${prod || lead.title} (${g.kev.cve})` : lead.title;
+      const action = (lead.remediation || {}).action || (g.kev ? "Apply the vendor guidance listed in the KEV entry." : "Check the vendor advisory for fix status.");
+      return { g, lead, live, first, last, status, cls2, head, action, prod,
+        sources: [...new Set(g.items.flatMap((x) => [x.source, ...((x.evidence || []).map((e) => e.source))]))], articles: g.items.length };
+    }).sort((a, b) => {
+      const rank = (o) => o.cls2 === "soon" ? 0 : o.cls2 === "over" ? 1 : o.cls2 === "later" ? 2 : 3;
+      return rank(a) - rank(b) || (a.g.due ?? 999) - (b.g.due ?? 999) || (b.last || "").localeCompare(a.last || "");
+    });
+  }
   function viewPriority() {
     const ids = byId();
     const top = winTop().map((id) => ids[id]).filter(Boolean);
-    const days = S.priority_keep_days || 30;
-    const earlier = (S.priority_log || []).filter((x) => !x.live)
-      .sort((a, b) => (b.last_prioritized || "").localeCompare(a.last_prioritized || "") || a.best_rank - b.best_rank);
+    const open = stillOpen();
+    const n = (c) => open.filter((o) => o.cls2 === c).length;
+    const summary = open.length ? [
+      n("soon") ? `${n("soon")} due within 48 hours` : "", n("over") ? `${n("over")} past the federal deadline` : "",
+      n("later") ? `${n("later")} due later` : "", n("nofix") ? `${n("nofix")} exploited with no permanent fix confirmed` : "",
+    ].filter(Boolean).join(" · ") : "";
     $("#v-priority").innerHTML = head("02", "Priority", "Top 10 Signals",
       `Distinct developments from the last ${winLabel()}, ranked: breaches, active exploitation, malware, intrusions and credential theft. Each development appears once, led by its most authoritative source, with other coverage listed as evidence. Anything newly added to CISA's Known Exploited Vulnerabilities list goes to the top.`) +
       `<div class="wrap"><div class="items">${top.map(itemCard).join("") || `<div class="empty">No priority signals in the last ${winLabel()}.</div>`}</div>
-      ${earlier.length ? `<div class="head" style="margin:44px 0 10px"><div class="idx"><i>02.2</i>Earlier priorities</div>
-        <p style="margin-top:12px">Signals that made the top 10 in the last ${days} days and have since dropped off, most recent first.</p></div>
-        <div class="items">${earlier.slice(0, state.plimit || 25).map(pastCard).join("")}</div>
-        ${earlier.length > (state.plimit || 25) ? `<button class="btn more" id="pmore">Show more (${earlier.length - (state.plimit || 25)} left)</button>` : ""}` : ""}</div>`;
-    const m = $("#pmore"); if (m) m.onclick = () => { state.plimit = (state.plimit || 25) + 25; viewPriority(); };
+      ${pictureHtml()}</div>`;
   }
-  function pastCard(x) {
-    const peakDay = fmtTime(x.last_prioritized, { month: "short", day: "numeric" });
-    const h = (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5;
-    const stay = h < 1 ? "" : h < 48 ? ` · on the list ${Math.round(h)} hours` : ` · on the list ${Math.round(h / 24)} days`;
-    const tags = [x.threat ? `<span class="tag">${esc(x.threat)}</span>` : "",
-      x.kev ? `<span class="tag hot">KEV · due ${esc(fmtDay(x.kev.due))}</span>` : "",
-      ...(x.cves || []).slice(0, 2).map((c) => `<span class="tag cy">${esc(c)}</span>`),
-      ...(x.industries || []).slice(0, 2).map((i) => `<span class="tag">${esc(i)}</span>`)].join("");
-    return `<article class="item past"><div class="rk">#${x.best_rank}</div><div>
-      <div class="im"><span>Peaked at #${x.best_rank}</span><span>last on the list ${esc(peakDay)}${esc(stay)}</span><span>${esc(x.source)}</span></div>
-      <h3><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a></h3>${x.summary ? `<p>${esc(x.summary.slice(0, 260))}${x.summary.length > 260 ? "…" : ""}</p>` : ""}
-      <div class="tags">${tags}</div></div></article>`;
+  /* How the priority picture is changing: patterns across 30 days of priorities, deadlines, and movement. */
+  function pictureHtml() {
+    const log = S.priority_log || [];
+    const now = Date.now(), D = 864e5;
+    const inRange = (x, a, b) => { const t = new Date(x.first_prioritized).getTime(); return t >= now - a * D && t < now - b * D; };
+    const recent = log.filter((x) => inRange(x, 15, 0)), prior = log.filter((x) => inRange(x, 30, 15));
+    const vendorOf = (x) => (x.kev && x.kev.vendor) || (x.audience || "").replace(/^Teams running /, "").split(" ")[0] || null;
+    const count = (arr, f) => { const m = new Map(); arr.forEach((x) => [].concat(f(x) || []).forEach((k) => k && m.set(k, (m.get(k) || 0) + 1))); return m; };
+    const rows = [];
+    // 1. Category shifts, recent 15 days vs the 15 before
+    const cr = count(recent, (x) => x.threat), cp = count(prior, (x) => x.threat);
+    const shifts = [...new Set([...cr.keys(), ...cp.keys()])].map((k) => ({ k, a: cr.get(k) || 0, b: cp.get(k) || 0, d: (cr.get(k) || 0) - (cp.get(k) || 0) }))
+      .filter((x) => Math.abs(x.d) >= 2).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 3);
+    shifts.forEach((x) => rows.push({ stat: `${x.d > 0 ? "+" : ""}${x.d}`, sl: "priorities vs the prior 15 days",
+      h: `${x.k} is ${x.d > 0 ? "rising" : "cooling"}`, b: `${x.a} priority ${x.a === 1 ? "signal" : "signals"} in the last 15 days, against ${x.b} in the 15 days before.`,
+      sw: x.d > 0 ? "Expect this category to keep showing up; check detections and exposure for it first." : "Fewer new priorities here; keep standing coverage but shift attention.", swl: x.d > 0 ? "ACTION" : "NOTE" }));
+    // 2. Vendor concentration over 30 days
+    const vc = count(log.filter((x) => inRange(x, 30, 0)), (x) => vendorOf(x));
+    const [topV, topN] = [...vc.entries()].sort((a, b) => b[1] - a[1])[0] || [];
+    const total30 = log.filter((x) => inRange(x, 30, 0)).length;
+    if (topV && topN >= 3) rows.push({ stat: `${topN}/${total30}`, sl: `priorities involve ${topV}`, h: `${topV} is the most-targeted vendor in recent priorities`,
+      b: `${topN} of ${total30} signals that reached the top 10 in the last 30 days involve ${topV} products.`, sw: `Teams running ${topV} should treat its advisories as a standing weekly review.`, swl: "ACTION" });
+    // 3. Exploitation share, recent vs prior
+    const ex = (arr) => arr.filter((x) => x.kev || (x.urgency || []).some((u) => u === "actively_exploited" || u === "zero_day")).length;
+    // Only compare periods where items carry exploitation data (older history lacks it).
+    const hasEx = (x) => Array.isArray(x.urgency);
+    const rE = recent.filter(hasEx), pE = prior.filter(hasEx);
+    if (rE.length >= 5 && pE.length >= 5) {
+      const a = Math.round(100 * ex(rE) / rE.length), b = Math.round(100 * ex(pE) / pE.length);
+      rows.push({ stat: `${a}%`, sl: "of recent priorities are exploited", h: a > b ? "More of the top 10 is active exploitation" : a < b ? "Less of the top 10 is active exploitation" : "Exploitation share is steady",
+        b: `${a}% of priorities in the last 15 days involve confirmed or reported exploitation, against ${b}% in the 15 days before.`, sw: "", swl: "" });
+    }
+    // 4. Turnover
+    const hours = log.filter((x) => inRange(x, 30, 0) && (x.runs || 1) > 1).map((x) => (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5).sort((a, b) => a - b);
+    if (hours.length) {
+      const med = hours[Math.floor(hours.length / 2)];
+      const new24 = log.filter((x) => inRange(x, 1, 0)).length;
+      rows.push({ stat: med < 1 ? "<1h" : med < 48 ? `${Math.round(med)}h` : `${Math.round(med / 24)}d`, sl: "typical time on the top 10", h: new24 >= 6 ? "The list is turning over fast" : "The list is fairly stable",
+        b: `${plural(new24, "new signal")} entered the top 10 in the last 24 hours. Of the priorities seen in more than one build this month, half stayed on it for ${med < 1 ? "less than an hour" : med < 48 ? `${Math.round(med)} hours` : `${Math.round(med / 24)} days`} or less.`, sw: "", swl: "" });
+    }
+    // Deadlines strip (KEV due within 7 days or up to 7 days overdue)
+    const dl = stillOpen().filter((o) => o.g.kev && o.g.due != null && o.g.due >= -7 && o.g.due <= 7);
+    // Movement
+    const fresh = log.filter((x) => inRange(x, 1, 0)).sort((a, b) => (b.first_prioritized || "").localeCompare(a.first_prioritized || ""));
+    const dropped = log.filter((x) => !x.live && now - new Date(x.last_prioritized) <= 2 * D).sort((a, b) => (b.last_prioritized || "").localeCompare(a.last_prioritized || ""));
+    const lasted = (x) => { const h = (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5; return h < 1 ? "in 1 build" : h < 48 ? `on the list ${Math.round(h)} hours` : `on the list ${Math.round(h / 24)} days`; };
+    const line = (x, meta) => `<li><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a><span>${meta}</span></li>`;
+    return `<div class="head" style="margin:44px 0 12px"><div class="idx"><i>02.2</i>How the priority picture is changing</div>
+        <p style="margin-top:12px">Patterns across the last 30 days of priorities, federal deadlines coming due, and what entered or left the top 10.</p></div>
+      ${rows.length ? `<div class="panel"><div class="ptitle"><span class="pill">Shifts</span>Last 15 days vs the 15 before</div>${briefRows(rows)}</div>` : ""}
+      ${dl.length ? `<div class="panel"><div class="ptitle"><span class="pill">Deadlines</span>CISA federal deadlines, ±7 days</div><div class="dlstrip">${dl.map((o) => `
+        <a class="dl ${o.cls2}" href="${esc(safe(o.lead.link))}" ${ext}><b>${esc(o.status)}</b><span>${esc(o.g.kev.cve)}</span><em>${esc(o.prod || o.lead.title)}</em><i>${esc(REM_LABEL[o.g.rem] || "")}</i></a>`).join("")}</div></div>` : ""}
+      <div class="mv2">
+        <div class="panel"><div class="ptitle"><span class="pill">New</span>Entered in the last 24 hours<small>${fresh.length}</small></div>
+          ${fresh.length ? `<ul class="mlist zebra">${fresh.slice(0, 10).map((x) => line(x, `${esc(x.source)} · peaked at #${x.best_rank}${x.live ? " · on the list now" : ""}`)).join("")}</ul>` : `<div class="empty">Nothing new in the last 24 hours.</div>`}</div>
+        <div class="panel"><div class="ptitle"><span class="pill">Dropped</span>Left in the last 48 hours<small>${dropped.length}</small></div>
+          ${dropped.length ? `<ul class="mlist zebra">${dropped.slice(0, 10).map((x) => line(x, `peaked at #${x.best_rank} · ${lasted(x)}${x.kev ? ` · KEV due ${esc(fmtDay(x.kev.due))}` : ""}`)).join("")}</ul>` : `<div class="empty">Nothing dropped off in the last 48 hours.</div>`}</div>
+      </div>`;
   }
+
 
   /* ------------------------------------------------------------------ 03 themes */
   function viewThemes() {
@@ -447,7 +534,7 @@
     return t;
   }
   function deskBrief() {
-    const rows = M.brief.map((b) => ({ stat: b.stat, sl: b.stat_label, h: b.headline, b: b.body, sw: b.so_what }));
+    const rows = M.brief.map((b) => ({ stat: b.stat, sl: b.stat_label, h: b.headline, b: b.body, sw: b.so_what, swl: "ANGLE" }));
     $("#desk-body").innerHTML = `<div class="panel"><div class="ptitle"><span class="pill">Market brief</span>The week in the security market<small><button class="btn" id="copy-mb">Copy talking points</button></small></div>${briefRows(rows)}</div>`;
     $("#copy-mb").onclick = () => copy(briefText(rows, `Cyber market brief — ${M.segment.date}`));
   }
@@ -533,7 +620,7 @@
           ${tile("mic", "Loudest researcher", esc(loud.name), `${loud.voice_pct}% share of voice (30 days)`, "", `vendor:${loud.name}`)}
         </div>
         ${C.shifts.length ? `<div class="panel"><div class="ptitle"><span class="pill">Market shifts</span>How the field is moving<small>${LENS_LABEL[lens]} lens · last 30 days</small></div>
-          ${briefRows(C.shifts.map((x) => ({ stat: x.stat, sl: x.stat_label, h: x.headline, b: x.body, sw: x.lens[lens] })))}</div>` : ""}
+          ${briefRows(C.shifts.map((x) => ({ stat: x.stat, sl: x.stat_label, h: x.headline, b: x.body, sw: x.lens[lens], swl: LENS_LABEL[lens].toUpperCase() })))}</div>` : ""}
         <div class="panel"><div class="ptitle"><span class="pill">Bench</span>Competitors<small>click a vendor for its moves</small></div>
           <div class="bench">${bench.map((b) => `<button class="vcard ${b.name === vend.name ? "sel" : ""} ${b.home ? "home" : ""}" data-v="${esc(b.name)}">
             <div class="vh"><b>${esc(b.name)}</b>${b.ticker ? `<span class="mono">${esc(b.ticker)}${b.quote && b.quote.d5 != null ? ` <i class="${cls(b.quote.d5)}">${sign(b.quote.d5, 1)}%</i>` : ""}</span>` : ""}</div>
@@ -769,7 +856,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <div class="wrap">
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
-<h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}<p><b>Why it matters:</b> ${e(dv.why)}</p><div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
+<h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
 ${top.map((i, n) => `<tr><td class="n">${n + 1}</td><td><a class="t" href="${e(safe(i.link))}">${e(i.title)}</a><div class="sm">${e(i.summary.slice(0, 240))}</div><div><span class="tag ${urgent(i) ? "hot" : ""}">${e(i.threat.label)}</span>${i.kev ? `<span class="tag hot">KEV · due ${e(fmtDay(i.kev.due))}</span>` : ""}${i.epss ? `<span class="tag">EPSS ${Math.round(i.epss * 100)}%</span>` : ""}${i.cves.slice(0, 3).map((c) => `<span class="tag">${e(c)}</span>`).join("")}</div></td><td>${e(i.source)}</td><td class="n">${e(d(i.published))}</td></tr>`).join("")}</tbody></table>
