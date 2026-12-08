@@ -1,0 +1,36 @@
+name: Build GitHub Pages from Feed
+# Triggered when Aggregate Feeds completes successfully.
+# This works with the default GITHUB_TOKEN — workflow_run events
+# fire on workflow completion regardless of which token did the commit.
+on:
+  workflow_run:
+    workflows: ["Aggregate Feeds"]
+    types:
+      - completed
+  workflow_dispatch:
+concurrency:
+  group: build-pages
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  build:
+    if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build index.html + site.json from feed.json
+        run: node scripts/build-page.js
+      - name: Commit generated page
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Build PHANTOMSignal Feed page"
+          file_pattern: docs/index.html docs/site.json docs/priority_state.json
