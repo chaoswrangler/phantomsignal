@@ -19,6 +19,53 @@ function itemCves(item) {
   const text = `${item.title || ""} ${item.summary || ""} ${(t.cve_ids || []).join(" ")}`;
   return Array.from(new Set((text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase())));
 }
+// ---- Event model: one development, many articles ----
+// The event key is the CVE the article is actually about: the first CVE in title+summary order
+// (taxonomy order as fallback). Articles that merely mention another CVE don't merge into it.
+function primaryCve(item) {
+  const text = `${item.title || ""} ${stripHtml(item.summary || "")}`;
+  const inText = (text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase());
+  return inText[0] || (((item.taxonomy || {}).cve_ids || [])[0] || "").toUpperCase() || null;
+}
+function eventKey(item) {
+  const c = primaryCve(item);
+  return c ? `cve:${c}` : `item:${canonicalUrl(item.link || item.url || item.title || "")}`;
+}
+const AUTHORITY = { vendor_security_advisories: 0, government_authoritative: 1, threat_research_primary: 2, offensive_vulnerability_research: 3,
+  detection_response_operations: 4, cloud_identity_infrastructure: 4, ransomware_ecrime_financial_crime: 4, ai_security_agentic_risk: 5,
+  practitioner_analysis: 6, policy_strategy_geopolitics: 6, cyber_news_breach_reporting: 7, reddit_practitioner_osint: 9 };
+const authority = (item) => AUTHORITY[item.category || item.cohort] ?? 8;
+const CLOUD_PRODUCT = /\b(azure|microsoft 365|m365|exchange online|entra|aws|amazon web services|google cloud|gcp|salesforce|okta|cloudflare|github\.com|sharepoint online|onedrive|copilot)\b/i;
+// Remediation state comes from the KEV required action and explicit language in the sources, never from severity alone.
+function remediation(item, kev) {
+  const text = `${item.title || ""} ${stripHtml(item.summary || "")}`.toLowerCase();
+  const act = ((kev && kev.action) || "").toLowerCase();
+  const product = `${(kev && kev.vendor) || ""} ${(kev && kev.product) || ""} ${text}`;
+  if (/no customer action|service[- ]side|fixed by (microsoft|the provider|aws|google)|already mitigated/.test(text) && CLOUD_PRODUCT.test(product)) return "vendor_managed";
+  if (/\b(no patch|patch (is )?(not yet|pending)|permanent (fix|update) (is )?(pending|not yet)|until a (fix|patch|update))\b/.test(text) || ((item.taxonomy || {}).urgency_signals || []).includes("no_patch_yet")) return "mitigation_only";
+  if (/^apply mitigations/.test(act)) return CLOUD_PRODUCT.test(product) ? "vendor_managed_or_mitigate" : "mitigation_only";
+  if (/^apply updates|^apply (the )?(security )?updates?/.test(act) || /\b(patch(es|ed)? (is |are )?(now )?available|fixed in (version|release)|security update (is )?(now )?available|released (a )?fix)\b/.test(text)) return "patch_available";
+  return "unknown";
+}
+const REMEDIATION_ACTION = {
+  patch_available: "Apply the vendor's security update.",
+  mitigation_only: "Apply and verify the vendor's mitigation; a permanent fix was not confirmed in the reviewed sources.",
+  vendor_managed: "Fixed on the provider's side; confirm no customer action is required.",
+  vendor_managed_or_mitigate: "Cloud service: confirm whether the provider's fix covers you, and apply any mitigation the vendor lists.",
+  unknown: "Check the vendor advisory for fix status.",
+  not_applicable: null,
+};
+function audienceOf(item, kev) {
+  if (kev && kev.vendor) {
+    const prod = kev.product && kev.product !== kev.vendor ? `${kev.vendor} ${kev.product}` : kev.vendor;
+    return `Teams running ${prod.replace(/^(\w+) \1 /, "$1 ")}`;
+  }
+  const prods = ((item.taxonomy || {}).affected_products || []).slice(0, 2);
+  if (prods.length) return `Teams running ${prods.join(" or ")}`;
+  const inds = getIndustryTags(item).filter((i) => i.key !== "cross_industry").slice(0, 2).map((i) => i.label);
+  return inds.length ? `Security teams in ${inds.join(" and ")}` : "Security teams generally";
+}
+
 function vulnSignals(item) {
   const cves = itemCves(item);
   const kevHits = cves.filter((c) => vulnIntel.kev[c]).map((c) => ({ cve: c, ...vulnIntel.kev[c] }));
@@ -1629,7 +1676,10 @@ function selectTopUniqueInsights(items, limit = 10) {
   // Known exploitation outranks recency: KEV-listed first, then high EPSS, then newest.
   const freshKev = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
   const tier = (item) => {
-    const v = vulnSignals(item);
+    // Rank on the CVE the article is about; KEV entries it merely mentions are context, not evidence.
+    const pc = primaryCve(item);
+    const pk = pc && vulnIntel.kev[pc] ? { cve: pc, ...vulnIntel.kev[pc] } : null;
+    const v = { kev: pk, epss: pc ? ((vulnIntel.epss[pc] || {}).epss || null) : null };
     if (v.kev && (v.kev.added || "") >= freshKev) return 0;   // newly added to CISA KEV
     if (v.kev || (v.epss || 0) >= 0.1) return 1;              // older KEV entry or high EPSS
     return 2;
@@ -1642,8 +1692,16 @@ function selectTopUniqueInsights(items, limit = 10) {
   const selected = [];
   const threatCategoryCounts = new Map();
   const themeCounts = new Map();
+  const eventSlots = new Map(); // event key -> selected lead item
 
   for (const item of deduped) {
+    const ek = eventKey(item);
+    if (eventSlots.has(ek)) {
+      // Same development, another article: it becomes evidence, not another slot.
+      const lead = eventSlots.get(ek);
+      EVENT_EVIDENCE.set(lead, [...(EVENT_EVIDENCE.get(lead) || []), item]);
+      continue;
+    }
     const threatCategory = getThreatCategory(item).key;
     const theme = getThemeKey(item).key;
 
@@ -1659,6 +1717,7 @@ function selectTopUniqueInsights(items, limit = 10) {
     }
 
     selected.push(item);
+    eventSlots.set(ek, item);
     threatCategoryCounts.set(threatCategory, threatCategoryCount + 1);
     themeCounts.set(theme, themeCount + 1);
 
@@ -1667,8 +1726,19 @@ function selectTopUniqueInsights(items, limit = 10) {
     }
   }
 
-  return selected;
+  // Gather remaining same-event articles from the whole pool, then lead each event with its most authoritative source.
+  for (const item of deduped) {
+    const lead = eventSlots.get(eventKey(item));
+    if (lead && lead !== item && !(EVENT_EVIDENCE.get(lead) || []).includes(item)) EVENT_EVIDENCE.set(lead, [...(EVENT_EVIDENCE.get(lead) || []), item]);
+  }
+  return selected.map((lead) => {
+    const members = [lead, ...(EVENT_EVIDENCE.get(lead) || [])];
+    const best = members.slice().sort((a, b) => authority(a) - authority(b) || getItemTime(a) - getItemTime(b))[0];
+    if (best !== lead) { EVENT_EVIDENCE.set(best, members.filter((m) => m !== best)); EVENT_EVIDENCE.delete(lead); }
+    return best;
+  });
 }
+const EVENT_EVIDENCE = new Map();
 
 function renderFilterChip({ label, key, type, count }) {
   return `<button class="filter-chip" type="button" data-filter-type="${escapeHtml(type)}" data-filter-key="${escapeHtml(key)}">${escapeHtml(label)} <span>${escapeHtml(count)}</span></button>`;
@@ -2189,7 +2259,21 @@ function exportSiteData() {
       products: (t.affected_products || []).slice(0, 4),
       urgency: (t.urgency_signals || []).slice(0, 4),
       score: scoreItem(item),
-      ...(() => { const v = vulnSignals(item); return { kev: v.kev ? { cve: v.kev.cve, added: v.kev.added, due: v.kev.due, ransomware: v.kev.ransomware } : null, epss: v.epss }; })(),
+      ...(() => {
+        const v = vulnSignals(item);
+        const pc = primaryCve(item);
+        const pk = pc && vulnIntel.kev[pc] ? { cve: pc, ...vulnIntel.kev[pc] } : null;
+        const kevFor = pc ? pk : v.kev; // an article about a non-KEV CVE doesn't inherit a mentioned CVE's KEV status
+        const rem = (pc || kevFor) ? remediation(item, kevFor) : "not_applicable";
+        const related = itemCves(item).filter((c) => c !== pc).map((c) => ({ cve: c, kev_added: (vulnIntel.kev[c] || {}).added || null, kev_due: (vulnIntel.kev[c] || {}).due || null }));
+        const ev = (EVENT_EVIDENCE.get(item) || []).map((e) => ({ title: e.title, source: e.source, link: e.link || e.url || "", published: e.published || "" }));
+        return {
+          kev: kevFor ? { cve: kevFor.cve, added: kevFor.added, due: kevFor.due, ransomware: kevFor.ransomware, vendor: kevFor.vendor, product: kevFor.product } : null,
+          epss: pc ? ((vulnIntel.epss[pc] || {}).epss || null) : v.epss, primary_cve: pc, related_cves: related,
+          remediation: { state: rem, action: REMEDIATION_ACTION[rem] },
+          audience: audienceOf(item, kevFor), authority: authority(item), evidence: ev,
+        };
+      })(),
     };
   };
   const themeKeyOf = (g) => g.theme_key || (g.anchor_signal || g.label || "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "");
@@ -2197,6 +2281,7 @@ function exportSiteData() {
     generated_at: generatedAt,
     lookback_days: LOOKBACK_DAYS,
     brief_exists: briefExists,
+    built_at: new Date().toISOString(),
     funnel: {
       collected: allItems.length,
       non_english: languageFilteredOutCount,
