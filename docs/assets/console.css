@@ -315,3 +315,25 @@ footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);font:40
 table.heat td.n{padding:6px 8px}
 table.heat .cell{display:inline-block;min-width:34px;padding:4px 6px;text-align:center;color:var(--ink)}
 table.heat tr.home td{box-shadow:inset 0 0 0 9999px rgba(255,214,107,.05)}
+
+/* ---------------- priority table ---------------- */
+.tablewrap{overflow-x:auto;border:1px solid var(--line)}
+table.ptable{min-width:1000px;table-layout:fixed;width:100%}
+table.ptable th{position:sticky;top:0;background:#06131D;z-index:1;padding:0}
+table.ptable th button{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:10px 10px;font:600 11.5px var(--disp);letter-spacing:.08em;color:var(--t3);text-transform:uppercase;white-space:normal}
+table.ptable th.n button{text-align:right}
+table.ptable th button:hover,table.ptable th.sorted button{color:var(--cy)}
+table.ptable td{padding:12px;vertical-align:top;font-size:13.5px}
+table.ptable td.sigcell{white-space:normal;line-height:1.35}
+table.ptable td.sigcell>div{margin:6px 0 0!important}
+table.ptable td.sigcell a{display:inline;font:600 15px/1.35 var(--sans);color:var(--ink)}
+table.ptable td.sigcell a:hover{color:var(--cy)}
+table.ptable .sum{margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;line-height:1.45;color:var(--t3)}
+table.ptable .cv{margin-top:4px;font:400 11.5px var(--mono);color:var(--cy2)}
+table.ptable .prio{display:block;font:600 22px/1 var(--disp);color:var(--t2)}
+table.ptable .prio.live{color:var(--cy)}
+table.ptable .st{display:block;margin-top:4px;font:400 11px var(--mono);color:var(--t3);white-space:nowrap}
+table.ptable td .tag{margin:0 4px 4px 0}
+table.ptable .dim{font-size:11.5px;color:var(--t3);margin-top:2px}
+table.ptable tr.live td{background:rgba(63,216,245,.07)}
+table.ptable tbody tr:hover td{background:rgba(63,216,245,.1)}

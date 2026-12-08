@@ -159,7 +159,7 @@
     const thisWeek = log.filter((x) => new Date(x.first_prioritized) >= wk).length;
     const perDay = log.length ? (log.length / days).toFixed(1) : "0";
     $("#v-priority").innerHTML = head("02", "Priority", "Priority Log",
-      `A running list of every signal that has made the top 10 in the last ${days} days, newest first. The list is re-ranked every hour, with anything newly added to CISA's Known Exploited Vulnerabilities list ranked first. Items stay here after they roll off so you can see what rose, how high, and for how long.`) + `
+      `Every signal that has made the top 10 in the last ${days} days, in priority order: what's on the board now first, then by the highest rank each signal reached. The board is re-ranked hourly, with anything newly added to CISA's Known Exploited Vulnerabilities list ranked first. Click any column to sort.`) + `
       <div class="wrap"><div class="tiles" style="margin-bottom:24px">
         <div class="tile"><b>${log.filter((x) => x.live).length}</b><span>on the board right now</span></div>
         <div class="tile"><b>${thisWeek}</b><span>prioritized in the last 7 days</span></div>
@@ -175,24 +175,48 @@
     $$("[data-pf]", $("#v-priority")).forEach((b) => b.onclick = () => { state.pf = b.dataset.pf; viewPriority(); });
     drawLog();
   }
+  // Priority order: on the board now (by current rank) first, then by best rank reached, then most recent.
+  const prioKey = (x) => [x.live ? 0 : 1, x.live ? x.rank : x.best_rank, -new Date(x.last_prioritized).getTime()];
+  const boardHours = (x) => Math.max(0, (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5);
+  const exploitScore = (x) => (x.kev ? 2 : 0) + (x.epss || 0);
+  const LOG_COLS = [
+    { k: "signal", h: "Signal", sort: (x) => x.title.toLowerCase() },
+    { k: "prio", h: "Rank", sort: prioKey, n: 1 },
+    { k: "exploit", h: "Exploited", sort: (x) => -exploitScore(x) },
+    { k: "threat", h: "Category", sort: (x) => (x.threat || "").toLowerCase() },
+    { k: "source", h: "Source", sort: (x) => (x.source || "").toLowerCase() },
+    { k: "first", h: "Flagged", sort: (x) => -new Date(x.first_prioritized).getTime(), n: 1 },
+    { k: "board", h: "On board", sort: (x) => -boardHours(x), n: 1 },
+  ];
+  function cmp(a, b) {
+    if (Array.isArray(a)) { for (let i = 0; i < a.length; i++) { const c = cmp(a[i], b[i]); if (c) return c; } return 0; }
+    return a < b ? -1 : a > b ? 1 : 0;
+  }
   function drawLog() {
     const q = (state.pq || "").toLowerCase().trim(), f = state.pf || "all";
+    const col = LOG_COLS.find((c) => c.k === (state.psort || "prio")) || LOG_COLS[1];
+    const dir = state.pdir || 1;
     const list = (S.priority_log || []).filter((x) => (f === "all" || (f === "live" ? x.live : !x.live))
-      && (!q || [x.title, x.source, x.threat, x.theme, ...(x.cves || [])].join(" ").toLowerCase().includes(q)));
-    const groups = new Map();
-    list.forEach((x) => { const d = fmtTime(x.first_prioritized, { weekday: "long", month: "short", day: "numeric" }); (groups.get(d) || groups.set(d, []).get(d)).push(x); });
-    const span = (x) => {
-      const h = (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5;
-      return h < 1 ? "one build" : h < 48 ? `${Math.round(h)}h on the board` : `${Math.round(h / 24)}d on the board`;
-    };
-    $("#plog").innerHTML = list.length ? [...groups.entries()].map(([day, xs]) => `
-      <div class="lday"><b>${esc(day)}</b><span>${plural(xs.length, "signal")}</span></div>
-      <div class="zebra">${xs.map((x) => `<div class="lrow ${x.live ? "live" : ""}">
-        <time>${esc(fmtTime(x.first_prioritized, { hour: "numeric", minute: "2-digit" }))}</time>
-        <div class="lst">${x.live ? `<span class="tag cy">Live · #${x.rank}</span>` : `<span class="tag">Rolled off</span>`}<span class="best">best #${x.best_rank}</span>${x.kev ? `<span class="tag hot">KEV · due ${esc(fmtDay(x.kev.due))}</span>` : ""}</div>
-        <div><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a>
-          <div class="lm"><span>${esc(x.source)}</span>${x.threat ? `<span>${esc(x.threat)}</span>` : ""}${x.theme ? `<span>${esc(x.theme)}</span>` : ""}<span>${esc(span(x))}</span>${(x.cves || []).slice(0, 2).map((c) => `<span class="cy">${esc(c)}</span>`).join("")}</div></div>
-      </div>`).join("")}</div>`).join("") : `<div class="empty">Nothing in the log matches.</div>`;
+      && (!q || [x.title, x.source, x.threat, x.theme, ...(x.cves || [])].join(" ").toLowerCase().includes(q)))
+      .sort((a, b) => dir * cmp(col.sort(a), col.sort(b)) || cmp(prioKey(a), prioKey(b)));
+    const dur = (x) => { const h = boardHours(x); return h < 1 ? "1 build" : h < 48 ? `${Math.round(h)}h` : `${Math.round(h / 24)}d`; };
+    const exploit = (x) => [x.kev ? `<span class="tag hot" title="CISA KEV, added ${esc(x.kev.added)}">KEV · due ${esc(fmtDay(x.kev.due))}</span>` : "",
+      x.epss ? `<span class="tag ${x.epss >= 0.5 ? "hot" : "cy"}">EPSS ${Math.round(x.epss * 100)}%</span>` : ""].join("") || `<span class="dim">—</span>`;
+    $("#plog").innerHTML = list.length ? `<div class="meta" style="margin:10px 0 8px">${plural(list.length, "signal")} · sorted by ${esc(col.k === "prio" ? "priority" : col.h.toLowerCase())}${dir < 0 ? " (reversed)" : ""} · click a column to sort</div>
+      <div class="tablewrap"><table class="t ptable"><colgroup><col style="width:38%"><col style="width:9%"><col style="width:13%"><col style="width:13%"><col style="width:11%"><col style="width:8%"><col style="width:8%"></colgroup><thead><tr>${LOG_COLS.map((c) => `<th class="${c.n ? "n" : ""} ${c.k === col.k ? "sorted" : ""}" data-sort="${c.k}" aria-sort="${c.k === col.k ? (dir > 0 ? "ascending" : "descending") : "none"}"><button>${c.h}${c.k === col.k ? (dir > 0 ? " ▲" : " ▼") : ""}</button></th>`).join("")}</tr></thead><tbody>
+      ${list.map((x) => `<tr class="${x.live ? "live" : ""}">
+        <td class="sigcell"><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a>${x.summary ? `<div class="sum">${esc(x.summary.slice(0, 260))}</div>` : ""}${(x.cves || []).length ? `<div class="cv">${x.cves.slice(0, 3).map(esc).join(" · ")}</div>` : ""}</td>
+        <td class="n">${x.live ? `<span class="prio live">#${x.rank}</span><span class="st">live</span>` : `<span class="prio">#${x.best_rank}</span><span class="st">best · rolled off</span>`}</td>
+        <td>${exploit(x)}</td>
+        <td>${esc(x.threat || "—")}${x.theme ? `<div class="dim">${esc(x.theme)}</div>` : ""}</td>
+        <td>${esc(x.source || "")}</td>
+        <td class="n">${esc(fmtTime(x.first_prioritized, { month: "short", day: "numeric" }))}<div class="dim">${esc(fmtTime(x.first_prioritized, { hour: "numeric", minute: "2-digit" }))}</div></td>
+        <td class="n">${dur(x)}</td></tr>`).join("")}</tbody></table></div>` : `<div class="empty">Nothing in the log matches.</div>`;
+    $$("th[data-sort]", $("#plog")).forEach((th) => th.onclick = () => {
+      const k = th.dataset.sort;
+      state.pdir = state.psort === k ? -(state.pdir || 1) : 1;
+      state.psort = k; drawLog();
+    });
   }
 
   /* ------------------------------------------------------------------ 03 themes */
