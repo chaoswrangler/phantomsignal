@@ -11,6 +11,21 @@ const LOOKBACK_DAYS = 7;
 
 const feed = JSON.parse(fs.readFileSync(feedPath, "utf8"));
 
+// CISA KEV + FIRST EPSS enrichment written by vulnintel.py (optional; absent on first run)
+let vulnIntel = { kev: {}, epss: {}, kev_recent: [], status: {} };
+try { vulnIntel = { ...vulnIntel, ...JSON.parse(fs.readFileSync(path.join(__dirname, "../docs/vuln_intel.json"), "utf8")) }; } catch (e) { /* not yet generated */ }
+function itemCves(item) {
+  const t = item.taxonomy || {};
+  const text = `${item.title || ""} ${item.summary || ""} ${(t.cve_ids || []).join(" ")}`;
+  return Array.from(new Set((text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase())));
+}
+function vulnSignals(item) {
+  const cves = itemCves(item);
+  const kevHits = cves.filter((c) => vulnIntel.kev[c]).map((c) => ({ cve: c, ...vulnIntel.kev[c] }));
+  const epssMax = cves.reduce((m, c) => Math.max(m, (vulnIntel.epss[c] || {}).epss || 0), 0);
+  return { kev: kevHits.length ? kevHits.sort((a, b) => (b.added || "").localeCompare(a.added || ""))[0] : null, kevCount: kevHits.length, epss: epssMax || null };
+}
+
 const excludedNonEnglishSources = new Set([
   "CERT-FR Avis",
   "CERT-FR Alerts"
@@ -1611,7 +1626,18 @@ function selectTopUniqueInsights(items, limit = 10) {
     .filter(isBreachOrThreatInsight)
     .filter((item) => !isProductMarketingOrPositioning(item));
 
-  const deduped = dedupeItems(candidates);
+  // Known exploitation outranks recency: KEV-listed first, then high EPSS, then newest.
+  const freshKev = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+  const tier = (item) => {
+    const v = vulnSignals(item);
+    if (v.kev && (v.kev.added || "") >= freshKev) return 0;   // newly added to CISA KEV
+    if (v.kev || (v.epss || 0) >= 0.1) return 1;              // older KEV entry or high EPSS
+    return 2;
+  };
+  const deduped = dedupeItems(candidates)
+    .map((item, i) => ({ item, i, t: tier(item) }))
+    .sort((a, b) => a.t - b.t || a.i - b.i)
+    .map((x) => x.item);
 
   const selected = [];
   const threatCategoryCounts = new Map();
@@ -2163,6 +2189,7 @@ function exportSiteData() {
       products: (t.affected_products || []).slice(0, 4),
       urgency: (t.urgency_signals || []).slice(0, 4),
       score: scoreItem(item),
+      ...(() => { const v = vulnSignals(item); return { kev: v.kev ? { cve: v.kev.cve, added: v.kev.added, due: v.kev.due, ransomware: v.kev.ransomware } : null, epss: v.epss }; })(),
     };
   };
   const themeKeyOf = (g) => g.theme_key || (g.anchor_signal || g.label || "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "");
@@ -2190,7 +2217,60 @@ function exportSiteData() {
     })),
     forward_signals: feed.forward_signals || {},
     items: dedupedLatestItems.map(slimItem),
+    kev_recent: (vulnIntel.kev_recent || []).slice(0, 20).map((k) => ({ ...k, epss: (vulnIntel.epss[k.cve] || {}).epss || null })),
+    vuln_status: { ...(vulnIntel.status || {}), generated_at: vulnIntel.generated_at || null, cves_seen: vulnIntel.cves_seen || 0, kev_matched: Object.keys(vulnIntel.kev || {}).length },
   };
+
+  // ---- Priority ledger: a running list of everything that has made the top 10 ----
+  // Each build stamps the current picks; entries stay for PRIORITY_KEEP_DAYS after
+  // they were last prioritized, so the Priority view shows what rose and rolled off.
+  const PRIORITY_KEEP_DAYS = 30;
+  const statePath = path.join(__dirname, "../docs/priority_state.json");
+  let ledger = { items: {} };
+  try { ledger = JSON.parse(fs.readFileSync(statePath, "utf8")); } catch (e) { /* first run */ }
+  // Normalize keys (older entries, e.g. the history backfill, used raw links) and merge their history.
+  for (const [k, v] of Object.entries(ledger.items)) {
+    const ck = canonicalUrl(v.link || k);
+    if (ck === k) continue;
+    const cur = ledger.items[ck];
+    ledger.items[ck] = !cur ? v : {
+      ...v, ...cur,
+      first_prioritized: [cur.first_prioritized, v.first_prioritized].filter(Boolean).sort()[0],
+      last_prioritized: [cur.last_prioritized, v.last_prioritized].filter(Boolean).sort().pop(),
+      best_rank: Math.min(cur.best_rank || 99, v.best_rank || 99),
+      runs: (cur.runs || 0) + (v.runs || 0),
+    };
+    delete ledger.items[k];
+  }
+  const stamp = new Date().toISOString();
+  const liveKeys = new Map();
+  topInsights.forEach((item, idx) => {
+    const key = canonicalUrl(item.link || item.url || item.title || "");
+    const slim = slimItem(item);
+    const prev = ledger.items[key] || {};
+    liveKeys.set(key, idx + 1);
+    ledger.items[key] = {
+      ...prev,
+      link: slim.link, title: slim.title, source: slim.source, published: slim.published,
+      summary: slim.summary.slice(0, 360), threat: slim.threat.label, threat_key: slim.threat.key, theme: slim.theme.label,
+      industries: slim.industries.map((i) => i.label), cves: slim.cves, urgency: slim.urgency, kev: slim.kev, epss: slim.epss,
+      first_prioritized: prev.first_prioritized || stamp,
+      last_prioritized: stamp,
+      best_rank: Math.min(prev.best_rank || 99, idx + 1),
+      last_rank: idx + 1,
+      runs: (prev.runs || 0) + 1,
+    };
+  });
+  const keepAfter = Date.now() - PRIORITY_KEEP_DAYS * 864e5;
+  for (const [k, v] of Object.entries(ledger.items)) {
+    if (new Date(v.last_prioritized).getTime() < keepAfter) delete ledger.items[k];
+  }
+  ledger.updated_at = stamp;
+  fs.writeFileSync(statePath, JSON.stringify(ledger));
+  data.priority_log = Object.entries(ledger.items)
+    .map(([k, v]) => ({ ...v, live: liveKeys.has(k), rank: liveKeys.get(k) || null }))
+    .sort((a, b) => (b.first_prioritized || "").localeCompare(a.first_prioritized || "") || (a.best_rank - b.best_rank));
+  data.priority_keep_days = PRIORITY_KEEP_DAYS;
   fs.writeFileSync(path.join(__dirname, "../docs/site.json"), JSON.stringify(data));
   return data;
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:58:59.322096+00:00",
+ "generated_at": "2026-12-08T22:24:39.384827+00:00",
  "lookback_days": 30,
  "momentum_days": 7,
  "kpis": {
@@ -12,7 +12,8 @@
    "earnings": 0,
    "launches": 1,
    "layoffs": 0,
-   "ipos": 0
+   "ipos": 0,
+   "incidents": 0
   },
   "prior_week": {
    "stories": 3,
@@ -23,7 +24,8 @@
    "earnings": 0,
    "launches": 2,
    "layoffs": 0,
-   "ipos": 0
+   "ipos": 0,
+   "incidents": 0
   },
   "window": {
    "stories": 7,
@@ -34,7 +36,8 @@
    "earnings": 0,
    "launches": 5,
    "layoffs": 0,
-   "ipos": 0
+   "ipos": 0,
+   "incidents": 0
   }
  },
  "number": {
@@ -330,7 +333,7 @@
      "published": "2026-11-23T15:15:00+00:00"
     }
    ],
-   "score": 1.309
+   "score": 1.306
   },
   {
    "id": "92c6bb492f",
@@ -364,7 +367,7 @@
      "published": "2026-11-27T15:27:20+00:00"
     }
    ],
-   "score": 0.458
+   "score": 0.457
   }
  ],
  "earnings": [],
@@ -426,9 +429,15 @@
   {
    "name": "Palo Alto Networks",
    "ticker": "PANW",
-   "stories": 3,
+   "stories": 4,
    "urgent": 1,
    "examples": [
+    {
+     "title": "Prescribing innovation: Lessons from Myralis\u2019 AI journey with Cortex Framework",
+     "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+     "source": "Google Cloud Security",
+     "urgent": false
+    },
     {
      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
@@ -440,12 +449,6 @@
      "link": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
      "source": "Unit 42",
      "urgent": true
-    },
-    {
-     "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-     "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-     "source": "Unit 42",
-     "urgent": false
     }
    ],
    "quote": null
@@ -481,6 +484,21 @@
      "title": "Countering AI with AI: Reconstructing UAT-10147\u2019s observed operational attack chain",
      "link": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
      "source": "Cisco Talos",
+     "urgent": false
+    }
+   ],
+   "quote": null
+  },
+  {
+   "name": "Elastic",
+   "ticker": "ESTC",
+   "stories": 1,
+   "urgent": 0,
+   "examples": [
+    {
+     "title": "How Elastic\u2019s SOC decided to let AI close 12% of cases on its own",
+     "link": "https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases",
+     "source": "Elastic Security Labs",
      "urgent": false
     }
    ],
@@ -527,7 +545,7 @@
      "published": "2026-11-23T15:15:00+00:00"
     }
    ],
-   "score": 1.309
+   "score": 1.306
   },
   {
    "id": "bfcf480f13",
@@ -566,7 +584,7 @@
      "published": "2026-12-01T18:33:39+00:00"
     }
    ],
-   "score": 1.064
+   "score": 1.061
   },
   {
    "id": "d91b49dd20",
@@ -601,7 +619,7 @@
      "published": "2026-12-04T13:00:01+00:00"
     }
    ],
-   "score": 0.965
+   "score": 0.962
   },
   {
    "id": "6f085ab198",
@@ -637,7 +655,7 @@
      "published": "2026-12-01T13:00:05+00:00"
     }
    ],
-   "score": 0.585
+   "score": 0.583
   },
   {
    "id": "92c6bb492f",
@@ -671,7 +689,7 @@
      "published": "2026-11-27T15:27:20+00:00"
     }
    ],
-   "score": 0.458
+   "score": 0.457
   },
   {
    "id": "4266742c8a",
@@ -709,7 +727,7 @@
      "published": "2026-11-24T21:30:20+00:00"
     }
    ],
-   "score": 0.338
+   "score": 0.337
   },
   {
    "id": "8af9bc1e52",
@@ -750,6 +768,7 @@
  "quotes": {},
  "type_labels": {
   "acquisition": "M&A",
+  "incident": "Cyber incident (SEC)",
   "ipo": "IPO",
   "earnings": "Earnings",
   "funding": "Funding",
@@ -775,6 +794,878 @@
   "browser": "Browser security",
   "quantum": "Post-quantum",
   "platform": "Platform consolidation"
+ },
+ "compete": {
+  "bench": [
+   {
+    "name": "Wiz",
+    "ticker": null,
+    "segment": "cloud",
+    "home": false,
+    "moves": 2,
+    "moves_7d": 1,
+    "moves_prev_7d": 1,
+    "plays": {
+     "Product launch": 1,
+     "AI push": 1
+    },
+    "themes": [
+     "Cloud security",
+     "AI & agent security"
+    ],
+    "latest": [
+     {
+      "vendor": "Wiz",
+      "story_id": "d91b49dd20",
+      "play": "launch",
+      "play_label": "Product launch",
+      "type_label": "Product",
+      "headline": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+      "link": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+      "source": "Wiz Research",
+      "date": "2026-12-04T13:00:01+00:00",
+      "theme": "Cloud security",
+      "amount": null,
+      "lens": {
+       "seller": "New Wiz capability in Cloud security. Check availability, packaging and price before you treat it as a real competitor.",
+       "customer": "Ask whether it is generally available, included in your current license, and supported in your region.",
+       "marketing": "Map it against your messaging for Cloud security. If it overlaps, publish the honest comparison before the analysts do."
+      }
+     },
+     {
+      "vendor": "Wiz",
+      "story_id": "6f085ab198",
+      "play": "ai_push",
+      "play_label": "AI push",
+      "type_label": "Product",
+      "headline": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+      "link": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+      "source": "Wiz Research",
+      "date": "2026-12-01T13:00:05+00:00",
+      "theme": "AI & agent security",
+      "amount": null,
+      "lens": {
+       "seller": "Wiz will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+       "customer": "Ask Wiz for measured outcomes (time saved, accuracy) from live customers, plus how data is used for training.",
+       "marketing": "AI claims are everywhere; differentiate on evidence, governance and what your AI is allowed to do on its own."
+      }
+     }
+    ],
+    "research": 23,
+    "research_7d": 2,
+    "voice_pct": 15,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Amazon",
+    "ticker": "AMZN",
+    "segment": "platform",
+    "home": false,
+    "moves": 2,
+    "moves_7d": 0,
+    "moves_prev_7d": 1,
+    "plays": {
+     "AI push": 1,
+     "Product launch": 1
+    },
+    "themes": [
+     "AI & agent security",
+     "SecOps, SIEM & MDR",
+     "Network, SASE & zero trust"
+    ],
+    "latest": [
+     {
+      "vendor": "Amazon",
+      "story_id": "bfcf480f13",
+      "play": "ai_push",
+      "play_label": "AI push",
+      "type_label": "Product",
+      "headline": "Announcing the general availability of AWS Assurance",
+      "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+      "source": "AWS Security Blog",
+      "date": "2026-12-01T18:33:39+00:00",
+      "theme": "AI & agent security",
+      "amount": null,
+      "lens": {
+       "seller": "Amazon will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+       "customer": "Ask Amazon for measured outcomes (time saved, accuracy) from live customers, plus how data is used for training.",
+       "marketing": "AI claims are everywhere; differentiate on evidence, governance and what your AI is allowed to do on its own."
+      }
+     },
+     {
+      "vendor": "Amazon",
+      "story_id": "4266742c8a",
+      "play": "launch",
+      "play_label": "Product launch",
+      "type_label": "Product",
+      "headline": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
+      "link": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/",
+      "source": "AWS Security Blog",
+      "date": "2026-11-24T21:30:20+00:00",
+      "theme": "Network, SASE & zero trust",
+      "amount": null,
+      "lens": {
+       "seller": "New Amazon capability in Network, SASE & zero trust. Check availability, packaging and price before you treat it as a real competitor.",
+       "customer": "Ask whether it is generally available, included in your current license, and supported in your region.",
+       "marketing": "Map it against your messaging for Network, SASE & zero trust. If it overlaps, publish the honest comparison before the analysts do."
+      }
+     }
+    ],
+    "research": 15,
+    "research_7d": 0,
+    "voice_pct": 10,
+    "risk": 2,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "CrowdStrike",
+    "ticker": "CRWD",
+    "segment": "endpoint",
+    "home": false,
+    "moves": 1,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {
+     "Buys into a new segment": 1
+    },
+    "themes": [
+     "Network, SASE & zero trust",
+     "Endpoint"
+    ],
+    "latest": [
+     {
+      "vendor": "CrowdStrike",
+      "story_id": "d4926062a6",
+      "play": "expand",
+      "play_label": "Buys into a new segment",
+      "type_label": "M&A",
+      "headline": "CrowdStrike to Acquire Zscaler in Record $44 Billion Deal",
+      "link": "https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/",
+      "source": "Infosecurity Magazine",
+      "date": "2026-11-23T15:15:00+00:00",
+      "theme": "Network, SASE & zero trust",
+      "amount": "$44B",
+      "lens": {
+       "seller": "CrowdStrike now sells Network, SASE & zero trust too. Expect it bundled into renewals. Lead with integration time, roadmap risk, and what happens to Zscaler customers' contracts.",
+       "customer": "If you run Zscaler, ask for its roadmap and support terms in writing. If you run CrowdStrike, ask whether Network, SASE & zero trust will be included or charged as an add-on.",
+       "marketing": "CrowdStrike will tell a platform story about Network, SASE & zero trust. Counter with proof of depth: outcomes, benchmarks and time-to-value, not feature lists."
+      }
+     }
+    ],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Zscaler",
+    "ticker": "ZS",
+    "segment": "network",
+    "home": false,
+    "moves": 1,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {
+     "Being acquired": 1
+    },
+    "themes": [
+     "Network, SASE & zero trust",
+     "Endpoint"
+    ],
+    "latest": [
+     {
+      "vendor": "Zscaler",
+      "story_id": "d4926062a6",
+      "play": "acquired",
+      "play_label": "Being acquired",
+      "type_label": "M&A",
+      "headline": "CrowdStrike to Acquire Zscaler in Record $44 Billion Deal",
+      "link": "https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/",
+      "source": "Infosecurity Magazine",
+      "date": "2026-11-23T15:15:00+00:00",
+      "theme": "Network, SASE & zero trust",
+      "amount": "$44B",
+      "lens": {
+       "seller": "Zscaler customers are now in play: ownership changes create renewal uncertainty. Reach out before the acquirer does.",
+       "customer": "Check change-of-control terms, price-protection and the product's support commitment.",
+       "marketing": "Speak to Zscaler customers directly: continuity, migration help and no forced bundling."
+      }
+     }
+    ],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Alphabet",
+    "ticker": "GOOGL",
+    "segment": "platform",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 23,
+    "research_7d": 7,
+    "voice_pct": 15,
+    "risk": 8,
+    "risk_urgent": 1,
+    "quote": null
+   },
+   {
+    "name": "Rapid7",
+    "ticker": "RPD",
+    "segment": "exposure",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 19,
+    "research_7d": 3,
+    "voice_pct": 13,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Microsoft",
+    "ticker": "MSFT",
+    "segment": "platform",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 17,
+    "research_7d": 4,
+    "voice_pct": 11,
+    "risk": 13,
+    "risk_urgent": 7,
+    "quote": null
+   },
+   {
+    "name": "Palo Alto Networks",
+    "ticker": "PANW",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 14,
+    "research_7d": 4,
+    "voice_pct": 9,
+    "risk": 4,
+    "risk_urgent": 1,
+    "quote": null
+   },
+   {
+    "name": "Cisco",
+    "ticker": "CSCO",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 12,
+    "research_7d": 1,
+    "voice_pct": 8,
+    "risk": 1,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Check Point",
+    "ticker": "CHKP",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 11,
+    "research_7d": 2,
+    "voice_pct": 7,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Cloudflare",
+    "ticker": "NET",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 8,
+    "research_7d": 0,
+    "voice_pct": 5,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Proofpoint",
+    "ticker": null,
+    "segment": "email",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 5,
+    "research_7d": 0,
+    "voice_pct": 3,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "SentinelOne",
+    "ticker": "S",
+    "segment": "endpoint",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 3,
+    "research_7d": 0,
+    "voice_pct": 2,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Fortinet",
+    "ticker": "FTNT",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Okta",
+    "ticker": "OKTA",
+    "segment": "identity",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "CyberArk",
+    "ticker": "CYBR",
+    "segment": "identity",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "Akamai",
+    "ticker": "AKAM",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   },
+   {
+    "name": "F5",
+    "ticker": "FFIV",
+    "segment": "network",
+    "home": false,
+    "moves": 0,
+    "moves_7d": 0,
+    "moves_prev_7d": 0,
+    "plays": {},
+    "themes": [],
+    "latest": [],
+    "research": 0,
+    "research_7d": 0,
+    "voice_pct": 0,
+    "risk": 0,
+    "risk_urgent": 0,
+    "quote": null
+   }
+  ],
+  "home": "",
+  "matrix": {
+   "themes": [
+    {
+     "key": "network",
+     "label": "Network, SASE & zero trust"
+    },
+    {
+     "key": "cloud",
+     "label": "Cloud security"
+    },
+    {
+     "key": "ai",
+     "label": "AI & agent security"
+    },
+    {
+     "key": "endpoint",
+     "label": "Endpoint"
+    },
+    {
+     "key": "secops",
+     "label": "SecOps, SIEM & MDR"
+    }
+   ],
+   "rows": [
+    {
+     "name": "Wiz",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 2,
+      "ai": 1,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Amazon",
+     "home": false,
+     "cells": {
+      "network": 1,
+      "cloud": 0,
+      "ai": 1,
+      "endpoint": 0,
+      "secops": 1
+     }
+    },
+    {
+     "name": "CrowdStrike",
+     "home": false,
+     "cells": {
+      "network": 1,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 1,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Zscaler",
+     "home": false,
+     "cells": {
+      "network": 1,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 1,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Alphabet",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Rapid7",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Microsoft",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Palo Alto Networks",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Cisco",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Check Point",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Cloudflare",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Proofpoint",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "SentinelOne",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Fortinet",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Okta",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "CyberArk",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "Akamai",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    },
+    {
+     "name": "F5",
+     "home": false,
+     "cells": {
+      "network": 0,
+      "cloud": 0,
+      "ai": 0,
+      "endpoint": 0,
+      "secops": 0
+     }
+    }
+   ]
+  },
+  "shifts": [
+   {
+    "stat": "2",
+    "stat_label": "bench vendors moving into Network, SASE & zero trust",
+    "headline": "The field is converging on Network, SASE & zero trust",
+    "body": "Amazon, CrowdStrike all made moves in Network, SASE & zero trust in the last 30 days.",
+    "lens": {
+     "seller": "Expect Network, SASE & zero trust to come up in every competitive deal. Get your proof points and references ready.",
+     "customer": "When several vendors push into Network, SASE & zero trust at once, prices fall and claims rise. Demand proof before consolidating.",
+     "marketing": "Network, SASE & zero trust is getting crowded. Differentiate on evidence and outcomes; claims alone will blur together."
+    }
+   },
+   {
+    "stat": "2",
+    "stat_label": "bench vendors moving into AI & agent security",
+    "headline": "The field is converging on AI & agent security",
+    "body": "Amazon, Wiz all made moves in AI & agent security in the last 30 days.",
+    "lens": {
+     "seller": "Expect AI & agent security to come up in every competitive deal. Get your proof points and references ready.",
+     "customer": "When several vendors push into AI & agent security at once, prices fall and claims rise. Demand proof before consolidating.",
+     "marketing": "AI & agent security is getting crowded. Differentiate on evidence and outcomes; claims alone will blur together."
+    }
+   },
+   {
+    "stat": "1",
+    "stat_label": "acquisition by CrowdStrike",
+    "headline": "CrowdStrike is the most acquisitive on the bench",
+    "body": "CrowdStrike made 1 acquisition in the last 30 days; the bench made 1 in total.",
+    "lens": {
+     "seller": "Map CrowdStrike's acquired products against your accounts: those customers face integration change.",
+     "customer": "If you depend on a product CrowdStrike bought, ask now about roadmap, pricing and support continuity.",
+     "marketing": "CrowdStrike is selling consolidation. Your story should be about outcomes per dollar, not product count."
+    }
+   },
+   {
+    "stat": "15%",
+    "stat_label": "of bench research output",
+    "headline": "Wiz owns the research conversation",
+    "body": "Wiz published 23 research posts in 30 days, the most on the bench.",
+    "lens": {
+     "seller": "Prospects read Wiz research. Know its latest findings before your call.",
+     "customer": "Vendor research is marketing too. Weigh it against independent sources.",
+     "marketing": "Share of voice is earned with research. Match Wiz's cadence or out-specialize it in one area."
+    }
+   },
+   {
+    "stat": "7",
+    "stat_label": "exploited / zero-day stories naming Microsoft",
+    "headline": "Microsoft carries the most security headline risk",
+    "body": "13 threat stories this week name Microsoft products; 7 are flagged actively exploited or zero-day.",
+    "lens": {
+     "seller": "Customers will ask about it. Stick to facts and patch guidance; fear-based selling backfires.",
+     "customer": "Check exposure and patch status first; vendor choice is a later conversation.",
+     "marketing": "Do not exploit a competitor's incident. Publish neutral, useful guidance instead."
+    }
+   }
+  ],
+  "moves": [
+   {
+    "vendor": "Wiz",
+    "story_id": "d91b49dd20",
+    "play": "launch",
+    "play_label": "Product launch",
+    "type_label": "Product",
+    "headline": "Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",
+    "link": "https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available",
+    "source": "Wiz Research",
+    "date": "2026-12-04T13:00:01+00:00",
+    "theme": "Cloud security",
+    "amount": null,
+    "lens": {
+     "seller": "New Wiz capability in Cloud security. Check availability, packaging and price before you treat it as a real competitor.",
+     "customer": "Ask whether it is generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging for Cloud security. If it overlaps, publish the honest comparison before the analysts do."
+    }
+   },
+   {
+    "vendor": "Amazon",
+    "story_id": "bfcf480f13",
+    "play": "ai_push",
+    "play_label": "AI push",
+    "type_label": "Product",
+    "headline": "Announcing the general availability of AWS Assurance",
+    "link": "https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/",
+    "source": "AWS Security Blog",
+    "date": "2026-12-01T18:33:39+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Amazon will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask Amazon for measured outcomes (time saved, accuracy) from live customers, plus how data is used for training.",
+     "marketing": "AI claims are everywhere; differentiate on evidence, governance and what your AI is allowed to do on its own."
+    }
+   },
+   {
+    "vendor": "Wiz",
+    "story_id": "6f085ab198",
+    "play": "ai_push",
+    "play_label": "AI push",
+    "type_label": "Product",
+    "headline": "Wiz Green Agent is now generally available: Remediate risks at AI speed",
+    "link": "https://www.wiz.io/blog/wiz-green-agent-generally-available",
+    "source": "Wiz Research",
+    "date": "2026-12-01T13:00:05+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Wiz will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask Wiz for measured outcomes (time saved, accuracy) from live customers, plus how data is used for training.",
+     "marketing": "AI claims are everywhere; differentiate on evidence, governance and what your AI is allowed to do on its own."
+    }
+   },
+   {
+    "vendor": "Amazon",
+    "story_id": "4266742c8a",
+    "play": "launch",
+    "play_label": "Product launch",
+    "type_label": "Product",
+    "headline": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
+    "link": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/",
+    "source": "AWS Security Blog",
+    "date": "2026-11-24T21:30:20+00:00",
+    "theme": "Network, SASE & zero trust",
+    "amount": null,
+    "lens": {
+     "seller": "New Amazon capability in Network, SASE & zero trust. Check availability, packaging and price before you treat it as a real competitor.",
+     "customer": "Ask whether it is generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging for Network, SASE & zero trust. If it overlaps, publish the honest comparison before the analysts do."
+    }
+   },
+   {
+    "vendor": "CrowdStrike",
+    "story_id": "d4926062a6",
+    "play": "expand",
+    "play_label": "Buys into a new segment",
+    "type_label": "M&A",
+    "headline": "CrowdStrike to Acquire Zscaler in Record $44 Billion Deal",
+    "link": "https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-11-23T15:15:00+00:00",
+    "theme": "Network, SASE & zero trust",
+    "amount": "$44B",
+    "lens": {
+     "seller": "CrowdStrike now sells Network, SASE & zero trust too. Expect it bundled into renewals. Lead with integration time, roadmap risk, and what happens to Zscaler customers' contracts.",
+     "customer": "If you run Zscaler, ask for its roadmap and support terms in writing. If you run CrowdStrike, ask whether Network, SASE & zero trust will be included or charged as an add-on.",
+     "marketing": "CrowdStrike will tell a platform story about Network, SASE & zero trust. Counter with proof of depth: outcomes, benchmarks and time-to-value, not feature lists."
+    }
+   },
+   {
+    "vendor": "Zscaler",
+    "story_id": "d4926062a6",
+    "play": "acquired",
+    "play_label": "Being acquired",
+    "type_label": "M&A",
+    "headline": "CrowdStrike to Acquire Zscaler in Record $44 Billion Deal",
+    "link": "https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/",
+    "source": "Infosecurity Magazine",
+    "date": "2026-11-23T15:15:00+00:00",
+    "theme": "Network, SASE & zero trust",
+    "amount": "$44B",
+    "lens": {
+     "seller": "Zscaler customers are now in play: ownership changes create renewal uncertainty. Reach out before the acquirer does.",
+     "customer": "Check change-of-control terms, price-protection and the product's support commitment.",
+     "marketing": "Speak to Zscaler customers directly: continuity, migration help and no forced bundling."
+    }
+   }
+  ],
+  "play_labels": {
+   "expand": "Buys into a new segment",
+   "tuck_in": "Tuck-in acquisition",
+   "acquired": "Being acquired",
+   "ai_push": "AI push",
+   "launch": "Product launch",
+   "ecosystem": "Partnership",
+   "numbers": "Financial signal",
+   "leadership": "Leadership change",
+   "restructuring": "Restructuring",
+   "funding": "Funding",
+   "numbers_up": "Strong quarter",
+   "numbers_down": "Stock or guidance pressure",
+   "pricing": "Pricing & packaging",
+   "channel": "Channel & MSSP",
+   "public": "Public sector"
+  }
  },
  "source_status": [],
  "inputs": {

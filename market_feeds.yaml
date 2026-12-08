@@ -13,39 +13,76 @@ ledger_days: 120           # how long stories stay in docs/market_state.json
 
 sources:
   # --- Trade press: funding, M&A, product and earnings coverage ---
-  - name: SecurityWeek
-    url: https://www.securityweek.com/feed/
-  - name: Cybersecurity Dive
-    url: https://www.cybersecuritydive.com/feeds/news/
-  - name: SiliconANGLE Security
-    url: https://siliconangle.com/category/security/feed/
-  - name: TechCrunch Security
-    url: https://techcrunch.com/category/security/feed/
-  - name: Help Net Security
-    url: https://www.helpnetsecurity.com/feed/
-  - name: CyberScoop
-    url: https://cyberscoop.com/feed/
+  - {name: SecurityWeek, url: "https://www.securityweek.com/feed/"}
+  - {name: SecurityWeek Funding, url: "https://www.securityweek.com/category/cybersecurity-funding-news/feed/"}
+  - {name: Cybersecurity Dive, url: "https://www.cybersecuritydive.com/feeds/news/"}
+  - {name: SiliconANGLE Security, url: "https://siliconangle.com/category/security/feed/"}
+  - {name: SiliconANGLE AI, url: "https://siliconangle.com/category/ai/feed/"}
+  - {name: TechCrunch Security, url: "https://techcrunch.com/category/security/feed/"}
+  - {name: VentureBeat Security, url: "https://venturebeat.com/category/security/feed/"}
+  - {name: Crunchbase News, url: "https://news.crunchbase.com/feed/"}
+  - {name: Help Net Security, url: "https://www.helpnetsecurity.com/feed/"}
+  - {name: Security Boulevard, url: "https://securityboulevard.com/feed/"}
+  - {name: CyberScoop, url: "https://cyberscoop.com/feed/"}
+  - {name: The Register Security, url: "https://www.theregister.com/security/headlines.atom"}
 
-  # --- Google News queries: broad commercial sweep, publisher kept per item ---
-  - name: "Google News: cyber M&A"
-    google_news: "cybersecurity (acquire OR acquisition OR merger)"
-  - name: "Google News: cyber funding"
-    google_news: "cybersecurity startup (raises OR funding OR \"series a\" OR \"series b\" OR \"series c\")"
-  - name: "Google News: cyber earnings"
-    google_news: "(CrowdStrike OR \"Palo Alto Networks\" OR Zscaler OR Fortinet OR SentinelOne OR Okta OR Cloudflare OR CyberArk OR Rapid7 OR Tenable OR Qualys OR Varonis OR Rubrik OR Netskope) (earnings OR guidance OR revenue OR shares)"
-  - name: "Google News: cyber IPO"
-    google_news: "cybersecurity (IPO OR \"files to go public\" OR S-1)"
-  - name: "Google News: security launches"
-    google_news: "security (launches OR unveils OR introduces) (AI agent OR platform)"
-  - name: "Google News: cyber layoffs"
-    google_news: "cybersecurity (layoffs OR \"cuts jobs\" OR restructuring)"
+  # --- Investor relations: first-party earnings, deal and guidance releases ---
+  - {name: "IR: CrowdStrike", url: "https://ir.crowdstrike.com/rss/news-releases.xml"}
+  - {name: "IR: Zscaler", url: "https://ir.zscaler.com/rss/news-releases.xml"}
+  - {name: "IR: Palo Alto Networks", url: "https://investors.paloaltonetworks.com/rss/news-releases.xml"}
+  - {name: "IR: Fortinet", url: "https://investor.fortinet.com/rss/news-releases.xml"}
+  - {name: "IR: Okta", url: "https://investor.okta.com/rss/news-releases.xml"}
+  - {name: "IR: SentinelOne", url: "https://investors.sentinelone.com/rss/news-releases.xml"}
+  - {name: "IR: Cloudflare", url: "https://cloudflare.net/rss/news-releases.xml"}
+
+  # --- Google News queries: publisher is kept per item. One query per angle so
+  #     no single topic crowds the others out (each query returns up to 100). ---
+  # M&A
+  - {name: "GN: cyber M&A", google_news: "cybersecurity (acquire OR acquisition OR merger)"}
+  - {name: "GN: to acquire security", google_news: "\"to acquire\" (security OR cyber OR identity) startup"}
+  - {name: "GN: completes acquisition", google_news: "\"completes acquisition\" (security OR cybersecurity)"}
+  - {name: "GN: private equity cyber", google_news: "(\"Thoma Bravo\" OR \"Vista Equity\" OR \"Francisco Partners\" OR Permira OR \"private equity\") cybersecurity"}
+  # Funding
+  - {name: "GN: cyber raises", google_news: "cybersecurity startup raises"}
+  - {name: "GN: security series rounds", google_news: "security (\"series a\" OR \"series b\" OR \"series c\" OR \"series d\" OR \"seed round\")"}
+  - {name: "GN: emerges from stealth", google_news: "\"emerges from stealth\" security"}
+  - {name: "GN: AI security funding", google_news: "\"AI security\" (raises OR funding OR valuation)"}
+  - {name: "GN: cyber valuation", google_news: "cybersecurity (unicorn OR \"billion valuation\")"}
+  # IPO
+  - {name: "GN: cyber IPO", google_news: "cybersecurity (IPO OR \"files to go public\" OR S-1 OR \"public debut\")"}
+  # Earnings & stocks
+  - {name: "GN: earnings set A", google_news: "(CrowdStrike OR \"Palo Alto Networks\" OR Zscaler OR Fortinet OR SentinelOne OR Okta) (earnings OR guidance OR revenue OR shares)"}
+  - {name: "GN: earnings set B", google_news: "(Cloudflare OR CyberArk OR Rapid7 OR Tenable OR Qualys OR Varonis OR Rubrik OR Netskope OR SailPoint OR \"Check Point\" OR Akamai OR F5) (earnings OR guidance OR revenue OR shares)"}
+  - {name: "GN: cyber stocks", google_news: "(\"cybersecurity stocks\" OR \"cyber stocks\" OR \"security stocks\")"}
+  - {name: "GN: analyst calls", google_news: "cybersecurity (upgrade OR downgrade OR \"price target\" OR \"initiates coverage\")"}
+  # Product, partnerships, people, layoffs
+  - {name: "GN: security launches", google_news: "(launches OR unveils OR introduces) (cybersecurity OR \"security platform\")"}
+  - {name: "GN: AI agent security launches", google_news: "(launches OR unveils OR introduces) (\"AI agent\" OR agentic) security"}
+  - {name: "GN: generally available", google_news: "\"generally available\" security"}
+  - {name: "GN: cyber partnerships", google_news: "cybersecurity (\"partners with\" OR partnership OR alliance OR \"strategic investment\")"}
+  - {name: "GN: cyber leadership", google_news: "cybersecurity company (appoints OR names) (CEO OR CFO OR president OR \"chief executive\")"}
+  - {name: "GN: cyber layoffs", google_news: "cybersecurity (layoffs OR \"cuts jobs\" OR restructuring)"}
+  # Press wires
+  - {name: "GN: Business Wire", google_news: "site:businesswire.com cybersecurity"}
+  - {name: "GN: PR Newswire", google_news: "site:prnewswire.com cybersecurity"}
+  - {name: "GN: GlobeNewswire", google_news: "site:globenewswire.com cybersecurity"}
+  # Business and channel press
+  - {name: "GN: Reuters", google_news: "site:reuters.com cybersecurity"}
+  - {name: "GN: CNBC", google_news: "site:cnbc.com cybersecurity"}
+  - {name: "GN: Bloomberg", google_news: "site:bloomberg.com cybersecurity"}
+  - {name: "GN: Axios", google_news: "site:axios.com cybersecurity"}
+  - {name: "GN: CRN", google_news: "site:crn.com security"}
+  - {name: "GN: SC Media", google_news: "site:scworld.com (acquisition OR funding OR launches OR earnings)"}
+  - {name: "GN: MSSP Alert", google_news: "site:msspalert.com"}
+  - {name: "GN: Calcalist cyber", google_news: "site:calcalistech.com cyber"}
 
 # SEC EDGAR 8-K filings for the public names below (earnings = Item 2.02,
 # deals = Items 1.01/2.01, leadership = Item 5.02). SEC asks for a contact
 # in the User-Agent; set EDGAR_CONTACT as a repo variable to override.
 edgar:
   enabled: true
-  form: 8-K
+  forms: [8-K, "425"]        # 425 = communications about a pending business combination
+  incident_search: true      # full-text search for 8-K Item 1.05 (material cyber incident) across ALL filers
 
 # Daily closes for the tape (free, no key). Failures just hide the tape.
 quotes:
@@ -53,12 +90,22 @@ quotes:
   benchmarks: [HACK, CIBR, BUG, QQQ]
 
 # ------------------------------------------------------------
+# COMPETE BENCH — the vendors the Compete view tracks head to head.
+# Names must match watchlist names. Set "home" to your own company to
+# highlight it on the matrix (leave empty for a neutral bench).
+# ------------------------------------------------------------
+compete:
+  home: ""
+  bench: [Microsoft, CrowdStrike, Palo Alto Networks, Alphabet, Zscaler, Fortinet, Cisco, SentinelOne,
+          Okta, Cloudflare, CyberArk, Akamai, F5, Proofpoint, Rapid7, Amazon, Wiz, Check Point]
+
+# ------------------------------------------------------------
 # WATCHLIST — companies the desk recognizes in headlines.
 # segment = primary market the company is known for.
 # ------------------------------------------------------------
 watchlist:
-  - {name: CrowdStrike, ticker: CRWD, segment: endpoint}
-  - {name: Palo Alto Networks, ticker: PANW, segment: network, aliases: [Palo Alto]}
+  - {name: CrowdStrike, ticker: CRWD, segment: endpoint, aliases: [Falcon]}
+  - {name: Palo Alto Networks, ticker: PANW, segment: network, aliases: [Palo Alto, Unit 42, Prisma, Cortex]}
   - {name: Zscaler, ticker: ZS, segment: network}
   - {name: Fortinet, ticker: FTNT, segment: network}
   - {name: SentinelOne, ticker: S, segment: endpoint}
@@ -75,8 +122,8 @@ watchlist:
   - {name: SailPoint, ticker: SAIL, segment: identity}
   - {name: Akamai, ticker: AKAM, segment: network}
   - {name: F5, ticker: FFIV, segment: network}
-  - {name: Cisco, ticker: CSCO, segment: network, aliases: [Splunk]}
-  - {name: Microsoft, ticker: MSFT, segment: platform}
+  - {name: Cisco, ticker: CSCO, segment: network, aliases: [Splunk, Talos]}
+  - {name: Microsoft, ticker: MSFT, segment: platform, aliases: [Defender, Sentinel, Entra, Purview, Security Copilot]}
   - {name: Alphabet, ticker: GOOGL, segment: platform, aliases: [Google, Mandiant]}
   - {name: Amazon, ticker: AMZN, segment: platform, aliases: [AWS]}
   - {name: ServiceNow, ticker: NOW, segment: platform}
@@ -105,3 +152,49 @@ watchlist:
   - {name: Torq, segment: secops}
   - {name: Anthropic, segment: ai}
   - {name: OpenAI, segment: ai}
+  - {name: Elastic, ticker: ESTC, segment: secops}
+  - {name: Broadcom, ticker: AVGO, segment: platform, aliases: [Symantec]}
+  - {name: IBM, ticker: IBM, segment: platform}
+  - {name: Cato Networks, segment: network}
+  - {name: Tanium, segment: endpoint}
+  - {name: Illumio, segment: network}
+  - {name: Vanta, segment: platform}
+  - {name: Drata, segment: platform}
+  - {name: Huntress, segment: secops}
+  - {name: Coalition, segment: platform}
+  - {name: Sysdig, segment: cloud}
+  - {name: Orca Security, segment: cloud}
+  - {name: Aqua Security, segment: cloud}
+  - {name: Exabeam, segment: secops}
+  - {name: Darktrace, segment: secops}
+  - {name: Mimecast, segment: email}
+  - {name: Trellix, segment: endpoint}
+  - {name: Kaseya, segment: secops}
+  - {name: Veeam, segment: data}
+  - {name: Cohesity, segment: data}
+  - {name: OneTrust, segment: data}
+  - {name: BigID, segment: data}
+  - {name: Cyberhaven, segment: data}
+  - {name: Semperis, segment: identity}
+  - {name: Silverfort, segment: identity}
+  - {name: Saviynt, segment: identity}
+  - {name: Ping Identity, segment: identity}
+  - {name: Keeper Security, segment: identity}
+  - {name: Socure, segment: identity}
+  - {name: HiddenLayer, segment: ai}
+  - {name: Lakera, segment: ai}
+  - {name: Noma Security, segment: ai}
+  - {name: Straiker, segment: ai}
+  - {name: 7AI, segment: secops}
+  - {name: Tines, segment: secops}
+  - {name: Dropzone AI, segment: secops}
+  - {name: Horizon3.ai, segment: exposure, aliases: [Horizon3]}
+  - {name: Pentera, segment: exposure}
+  - {name: XM Cyber, segment: exposure}
+  - {name: Nozomi Networks, segment: ot_iot}
+  - {name: Cribl, segment: secops}
+  - {name: KnowBe4, segment: email}
+  - {name: Cylake, segment: platform}
+  - {name: Thoma Bravo, segment: platform}
+  - {name: Trend Micro, segment: endpoint}
+  - {name: Kaspersky, segment: endpoint}

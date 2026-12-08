@@ -51,6 +51,7 @@ COHORT_BASE = {
     "threat_research_primary": 10,
     "offensive_vulnerability_research": 10,
     "government_authoritative": 9,
+    "vendor_security_advisories": 9,
     "detection_response_operations": 8,
     "cloud_identity_infrastructure": 7,
     "ai_security_agentic_risk": 6,

@@ -38,10 +38,10 @@ source_cohorts:
         url: https://www.microsoft.com/en-us/security/blog/feed/
       - name: Microsoft Threat Intelligence
         url: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
-      - name: Google Threat Analysis Group
-        url: https://blog.google/threat-analysis-group/rss/
+      # Google TAG now publishes through Google Threat Intelligence Group (GTIG) on the Google Cloud blog,
+      # so the old TAG feed (parse errors) and the legacy Mandiant feedburner URL are replaced by the GTIG topic feed.
       - name: Google Cloud Threat Intelligence
-        url: https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v
+        url: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
       - name: Unit 42
         url: https://unit42.paloaltonetworks.com/feed/
       - name: Cisco Talos
@@ -80,6 +80,29 @@ source_cohorts:
         url: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
       - name: SANS Internet Storm Center
         url: https://isc.sans.edu/rssfeed_full.xml
+      - name: Canadian Centre for Cyber Security
+        url: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
+      - name: CISA Advisories
+        url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+
+  # ------------------------------------------------------------
+  # Tier 2b: First-party vendor security advisories (PSIRTs)
+  # Use for: affected versions, fixes and vendor-confirmed exploitation.
+  # Joined to CISA KEV and EPSS by CVE in vulnintel.py.
+  # ------------------------------------------------------------
+  vendor_security_advisories:
+    description: "First-party product security advisories: affected versions, fixes, and vendor-confirmed exploitation."
+    sources:
+      - name: Microsoft Security Update Guide
+        url: https://api.msrc.microsoft.com/update-guide/rss
+      - name: Cisco PSIRT
+        url: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
+      - name: Palo Alto Networks Security Advisories
+        url: https://security.paloaltonetworks.com/rss.xml
+      - name: Fortinet PSIRT
+        url: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+      - name: AWS Security Bulletins
+        url: https://aws.amazon.com/security/security-bulletins/rss/feed/
 
   # ------------------------------------------------------------
   # Tier 3: Offensive Research, Vulnerability Discovery, and Exploitability

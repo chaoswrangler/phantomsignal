@@ -36,7 +36,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .rail nav a{display:flex;justify-content:space-between;align-items:flex-end;min-height:50px;padding:0 14px 7px;background-color:var(--L4);background-image:var(--gloss);
   font:600 17px var(--disp);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);transition:filter .15s,transform .15s}
 .rail nav a:nth-child(2){background-color:var(--L5)}.rail nav a:nth-child(3){background-color:var(--L1)}.rail nav a:nth-child(4){background-color:var(--L3)}
-.rail nav a:nth-child(5){background-color:var(--L2)}.rail nav a:nth-child(6){background-color:var(--L4)}.rail nav a:nth-child(7){background-color:var(--L5)}
+.rail nav a:nth-child(5){background-color:var(--L2)}.rail nav a:nth-child(6){background-color:var(--L4)}.rail nav a:nth-child(7){background-color:var(--L5)}.rail nav a:nth-child(8){background-color:var(--L3)}
 .rail nav a span{font:500 12px var(--disp);letter-spacing:.1em;opacity:.75}
 .rail nav a:hover{filter:brightness(1.2);transform:translateX(3px)}
 .rail nav a.on{background-color:var(--cy);background-image:linear-gradient(90deg,#28B5D6,#5FE0F7);color:#021018;box-shadow:0 0 14px rgba(63,216,245,.25)}
@@ -272,3 +272,46 @@ footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--line);font:40
   .tile{min-height:96px;padding:12px 14px}.tile b{font-size:28px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------------- priority log ---------------- */
+.lday{display:flex;align-items:baseline;gap:14px;margin:26px 0 8px;padding-bottom:8px;border-bottom:1px solid var(--line2)}
+.lday b{font:600 16px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lday span{font:400 12px var(--mono);color:var(--t3)}
+.lrow{display:grid;grid-template-columns:78px 150px 1fr;gap:16px;padding:12px 14px;align-items:baseline}
+.lrow time{font:500 12.5px var(--mono);color:var(--t2)}
+.lrow .lst{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.lrow .best{font:400 11.5px var(--mono);color:var(--t3)}
+.lrow a{color:var(--t1);font-weight:500}.lrow a:hover{color:var(--cy)}
+.lrow.live a{color:var(--ink)}
+.lm{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px;font:400 12px var(--mono);color:var(--t3)}
+.lm .cy{color:var(--cy2)}
+
+/* ---------------- alternating rows ---------------- */
+.zebra>:nth-child(even),.items>.item:nth-child(even),#feed-list .row:nth-child(even),table.t tbody tr:nth-child(even),
+.brief>.brow:nth-child(even),.cbox li:nth-child(even),.sig li:nth-child(even),.mom:nth-child(even),.pal li:nth-child(even) a{background:rgba(63,216,245,.045)}
+.items>.item,#feed-list .row,.brief>.brow,.mom{padding-left:14px;padding-right:14px}
+.cbox li,.sig li{padding-left:8px;padding-right:8px}
+@media (max-width:860px){.lrow{grid-template-columns:1fr;gap:4px}.lrow .lst{flex-direction:row;gap:10px}}
+
+/* ---------------- compete bench ---------------- */
+.bench{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));grid-auto-rows:1fr}
+.vcard{text-align:left;border:1px solid var(--line);background:rgba(4,14,23,.6);padding:12px 14px;display:flex;flex-direction:column;gap:10px;color:var(--t1);transition:.15s}
+.vcard:hover{border-color:var(--cy)}
+.vcard.sel{border-color:var(--cy);background:rgba(63,216,245,.08)}
+.vcard.home{box-shadow:inset 0 0 0 1px rgba(255,214,107,.5)}
+.vh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.vh b{font:600 15px var(--sans);color:var(--ink)}
+.vh span{font-size:11.5px;color:var(--t3)}.vh i{font-style:normal}
+.vs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.vs b{display:block;font:600 22px/1 var(--disp);color:var(--ink)}
+.vs span{font-size:11px;color:var(--t3);white-space:nowrap}
+.vt{font-size:12px;color:var(--t2);margin-top:auto}
+.mv{padding:14px}
+.mvh{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
+.mvh time{font:400 12px var(--mono);color:var(--t3)}
+.mv a{color:var(--ink);font-weight:500}.mv a:hover{color:var(--cy)}
+.take{margin:8px 0 0;color:var(--t1);font-size:14px}
+.take b{font:600 11px var(--disp);letter-spacing:.18em;color:var(--cy);margin-right:10px}
+table.heat td.n{padding:6px 8px}
+table.heat .cell{display:inline-block;min-width:34px;padding:4px 6px;text-align:center;color:var(--ink)}
+table.heat tr.home td{box-shadow:inset 0 0 0 9999px rgba(255,214,107,.05)}
