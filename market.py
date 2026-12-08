@@ -1,0 +1,1033 @@
+#!/usr/bin/env python3
+"""
+PHANTOMSignal MARKET DESK
+=========================
+Aggregates commercial / product news about the security market and turns it
+into a broadcast-ready desk: a deal tape, earnings board, theme momentum,
+headline-risk board for public names, and a segment rundown with chyrons,
+on-screen numbers and talking points.
+
+Deterministic by design: no LLM calls. Every number on the desk comes from a
+headline, a summary, a filing or a price file, and every story keeps its links.
+
+Inputs
+  market_feeds.yaml        commercial sources, watchlist, settings
+  docs/feed.json           the CTI pipeline's items (deal news already hides in there)
+  docs/market_state.json   rolling ledger so trends survive RSS roll-off
+Outputs
+  docs/market.json         everything the Market Desk view renders
+  docs/market_state.json   updated ledger
+
+Usage
+  python market.py                    # normal run (fetches sources)
+  python market.py --offline          # skip network; reuse feed.json + ledger only
+  python market.py --seed FILE.json   # add test items (list of {title, link, source, published, summary})
+"""
+
+import argparse
+import csv
+import hashlib
+import io
+import json
+import math
+import os
+import re
+import sys
+import time
+from collections import Counter, defaultdict
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent
+DOCS = ROOT / "docs"
+NOW = datetime.now(timezone.utc)
+UA = "PHANTOMSignal-MarketDesk/1.0 (+https://chaoswrangler.github.io/phantomsignal/)"
+
+# ---------------------------------------------------------------------------
+# Vocabulary
+# ---------------------------------------------------------------------------
+
+STORY_TYPES = {
+    # key: (label, weight, patterns)
+    "acquisition": ("M&A", 5.0, [
+        r"\bto (acquire|buy)\b", r"\bacquir(es|ed|ing)\b", r"\bacquisition\b", r"\bbuys\b", r"\bbought\b",
+        r"\bmerger\b", r"\bmerg(e|es|ing) with\b", r"\btakeover (bid|offer|deal)\b", r"\btake[- ]private\b", r"\bsnaps up\b",
+        r"\bscoops up\b", r"\bagrees? to (acquire|buy)\b", r"\bdeal to (acquire|buy)\b",
+    ]),
+    "ipo": ("IPO", 5.0, [
+        r"\bIPO\b", r"\bgo(es|ing)? public\b", r"\bfiles? (confidentially )?(for|to go public)\b", r"\bS-1\b",
+        r"\b(market|stock market|nasdaq|nyse) debut\b", r"\bprices? (its )?(ipo|offering)\b",
+    ]),
+    "earnings": ("Earnings", 4.0, [
+        r"\bearnings\b", r"\bquarter(ly)? (results|revenue)\b", r"\b(first|second|third|fourth) quarter\b.*\bresults\b",
+        r"\bQ[1-4]\b.*\b(revenue|results|earnings|beat|miss)", r"\bfiscal (year )?\d{4}\b.*\bresults\b",
+        r"\b(raises?|raised|cuts?|lowers?|lowered|reaffirms?|lifts?|boosts?|full-year|annual|fiscal)\b.{0,30}\b(guidance|outlook|forecast)\b", r"\bbeats? (estimates|expectations)\b", r"\bmiss(es)? (estimates|expectations)\b",
+        r"\bARR\b", r"\brevenue (rises|grows|jumps|falls|up|down)\b",
+    ]),
+    "funding": ("Funding", 3.0, [
+        r"\braises?\b(?! (the bar|risk|concerns|questions|alarm))", r"\braised\b", r"\bfunding\b", r"\bseries [a-h]\b",
+        r"\bseed (round|funding)\b", r"\bpre-seed\b", r"\bemerges? from stealth\b", r"\bvaluation\b", r"\bunicorn\b",
+        r"\bsecures? \$", r"\blands? \$", r"\binvestment (led|round)\b",
+    ]),
+    "layoffs": ("Layoffs", 3.0, [
+        r"\blay(s)? off\b", r"\blayoffs?\b", r"\bcuts? (\d+ )?(jobs|staff|employees|workforce)\b",
+        r"\breduction in force\b", r"\brestructur(e|es|ing)\b", r"\bworkforce reduction\b",
+    ]),
+    "stock": ("Stock move", 2.5, [
+        r"\b(shares|stock)\b.*\b(jump|jumps|jumped|surge|surges|surged|soar|soars|soared|rall(y|ies|ied)|climb|climbs|rose|rises|"
+        r"fall|falls|fell|drop|drops|dropped|plunge|plunges|plunged|slide|slides|slid|sink|sinks|sank|tumble|tumbles|tumbled)\b",
+        r"\bstocks? (surge|rally|slump|sell-?off)\b", r"\b(shares|stock) (is |are )?(up|down)\b", r"\bupgrade(s|d)?\b.*\b(to buy|outperform|overweight)\b", r"\bdowngrade",
+        r"\bprice target\b",
+    ]),
+    "product": ("Product", 2.0, [
+        r"\blaunch(es|ed)?\b", r"\bunveil(s|ed)?\b", r"\bintroduc(es|ed)\b", r"\bdebuts?\b", r"\bgeneral(ly)? availab",
+        r"\bnow available\b", r"\brolls? out\b", r"\bannounces? (new|the)\b", r"\breleases?\b.*\b(platform|agent|product)\b",
+    ]),
+    "partnership": ("Partnership", 1.5, [
+        r"\bpartner(s|ship)? with\b", r"\bpartnership\b", r"\balliance\b", r"\bteams? up\b", r"\bcollaborat(e|es|ion)\b",
+        r"\bintegrat(es|ion) with\b", r"\bselects?\b.*\bto (secure|protect)\b",
+    ]),
+    "people": ("Leadership", 2.0, [
+        r"\bappoints?\b", r"\bnames?\b.*\b(CEO|CFO|CISO|CTO|president|chief)\b", r"\b(CEO|CFO|founder)\b.*\b(steps down|resigns|departs|exits|to retire)\b",
+        r"\bhires?\b.*\b(chief|CEO|CFO|president)\b",
+    ]),
+    "filing": ("SEC filing", 1.0, [r"^8-K\b"]),
+}
+# Priority when several types match: first wins.
+TYPE_PRIORITY = ["acquisition", "ipo", "earnings", "funding", "layoffs", "people", "stock", "product", "partnership", "filing"]
+
+THEMES = {
+    "ai": ("AI & agent security", [r"\bai agents?\b", r"\bagentic\b", r"\bllm\b", r"\bai security\b", r"\bprompt injection\b",
+                                    r"\bsecur(e|ing) ai\b", r"\bai[- ]native\b", r"\bai soc\b", r"\bai-driven\b", r"\bgenai\b", r"\bai\b"]),
+    "identity": ("Identity", [r"\bidentit(y|ies)\b", r"\biam\b", r"\bprivileged access\b", r"\bpam\b", r"\bauthenticat", r"\bpasskey", r"\bpasswordless\b"]),
+    "network": ("Network, SASE & zero trust", [r"\bsase\b", r"\bsse\b", r"\bzero trust\b", r"\bztna\b", r"\bfirewall\b", r"\bnetwork security\b"]),
+    "cloud": ("Cloud security", [r"\bcloud security\b", r"\bcnapp\b", r"\bcspm\b", r"\bkubernetes\b", r"\bcontainer", r"\bruntime\b", r"\bserverless\b"]),
+    "data": ("Data security", [r"\bdata security\b", r"\bdspm\b", r"\bdlp\b", r"\bdata loss\b", r"\bencryption\b", r"\bdata protection\b", r"\bbackup\b"]),
+    "secops": ("SecOps, SIEM & MDR", [r"\bsiem\b", r"\bsoc\b", r"\bxdr\b", r"\bmdr\b", r"\bsecurity operations\b", r"\bdetection and response\b", r"\bmssp?s?\b", r"\bmsps?\b"]),
+    "endpoint": ("Endpoint", [r"\bendpoint\b", r"\bedr\b", r"\bantivirus\b", r"\bfalcon\b"]),
+    "appsec": ("AppSec & supply chain", [r"\bappsec\b", r"\bapplication security\b", r"\bsupply chain\b", r"\bsbom\b", r"\bdevsecops\b", r"\bapi security\b", r"\bcode security\b", r"\bsecrets?\b"]),
+    "exposure": ("Exposure & vuln management", [r"\bexposure management\b", r"\bvulnerability management\b", r"\battack surface\b", r"\bpentest", r"\bpenetration test"]),
+    "ot_iot": ("OT, IoT & cyber-physical", [r"\b(ot|ics)\b", r"\biot\b", r"\bindustrial\b", r"\bconnected devices?\b", r"\bcyber-physical\b"]),
+    "email": ("Email & human risk", [r"\bemail security\b", r"\bphishing\b", r"\bhuman risk\b", r"\bsecurity awareness\b"]),
+    "browser": ("Browser security", [r"\bbrowser\b"]),
+    "quantum": ("Post-quantum", [r"\bpost-quantum\b", r"\bquantum\b", r"\bpqc\b"]),
+    "platform": ("Platform consolidation", [r"\bplatform(ization)?\b", r"\bconsolidat", r"\bsingle (control plane|platform)\b"]),
+}
+
+SEGMENT_TO_THEME = {"endpoint": "endpoint", "network": "network", "identity": "identity", "exposure": "exposure",
+                    "data": "data", "cloud": "cloud", "ot_iot": "ot_iot", "appsec": "appsec", "secops": "secops",
+                    "email": "email", "browser": "browser", "ai": "ai", "platform": "platform", "consumer": "endpoint"}
+
+# Analyst framing per theme. Generic by design: they frame a story, they never
+# assert a fact the story didn't contain.
+THEME_FRAMING = {
+    "ai": "Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now.",
+    "identity": "Identity is becoming the control point for both people and AI agents, which is why it keeps showing up in platform deals.",
+    "network": "Network security is the largest addressable segment, and the zero-trust edge is where platforms are colliding.",
+    "cloud": "Cloud security remains the scale market; consolidation pressure is high and runtime is the new battleground.",
+    "data": "Data security is being pulled into AI governance: you cannot control what an agent touches if you cannot see the data.",
+    "secops": "The SOC is being rebuilt around automation; the question is whether AI SOC tools replace headcount or just triage.",
+    "endpoint": "Endpoint is the beachhead the big platforms sell everything else from.",
+    "appsec": "AI-written code is expanding the attack surface faster than review teams can keep up, which is driving AppSec spend.",
+    "exposure": "Exposure management is the budget that wins when boards ask 'are we patched?' after every headline breach.",
+    "ot_iot": "Connected devices and industrial systems are under-protected and increasingly in scope for regulators.",
+    "email": "Email is still the front door for most intrusions; the category is consolidating into broader human-risk platforms.",
+    "browser": "The browser is becoming the new endpoint for SaaS and AI work, and incumbents are buying their way in.",
+    "quantum": "Post-quantum migration is moving from research to procurement deadlines.",
+    "platform": "Platformization is the market's dominant story: vendors are buying adjacent categories to own the whole contract.",
+}
+
+GUEST_QUESTIONS = {
+    "acquisition": ["What does the buyer get that it could not build?", "How much customer overlap is there, and what is the cross-sell math?",
+                    "Does this trigger a regulatory review or a counter-bid?"],
+    "funding": ["What will the money actually be spent on?", "Is this valuation earned by revenue or by the AI narrative?",
+                "Who are the incumbents most exposed to this company?"],
+    "earnings": ["Was the beat driven by new customers or by existing ones buying more?", "What did guidance imply about next year's budgets?",
+                 "How much revenue is coming from AI security products yet?"],
+    "ipo": ["Is the IPO window really open for security again?", "How does the valuation compare with the last private round?"],
+    "product": ["Is this a real product or a rebrand?", "Who does this put pressure on?", "When does it actually ship and how is it priced?"],
+    "layoffs": ["Is this cost discipline or a demand problem?", "Which teams are being cut, and does AI explain it?"],
+    "stock": ["Is the move about this company or the whole group?", "What would change the market's mind?"],
+    "partnership": ["Is there money changing hands, or is this co-marketing?"],
+    "people": ["What does the new leader inherit, and what will they change first?"],
+    "filing": ["What did the filing disclose that the press release did not?"],
+}
+
+DESCRIPTOR_WORDS = set("""
+ai agent agents agentic security cybersecurity cyber firm startup start-up company provider providers specialist specialists maker
+data identity cloud browser network networking enterprise israeli israel-based us-based uk-based belgian french german dutch indian
+canadian swedish rival platform vendor developer giant leader stalwart pioneer software app application api email endpoint ot iot
+connected device devices exposure management vulnerability risk privacy compliance threat intelligence firm's company's the a an its
+open-source opensource defense defence soc siem mdr xdr sase zero trust posture fraud quantum post-quantum consultancy services
+managed mssp msp detection response analytics observability governance runtime code supply chain secrets
+""".split())
+
+MONEY_RE = re.compile(r"(?:US)?[$€£]\s?(\d[\d,]*(?:\.\d+)?)\s*(billion|million|bn|mn|b|m|k)\b", re.I)
+PCT_MOVE_RE = re.compile(
+    r"\b(shares?|stock)\b(?:[^.%]|\.(?=\d)){0,22}?\b(jump\w*|surg\w*|soar\w*|rall\w*|climb\w*|rose|rise\w*|gain\w*|up|"
+    r"fell|fall\w*|drop\w*|plung\w*|slid\w*|slide\w*|sank|sink\w*|tumbl\w*|down|declin\w*)\s+(?:by\s+|about\s+|nearly\s+|almost\s+|more than\s+|over\s+|as much as\s+)?(\d+(?:\.\d+)?)\s?%", re.I)
+GROWTH_RE = re.compile(r"\b(revenue|ARR|sales|subscription revenue)\b(?:[^.%]|\.(?=\d)){0,40}?\b(up|rose|grew|grows|increase[sd]?|jump\w*|accelerat\w*)\b(?:[^.%]|\.(?=\d)){0,15}?(\d+(?:\.\d+)?)\s?%", re.I)
+GROWTH_RE2 = re.compile(r"\b(revenue|ARR|sales)\b[^.%]{0,25}?(\d+(?:\.\d+)?)\s?%", re.I)
+ROUND_RE = re.compile(r"\b(pre-series [a-h]|pre-seed|seed|series [a-h]|growth|strategic|pre-ipo)\b", re.I)
+GUIDE_UP = re.compile(r"\b(rais(es|ed|ing)|lifts?|lifted|boosts?|boosted|increases?|ups)\b[^.]{0,40}\b(guidance|outlook|forecast)\b|\b(guidance|outlook|forecast)\b[^.]{0,20}\b(raised|lifted|boosted)\b", re.I)
+GUIDE_DOWN = re.compile(r"\b(cuts?|lowers?|lowered|trims?|trimmed|reduces?)\b[^.]{0,40}\b(guidance|outlook|forecast)\b|\b(guidance|outlook|forecast)\b[^.]{0,30}\b(below|disappoint\w*|miss\w*|weak\w*|cut|lowered)\b", re.I)
+BEAT = re.compile(r"\b(beats?|beat|tops?|topped|above|exceed\w*)\b[^.]{0,30}\b(estimates?|expectations|consensus|forecasts?)\b", re.I)
+MISS = re.compile(r"\b(miss(es|ed)?|below|falls? short)\b[^.]{0,30}\b(estimates?|expectations|consensus|forecasts?)\b", re.I)
+ACQ_RE = re.compile(
+    r"^(?P<a>.+?)\s+(?:has\s+|have\s+)?(?:agrees?\s+to\s+|agreed\s+to\s+|signs?\s+deal\s+to\s+|to\s+|will\s+|completes?\s+(?:its\s+)?|confirms?\s+(?:plans?\s+to\s+)?)?"
+    r"(?:acquire[sd]?|acquisition\s+of|buys?|bought|purchase[sd]?|snaps?\s+up|scoops?\s+up)\s+(?P<b>.+?)"
+    r"(?=\s+(?:for|in|at|to|amid|as|after|with|from|on|worth|valued)\b|[,:;(–—-]|$)", re.I)
+
+
+def clean(s):
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    s = re.sub(r"&nbsp;|&#160;", " ", s)
+    s = re.sub(r"&amp;", "&", s)
+    s = re.sub(r"&#8217;|&rsquo;", "’", s)
+    s = re.sub(r"&#8216;|&lsquo;", "‘", s)
+    s = re.sub(r"&#8220;|&#8221;|&ldquo;|&rdquo;", '"', s)
+    s = re.sub(r"&#\d+;|&\w+;", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def parse_dt(v):
+    if not v:
+        return None
+    if isinstance(v, datetime):
+        return v if v.tzinfo else v.replace(tzinfo=timezone.utc)
+    try:
+        d = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
+def money_to_musd(num, unit):
+    n = float(num.replace(",", ""))
+    u = unit.lower()
+    if u in ("billion", "bn", "b"):
+        return n * 1000
+    if u in ("million", "mn", "m"):
+        return n
+    if u == "k":
+        return n / 1000
+    return n
+
+
+def fmt_musd(m):
+    if m is None:
+        return None
+    if m == 0:
+        return "$0"
+    if m >= 1000:
+        v = m / 1000
+        return f"${v:.1f}B".replace(".0B", "B")
+    if m >= 1:
+        return f"${m:.0f}M" if m >= 10 else f"${m:.1f}M".replace(".0M", "M")
+    return f"${m * 1000:.0f}K"
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", (s or "").lower()).strip("-")
+
+
+def sha(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:10]
+
+
+# ---------------------------------------------------------------------------
+# Fetching
+# ---------------------------------------------------------------------------
+
+def google_news_url(q, days):
+    return f"https://news.google.com/rss/search?q={quote_plus(q + f' when:{days}d')}&hl=en-US&gl=US&ceid=US:en"
+
+
+def fetch_sources(cfg, offline=False):
+    """Return (items, status) from the commercial RSS sources."""
+    items, status = [], {}
+    if offline:
+        return items, status
+    import feedparser  # local import so --offline runs without it
+
+    days = int(cfg.get("lookback_days", 30))
+    for src in cfg.get("sources", []):
+        name = src["name"]
+        url = src.get("url") or google_news_url(src["google_news"], days)
+        try:
+            parsed = feedparser.parse(url, agent=UA)
+        except Exception as e:  # network or parser blow-up
+            status[name] = {"status": "fetch_error", "url": url, "items": 0, "error": str(e)[:200]}
+            continue
+        if parsed.bozo and not parsed.entries:
+            status[name] = {"status": "parse_error", "url": url, "items": 0}
+            continue
+        n = 0
+        for e in parsed.entries[:60]:
+            title = clean(e.get("title", ""))
+            link = e.get("link", "")
+            if not title or not link:
+                continue
+            publisher = name
+            if src.get("google_news"):
+                # Google News titles end with " - Publisher"; keep the publisher as the source.
+                pub = (e.get("source") or {}).get("title") if isinstance(e.get("source"), dict) else None
+                m = re.match(r"^(.*)\s+-\s+([^-]{2,60})$", title)
+                if m:
+                    title, publisher = m.group(1).strip(), (pub or m.group(2).strip())
+                elif pub:
+                    publisher = pub
+            t = e.get("published_parsed") or e.get("updated_parsed")
+            published = datetime(*t[:6], tzinfo=timezone.utc).isoformat() if t else None
+            items.append({"title": title, "link": link, "source": publisher, "via": name,
+                          "published": published, "summary": clean(e.get("summary", ""))[:700]})
+            n += 1
+        status[name] = {"status": "ok", "url": url, "items": n}
+        time.sleep(0.4)
+    return items, status
+
+
+def fetch_edgar(cfg, watch, offline=False):
+    """8-K filings for public watchlist names via EDGAR's Atom feed."""
+    items, status = [], {}
+    ed = cfg.get("edgar") or {}
+    if offline or not ed.get("enabled"):
+        return items, status
+    import feedparser
+
+    contact = os.environ.get("EDGAR_CONTACT", "phantomsignal market desk github.com/chaoswrangler/phantomsignal")
+    agent = f"PHANTOMSignal {contact}"
+    for co in watch:
+        tk = co.get("ticker")
+        if not tk:
+            continue
+        url = ("https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany"
+               f"&CIK={tk}&type={ed.get('form', '8-K')}&dateb=&owner=include&count=10&output=atom")
+        try:
+            parsed = feedparser.parse(url, agent=agent)
+        except Exception:
+            status[f"EDGAR {tk}"] = {"status": "fetch_error", "url": url, "items": 0}
+            continue
+        n = 0
+        for e in parsed.entries[:10]:
+            t = e.get("updated_parsed") or e.get("published_parsed")
+            published = datetime(*t[:6], tzinfo=timezone.utc).isoformat() if t else None
+            summ = clean(e.get("summary", ""))
+            item_codes = re.findall(r"Item\s+(\d\.\d\d)", summ)
+            items.append({"title": f"8-K - {co['name']} ({tk})", "link": e.get("link", ""), "source": "SEC EDGAR",
+                          "via": "EDGAR", "published": published, "summary": summ[:400],
+                          "edgar_items": item_codes, "edgar_company": co["name"]})
+            n += 1
+        status[f"EDGAR {tk}"] = {"status": "ok" if parsed.entries else "empty", "url": url, "items": n}
+        time.sleep(0.15)  # SEC fair-access: stay well under 10 req/s
+    return items, status
+
+
+def fetch_quotes(cfg, watch, offline=False):
+    """Daily closes from Stooq CSV (no key). Returns {ticker: {...}} and a status dict."""
+    q = cfg.get("quotes") or {}
+    if offline or not q.get("enabled"):
+        return {}, {}
+    import requests
+
+    tickers = [c["ticker"] for c in watch if c.get("ticker")] + list(q.get("benchmarks", []))
+    out, ok, fail = {}, 0, 0
+    for tk in tickers:
+        url = f"https://stooq.com/q/d/l/?s={tk.lower()}.us&i=d"
+        try:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=15)
+            rows = list(csv.DictReader(io.StringIO(r.text)))
+            closes = [(row["Date"], float(row["Close"])) for row in rows if row.get("Close") not in (None, "", "null")]
+        except Exception:
+            closes = []
+        if len(closes) < 2:
+            fail += 1
+            continue
+        closes = closes[-260:]
+        last_d, last = closes[-1]
+
+        def chg(n):
+            if len(closes) > n:
+                prev = closes[-1 - n][1]
+                return round((last / prev - 1) * 100, 2) if prev else None
+            return None
+
+        out[tk] = {"date": last_d, "close": round(last, 2), "d1": chg(1), "d5": chg(5), "m1": chg(21), "y1": chg(252),
+                   "spark": [round(c, 2) for _, c in closes[-30:]]}
+        ok += 1
+        time.sleep(0.25)
+    return out, {"Stooq quotes": {"status": "ok" if ok else "fetch_error", "url": "https://stooq.com", "items": ok, "failed": fail}}
+
+
+# ---------------------------------------------------------------------------
+# Understanding a headline
+# ---------------------------------------------------------------------------
+
+def build_matchers(watch):
+    out = []
+    for co in watch:
+        names = [co["name"]] + list(co.get("aliases", []))
+        pats = [re.compile(r"(?<![\w-])" + re.escape(n) + r"(?![\w-])", re.I if len(n) > 3 else 0) for n in names]
+        out.append((co, pats))
+    return out
+
+
+def find_companies(text, matchers):
+    hits = []
+    for co, pats in matchers:
+        pos = min((m.start() for p in pats for m in [p.search(text)] if m), default=None)
+        if pos is not None:
+            hits.append((pos, co))
+    hits.sort(key=lambda x: x[0])
+    seen, out = set(), []
+    for _, co in hits:
+        if co["name"] not in seen:
+            seen.add(co["name"])
+            out.append(co)
+    return out
+
+
+def strip_descriptors(phrase):
+    toks = re.split(r"\s+", phrase.strip(" '\"‘’“”"))
+    while toks and toks[0].lower().strip(",.") in DESCRIPTOR_WORDS:
+        toks.pop(0)
+    while toks and toks[-1].lower().strip(",.") in DESCRIPTOR_WORDS | {"inc", "inc.", "ltd", "corp", "llc"}:
+        toks.pop()
+    name = " ".join(toks).strip(" ,.'’s")
+    name = re.sub(r"[’']s$", "", name)
+    return name if 1 <= len(name) <= 40 and len(toks) <= 5 else None
+
+
+def classify(item, matchers):
+    title = item["title"]
+    text = f"{title}. {item.get('summary', '')}"
+    if item.get("edgar_items"):
+        codes = item["edgar_items"]
+        stype = "earnings" if "2.02" in codes else "acquisition" if ({"1.01", "2.01"} & set(codes)) else \
+            "people" if "5.02" in codes else "filing"
+        types = [stype]
+    else:
+        types = [k for k in TYPE_PRIORITY if any(re.search(p, title, re.I) for p in STORY_TYPES[k][2])]
+        if not types and any(c.get("ticker") for c in find_companies(title, matchers)):
+            # A public name in the headline with results language in the summary is an earnings story.
+            if any(re.search(p, item.get("summary", ""), re.I) for p in STORY_TYPES["earnings"][2]):
+                types = ["earnings"]
+    if not types:
+        return None
+    stype = types[0]
+
+    companies = find_companies(text, matchers)
+    title_cos = find_companies(title, matchers)
+
+    # Money: deal amount vs valuation vs revenue
+    amount = valuation = None
+    for seg in (title, item.get("summary", "")):
+        for m in MONEY_RE.finditer(seg):
+            val = money_to_musd(m.group(1), m.group(2))
+            after = seg[m.end(): m.end() + 14].lower()
+            before = seg[max(0, m.start() - 16): m.start()].lower()
+            if "valuation" in after or "valued at" in before or "valuation of" in before or "valuing" in before:
+                valuation = valuation or val
+            elif stype == "earnings" or re.search(r"\b(arr|revenue|rpo|sales|total funding|to date|series [a-h] in)\b", before + after):
+                continue
+            elif amount is None:
+                amount = val
+    if stype not in ("acquisition", "funding", "ipo"):
+        amount = None  # money in other story types is context, not a deal value
+
+    acquirer = target = None
+    if stype == "acquisition":
+        m = ACQ_RE.search(title)
+        if m:
+            a = strip_descriptors(m.group("a"))
+            b = strip_descriptors(m.group("b"))
+            ca = find_companies(m.group("a"), matchers)
+            cb = find_companies(m.group("b"), matchers)
+            acquirer = ca[0]["name"] if ca else a
+            target = cb[0]["name"] if cb else b
+            if not cb and len(title_cos) >= 2 and title_cos[0]["name"] == acquirer:
+                target = title_cos[1]["name"]
+        elif len(title_cos) >= 2:
+            acquirer, target = title_cos[0]["name"], title_cos[1]["name"]
+
+    move = None
+    mm = PCT_MOVE_RE.search(item.get("summary", "")) or PCT_MOVE_RE.search(title)
+    if mm:
+        word = mm.group(2).lower()
+        sign = -1 if re.match(r"fell|fall|drop|plung|slid|slide|sank|sink|tumbl|down|declin", word) else 1
+        move = sign * float(mm.group(3))
+    growth = None
+    g = GROWTH_RE.search(text) or (GROWTH_RE2.search(title) if stype == "earnings" else None)
+    if g:
+        growth = float(g.group(3) if g.re is GROWTH_RE else g.group(2))
+    guidance = "raised" if GUIDE_UP.search(text) else "lowered" if GUIDE_DOWN.search(text) else None
+    vs_est = "beat" if BEAT.search(text) else "miss" if MISS.search(text) else None
+    rnd = None
+    if stype == "funding":
+        r = ROUND_RE.search(text)
+        rnd = r.group(1).title().replace("Series", "Series") if r else None
+
+    themes = []
+    low = text.lower()
+    for key, (_, pats) in THEMES.items():
+        if any(re.search(p, low) for p in pats):
+            themes.append(key)
+    for co in companies[:2]:
+        t = SEGMENT_TO_THEME.get(co.get("segment"))
+        if t and t not in themes:
+            themes.append(t)
+    if stype == "acquisition" and "platform" not in themes and any(c.get("ticker") for c in companies):
+        themes.append("platform")
+    # "ai" is very broad: keep it only when something more specific about AI matched or it's the only theme
+    themes = themes[:4]
+
+    primary = title_cos[0] if title_cos else (companies[0] if companies and stype not in ("stock", "earnings") else None)
+    if not primary and stype == "acquisition" and acquirer:
+        primary = {"name": acquirer}
+    if not primary and stype in ("funding", "product", "layoffs", "ipo"):
+        guess = re.match(r"^([A-Z][\w.&-]*(?:\s+[A-Z][\w.&-]*){0,2}?)\s+(?i:raises|raised|lands|secures|launches|unveils|introduces|"
+                         r"debuts|lays|cuts|files|emerges|announces|rolls)\b", title)
+        if guess:
+            primary = {"name": guess.group(1)}
+
+    return {
+        "type": stype,
+        "type_label": STORY_TYPES[stype][0],
+        "companies": [c["name"] for c in companies],
+        "tickers": sorted({c["ticker"] for c in companies if c.get("ticker")}),
+        "primary": primary["name"] if primary else None,
+        "acquirer": acquirer, "target": target,
+        "amount_musd": round(amount, 2) if amount else None,
+        "valuation_musd": round(valuation, 2) if valuation else None,
+        "round": rnd, "move_pct": move, "growth_pct": growth, "guidance": guidance, "vs_estimates": vs_est,
+        "themes": themes,
+    }
+
+
+def is_relevant(item, info):
+    """Keep commercial stories about the security market; drop CTI noise that happens to say 'raises' or 'launches'."""
+    t = item["title"].lower()
+    if info is None or info["type"] == "filing":
+        return False
+    noise = [r"botnet launches", r"raises (the bar|risk|concern)", r"\bcampaign\b", r"\bmalware\b", r"\bransomware gang\b",
+             r"\bhackers?\b", r"\bexploit", r"\bvulnerabilit", r"\bcve-\d", r"\bphishing campaign\b", r"acquire and retain",
+             r"\btrip report\b", r"\bstolen\b", r"\bbreach(ed)?\b"]
+    noise += [r"\bzero-day\b", r"\bpatch(es|ed)?\b", r"\bflaws?\b", r"\bfbi\b", r"\bcisa\b", r"\bncsc\b", r"\binterpol\b",
+              r"\bdoj\b", r"\bpolice\b", r"\blaw enforcement\b", r"\bkill chain\b", r"\bactively exploited\b"]
+    if any(re.search(n, t) for n in noise):
+        return False
+    secure_words = r"secur|cyber|identity|zero trust|threat|soc\b|firewall|siem|xdr|edr|fraud|privacy|encryption|ai agent|agentic"
+    if not (info["companies"] or re.search(secure_words, t + " " + item.get("summary", "").lower())):
+        return False
+    return True
+
+
+# ---------------------------------------------------------------------------
+# Stories: cluster items that describe the same event
+# ---------------------------------------------------------------------------
+
+STOP = set("the a an of to in for and on with at by from as is are be its it this that new how why what after amid over into "
+           "deal deals says said report reports announces announced inc company firm startup".split())
+
+
+def tokens(s):
+    return {w for w in re.findall(r"[a-z0-9$.]+", s.lower()) if w not in STOP and len(w) > 2}
+
+
+def story_key(info, item):
+    if info["type"] == "acquisition" and info["acquirer"] and info["target"]:
+        return f"acq:{slug(info['acquirer'])}>{slug(info['target'])}"
+    if info["type"] in ("earnings", "stock") and info["primary"]:
+        d = parse_dt(item.get("published")) or NOW
+        # one earnings story per company per ~10-day window (stock moves fold into it)
+        return f"earn:{slug(info['primary'])}:{d.strftime('%Y')}-{(d.timetuple().tm_yday // 10):03d}"
+    if info["type"] == "funding" and info["primary"]:
+        return f"fund:{slug(info['primary'])}:{fmt_musd(info['amount_musd']) or ''}"
+    return None
+
+
+def build_stories(items, matchers):
+    stories = []
+    by_key = {}
+    for it in items:
+        info = classify(it, matchers)
+        if not is_relevant(it, info):
+            continue
+        key = story_key(info, it)
+        target = by_key.get(key) if key else None
+        if target is None and not key:
+            tk = tokens(it["title"])
+            for s in stories:
+                if s["type"] == info["type"] and len(tk & s["_tok"]) / max(1, len(tk | s["_tok"])) >= 0.5:
+                    target = s
+                    break
+        if target is None:
+            target = {"id": sha(key or it["link"]), "key": key, "_tok": tokens(it["title"]), "items": [], **info}
+            stories.append(target)
+            if key:
+                by_key[key] = target
+        target["items"].append(it)
+        if target["type"] == "stock" and info["type"] == "earnings":
+            target["type"], target["type_label"] = "earnings", STORY_TYPES["earnings"][0]
+        # merge extracted facts the first item didn't have
+        for f in ("amount_musd", "valuation_musd", "round", "move_pct", "growth_pct", "guidance", "vs_estimates", "acquirer", "target", "primary"):
+            if target.get(f) in (None, "") and info.get(f) not in (None, ""):
+                target[f] = info[f]
+        target["companies"] = list(dict.fromkeys(target["companies"] + info["companies"]))
+        target["tickers"] = sorted(set(target["tickers"]) | set(info["tickers"]))
+        target["themes"] = list(dict.fromkeys(target["themes"] + info["themes"]))[:4]
+
+    for s in stories:
+        s["items"].sort(key=lambda i: parse_dt(i.get("published")) or NOW)
+        lead = max(s["items"], key=lambda i: (i.get("via") != "EDGAR", len(i.get("summary", ""))))
+        s["headline"] = lead["title"]
+        s["summary"] = lead.get("summary", "")[:420]
+        s["first_seen"] = s["items"][0].get("published") or NOW.isoformat()
+        s["last_seen"] = s["items"][-1].get("published") or NOW.isoformat()
+        s["sources"] = [{"source": i["source"], "title": i["title"], "link": i["link"], "published": i.get("published")}
+                        for i in s["items"]][:8]
+        s["source_count"] = len({i["source"] for i in s["items"]})
+        s.pop("_tok", None)
+        s.pop("items", None)
+    return stories
+
+
+# ---------------------------------------------------------------------------
+# Ledger: keeps stories after the RSS feeds roll them off
+# ---------------------------------------------------------------------------
+
+def merge_ledger(stories, state_path, keep_days):
+    try:
+        ledger = json.loads(state_path.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        ledger = {"stories": {}}
+    book = ledger.setdefault("stories", {})
+    for s in stories:
+        old = book.get(s["id"])
+        if old:
+            links = {x["link"] for x in old.get("sources", [])}
+            s["sources"] = old.get("sources", []) + [x for x in s["sources"] if x["link"] not in links]
+            s["sources"] = s["sources"][:8]
+            s["source_count"] = len({x["source"] for x in s["sources"]})
+            s["first_seen"] = min(old.get("first_seen", s["first_seen"]), s["first_seen"])
+            for f in ("amount_musd", "valuation_musd", "round", "move_pct", "growth_pct", "guidance", "vs_estimates"):
+                if s.get(f) in (None, "") and old.get(f) not in (None, ""):
+                    s[f] = old[f]
+        book[s["id"]] = s
+    cutoff = NOW - timedelta(days=keep_days)
+    for k in [k for k, v in book.items() if (parse_dt(v.get("first_seen")) or NOW) < cutoff]:
+        del book[k]
+    ledger["updated_at"] = NOW.isoformat()
+    return ledger
+
+
+# ---------------------------------------------------------------------------
+# Desk analytics
+# ---------------------------------------------------------------------------
+
+def newsworthiness(s, public):
+    w = STORY_TYPES[s["type"]][1]
+    if s.get("amount_musd"):
+        w += 2.2 * math.log10(1 + s["amount_musd"])
+    if s.get("valuation_musd"):
+        w += 0.8 * math.log10(1 + s["valuation_musd"])
+    if s.get("tickers"):
+        w += 1.5
+    if s.get("move_pct") is not None:
+        w += min(3, abs(s["move_pct"]) / 4)
+    w += min(3, 0.8 * (s.get("source_count", 1) - 1))
+    age_days = (NOW - (parse_dt(s.get("first_seen")) or NOW)).total_seconds() / 86400
+    w *= math.exp(-max(0, age_days) / 6)  # half-life ~4 days
+    return round(w, 3)
+
+
+def window(stories, start_days, end_days=0):
+    lo, hi = NOW - timedelta(days=start_days), NOW - timedelta(days=end_days)
+    return [s for s in stories if lo <= (parse_dt(s.get("first_seen")) or NOW) < hi]
+
+
+def pct_delta(a, b):
+    if not b:
+        return None
+    return round((a / b - 1) * 100)
+
+
+def chyron(s):
+    t = s["type"]
+    amt = fmt_musd(s.get("amount_musd"))
+    p = (s.get("primary") or (s["companies"][0] if s["companies"] else "")).upper()
+    if t == "acquisition" and s.get("acquirer") and s.get("target"):
+        base = f"{s['acquirer'].upper()} TO BUY {s['target'].upper()}"
+        return f"{base} FOR {amt}" if amt else base
+    if t == "funding" and p:
+        bits = [f"{p} RAISES {amt}" if amt else f"{p} RAISES NEW ROUND"]
+        if s.get("valuation_musd"):
+            bits.append(f"AT {fmt_musd(s['valuation_musd'])} VALUATION")
+        return " ".join(bits)
+    if t == "earnings" and p:
+        bits = [p]
+        if s.get("growth_pct") is not None:
+            bits.append(f"REVENUE +{s['growth_pct']:g}%")
+        if s.get("guidance"):
+            bits.append(f"{s['guidance'].upper()} GUIDANCE")
+        elif s.get("vs_estimates"):
+            bits.append(f"{s['vs_estimates'].upper()}S ESTIMATES")
+        if s.get("move_pct") is not None:
+            bits.append(f"SHARES {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%")
+        return " · ".join(bits) if len(bits) > 1 else f"{p} REPORTS RESULTS"
+    if t == "stock" and p and s.get("move_pct") is not None:
+        return f"{p} SHARES {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%"
+    h = re.sub(r"\s+", " ", s["headline"]).upper()
+    return h if len(h) <= 64 else h[:61].rsplit(" ", 1)[0] + "…"
+
+
+def on_screen(s, ctx):
+    out = []
+    if s.get("amount_musd"):
+        out.append({"label": "Deal value" if s["type"] == "acquisition" else "Raised", "value": fmt_musd(s["amount_musd"])})
+    if s.get("valuation_musd"):
+        out.append({"label": "Valuation", "value": fmt_musd(s["valuation_musd"])})
+    if s.get("round"):
+        out.append({"label": "Round", "value": s["round"]})
+    if s.get("growth_pct") is not None:
+        out.append({"label": "Revenue growth", "value": f"+{s['growth_pct']:g}%"})
+    if s.get("guidance"):
+        out.append({"label": "Guidance", "value": s["guidance"].title()})
+    if s.get("vs_estimates"):
+        out.append({"label": "Vs. estimates", "value": s["vs_estimates"].title()})
+    if s.get("move_pct") is not None:
+        out.append({"label": "Shares", "value": f"{'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%"})
+    for tk in s.get("tickers", [])[:2]:
+        q = ctx["quotes"].get(tk)
+        if q and q.get("d5") is not None:
+            out.append({"label": f"{tk} 5-day", "value": f"{'+' if q['d5'] > 0 else ''}{q['d5']:.1f}%"})
+    return out[:4]
+
+
+def talking_points(s, ctx):
+    pts = []
+    t = s["type"]
+    amt = fmt_musd(s.get("amount_musd"))
+    if t == "acquisition":
+        rank = ctx["deal_rank"].get(s["id"])
+        if amt and rank == 1 and ctx["deal_count_with_value"] > 1:
+            pts.append(f"At {amt}, it is the largest disclosed security deal in the desk's {ctx['ledger_span']}-day ledger.")
+        elif amt and rank:
+            pts.append(f"At {amt}, it ranks #{rank} of {ctx['deal_count_with_value']} disclosed deals in the last {ctx['ledger_span']} days.")
+        acq = s.get("acquirer")
+        if acq:
+            n = ctx["acquirer_counts"].get(acq, 0)
+            if n > 1:
+                pts.append(f"It is {acq}'s {ordinal(n)} acquisition the desk has tracked in that window.")
+    if t == "funding":
+        if s.get("valuation_musd") and s.get("amount_musd"):
+            pts.append(f"{s['primary']} raised {amt} at a {fmt_musd(s['valuation_musd'])} valuation.")
+        same = ctx["funding_by_theme"].get(s["themes"][0] if s["themes"] else "", 0)
+        if s["themes"] and same > 1:
+            pts.append(f"That makes {same} {THEMES[s['themes'][0]][0].lower()} rounds in the last {ctx['momentum_days']} days.")
+    if t == "earnings":
+        if s.get("growth_pct") is not None:
+            pts.append(f"Revenue growth of {s['growth_pct']:g}% year over year.")
+        if s.get("guidance") == "raised":
+            pts.append("Management raised guidance, which tells you budgets are holding.")
+        elif s.get("guidance") == "lowered":
+            pts.append("Guidance came down, the number the market will trade on.")
+        if s.get("move_pct") is not None:
+            if s.get("guidance") == "raised" and s["move_pct"] < 0:
+                pts.append(f"Shares still fell {abs(s['move_pct']):g}%: a raise was not enough for what the stock had priced in.")
+            else:
+                pts.append(f"Shares moved {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}% on the print.")
+    if t == "stock" and s.get("move_pct") is not None:
+        pts.append(f"Shares moved {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%.")
+    for tk in s.get("tickers", [])[:1]:
+        q = ctx["quotes"].get(tk)
+        if q and q.get("m1") is not None:
+            pts.append(f"{tk} is {'up' if q['m1'] >= 0 else 'down'} {abs(q['m1']):.1f}% over the past month.")
+    if s.get("source_count", 1) >= 3:
+        pts.append(f"Covered by {s['source_count']} outlets, so expect it to lead the trade press.")
+    theme = next((th for th in s.get("themes", []) if th in THEME_FRAMING), None)
+    if theme:
+        pts.append(THEME_FRAMING[theme])
+    return pts[:4]
+
+
+def plural(n, word):
+    return word if n == 1 else word + "s"
+
+
+def ordinal(n):
+    return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+
+def build_desk(stories, cfg, quotes, feed, watch, matchers):
+    mdays = int(cfg.get("momentum_days", 7))
+    ldays = int(cfg.get("lookback_days", 30))
+    public = {c["name"] for c in watch if c.get("ticker")}
+    for s in stories:
+        s["score"] = newsworthiness(s, public)
+
+    recent = sorted(window(stories, ldays), key=lambda s: s["score"], reverse=True)
+    this_wk, prev_wk = window(stories, mdays), window(stories, 2 * mdays, mdays)
+
+    # ---- KPIs ----
+    def kpis(ss):
+        c = Counter(s["type"] for s in ss)
+        return {
+            "stories": len(ss),
+            "deals": c["acquisition"],
+            "deal_value_musd": round(sum(s.get("amount_musd") or 0 for s in ss if s["type"] == "acquisition"), 1),
+            "rounds": c["funding"],
+            "funding_musd": round(sum(s.get("amount_musd") or 0 for s in ss if s["type"] == "funding"), 1),
+            "earnings": c["earnings"],
+            "launches": c["product"],
+            "layoffs": c["layoffs"],
+            "ipos": c["ipo"],
+        }
+    k_now, k_prev, k_window = kpis(this_wk), kpis(prev_wk), kpis(recent)
+
+    # ---- theme momentum (share of stories, this week vs last) ----
+    def theme_counts(ss):
+        c = Counter()
+        for s in ss:
+            for th in s.get("themes", []):
+                c[th] += 1
+        return c
+    tc_now, tc_prev, tc_win = theme_counts(this_wk), theme_counts(prev_wk), theme_counts(recent)
+    themes = []
+    for key, (label, _) in THEMES.items():
+        if not tc_win[key]:
+            continue
+        money = sum(s.get("amount_musd") or 0 for s in recent if key in s.get("themes", []))
+        themes.append({"key": key, "label": label, "this_week": tc_now[key], "prior_week": tc_prev[key],
+                       "window": tc_win[key], "delta": tc_now[key] - tc_prev[key], "money_musd": round(money, 1),
+                       "framing": THEME_FRAMING.get(key)})
+    themes.sort(key=lambda t: (t["this_week"], t["window"], t["money_musd"]), reverse=True)
+
+    # ---- company heat ----
+    heat = Counter()
+    for s in recent:
+        for c in s["companies"][:3]:
+            heat[c] += 1
+    by_name = {c["name"]: c for c in watch}
+    companies = [{"name": n, "ticker": by_name.get(n, {}).get("ticker"), "segment": by_name.get(n, {}).get("segment"),
+                  "stories": k, "quote": quotes.get(by_name.get(n, {}).get("ticker") or "")}
+                 for n, k in heat.most_common(12)]
+
+    # ---- deal tape ----
+    deals = sorted([s for s in recent if s["type"] in ("acquisition", "funding", "ipo")],
+                   key=lambda s: (s.get("amount_musd") or 0, s["score"]), reverse=True)
+    valued = [s for s in deals if s["type"] == "acquisition" and s.get("amount_musd")]
+    deal_rank = {s["id"]: i + 1 for i, s in enumerate(sorted(valued, key=lambda s: -s["amount_musd"]))}
+    acquirer_counts = Counter(s.get("acquirer") for s in recent if s["type"] == "acquisition" and s.get("acquirer"))
+    funding_by_theme = Counter(th for s in this_wk if s["type"] == "funding" for th in s.get("themes", [])[:1])
+
+    # ---- earnings board ----
+    earnings = sorted([s for s in recent if s["type"] in ("earnings", "stock")], key=lambda s: s["first_seen"], reverse=True)
+
+    # ---- headline risk: public names in this week's CTI stories ----
+    risk = defaultdict(list)
+    cutoff = NOW - timedelta(days=mdays)
+    for it in feed.get("items", []):
+        d = parse_dt(it.get("published"))
+        if not d or d < cutoff:
+            continue
+        tx = it.get("taxonomy") or {}
+        if tx.get("content_type") not in ("news_report", "vulnerability_disclosure", "incident_report", "threat_research"):
+            continue
+        text = it.get("title", "") + " " + " ".join(tx.get("affected_products") or [])
+        for co in find_companies(text, matchers):
+            if co.get("ticker"):
+                risk[co["name"]].append({"title": it.get("title"), "link": it.get("link"), "source": it.get("source"),
+                                         "urgent": bool(set(tx.get("urgency_signals") or []) & {"actively_exploited", "zero_day"})})
+    headline_risk = sorted(
+        [{"name": n, "ticker": by_name[n]["ticker"], "stories": len(v), "urgent": sum(x["urgent"] for x in v),
+          "examples": v[:3], "quote": quotes.get(by_name[n]["ticker"])} for n, v in risk.items()],
+        key=lambda r: (r["urgent"], r["stories"]), reverse=True)[:8]
+
+    # ---- segment rundown ----
+    ctx = {"quotes": quotes, "deal_rank": deal_rank, "deal_count_with_value": len(valued), "ledger_span": ldays,
+           "acquirer_counts": acquirer_counts, "funding_by_theme": funding_by_theme, "momentum_days": mdays}
+    picks, used_cos = [], set()
+    for s in recent:
+        cos = set(s["companies"][:2])
+        if cos and cos & used_cos:
+            continue
+        picks.append(s)
+        used_cos |= cos
+        if len(picks) == 4:
+            break
+    slots = ["A1 · LEAD", "A2", "A3", "A4"]
+    durations = [90, 60, 45, 45]
+    blocks = []
+    for i, s in enumerate(picks):
+        blocks.append({"slot": slots[i], "seconds": durations[i], "story_id": s["id"], "type": s["type_label"],
+                       "chyron": chyron(s), "headline": s["headline"], "on_screen": on_screen(s, ctx),
+                       "talking_points": talking_points(s, ctx), "questions": GUEST_QUESTIONS.get(s["type"], [])[:2],
+                       "sources": s["sources"][:3]})
+
+    # "The Number" — the single stat to put full-screen
+    number = None
+    if k_window["deal_value_musd"]:
+        number = {"value": fmt_musd(k_window["deal_value_musd"]), "label": f"disclosed security M&A value, last {ldays} days",
+                  "context": f"across {k_window['deals']} deals the desk tracked"}
+    elif k_window["funding_musd"]:
+        number = {"value": fmt_musd(k_window["funding_musd"]), "label": f"raised by security startups, last {ldays} days",
+                  "context": f"across {k_window['rounds']} rounds"}
+
+    top_theme = themes[0] if themes else None
+    kicker = None
+    if top_theme:
+        kicker = (f"Theme to watch: {top_theme['label']} — {top_theme['this_week']} stories this week"
+                  f" ({'+' if top_theme['delta'] >= 0 else ''}{top_theme['delta']} vs last week). {top_theme['framing'] or ''}").strip()
+    if blocks:
+        blocks.append({"slot": "KICKER", "seconds": 20, "type": "Theme", "chyron": (top_theme["label"].upper() if top_theme else "WHAT TO WATCH"),
+                       "headline": kicker or "", "on_screen": [], "talking_points": [kicker] if kicker else [], "questions": [], "sources": []})
+
+    # ---- brief: big-stat cards like Cache Flow's Market Pulse ----
+    brief = []
+    if k_now["deals"] or k_prev["deals"]:
+        d = pct_delta(k_now["deals"], k_prev["deals"])
+        brief.append({"stat": f"{k_now['deals']}", "stat_label": "M&A deals this week",
+                      "headline": "Consolidation keeps rolling" if k_now["deals"] >= k_prev["deals"] else "Deal flow cooled this week",
+                      "body": f"{k_now['deals']} security {plural(k_now['deals'], 'acquisition')} this week vs {k_prev['deals']} the week before"
+                              + (f" ({'+' if d >= 0 else ''}{d}%)." if d is not None else "."),
+                      "so_what": THEME_FRAMING["platform"]})
+    if k_window["deal_value_musd"]:
+        biggest = max(valued, key=lambda s: s["amount_musd"]) if valued else None
+        brief.append({"stat": fmt_musd(k_window["deal_value_musd"]), "stat_label": f"disclosed M&A, {ldays} days",
+                      "headline": f"{biggest['acquirer']}–{biggest['target']} sets the scale" if biggest and biggest.get("target") else "Disclosed deal value",
+                      "body": f"{len(valued)} deals disclosed a price; the largest was {fmt_musd(biggest['amount_musd'])}." if biggest else "",
+                      "so_what": "Mega-deals reset the valuation anchor for every private company in the category."})
+    if k_now["rounds"] or k_window["rounds"]:
+        ai_rounds = sum(1 for s in recent if s["type"] == "funding" and "ai" in s.get("themes", []))
+        share = round(100 * ai_rounds / k_window["rounds"]) if k_window["rounds"] else 0
+        brief.append({"stat": f"{share}%", "stat_label": "of funding rounds are AI-related",
+                      "headline": "AI is where the venture money is going" if share >= 50 else "Venture money is spreading beyond AI",
+                      "body": f"{ai_rounds} of {k_window['rounds']} rounds in the last {ldays} days mention AI or agents; "
+                              f"{fmt_musd(k_window['funding_musd']) or '$0'} raised in total.",
+                      "so_what": THEME_FRAMING["ai"]})
+    if earnings:
+        beats = sum(1 for s in earnings if s.get("vs_estimates") == "beat" or s.get("guidance") == "raised")
+        downs = sum(1 for s in earnings if (s.get("move_pct") or 0) < 0)
+        brief.append({"stat": f"{beats}/{len(earnings)}", "stat_label": "prints beat or raised",
+                      "headline": "Strong numbers, mixed reactions" if downs else "Earnings season is supportive",
+                      "body": f"{beats} of {len(earnings)} earnings stories show a beat or a raise; {downs} saw shares fall anyway.",
+                      "so_what": "When good numbers sell off, the market is debating valuation, not demand."})
+    if headline_risk:
+        top = headline_risk[0]
+        brief.append({"stat": str(top["stories"]), "stat_label": f"threat stories naming {top['name']}",
+                      "headline": f"Headline risk: {top['name']} ({top['ticker']})",
+                      "body": f"{top['stories']} threat-intel stories this week name {top['name']} products"
+                              + (f", {top['urgent']} flagged actively exploited or zero-day." if top["urgent"] else "."),
+                      "so_what": "Security incidents at a public vendor are a stock story when customers have to patch in a hurry."})
+
+    def slim(s):
+        return {k: s.get(k) for k in ("id", "type", "type_label", "headline", "summary", "primary", "acquirer", "target", "companies",
+                                       "tickers", "amount_musd", "valuation_musd", "round", "move_pct", "growth_pct", "guidance",
+                                       "vs_estimates", "themes", "first_seen", "source_count", "sources", "score")}
+
+    return {
+        "generated_at": NOW.isoformat(),
+        "lookback_days": ldays, "momentum_days": mdays,
+        "kpis": {"this_week": k_now, "prior_week": k_prev, "window": k_window},
+        "number": number,
+        "brief": brief,
+        "segment": {"date": NOW.strftime("%a %b %-d, %Y"), "runtime_seconds": sum(b["seconds"] for b in blocks), "blocks": blocks},
+        "themes": themes,
+        "companies": companies,
+        "deals": [slim(s) for s in deals[:40]],
+        "earnings": [slim(s) for s in earnings[:20]],
+        "headline_risk": headline_risk,
+        "stories": [slim(s) for s in recent[:150]],
+        "quotes": quotes,
+        "type_labels": {k: v[0] for k, v in STORY_TYPES.items()},
+        "theme_labels": {k: v[0] for k, v in THEMES.items()},
+    }
+
+
+# ---------------------------------------------------------------------------
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--seed", help="JSON list of extra items for testing")
+    ap.add_argument("--out", default=str(DOCS / "market.json"))
+    args = ap.parse_args()
+
+    cfg = yaml.safe_load((ROOT / "market_feeds.yaml").read_text())
+    watch = cfg.get("watchlist", [])
+    matchers = build_matchers(watch)
+
+    try:
+        feed = json.loads((DOCS / "feed.json").read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        feed = {"items": []}
+
+    rss_items, status = fetch_sources(cfg, args.offline)
+    edgar_items, edgar_status = fetch_edgar(cfg, watch, args.offline)
+
+    # Quotes change once a day; refetch at most every 4 hours to stay within the free source's limits.
+    state_path = DOCS / "market_state.json"
+    try:
+        prior = json.loads(state_path.read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        prior = {}
+    cached = prior.get("quotes") or {}
+    fresh_enough = cached.get("fetched_at") and (NOW - parse_dt(cached["fetched_at"])) < timedelta(hours=4)
+    if fresh_enough or args.offline:
+        quotes, q_status = cached.get("data", {}), ({"Stooq quotes": {"status": "ok", "url": "https://stooq.com", "items": len(cached.get("data", {})), "cached": True}} if cached.get("data") else {})
+    else:
+        quotes, q_status = fetch_quotes(cfg, watch, args.offline)
+        if not quotes and cached.get("data"):
+            quotes = cached["data"]  # keep yesterday's tape rather than an empty one
+    status.update(edgar_status)
+    status.update(q_status)
+
+    # The CTI feed already carries commercial items it hides from CTI views.
+    cti_items = [{"title": i.get("title", ""), "link": i.get("link", ""), "source": i.get("source", ""), "via": "CTI feed",
+                  "published": i.get("published"), "summary": clean(i.get("summary", ""))[:700]}
+                 for i in feed.get("items", [])]
+    seed = json.loads(Path(args.seed).read_text()) if args.seed else []
+    for s in seed:
+        s.setdefault("via", "seed")
+
+    cutoff = NOW - timedelta(days=int(cfg.get("lookback_days", 30)))
+    pool, seen = [], set()
+    for it in rss_items + edgar_items + seed + cti_items:
+        d = parse_dt(it.get("published"))
+        if not d or d < cutoff or d > NOW + timedelta(hours=6):
+            continue
+        k = it["link"] or it["title"]
+        if k in seen:
+            continue
+        seen.add(k)
+        pool.append(it)
+
+    stories = build_stories(pool, matchers)
+    ledger = merge_ledger(stories, state_path, int(cfg.get("ledger_days", 120)))
+    if quotes and not (fresh_enough or args.offline):
+        ledger["quotes"] = {"fetched_at": NOW.isoformat(), "data": quotes}
+    elif cached:
+        ledger["quotes"] = cached
+    all_stories = list(ledger["stories"].values())
+
+    desk = build_desk(all_stories, cfg, quotes, feed, watch, matchers)
+    desk["source_status"] = [{"name": k, **v} for k, v in status.items()]
+    desk["inputs"] = {"rss_items": len(rss_items), "edgar_items": len(edgar_items), "cti_items_scanned": len(cti_items),
+                      "seed_items": len(seed), "pool": len(pool), "stories_this_run": len(stories), "ledger_stories": len(all_stories)}
+
+    Path(args.out).write_text(json.dumps(desk, indent=1))
+    state_path.write_text(json.dumps(ledger))
+    k = desk["kpis"]["window"]
+    print(f"Market desk: {len(all_stories)} stories in ledger · {k['deals']} deals ({fmt_musd(k['deal_value_musd']) or '$0'}) · "
+          f"{k['rounds']} rounds ({fmt_musd(k['funding_musd']) or '$0'}) · {k['earnings']} earnings · {k['launches']} launches")
+    bad = [s for s in desk["source_status"] if s.get("status") not in ("ok",)]
+    if bad:
+        print(f"  {len(bad)} market sources not ok: " + ", ".join(s["name"] for s in bad[:10]), file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

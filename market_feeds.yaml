@@ -1,0 +1,107 @@
+# ============================================================
+# PHANTOMSignal MARKET DESK — commercial / product sources
+# Kept separate from feeds.yaml so commercial content never
+# leaks into the CTI views. Read only by market.py.
+#
+# Every source is best-effort: a dead URL shows up as an error on
+# the Sources view and the rest of the desk keeps working.
+# ============================================================
+
+lookback_days: 30          # how far back the deal tape reaches
+momentum_days: 7           # "this week" vs the 7 days before it
+ledger_days: 120           # how long stories stay in docs/market_state.json
+
+sources:
+  # --- Trade press: funding, M&A, product and earnings coverage ---
+  - name: SecurityWeek
+    url: https://www.securityweek.com/feed/
+  - name: Cybersecurity Dive
+    url: https://www.cybersecuritydive.com/feeds/news/
+  - name: SiliconANGLE Security
+    url: https://siliconangle.com/category/security/feed/
+  - name: TechCrunch Security
+    url: https://techcrunch.com/category/security/feed/
+  - name: Help Net Security
+    url: https://www.helpnetsecurity.com/feed/
+  - name: CyberScoop
+    url: https://cyberscoop.com/feed/
+
+  # --- Google News queries: broad commercial sweep, publisher kept per item ---
+  - name: "Google News: cyber M&A"
+    google_news: "cybersecurity (acquire OR acquisition OR merger)"
+  - name: "Google News: cyber funding"
+    google_news: "cybersecurity startup (raises OR funding OR \"series a\" OR \"series b\" OR \"series c\")"
+  - name: "Google News: cyber earnings"
+    google_news: "(CrowdStrike OR \"Palo Alto Networks\" OR Zscaler OR Fortinet OR SentinelOne OR Okta OR Cloudflare OR CyberArk OR Rapid7 OR Tenable OR Qualys OR Varonis OR Rubrik OR Netskope) (earnings OR guidance OR revenue OR shares)"
+  - name: "Google News: cyber IPO"
+    google_news: "cybersecurity (IPO OR \"files to go public\" OR S-1)"
+  - name: "Google News: security launches"
+    google_news: "security (launches OR unveils OR introduces) (AI agent OR platform)"
+  - name: "Google News: cyber layoffs"
+    google_news: "cybersecurity (layoffs OR \"cuts jobs\" OR restructuring)"
+
+# SEC EDGAR 8-K filings for the public names below (earnings = Item 2.02,
+# deals = Items 1.01/2.01, leadership = Item 5.02). SEC asks for a contact
+# in the User-Agent; set EDGAR_CONTACT as a repo variable to override.
+edgar:
+  enabled: true
+  form: 8-K
+
+# Daily closes for the tape (free, no key). Failures just hide the tape.
+quotes:
+  enabled: true
+  benchmarks: [HACK, CIBR, BUG, QQQ]
+
+# ------------------------------------------------------------
+# WATCHLIST — companies the desk recognizes in headlines.
+# segment = primary market the company is known for.
+# ------------------------------------------------------------
+watchlist:
+  - {name: CrowdStrike, ticker: CRWD, segment: endpoint}
+  - {name: Palo Alto Networks, ticker: PANW, segment: network, aliases: [Palo Alto]}
+  - {name: Zscaler, ticker: ZS, segment: network}
+  - {name: Fortinet, ticker: FTNT, segment: network}
+  - {name: SentinelOne, ticker: S, segment: endpoint}
+  - {name: Okta, ticker: OKTA, segment: identity}
+  - {name: Cloudflare, ticker: NET, segment: network}
+  - {name: CyberArk, ticker: CYBR, segment: identity}
+  - {name: Check Point, ticker: CHKP, segment: network, aliases: [Check Point Software]}
+  - {name: Rapid7, ticker: RPD, segment: exposure}
+  - {name: Tenable, ticker: TENB, segment: exposure}
+  - {name: Qualys, ticker: QLYS, segment: exposure}
+  - {name: Varonis, ticker: VRNS, segment: data, aliases: [Varonis Systems]}
+  - {name: Rubrik, ticker: RBRK, segment: data}
+  - {name: Netskope, ticker: NTSK, segment: network}
+  - {name: SailPoint, ticker: SAIL, segment: identity}
+  - {name: Akamai, ticker: AKAM, segment: network}
+  - {name: F5, ticker: FFIV, segment: network}
+  - {name: Cisco, ticker: CSCO, segment: network, aliases: [Splunk]}
+  - {name: Microsoft, ticker: MSFT, segment: platform}
+  - {name: Alphabet, ticker: GOOGL, segment: platform, aliases: [Google, Mandiant]}
+  - {name: Amazon, ticker: AMZN, segment: platform, aliases: [AWS]}
+  - {name: ServiceNow, ticker: NOW, segment: platform}
+  - {name: Datadog, ticker: DDOG, segment: cloud}
+  - {name: Gen Digital, ticker: GEN, segment: consumer}
+  - {name: Radware, ticker: RDWR, segment: network}
+  - {name: OneSpan, ticker: OSPN, segment: identity}
+  - {name: Proofpoint, segment: email}
+  - {name: Wiz, segment: cloud}
+  - {name: Cyera, segment: data}
+  - {name: Armis, segment: ot_iot}
+  - {name: Dragos, segment: ot_iot}
+  - {name: Claroty, segment: ot_iot}
+  - {name: Snyk, segment: appsec}
+  - {name: Aikido, segment: appsec, aliases: [Aikido Security]}
+  - {name: Upwind, segment: cloud, aliases: [Upwind Security]}
+  - {name: Axonius, segment: exposure}
+  - {name: Arctic Wolf, segment: secops}
+  - {name: Recorded Future, segment: secops}
+  - {name: Sophos, segment: endpoint}
+  - {name: Zenity, segment: ai}
+  - {name: Abnormal Security, segment: email, aliases: [Abnormal AI]}
+  - {name: 1Password, segment: identity}
+  - {name: Island, segment: browser}
+  - {name: Chainguard, segment: appsec}
+  - {name: Torq, segment: secops}
+  - {name: Anthropic, segment: ai}
+  - {name: OpenAI, segment: ai}
