@@ -1,9 +1,9 @@
 # PHANTOMSignal
 
 ![Live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchaoswrangler.github.io%2Fphantomsignal%2Fversion.json&query=%24.version&label=live&color=0b3d91)
-![Build in this repo](https://img.shields.io/badge/build-v2026.12.09.13-1f6feb)
+![Build in this repo](https://img.shields.io/badge/build-v2026.12.09.15-1f6feb)
 
-**Version 2026.12.09.13**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
+**Version 2026.12.09.15**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
 
 A threat and market intelligence console built entirely from public sources. Every hour it reads about 175 security feeds and about 160 market and vendor sources, groups the coverage into distinct developments, enriches vulnerabilities with CISA and FIRST data, and publishes a single-page site on GitHub Pages.
 
@@ -21,7 +21,7 @@ The pipeline is deterministic: no language model writes or ranks anything. Every
 | **01 Brief** | The 30-second read: a holistic summary across every signal for the chosen window (24 hours, 7 days or 30 days), the top priorities with actions, CISA deadlines coming due and recently passed, and how priorities are shifting. Every finding cites its sources. |
 | **02 Themes** | The storylines behind the week: clusters of related coverage, how fast each is growing, and which sources carry it. |
 | **03 Feed** | Every development in a sortable table. Coverage of the same event from several outlets is one row ("Also covered by"). Sort by time, threat, industry, exploitation, outlets or score; search forgives stylized names, so "Nemesis" finds NemesIIS. |
-| **04 Market** | The Market Desk. **Overview** is built like a broadcast prep sheet: stock tape against cyber ETFs, the week's numbers against the week before (each figure opens the events behind it), league tables for acquirers, rounds, valuations and investors, and the pipeline of pending deals and IPOs. Further tabs: segment rundown, market brief, deal tape, earnings and tape, theme momentum, headline risk, and method. |
+| **04 Market** | The Market Desk. **Overview** is built like a broadcast prep sheet: breakout themes (storylines at least doubling week on week, with what's driving them), stock tape against cyber ETFs, the week's numbers against the week before (each figure opens the events behind it), league tables for acquirers, rounds, valuations and investors, and the pipeline of pending deals and IPOs. Further tabs: segment rundown, market brief, deal tape, earnings and tape, theme momentum, headline risk, and method. |
 | **05 Compete** | The Compete Bench. **Bench**: a sortable scoreboard of competitors, first-party moves with four-question cards (what changed, who can sell or deliver, how customers buy, check next), a company profile per vendor (position, portfolio by segment, cited strengths and weaknesses, live evidence), and a two-vendor head to head. **Stack planner**: model a change to your own security stack and see its multi-year cost, one-time cost, payback, and the live signals on every vendor involved. |
 | **06 Sources** | Health of every source: failing, empty, undated or stale feeds, and cohorts that are running thin. |
 | **07 About** | Method and definitions. |
@@ -112,6 +112,7 @@ Requires Python 3.11+ and Node 20+ (what the workflows use).
 - **Developments, not articles.** Counts on the site are events. Five outlets covering one deal or one CVE count once.
 - **CISA deadlines** are patch-by dates for US federal civilian agencies under CISA's Known Exploited Vulnerabilities program. Other organizations aren't bound by them; every entry is confirmed exploited, which makes the date a useful outside benchmark. A recent past deadline only means the federal date has passed, not that anyone failed to patch.
 - **EPSS** is FIRST's estimated probability of exploitation in the next 30 days.
+- **Materiality beats money on the Market Desk.** Government urgency (CISA, NSA, NIST and peers urging, warning, setting deadlines or issuing directives), joint statements by several companies or an industry body, and CISA KEV additions in tracked companies' products take the first rundown slots and get their own brief cards, whatever the dollars. Breakout themes are ranked by acceleration, not volume.
 - **Market numbers** count distinct events. Stock commentary that mentions a deal is not counted as a deal; an announced deal is counted once even when outlets name the parties differently. Every figure on the Numbers board opens its sources.
 - **Company profiles** are a dated, reviewed snapshot with citations. Live evidence on the same panel updates every run. Where no public source supported a strength or weakness, the profile says so rather than guessing.
 - **Stack planner** figures are the user's own: it never assumes list prices. Migration hours and dual-run months are estimated from organization size, security maturity and industry until overridden. Plans are saved in the user's browser only; use **Download JSON** to keep or share one. "Signal risk" measures news exposure (ownership changes, exploited-product headlines, open CISA deadlines, reported weaknesses), not product quality.

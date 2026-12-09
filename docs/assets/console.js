@@ -310,7 +310,8 @@
   function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed || ""}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.exploit || "", swl: d.action ? "ACTION" : "EXPLOITATION" })); }
   function briefRows(rows) {
     return `<div class="brief">${rows.map((r) => `<div class="brow"><div><div class="stat">${esc(r.stat)}</div><div class="sl">${esc(r.sl)}</div></div>
-      <div><h4>${esc(r.h)}</h4><p>${esb(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
+      <div><h4>${esc(r.h)}</h4><p>${esb(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}
+      ${r.refs && r.refs.length ? `<ul class="pl brefs">${r.refs.map((x) => `<li>${(x.why || []).map((w) => `<span class="tag mat">${esc(w)}</span>`).join(" ")} <a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a><span class="sub"> · ${esc(srcName(x.source))}${x.date ? ` · ${esc(fmtTime(x.date, { month: "short", day: "numeric" }))}` : ""}${x.outlets > 1 ? ` · ${x.outlets} outlets` : ""}</span></li>`).join("")}</ul>` : ""}</div></div>`).join("")}</div>`;
   }
   const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` ${(r.swl || "Note").charAt(0) + (r.swl || "Note").slice(1).toLowerCase()}: ${r.sw}` : ""}`).join("\n");
 
@@ -995,8 +996,9 @@
     const tbl = (head2, rows) => rows.length ? `<table class="t"><thead><tr>${head2.map((h, i) => `<th class="${i && i < head2.length - 1 && /^(Deals|Value|Raised|Valuation|Rounds|Days)$/.test(h) ? "n" : ""}">${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<div class="empty">Nothing tracked yet.</div>`;
     $("#desk-body").innerHTML = `
       ${top.length ? `<div class="panel"><div class="ptitle"><span class="pill">Top of show</span>The three stories leading the rundown</div><div class="ov-top">${top.map((b, k) => `
-        <div class="ov-card"><span class="rtag">${esc(b.slot)} · ${esc(b.type)}</span><b>${esc(b.headline)}</b>${(b.on_screen || []).slice(0, 2).map((o) => `<span class="ov-num">${esc(o.value)} <i>${esc(o.label)}</i></span>`).join("")}
+        <div class="ov-card"><span class="rtag">${esc(b.slot)} · ${esc(b.type)}</span>${(b.material || []).map((w) => `<span class="tag mat">${esc(w)}</span>`).join(" ")}<b>${esc(b.headline)}</b>${(b.on_screen || []).slice(0, 2).map((o) => `<span class="ov-num">${esc(o.value)} <i>${esc(o.label)}</i></span>`).join("")}
         ${(b.sources || []).length ? `<span class="ov-src">${esc([...new Set(b.sources.map((x) => srcName(x.source)))].slice(0, 3).join(", "))} <button type="button" class="cite" data-top="${k}">Sources · ${b.sources.length}</button></span>` : ""}</div>`).join("")}</div></div>` : ""}
+      ${breakoutHtml()}
       <div class="panel"><div class="ptitle"><span class="pill">Tape</span>Security stocks against the benchmarks<small>daily closes</small></div>${tape}</div>
       <div class="panel"><div class="ptitle"><span class="pill">Numbers</span>The week in deals, funding and listings<small>last ${B.momentum_days} days vs the ${B.momentum_days} before</small></div>${numbers}</div>
       <div class="ov-grid">
@@ -1041,7 +1043,7 @@
       M.deals.slice(0, 6).map((s) => `${s.type_label.toUpperCase()}: ${s.headline}`).join("   ·   ");
     $("#desk-body").innerHTML = blocks.length ? `<div class="desk"><div class="blocks">${blocks.map((b, i) => `
       <section class="block ${state.off.has(i) ? "off" : ""} ${i === state.sel ? "sel" : ""}" data-i="${i}">
-        <div class="bhead"><span class="slot">${esc(b.slot)}</span><span class="ty">${esc(b.type)}</span><span class="secs">${b.seconds}s</span>
+        <div class="bhead"><span class="slot">${esc(b.slot)}</span><span class="ty">${esc(b.type)}</span>${(b.material || []).map((w) => `<span class="tag mat">${esc(w)}</span>`).join("")}<span class="secs">${b.seconds}s</span>
           <label onclick="event.stopPropagation()"><input type="checkbox" data-i="${i}" ${state.off.has(i) ? "" : "checked"}> In rundown</label></div>
         <div class="bbody"><div class="chy">${esc(b.headline)}</div><div class="chyline"><b>Chyron</b><span>${esc(b.chyron)}</span></div>
           ${b.on_screen.length ? `<div class="ons">${b.on_screen.map((o) => `<div><b>${esc(o.value)}</b><span>${esc(o.label)}</span></div>`).join("")}</div>` : ""}
@@ -1078,9 +1080,22 @@
     });
     return t;
   }
+  /* Breakout themes: accelerating storylines (≥8 stories, at least double the week before) with what's driving them. */
+  function breakoutHtml() {
+    const BO = (M.board && M.board.breakouts) || [];
+    if (!BO.length) return "";
+    const item = (r) => `<li><a href="${esc(safe(r.link))}" ${ext}>${emph ? emph(esc(r.title)) : esc(r.title)}</a><span class="sub"> · ${esc(srcName(r.source))}${r.date ? ` · ${esc(fmtTime(r.date, { month: "short", day: "numeric" }))}` : ""}${r.amount ? ` · ${money(r.amount)}` : ""}${r.outlets > 1 ? ` · ${r.outlets} outlets` : ""}</span></li>`;
+    return `<div class="panel bo"><div class="ptitle"><span class="pill">Breakout</span>Themes accelerating this week<small>at least double the week before</small></div>
+      <div class="bo-grid ${BO.length === 1 ? "one" : ""}">${BO.map((b) => `<div class="bo-card">
+        <div class="bo-head"><b>${esc(b.label)}</b><span class="bo-num">${b.this_week} <i>stories this week</i></span><span class="sub">${b.prior_week} the week before · ${b.prior_week ? `${(b.this_week / b.prior_week).toFixed(1)}×` : "new"}${b.money_musd ? ` · ${money(b.money_musd)} in rounds and deals` : ""}</span></div>
+        ${b.framing ? `<p class="bo-frame">${esb(b.framing)}</p>` : ""}
+        ${b.movers.length ? `<div class="bo-movers"><span class="sub">Moves named in the coverage</span>${b.movers.map((m) => `<a class="tag" href="${esc(safe(m.link))}" ${ext}><b>${esc(m.name)}</b> <span class="up">+${m.pct}%</span></a>`).join("")}</div>` : ""}
+        ${b.drivers.map((d) => `<h5>${esc(d.label)} <span class="sub">${plural(d.count, "story", "stories")}</span></h5><ul class="pl">${d.items.slice(0, 3).map(item).join("")}</ul>`).join("")}
+      </div>`).join("")}</div></div>`;
+  }
   function deskBrief() {
-    const rows = M.brief.map((b) => ({ stat: b.stat, sl: b.stat_label, h: b.headline, b: b.body, sw: b.so_what, swl: "ANGLE" }));
-    $("#desk-body").innerHTML = `<div class="panel"><div class="ptitle"><span class="pill">Market brief</span>The week in the security market<small><button class="btn" id="copy-mb">Copy talking points</button></small></div>${briefRows(rows)}</div>`;
+    const rows = M.brief.map((b) => ({ stat: b.stat, sl: b.stat_label, h: b.headline, b: b.body, sw: b.so_what, swl: "ANGLE", refs: b.refs }));
+    $("#desk-body").innerHTML = `${breakoutHtml()}<div class="panel"><div class="ptitle"><span class="pill">Market brief</span>The week in the security market<small><button class="btn" id="copy-mb">Copy talking points</button></small></div>${briefRows(rows)}</div>`;
     $("#copy-mb").onclick = () => copy(briefText(rows, `Cyber market brief — ${M.segment.date}`));
   }
   function storyTable(list, cols) {

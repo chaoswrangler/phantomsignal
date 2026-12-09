@@ -2,6 +2,13 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.09.15
+- Market materiality, regardless of dollars: **government urgency** (CISA, NSA, NIST, FBI, NCSC, White House, SEC urging, warning, setting deadlines or issuing directives), **joint industry statements** (several companies or an industry body urging or pledging together; awards and appointments excluded) and **CISA KEV additions** in tracked companies' products. Material stories take the first rundown slots (one per event), get their own Market brief cards with cited sources, and carry a "Material" tag.
+- The rundown's "theme to watch" leads with the fastest-accelerating theme (8+ stories, at least double the week before) instead of the biggest.
+
+## 2026.12.09.14
+- Market: **Breakout themes** callout at the top of Overview and the Market brief: themes with at least 8 stories and at least double the week before, with the coverage behind them grouped into policy and standards push, market reaction, launches and money, plus the stock moves named in the coverage. This week: post-quantum (22 stories vs 2) and identity (15 vs 2).
+
 ## 2026.12.09.13
 - README shows the version: a static build line plus a live badge that reads `docs/version.json`, which every run now publishes.
 

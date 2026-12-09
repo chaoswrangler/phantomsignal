@@ -748,3 +748,18 @@ table.sb th:first-child{width:170px}table.sb td{overflow-wrap:anywhere}
 table.t td,table.t td *{min-width:0}
 table.t td b.nm,table.t td a{overflow-wrap:anywhere}
 @media (max-width:760px){table.t td{flex-wrap:wrap}table.t td>*{max-width:100%}table.sb td:last-child{display:flex}}
+
+/* breakout themes */
+.bo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.bo-grid.one{grid-template-columns:1fr}
+.bo-card{min-width:0;padding:16px 18px;background:var(--L6);border:1px solid var(--line2);border-radius:10px}
+.bo-head{display:flex;flex-direction:column;gap:4px;margin-bottom:8px}.bo-head b{font:600 20px var(--sans);color:var(--t1)}
+.bo-num{font:700 26px var(--disp);color:var(--cy)}.bo-num i{font:500 13px var(--sans);font-style:normal;color:var(--t3);margin-left:6px}
+.bo-frame{margin:4px 0 10px;font:400 15px/1.5 var(--sans);color:var(--t1)}
+.bo-movers{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0 10px}.bo-movers .sub{width:100%}
+.bo-movers a.tag{text-decoration:none}.bo-movers .up{color:var(--good,#5fe0a0)}
+.bo-card h5{margin:12px 0 6px;font:600 12px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}.bo-card h5 .sub{letter-spacing:.02em;text-transform:none;font-family:var(--sans)}
+@media (max-width:1100px){.bo-grid{grid-template-columns:1fr}}
+
+.tag.mat{border-color:var(--cy);color:var(--cy);font-weight:600}
+ul.brefs{margin-top:10px}
+.ov-card .tag.mat{align-self:flex-start}

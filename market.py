@@ -1120,6 +1120,51 @@ def ordinal(n):
     return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
 
 
+# ---- materiality: stories that matter on the air regardless of dollars ----
+GOV_RE = re.compile(r"\b(CISA|NSA|NIST|FBI|NCSC|ONCD|White House|DHS|SEC|Treasury|ENISA|Five Eyes|Pentagon|DoD|executive order|emergency directive)\b")
+URGE_RE = re.compile(r"\b(urge[sd]?|warns?|orders?|directs?|directive|mandates?|mandated|deadline|requires?|required|emergency|calls? (?:on|for)|adds?|added|bans?|sanctions?)\b", re.I)
+GROUP_RE = re.compile(r"\b(?:\d+|two|three|four|five|six|seven|eight|nine|ten|dozens? of|several|multiple|major|leading|rival)\s+(?:big\s+)?(?:tech|security|cyber(?:security)?|industry|AI)?\s*(?:giants|companies|firms|vendors|leaders|rivals|providers|players)\b", re.I)
+JOINT_RE = re.compile(r"\b(joint(?:ly)?|coalition|consortium|alliance|open letter|letter|pledges?|pledged|sign(?:ed|s)? on|together|commit(?:ment|s|ted)|urge[sd]?|call(?:s|ed)? (?:on|for))\b", re.I)
+
+
+def materiality(s, watch_names):
+    h, why = s.get("headline", ""), []
+    if GOV_RE.search(h) and URGE_RE.search(h):
+        why.append("Government urgency")
+    if re.search(r"\b(award|awards|names?|named|winner|wins|person of the year|appoints?|hires?|joins?)\b", h, re.I) and not re.search(r"\b(urge[sd]?|warns?|calls? (?:on|for))\b", h, re.I):
+        return why  # awards, appointments and memberships aren't statements
+    named = [n for n in watch_names if re.search(rf"\b{re.escape(n)}\b", h)]
+    speaks = re.search(r"\b(urge[sd]?|warns?|warned|calls? (?:on|for)|open letter|joint statement|jointly|pledge[sd]?|commit(?:ted)? to|sign(?:ed)? on)\b", h, re.I)
+    group = GROUP_RE.search(h) or re.search(r"\bbig tech\b", h, re.I) or len(named) >= 2
+    body = re.search(r"\b(alliance|coalition|consortium|council|forum)\b", h, re.I)
+    if speaks and (group or body):
+        why.append("Joint industry statement")
+    return why
+
+
+def kev_material(watch, mdays):
+    """CISA KEV additions this week for products of tracked companies: material to those names regardless of dollars."""
+    try:
+        vi = json.loads((DOCS / "vuln_intel.json").read_text())
+    except (OSError, ValueError):
+        return []
+    cutoff = (NOW - timedelta(days=mdays)).date().isoformat()
+    names = {c["name"].lower(): c for c in watch}
+    alias = {"google": "alphabet", "aws": "amazon", "splunk": "cisco"}
+    out = []
+    for cve, k in (vi.get("kev") or {}).items():
+        if (k.get("added") or "") < cutoff:
+            continue
+        v = (k.get("vendor") or "").lower(); v = alias.get(v, v)
+        co = names.get(v) or next((c for n, c in names.items() if n.split()[0] == v.split()[0]), None)
+        if not co:
+            continue
+        out.append({"cve": cve, "company": co["name"], "ticker": co.get("ticker"), "product": f"{k.get('vendor','')} {k.get('product','')}".strip(),
+                    "added": k.get("added"), "due": k.get("due"), "ransomware": k.get("ransomware"),
+                    "link": f"https://nvd.nist.gov/vuln/detail/{cve}"})
+    return sorted(out, key=lambda x: x["added"], reverse=True)
+
+
 def build_desk(stories, cfg, quotes, feed, watch, matchers):
     mdays = int(cfg.get("momentum_days", 7))
     ldays = int(cfg.get("lookback_days", 30))
@@ -1129,6 +1174,11 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
 
     recent = sorted(window(stories, ldays), key=lambda s: s["score"], reverse=True)
     this_wk, prev_wk = window(stories, mdays), window(stories, 2 * mdays, mdays)
+    watch_names = [c["name"] for c in watch]
+    for s in stories:
+        s["material"] = materiality(s, watch_names)
+    material = sorted([s for s in this_wk if s.get("material")], key=lambda s: (len(s["material"]), len(s.get("sources") or []), s.get("first_seen") or ""), reverse=True)
+    kev_mat = kev_material(watch, mdays)
 
     # ---- KPIs ----
     def kpis(ss):
@@ -1212,8 +1262,17 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
     ctx = {"quotes": quotes, "deal_rank": deal_rank, "deal_count_with_value": len(valued), "ledger_span": ldays,
            "acquirer_counts": acquirer_counts, "funding_by_theme": funding_by_theme, "momentum_days": mdays,
            "round_rank": {s["id"]: i + 1 for i, s in enumerate(sorted(rounds_valued, key=lambda s: -s["amount_musd"]))}, "round_count": len(rounds_valued)}
-    picks, used_cos = [], set()
+    picks, used_cos, used_ids = [], set(), set()
+    for s in material:  # material stories get the first slots regardless of dollars; one per event
+        if len(picks) == 2:
+            break
+        d0 = parse_dt(s.get("first_seen")) or NOW
+        if any((s.get("themes") or [None])[0] == (p.get("themes") or [None])[0] and abs(((parse_dt(p.get("first_seen")) or NOW) - d0).days) <= 3 for p in picks):
+            continue
+        picks.append(s); used_ids.add(s["id"]); used_cos |= set(s["companies"][:2])
     for s in recent:
+        if s["id"] in used_ids:
+            continue
         cos = set(s["companies"][:2])
         if cos and cos & used_cos:
             continue
@@ -1225,7 +1284,7 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
     durations = [90, 60, 45, 45]
     blocks = []
     for i, s in enumerate(picks):
-        blocks.append({"slot": slots[i], "seconds": durations[i], "story_id": s["id"], "type": s["type_label"],
+        blocks.append({"slot": slots[i], "seconds": durations[i], "story_id": s["id"], "type": s["type_label"], "material": s.get("material") or [],
                        "chyron": chyron(s), "headline": s["headline"], "on_screen": on_screen(s, ctx),
                        "talking_points": talking_points(s, ctx), "questions": GUEST_QUESTIONS.get(s["type"], [])[:2],
                        "sources": s["sources"][:3]})
@@ -1239,17 +1298,39 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
         number = {"value": fmt_musd(k_window["funding_musd"]), "label": f"raised by security startups, last {ldays} days",
                   "context": f"across {k_window['rounds']} rounds"}
 
-    top_theme = themes[0] if themes else None
+    # Theme to watch: the fastest-accelerating theme (at least doubling, 8+ stories) beats the biggest one.
+    hot = sorted([t for t in themes if t["this_week"] >= 8 and t["this_week"] >= 2 * max(t["prior_week"], 1)],
+                 key=lambda t: -(t["this_week"] / max(t["prior_week"], 1)))
+    top_theme = hot[0] if hot else (themes[0] if themes else None)
     kicker = None
     if top_theme:
-        kicker = (f"Theme to watch: {top_theme['label']} — {top_theme['this_week']} stories this week"
-                  f" ({'+' if top_theme['delta'] >= 0 else ''}{top_theme['delta']} vs last week). {top_theme['framing'] or ''}").strip()
+        kicker = (f"Theme to watch: {top_theme['label']} — {top_theme['this_week']} stories this week, {top_theme['prior_week']} the week before"
+                  f"{' (' + format(top_theme['this_week'] / max(top_theme['prior_week'], 1), '.1f') + '×)' if hot else ''}. {top_theme['framing'] or ''}").strip()
     if blocks:
         blocks.append({"slot": "KICKER", "seconds": 20, "type": "Theme", "chyron": (top_theme["label"].upper() if top_theme else "WHAT TO WATCH"),
                        "headline": kicker or "", "on_screen": [], "talking_points": [kicker] if kicker else [], "questions": [], "sources": []})
 
     # ---- brief: big-stat cards like Cache Flow's Market Pulse ----
     brief = []
+    def mref(x):
+        src = (x.get("sources") or [{}])[0]
+        return {"title": x["headline"], "link": src.get("link"), "source": src.get("source") or src.get("name"), "date": x.get("first_seen"),
+                "why": x.get("material") or [], "outlets": len(x.get("sources") or [])}
+    if material:
+        top = material[0]
+        brief.append({"stat": str(len(material)), "stat_label": "material stories this week, regardless of dollars",
+                      "headline": "Government urgency and joint industry statements" if len({w for x in material for w in x["material"]}) > 1 else material[0]["material"][0],
+                      "body": "; ".join(f"{x['headline']}" for x in material[:3]) + ".",
+                      "so_what": "Agencies setting deadlines and rivals speaking with one voice move budgets and stocks before any deal does.",
+                      "refs": [mref(x) for x in material[:6]]})
+    if kev_mat:
+        md = lambda d: (datetime.strptime(d, "%Y-%m-%d").strftime("%b ") + str(int(d[8:10]))) if d else "?"
+        cos = Counter(x["company"] for x in kev_mat)
+        brief.append({"stat": str(len(kev_mat)), "stat_label": "CISA KEV additions this week in tracked companies' products",
+                      "headline": f"CISA urgency: {', '.join(f'{c} ({n})' for c, n in cos.most_common(3))}",
+                      "body": "; ".join(f"{x['product']} ({x['cve']}), federal deadline {md(x['due'])}" for x in kev_mat[:4]) + ".",
+                      "so_what": "A confirmed-exploited flaw with a federal deadline is customer-facing pressure on that vendor this week.",
+                      "refs": [{"title": f"{x['product']}: {x['cve']} added to CISA KEV {md(x['added'])}, federal deadline {md(x['due'])}", "link": x["link"], "source": "CISA KEV", "date": None, "why": ["CISA urgency"], "outlets": 1} for x in kev_mat[:6]]})
     if k_now["deals"] or k_prev["deals"]:
         d = pct_delta(k_now["deals"], k_prev["deals"])
         brief.append({"stat": f"{k_now['deals']}", "stat_label": "M&A deals this week",
@@ -1303,6 +1384,8 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
         "deals": [slim(s) for s in deals[:40]],
         "earnings": [slim(s) for s in earnings[:20]],
         "headline_risk": headline_risk,
+        "material": [mref(x) for x in material[:10]],
+        "kev_material": kev_mat[:12],
         "_risk_all": hr_all,
         "stories": [slim(s) for s in recent[:150]],
         "quotes": quotes,
@@ -1482,6 +1565,55 @@ def investors_of(s):
                 names.append(n)
     alias = {"Andreessen Horowitz": "a16z", "Andreessen": "a16z"}
     return list(dict.fromkeys(alias.get(n, n) for n in names))
+
+
+def build_breakouts(stories, themes, momentum_days=7):
+    """Themes accelerating this week (at least 8 stories and at least double the week before),
+    with the coverage behind them grouped the way a producer would: policy push, market reaction,
+    launches, money."""
+    now = NOW
+    wk = [s for s in stories if (parse_dt(s.get("first_seen")) or now) >= now - timedelta(days=momentum_days)]
+    out = []
+    for t in themes:
+        tw, pw = t.get("this_week") or 0, t.get("prior_week") or 0
+        if tw < 8 or tw < 2 * max(pw, 1):
+            continue
+        mine = [s for s in wk if t["key"] in (s.get("themes") or [])]
+        def ref(s):
+            src = (s.get("sources") or [{}])[0]
+            return {"title": s["headline"], "link": src.get("link"), "source": src.get("source") or src.get("name"),
+                    "date": s.get("first_seen"), "amount": s.get("amount_musd"), "outlets": len(s.get("sources") or [])}
+        groups = [
+            ("Policy and standards push", [s for s in mine if s["type"] in ("partnership", "people", "regulation", "policy") or s["type"] not in ("product", "funding", "acquisition", "ipo", "earnings") and re.search(r"\b(NSA|NIST|CISA|urge[sd]?|mandate|deadline|guidance|standard|alliance|letter)\b", s["headline"])]),
+            ("Market reaction", sorted([s for s in mine if s["type"] in ("stock", "earnings")], key=lambda s: s["type"] != "stock")),
+            ("Launches", [s for s in mine if s["type"] == "product"]),
+            ("Money", [s for s in mine if (s["type"] == "funding" and s.get("amount_musd") and not re.search(r"\btarget\b|\bCEO\b|says|raise[sd]? (?:its|their)", s["headline"], re.I)) or s["type"] in ("acquisition", "ipo")]),
+        ]
+        seen, drivers = set(), []
+        for label, ss in groups:
+            ss = [x for x in sorted(ss, key=lambda x: (x["type"] == "earnings", -(len(x.get("sources") or [])))) if x["headline"] not in seen]
+            for x in ss:
+                seen.add(x["headline"])
+            if ss:
+                drivers.append({"label": label, "count": len(ss), "items": [ref(x) for x in ss[:4]]})
+        movers = []
+        for x in mine:
+            if x["type"] != "stock":
+                continue
+            h = x["headline"]
+            for pm in re.finditer(r"(\d{1,3}(?:\.\d)?)%", h):
+                before = h[:pm.start()]
+                if not re.search(r"\b(?:jumps?|surges?|soars?|rall(?:y|ies)|gains?|climbs?|rises?|up)\b", before[-40:], re.I):
+                    continue
+                names = [c for c in (x.get("companies") or []) if c.lower() in before.lower()] + re.findall(r"\b[A-Z]{2,5}\b(?=[^A-Za-z]*(?i:jumps?|surges?|soars?|gains?|climbs?|rises?)\b)", before)
+                if names:
+                    movers.append({"name": names[-1], "pct": float(pm.group(1)), "link": ((x.get("sources") or [{}])[0]).get("link")})
+        movers = sorted({m["name"]: m for m in movers}.values(), key=lambda m: -m["pct"])[:6]
+        out.append({"key": t["key"], "label": t["label"], "this_week": tw, "prior_week": pw, "framing": t.get("framing"),
+                    "money_musd": round(sum(x.get("amount_musd") or 0 for x in mine if x["type"] in ("funding", "acquisition")), 1),
+                    "drivers": drivers, "movers": movers})
+    out.sort(key=lambda b: -(b["this_week"] / max(b["prior_week"], 1)))
+    return out[:2]
 
 
 def build_board(stories, quotes, watch, cfg):
@@ -1876,6 +2008,7 @@ def main():
 
     desk = build_desk(all_stories, cfg, quotes, feed, watch, matchers)
     desk["board"] = build_board(all_stories, quotes, watch, cfg)
+    desk["board"]["breakouts"] = build_breakouts(all_stories, desk.get("themes") or [], int(cfg.get("momentum_days", 7)))
     desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk.pop("_risk_all"), all_sigs, all_cats)
     desk["source_status"] = [{"name": k, **v} for k, v in status.items()]
     desk["inputs"] = {"rss_items": len(rss_items), "edgar_items": len(edgar_items), "cti_items_scanned": len(cti_items),
