@@ -138,8 +138,8 @@
     $("#ro-data").title = `Last successful collection: ${fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET. Page built: ${fmtTime(S.built_at || S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET.`;
     $("#ro-upd").textContent = fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
     frameWin();
-    document.addEventListener("click", (e) => { const t = e.target.closest(".tile[data-act], .read[data-act]"); if (t) runTile(t.dataset.act); });
-    document.addEventListener("keydown", (e) => { const t = e.target.closest && e.target.closest(".tile[data-act], .read[data-act]"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); runTile(t.dataset.act); } if (e.key === "Escape") $("#drawer").classList.remove("on"); });
+    document.addEventListener("click", (e) => { const c = e.target.closest("[data-refs]"); if (c) { openRefs(c.dataset.refs); return; } const t = e.target.closest(".tile[data-act], .read[data-act]"); if (t) runTile(t.dataset.act); });
+    document.addEventListener("keydown", (e) => { const t = e.target.closest && e.target.closest(".tile[data-act], .read[data-act], .read[data-refs]"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); t.dataset.refs ? openRefs(t.dataset.refs) : runTile(t.dataset.act); } if (e.key === "Escape") $("#drawer").classList.remove("on"); });
     $("#drawer-x").onclick = () => $("#drawer").classList.remove("on");
     $("#drawer").onclick = (e) => { if (e.target.id === "drawer") $("#drawer").classList.remove("on"); };
     const menu = (open) => { $("#snap-menu").classList.toggle("on", open); $("#snap-btn").setAttribute("aria-expanded", String(open)); };
@@ -158,9 +158,15 @@
   function frameWin() {
     $("#ro-win").innerHTML = Object.entries(WIN_LABEL).map(([w, l]) => `<button class="wbtn ${+w === state.win ? "on" : ""}" data-w="${w}" title="Show the last ${l}">${w === "1" ? "24H" : `${w}D`}</button>`).join("");
     $$("#ro-win .wbtn").forEach((b) => b.onclick = () => setWin(+b.dataset.w));
+    if ($("#hb-win")) {
+      $("#hb-win").innerHTML = $("#ro-win").innerHTML;
+      $$("#hb-win .wbtn").forEach((b) => b.onclick = () => setWin(+b.dataset.w));
+      $("#hb-data").innerHTML = $("#ro-data").innerHTML;
+    }
     const n = winItems().length;
     $("#ro-items").textContent = `${n} SIGNALS`;
     $("#bar-main").textContent = `CTI · last ${winLabel()} · ${n} deduplicated signals · ${S.themes.length} themes · ${S.sources.total} sources`;
+    if ($("#hb-text")) $("#hb-text").textContent = `Last ${winLabel()} · ${n} signals`;
     $("#rail-fill").innerHTML = `WIN ${state.win === 1 ? "24H" : state.win + "D"}<br>SIG ${n}<br>THM ${S.themes.length}<br>SRC ${S.sources.ok}/${S.sources.total}${M ? `<br>MKT ${mStories().length}` : ""}`;
   }
 
@@ -473,23 +479,66 @@
       const h = surfaces[0] ? surfaces[0].sf.hunt.charAt(0).toLowerCase() + surfaces[0].sf.hunt.slice(1) : "";
       pitch.push({ label: "Act now", text: `${nextUp.length ? `${upcoming.length ? "Patch or mitigate" : "Still due"} ${short(nextUp[0])} by ${fmtDay(nextUp[0].due)}${nextUp[1] ? ` and ${short(nextUp[1])} by ${fmtDay(nextUp[1].due)}` : ""}` : ""}${nextUp.length && h ? ", then " : ""}${h ? h : ""}.`.replace(/^./, (c) => c.toUpperCase()) });
     }
-    return { pitch, bottom, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
+    // ---------------- Sources behind each finding: CISA's KEV entry first, then the articles that reported it
+    const art = (i, note) => ({ source: i.source, title: i.title, link: i.link, date: i.published, note });
+    const kevRef = (k) => ({ source: "CISA KEV catalog", title: `${k.cve}: ${k.name || kevLabel(k)}`,
+      link: `https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=${encodeURIComponent(k.cve)}`, date: `${k.added}T12:00:00Z`,
+      note: `Added ${fmtDay(k.added)} · federal deadline ${fmtDay(k.due)}${k.ransomware ? " · known ransomware use" : ""}`, primary: true });
+    // Articles whose main subject is the CVE; passing mentions only when nothing leads with it.
+    const cveArts = (cve) => { const byDate = (a, b) => (a.published || "").localeCompare(b.published || "");
+      const lead = S.items.filter((i) => i.primary_cve === cve).sort(byDate);
+      return lead.length ? lead : S.items.filter((i) => (i.cves || []).includes(cve)).sort(byDate).map((i) => ({ ...i, _mention: true })); };
+    const uniq = (list) => { const seen = new Set(); return list.filter((r) => r && r.link && !seen.has(r.link) && seen.add(r.link)); };
+    const forKevs = (list, n = 16) => uniq(list.flatMap((k) => [kevRef(k), ...cveArts(k.cve).slice(0, 3).map((i) => art(i, `${i._mention ? "Mentions" : "Reports"} ${k.cve}`))])).slice(0, n);
+    const surfKevs = surfaces.slice(0, 2).flatMap((x) => kev.filter((k) => surfaceOf(`${k.vendor} ${k.product} ${k.name}`) === x.sf));
+    const R = {
+      exploitation: forKevs(kev.length ? kev : allOpen.slice(0, 6)),
+      remediation: forKevs(mitK.length ? mitK : overdue.length ? overdue : kev),
+      surface: uniq([...forKevs(surfKevs, 10), ...items.filter((i) => (urgent(i) || i.kev) && surfaces.slice(0, 2).some((x) => surfaceOf(i.kev ? `${i.kev.vendor} ${i.kev.product}` : i.title) === x.sf))
+        .slice(0, 8).map((i) => art(i, i.kev ? `Reports ${i.kev.cve}, on CISA KEV` : "Reports exploitation"))]).slice(0, 14),
+      visibility: uniq(kev.map((k) => { const f = cveArts(k.cve)[0]; return { ...kevRef(k), note: `Added ${fmtDay(k.added)} · ${f ? `first article ${fmtDay(etDay(f.published))} (${f.source})` : "no article in the tracked sources named it"}` }; })),
+      actors: uniq(items.filter((i) => (i.actors || []).some((a) => actors.slice(0, 3).includes(a))).sort((a, b) => (b.published || "").localeCompare(a.published || ""))
+        .slice(0, 12).map((i) => art(i, `Names ${(i.actors || []).filter((a) => actors.slice(0, 3).includes(a)).join(", ")}`))),
+      market: uniq([
+        ...(bigDeal ? (bigDeal.sources || []).slice(0, 3).map((x) => ({ source: x.source, title: x.title, link: x.link, date: x.published, note: "Deal" })) : []),
+        ...rounds.filter((x) => (x.themes || []).includes("ai")).flatMap((x) => (x.sources || []).slice(0, 1).map((y) => ({ source: y.source, title: y.title, link: y.link, date: y.published, note: "AI security funding" }))),
+        ...((shift && M.compete) ? M.compete.moves.filter((m) => shift.body.includes(m.vendor) && shift.headline.includes(m.theme || "~")).slice(0, 6)
+          .map((m) => ({ source: m.first_party_source || m.source, title: m.headline, link: m.first_party_link || m.link, date: m.date, note: `${vName(m.vendor)} move` })) : []),
+      ]),
+      act: uniq([...forKevs(nextUp, 10), ...(nextUp.length ? [] : [])]),
+    };
+    const RK = { "Exploitation": "exploitation", "Remediation gap": "remediation", "Remediation": "remediation", "Attack surface": "surface",
+      "Visibility": "visibility", "Threat actors": "actors", "Market": "market", "Act now": "act" };
+    reads.forEach((r) => r.rk = RK[r.tag]);
+    pitch.forEach((p) => p.rk = RK[p.label]);
+    EXEC_REFS = { R, acts: Object.fromEntries(reads.map((r) => [r.rk, r.act])), titles: Object.fromEntries([...reads.map((r) => [r.rk, [r.tag, r.claim]]), ...pitch.map((p) => [p.rk, [p.label, ""]])]) };
+    return { pitch, bottom, refs: R, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
   }
   const stripB = (t) => t.replace(/<\/?b>/g, "");
   const safeB = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
+  let EXEC_REFS = { R: {}, acts: {}, titles: {} };
+  function openRefs(key) {
+    const refs = EXEC_REFS.R[key] || [], [tag, claim] = EXEC_REFS.titles[key] || [key, ""], act = EXEC_REFS.acts[key];
+    drawer(`Sources: ${tag}`, claim || `${plural(refs.length, "source")} behind this finding`, (refs.length ? `<div class="refs">${refs.map((r, n) => `<div class="ref">
+      <span class="rn">${n + 1}</span><div><div class="rm"><b>${esc(r.source || "")}</b>${r.date ? `<time>${esc(fmtTime(r.date, { month: "short", day: "numeric" }))}</time>` : ""}</div>
+      <a href="${esc(safe(r.link))}" ${ext}>${esc(r.title)}</a>${r.note ? `<em>${esc(r.note)}</em>` : ""}</div></div>`).join("")}</div>`
+      : `<div class="empty">No linked sources for this finding.</div>`) + (act ? `<div style="margin-top:16px"><button class="btn" data-goact="${esc(act)}">See related items in the feed</button></div>` : ""));
+    const g = $("[data-goact]", $("#drawer")); if (g) g.onclick = () => { $("#drawer").classList.remove("on"); runTile(g.dataset.goact); };
+  }
+  const citeBtn = (rk, refs) => refs && refs.length ? `<button type="button" class="cite" data-refs="${esc(rk)}" aria-label="Show the ${refs.length} sources behind this line">Sources · ${refs.length}</button>` : "";
   function pitchHtml(x) {
-    return `<div class="panel exec pitch"><ul class="pitchl">${x.pitch.map((p) => `<li><b>${esc(p.label)}</b><span>${esb(p.text)}</span></li>`).join("")}</ul></div>`;
+    return `<div class="panel exec pitch"><ul class="pitchl">${x.pitch.map((p) => `<li><b>${esc(p.label)}</b><span>${esb(p.text)} ${citeBtn(p.rk, x.refs[p.rk])}</span></li>`).join("")}</ul></div>`;
   }
   function execHtml(x) {
     return `<div class="panel exec">
       <h5>Key reads</h5>
-      <div class="reads">${x.reads.map((r) => `<div class="read" data-act="${esc(r.act)}" role="button" tabindex="0" aria-label="${esc(r.tag)}: open details"><span class="rtag">${esc(r.tag)}</span><b>${esc(r.claim)}</b><p>${esb(r.detail)}</p><i class="go-arrow" aria-hidden="true">→</i></div>`).join("")}</div>
-      <div class="exbottom">
-        <div class="eximp">${x.imp.map((g) => `<div class="excol"><h5>${esc(g.who)}</h5><ul>${g.items.map((t) => `<li>${esb(t)}</li>`).join("")}</ul></div>`).join("")}</div>
+      <div class="reads" style="--cols:${x.reads.length <= 3 ? Math.max(1, x.reads.length) : x.reads.length === 4 ? 2 : 3};--cols2:${Math.min(2, Math.max(1, x.reads.length))}">${x.reads.map((r) => `<div class="read" data-refs="${esc(r.rk)}" role="button" tabindex="0" aria-label="${esc(r.tag)}: show the sources behind this finding"><span class="rtag">${esc(r.tag)}</span><b>${esc(r.claim)}</b><p>${esb(r.detail)}</p><span class="rsrc">${(x.refs[r.rk] || []).length ? `${plural(x.refs[r.rk].length, "source")} · ${esc([...new Set(x.refs[r.rk].map((y) => y.source))].slice(0, 3).join(", "))}` : "No linked sources"}</span><i class="go-arrow" aria-hidden="true">→</i></div>`).join("")}</div>
+      <div class="exbottom ${x.watch.length ? "" : "nowatch"}">
+        <div class="eximp" style="--cols:${Math.max(1, x.imp.length)}">${x.imp.map((g) => `<div class="excol"><h5>${esc(g.who)}</h5><ul>${g.items.map((t) => `<li>${esb(t)}</li>`).join("")}</ul></div>`).join("")}</div>
         ${x.watch.length ? `<div class="exwatch"><h5>Watch next</h5>${x.watch.map((w) => `<div class="wrow"><span class="when">${esc(w.when)}</span><span>${esb(w.text)}</span></div>`).join("")}</div>` : ""}
       </div></div>`;
   }
-  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
+  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text}${(x.refs[p.rk] || []).length ? `\n  Sources: ${x.refs[p.rk].slice(0, 4).map((r) => `${r.source} ${r.link}`).join(" ; ")}` : ""}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
 
   // Brief sections: numbered header, one-line description, actions, then the content, with clear space between.
   const BSECS = [["summary", "Executive summary"], ["analysis", "Analysis"], ["glance", "At a glance"], ["developments", "Key developments"], ["watch", "Ongoing watch"]];
@@ -501,9 +550,9 @@
   }
   function wireOnPage(root) {
     const btns = $$("[data-jump]", root);
-    btns.forEach((b) => b.onclick = () => { const el = document.getElementById(b.dataset.jump); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 64, behavior: "smooth" }); });
+    btns.forEach((b) => b.onclick = () => { const el = document.getElementById(b.dataset.jump); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - (innerWidth > 860 ? 140 : 70), behavior: "smooth" }); });
     const secs = btns.map((b) => document.getElementById(b.dataset.jump)).filter(Boolean);
-    const mark = () => { let cur = secs[0]; secs.forEach((el) => { if (el.getBoundingClientRect().top < 140) cur = el; }); btns.forEach((b) => b.classList.toggle("on", cur && b.dataset.jump === cur.id)); };
+    const mark = () => { let cur = secs[0]; secs.forEach((el) => { if (el.getBoundingClientRect().top < 200) cur = el; }); btns.forEach((b) => b.classList.toggle("on", cur && b.dataset.jump === cur.id)); };
     window.removeEventListener("scroll", window.__psMark || (() => {})); window.__psMark = mark;
     window.addEventListener("scroll", mark, { passive: true }); mark();
   }
@@ -1175,7 +1224,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <div class="wrap">
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
-${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text)}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
+${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text)}${(x.refs[p.rk] || []).length ? `<div class="sm">Sources: ${x.refs[p.rk].slice(0, 5).map((r) => `<a href="${e(safe(r.link))}">${e(r.source)}</a>`).join(" · ")}</div>` : ""}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
 <h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
@@ -1228,7 +1277,21 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
     }
     let saved = null; try { saved = +localStorage.getItem("ps-win"); } catch (e) { /* storage unavailable */ }
     state.win = (S.windows && S.windows[saved]) ? saved : (S.default_window || 7);
+    // Desktop: a compact header pins to the top once the full header scrolls away.
+    const hbar = document.createElement("div");
+    hbar.id = "hbar"; hbar.setAttribute("role", "toolbar"); hbar.setAttribute("aria-label", "PHANTOMSignal controls");
+    hbar.innerHTML = `<a class="hb-brand" href="#/brief"><img src="${esc($(".brand .mark").getAttribute("src"))}" alt="" width="30" height="30"><b>PHANTOMSIGNAL</b></a>
+      <span class="hb-data" id="hb-data"></span><span class="hb-text" id="hb-text"></span><span class="hb-win" id="hb-win"></span>
+      <button type="button" class="hb-btn" id="hb-search">Search</button><button type="button" class="hb-btn" id="hb-snap" aria-haspopup="menu">Snapshot ▾</button>`;
+    document.body.appendChild(hbar);
     frame(); palette();
+    $("#hb-search").onclick = () => $("#open-pal").click();
+    $("#hb-snap").onclick = (e) => { e.stopPropagation(); const m = $("#snap-menu"); const open = !(m.classList.contains("on") && m.classList.contains("pinned")); m.classList.toggle("pinned", open); m.classList.toggle("on", open); };
+    $("#snap-btn").addEventListener("click", () => $("#snap-menu").classList.remove("pinned"));
+    const placeBar = () => { const m = $("main"), r = m.getBoundingClientRect(), cs = getComputedStyle(m);
+      hbar.style.left = `${r.left + parseFloat(cs.paddingLeft)}px`; hbar.style.right = `${window.innerWidth - r.right + parseFloat(cs.paddingRight)}px`; };
+    const showBar = () => { const f = $(".frame"); hbar.classList.toggle("on", !!f && f.getBoundingClientRect().bottom < 0); };
+    window.addEventListener("resize", placeBar); window.addEventListener("scroll", showBar, { passive: true }); placeBar(); showBar();
     // Phones: a compact bar with the current view and a Menu button; the view list opens as a vertical panel.
     const mbar = document.createElement("div");
     mbar.id = "mbar";
