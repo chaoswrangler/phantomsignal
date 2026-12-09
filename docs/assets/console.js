@@ -461,24 +461,102 @@
     KEV.filter((k) => remOf(k.cve) === "mitigation_only" && (k.due || "") >= cutDay).slice(0, 1).forEach((k) => watch.push({ when: "Open", text: `A vendor fix for ${short(k)} (${k.cve})` }));
     if (actors[0]) { const d = driftOf(actors[0]); watch.push({ when: "Ongoing", text: `${actors[0]}'s next victims${d && d.new_industries.length ? ", and whether it keeps moving into new sectors" : ""}` }); }
     if (bigDeal && bigDeal.target) watch.push({ when: "Next", text: `How ${bigDeal.target} customers and partners react to the ${bigDeal.acquirer} deal` });
-    // ---------------- The 30-second read: four lines, one idea each
+    // ---------------- The 30-second read: a synthesis of every signal in the window, not just exploitation.
+    // Storylines come from each item's own headline and source type (the coarse threat category over-tags).
     const pitch = [];
-    if (kev.length) pitch.push({ label: "Exploitation", text: `${Nw(kev.length)} newly exploited ${kev.length === 1 ? "flaw" : "flaws"} on CISA's KEV list ${per.now}${delta}${surfaces[0] ? `, mostly hitting ${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}` : ""}.${mitK.length ? ` ${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"} no patch yet (${names(mitK.slice(0, 2))}${mitK.length > 2 ? " and others" : ""}).` : ""}` });
-    else pitch.push({ label: "Exploitation", text: `No newly confirmed exploitation ${per.now}.${allOpen.length ? ` ${Nw(allOpen.length)} earlier KEV ${allOpen.length === 1 ? "deadline is" : "deadlines are"} still open, the next on ${fmtDay(allOpen[0].due)}.` : ""}` });
+    const STORY = [
+      ["supply", "Supply chain", /supply[- ]chain (attack|compromise)|malicious (packages?|npm|pypi|extensions?)|(compromis|poison|hijack|tamper|credential theft|backdoor)\w*.{0,50}(build (system|pipeline|server)|npm|pypi|packages?|ci\/cd|github actions?|software update|code signing)|(build (system|pipeline|server)|npm|pypi|packages?|ci\/cd|github actions?).{0,50}(compromis|poison|hijack|tamper|credential theft|backdoor)/i],
+      ["breach", "Breaches", /\bbreach|data (leak|exposure|theft)|exposed\b.{0,40}\b(data|records|information)|\bhits?\b.{0,60}\b(customers|patients|students|members|staff|users)|(attack|incident|outage) (at|on|hits?|disrupts?)|discloses?.{0,30}(incident|attack)|vendor incident|stolen\b.{0,30}(data|records)|extortion/i],
+      ["malware", "Malware", /malware|\brat\b|[a-z]rat\b|stealer|botnet|loader|backdoor|trojan|wiper|spyware|rootkit|mirai|ransomware (strain|family|variant|gang|group)/i],
+      ["phish", "Phishing & fraud", /phish|social engineering|\bscam|smish|vishing|\bbec\b|fraud|impersonat/i],
+      ["vuln", "Vulnerabilities", /vulnerab|\bcve-\d|flaw|zero-day|\bpatch|security update|advisory/i],
+      ["policy", "Policy & enforcement", /\blaw\b|legislat|regulat|sanction|indict|arrest|charged|takedown|seiz|executive order|\bsec\b fine|court|sentenced/i],
+    ];
+    const GUIDE = /^(how|why|when|what|top|\d+|five|four|three|ten)\b|\bguide\b|best practices|lessons|explained|playbook|checklist|bulletin \d{4}|statistics|year in review|predictions/i;
+    const BOUNTY = /bounty|earns? \$|\$[\d,]+ (reward|payout)|pwn2own|award/i;
+    const storyOf = (i) => {
+      const t = `${i.title} ${(i.summary || "").slice(0, 200)}`;
+      if (GUIDE.test(i.title)) return "guide";
+      const RES = ["threat_research_primary", "offensive_vulnerability_research", "software_supply_chain", "detection_response_operations", "vendor_research_secondary"].includes(i.cohort);
+      const hit = STORY.find(([, , re]) => re.test(i.title));
+      if (hit) return hit[0];
+      if (RES || BOUNTY.test(i.title)) return "research";
+      const hit2 = STORY.find(([, , re]) => re.test(t));
+      return hit2 ? hit2[0] : "other";
+    };
+    const groups = {}; items.forEach((i) => { const k = storyOf(i); (groups[k] = groups[k] || []).push(i); });
+    Object.values(groups).forEach((g) => g.sort((a, b) => (b.score || 0) - (a.score || 0)));
+    const LABEL = { ...Object.fromEntries(STORY.map(([k, l]) => [k, l])), research: "Research", guide: "Guidance", other: "Other coverage" };
+    const PHRASE = { breach: ["breach or data exposure", "breaches and data exposure"], supply: ["supply-chain compromise", "supply-chain compromises"], malware: ["malware report", "malware reports"],
+      phish: ["phishing or fraud campaign", "phishing and fraud campaigns"], vuln: ["vulnerability disclosure", "vulnerability disclosures"], policy: ["policy or enforcement action", "policy and enforcement actions"],
+      research: ["research piece", "research pieces"], guide: ["guidance piece", "guidance pieces"], other: ["other item", "other items"] };
+    const ranked = Object.entries(groups).filter(([k]) => k !== "other" && k !== "guide").sort((a, b) => b[1].length - a[1].length);
+    const NOUN = { breach: "breaches and data exposure", supply: "supply-chain compromises", malware: "malware", phish: "phishing and fraud", vuln: "vulnerability disclosures",
+      policy: "policy and enforcement", research: "research", guide: "guidance", other: "other coverage" };
+    const ph = (k, n) => `${NOUN[k]} (${n})`;
+    const head = (i) => { let t = i.title.replace(/\s+[-|–]\s+[^-|–]{2,40}$/, "").trim(); return t.length > 110 ? t.slice(0, 107).replace(/\s+\S*$/, "") + "…" : t; };
+    const urgentNonKev = items.filter((i) => urgent(i) && !i.kev && !GUIDE.test(i.title) && !BOUNTY.test(i.title));
+    // 1 · The picture
+    const mix = ranked.slice(0, 3).map(([k, g]) => ph(k, g.length));
+    pitch.push({ label: "The picture", key: "picture", refs: items.slice().sort((a, b) => (b.score || 0) - (a.score || 0)).slice(0, 10),
+      text: `${Nw(N)} ${N === 1 ? "signal" : "signals"} ${per.now}${mix.length ? `, led by ${listJoin(mix)}` : ""}. ${kev.length ? `${Nw(kev.length)} new ${kev.length === 1 ? "entry" : "entries"} on CISA's KEV list${delta}.` : `No new entries on CISA's KEV list${urgentNonKev.length ? `, though ${nw(urgentNonKev.length)} ${urgentNonKev.length === 1 ? "report flags" : "reports flag"} active exploitation or a zero-day` : ""}.`}` });
+    // 2 · Exploitation, when there is any
+    if (kev.length) pitch.push({ label: "Exploitation", key: "exploitation", text: `${surfaces[0] ? `Confirmed exploitation is concentrated on ${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}` : `CISA confirmed ${nw(kev.length)} exploited ${kev.length === 1 ? "flaw" : "flaws"}`}.${mitK.length ? ` ${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"} no patch yet (${mitK.length > 2 ? "including " : ""}${names(mitK.slice(0, 2))}).` : ""}${ransomK.length ? ` CISA ties ${nw(ransomK.length)} to ransomware.` : ""}` });
+    else if (urgentNonKev.length) pitch.push({ label: "Exploitation", key: "exploitreports", refs: urgentNonKev.slice(0, 8), text: `Reported but not yet confirmed by CISA: ${urgentNonKev.slice(0, 2).map(head).join("; ")}.` });
+    // 3 · Storylines, biggest first
+    const victimOf = (t) => {
+      let m = t.match(/^(?:the\s+)?(.{3,50}?)\s+(?:says|discloses?|confirms?|reports?|suffers?|hit by|hits?|warns|notif\w*|restricts|data breach|breach\b)/i)
+        || t.match(/(?:attack|breach|incident|outage) (?:on|at) ((?:[A-Z][\w&.'-]*\s*){1,4})/);
+      if (!m) return null;
+      const v = m[1].replace(/[’']s$/, "").trim();
+      return /^(a|an|new|hackers?|attackers?|researchers?|cisa|fbi|report|study)\b/i.test(v) || v.split(" ").length > 5 ? null : v;
+    };
+    const families = (g) => { const c = {}; g.forEach((i) => (i.title.match(/\b(?:[A-Z][a-z]+[A-Z][A-Za-z0-9]*|[A-Z][a-z]+(?:RAT|Stealer|Loader|Bot|Locker|Wiper)|Mirai|Emotet|Qakbot|Lumma|RedLine|Raccoon|AsyncRAT|Remcos|Cobalt Strike|Sliver)\b/g) || [])
+        .filter((f) => !/^(GitHub|PowerShell|JavaScript|TypeScript|WordPress|YouTube|LinkedIn|OpenAI|ChatGPT|DeepSeek|iPhone|MacOS|SharePoint|OneDrive|FortiGate|PortSwigger|CrowdStrike|SentinelOne|HashiCorp|CloudSEK|ThreatLabz|LastPass|PayPal|TikTok|WhatsApp|FortiOS|NetScaler|VMware|BitLocker)$/i.test(f))
+        .filter((f) => f.length >= 5 && !/^(IoT|iOS|OAuth|DevOps|SecOps|MacBook|McAfee|AirDrop|AirTag|PlayStation|JetBrains|GitLab|DocuSign)$/i.test(f))
+        .forEach((f) => c[f] = (c[f] || 0) + 1)); return Object.entries(c).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
+    const topProducts = (g, n) => { const c = {}; g.forEach((i) => (i.products || []).filter((p) => !/openai|chatgpt|anthropic|claude|gemini|copilot/i.test(p)).forEach((p) => c[p] = (c[p] || 0) + 1));
+      return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n).map((x) => x[0]); };
+    const STORYTEXT = {
+      breach: (g) => { const v = [...new Set(g.map((i) => victimOf(i.title)).filter(Boolean))].slice(0, 3);
+        return v.length ? `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}, including ${listJoin(v)}.` : `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}; the biggest: ${head(g[0])}.`; },
+      supply: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      malware: (g) => { const f = families(g).slice(0, 3); return f.length ? `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"}${f.length ? `, naming ${listJoin(f)}` : ""}.` : `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more ${g.length === 2 ? "report" : "reports"}` : ""}.`; },
+      phish: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      vuln: (g) => { const p = topProducts(g, 3); return `${Nw(g.length)} ${g.length === 1 ? "disclosure" : "disclosures"}${p.length ? `, most around ${listJoin(p)}` : `, led by ${head(g[0])}`}.`; },
+      policy: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      research: (g) => `${head(g[0])} (${g[0].source})${g.length > 1 ? `, among ${nw(g.length)} research pieces` : ""}.`,
+    };
+    const extras = [actors.length, !!((shift && aiRounds) || (bigDeal && bigDeal.amount_musd >= 300)), true].filter(Boolean).length;
+    const room = Math.max(1, 6 - pitch.length - extras);
+    ranked.filter(([k]) => STORYTEXT[k] && !(k === "vuln" && kev.length)).slice(0, room)
+      .forEach(([k, g]) => pitch.push({ label: LABEL[k], key: `story-${k}`, refs: g.slice(0, 10), text: STORYTEXT[k](g) }));
+    // 4 · Actors
     if (actors.length) {
       const lead = actors.find((a) => { const d = driftOf(a); return d && (d.new_industries.length || d.new_products.length); }) || actors[0];
       const d = driftOf(lead), pr = persistOf(lead);
       const ind = d ? d.new_industries.map((k) => indLabel(k).toLowerCase().replace(/ & industrial$/, "")) : [];
       const prod = d ? d.new_products : [];
       const other = actors.filter((a) => a !== lead).map((a) => ({ a, d: driftOf(a) })).find((o) => o.d && o.d.new_products.length);
-      pitch.push({ label: "Threat actors", text: `${lead} is ${ind.length ? `branching into ${listJoin(ind.slice(0, 3))}` : prod.length ? `going after ${listJoin(prod.slice(0, 2))}` : "the most-reported actor"}${pr ? `, ${nw(pr.weeks_observed)} weeks running in the news` : ""}.${other ? ` ${other.a} is turning up against ${listJoin(other.d.new_products.slice(0, 2))} targets.` : ""}` });
+      pitch.push({ label: "Threat actors", key: "actors", text: `${lead} is ${ind.length ? `branching into ${listJoin(ind.slice(0, 3))}` : prod.length ? `going after ${listJoin(prod.slice(0, 2))}` : "the most-reported actor"}${pr ? `, ${nw(pr.weeks_observed)} weeks running in the news` : ""}${other ? `; ${other.a} is turning up against ${listJoin(other.d.new_products.slice(0, 2))} targets` : ""}.` });
     }
-    if (shift && aiRounds) pitch.push({ label: "Market", text: `Money and competitors are both moving toward AI security${bigDeal && bigDeal.acquirer && bigDeal.target ? `; ${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}` : ""}.` });
-    else if (bigDeal && bigDeal.amount_musd >= 300) pitch.push({ label: "Market", text: `The biggest move: ${dealName(bigDeal)} for ${money(bigDeal.amount_musd)}.` });
-    if (nextUp.length || surfaces[0]) {
-      const h = surfaces[0] ? surfaces[0].sf.hunt.charAt(0).toLowerCase() + surfaces[0].sf.hunt.slice(1) : "";
-      pitch.push({ label: "Act now", text: `${nextUp.length ? `${upcoming.length ? "Patch or mitigate" : "Still due"} ${short(nextUp[0])} by ${fmtDay(nextUp[0].due)}${nextUp[1] ? ` and ${short(nextUp[1])} by ${fmtDay(nextUp[1].due)}` : ""}` : ""}${nextUp.length && h ? ", then " : ""}${h ? h : ""}.`.replace(/^./, (c) => c.toUpperCase()) });
-    }
+    // 5 · Market
+    if (shift && aiRounds) pitch.push({ label: "Market", key: "market", text: `Money and competitors are both moving toward AI security${bigDeal && bigDeal.acquirer && bigDeal.target ? `; ${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}` : ""}.` });
+    else if (bigDeal && bigDeal.amount_musd >= 300) pitch.push({ label: "Market", key: "market", text: `The biggest move: ${dealName(bigDeal)} for ${money(bigDeal.amount_musd)}.` });
+    // 6 · Act now: deadlines first, then the step the biggest non-KEV storyline calls for
+    const STEP = { supply: "check whether your builds or packages touch the affected vendor, and rotate CI/CD secrets that do",
+      breach: "check whether any named company is your supplier and, if so, ask for its incident notice",
+      malware: "confirm EDR covers the named malware's platform and push the published detections",
+      phish: "warn users about the reported lures and block the listed domains",
+      vuln: "patch the named products, starting with anything internet-facing",
+      policy: "check whether the new rules or actions change your reporting obligations" };
+    const top = ranked.find(([k]) => STEP[k] && k !== "vuln");
+    const parts = [];
+    if (nextUp.length) parts.push(`${upcoming.length ? "patch or mitigate" : "close out"} ${nextUp[1] && nextUp[1].due === nextUp[0].due ? `${short(nextUp[0])} and ${short(nextUp[1])} by ${fmtDay(nextUp[0].due)}` : `${short(nextUp[0])} by ${fmtDay(nextUp[0].due)}${nextUp[1] ? ` and ${short(nextUp[1])} by ${fmtDay(nextUp[1].due)}` : ""}`}`);
+    if (kev.length && surfaces[0]) parts.push(surfaces[0].sf.hunt.charAt(0).toLowerCase() + surfaces[0].sf.hunt.slice(1));
+    else if (top) parts.push(STEP[top[0]]);
+    if (parts.length) pitch.push({ label: "Act now", key: "act", text: `${parts.join("; then ")}.`.replace(/^./, (c) => c.toUpperCase()) });
+
     // ---------------- Sources behind each finding: CISA's KEV entry first, then the articles that reported it
     const art = (i, note) => ({ source: i.source, title: i.title, link: i.link, date: i.published, note });
     const kevRef = (k) => ({ source: "CISA KEV catalog", title: `${k.cve}: ${k.name || kevLabel(k)}`,
@@ -507,10 +585,11 @@
       ]),
       act: uniq([...forKevs(nextUp, 10), ...(nextUp.length ? [] : [])]),
     };
+    pitch.forEach((p) => { if (p.refs) R[p.key] = uniq(p.refs.map((i) => art(i, i.kev ? `On CISA KEV (${i.kev.cve})` : urgent(i) ? "Reports active exploitation" : LABEL[storyOf(i)] || ""))); });
     const RK = { "Exploitation": "exploitation", "Remediation gap": "remediation", "Remediation": "remediation", "Attack surface": "surface",
       "Visibility": "visibility", "Threat actors": "actors", "Market": "market", "Act now": "act" };
     reads.forEach((r) => r.rk = RK[r.tag]);
-    pitch.forEach((p) => p.rk = RK[p.label]);
+    pitch.forEach((p) => { p.rk = p.refs ? p.key : (RK[p.label] || p.key); delete p.refs; });
     EXEC_REFS = { R, acts: Object.fromEntries(reads.map((r) => [r.rk, r.act])), titles: Object.fromEntries([...reads.map((r) => [r.rk, [r.tag, r.claim]]), ...pitch.map((p) => [p.rk, [p.label, ""]])]) };
     return { pitch, bottom, refs: R, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
   }
