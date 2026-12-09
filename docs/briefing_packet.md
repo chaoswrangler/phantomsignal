@@ -1,6 +1,6 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-09T13:50:14.189416+00:00
+- Generated: 2026-12-09T15:07:35.232871+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
@@ -8,8 +8,8 @@
 - Total items in window: 690
 - Total clusters raw: 317
 - Total clusters in packet: 80
-- Dropped low score: 125
-- Dropped overflow: 112
+- Dropped low score: 124
+- Dropped overflow: 113
 
 ## Cohort metadata
 
@@ -85,20 +85,25 @@
 
 ## Feed status
 
+- **Unit 42** (threat_research_primary)
+  - URL: https://unit42.paloaltonetworks.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 3
 - **Microsoft Security Blog** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Unit 42** (threat_research_primary)
-  - URL: https://unit42.paloaltonetworks.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 4
 - **CrowdStrike** (threat_research_primary)
   - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
   - Item count: 10
+  - In window count: 0
+- **Trend Micro Research** (threat_research_primary)
+  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
+  - Status: ok
+  - Item count: 25
   - In window count: 0
 - **Microsoft Threat Intelligence** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
@@ -109,16 +114,6 @@
   - URL: https://www.sentinelone.com/labs/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 1
-- **Sekoia** (threat_research_primary)
-  - URL: https://blog.sekoia.io/feed/
-  - Status: fetch_error
-  - Item count: 0
-  - In window count: 0
-- **Trend Micro Research** (threat_research_primary)
-  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
-  - Status: ok
-  - Item count: 25
   - In window count: 0
 - **Citizen Lab** (threat_research_primary)
   - URL: https://citizenlab.ca/feed/
@@ -134,7 +129,17 @@
   - URL: https://research.checkpoint.com/feed/
   - Status: ok
   - Item count: 15
-  - In window count: 2
+  - In window count: 3
+- **Sekoia** (threat_research_primary)
+  - URL: https://blog.sekoia.io/feed/
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
+- **ESET WeLiveSecurity** (threat_research_primary)
+  - URL: https://www.welivesecurity.com/en/rss/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **ClearSky CyberSecurity** (threat_research_primary)
   - URL: https://www.clearskysec.com/feed/
   - Status: ok
@@ -150,80 +155,75 @@
   - Status: ok
   - Item count: 15
   - In window count: 3
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 5
 - **Forcepoint X-Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/forcepoint/YTuM
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **ESET WeLiveSecurity** (threat_research_primary)
-  - URL: https://www.welivesecurity.com/en/rss/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
+- **NETSCOUT ASERT** (threat_research_primary)
+  - URL: https://www.netscout.com/rss.xml
   - Status: ok
   - Item count: 50
-  - In window count: 4
+  - In window count: 3
 - **Nettitude Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/NettitudeLabs
   - Status: ok
   - Item count: 10
+  - In window count: 0
+- **Cybereason Blog** (threat_research_primary)
+  - URL: https://www.cybereason.com/blog/rss.xml
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **Intezer** (threat_research_primary)
   - URL: https://www.intezer.com/feed/
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **NETSCOUT ASERT** (threat_research_primary)
-  - URL: https://www.netscout.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 4
-- **Cybereason Blog** (threat_research_primary)
-  - URL: https://www.cybereason.com/blog/rss.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Gen Digital** (threat_research_primary)
-  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **LevelBlue** (threat_research_primary)
-  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **Epic Turla - The Lost Reports** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
-  - Status: ok
-  - Item count: 4
-  - In window count: 0
 - **F5 Labs Threats** (threat_research_primary)
   - URL: https://www.f5.com/labs/rss-feeds/threats.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **LevelBlue** (threat_research_primary)
+  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **Gen Digital** (threat_research_primary)
+  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
 - **Cofense Blog** (threat_research_primary)
   - URL: https://cofense.com/feed/
   - Status: ok
   - Item count: 12
   - In window count: 1
+- **Epic Turla - The Lost Reports** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+  - Status: ok
+  - Item count: 4
+  - In window count: 0
 - **Malwarebytes Blog** (threat_research_primary)
   - URL: https://blog.malwarebytes.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 13
-- **Lab52** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/Lab52?format=xml
-  - Status: ok
-  - Item count: 6
-  - In window count: 0
 - **G Data SecurityBlog** (threat_research_primary)
   - URL: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
   - Status: ok
   - Item count: 10
+  - In window count: 0
+- **Lab52** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/Lab52?format=xml
+  - Status: ok
+  - Item count: 6
   - In window count: 0
 - **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
   - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
@@ -240,6 +240,11 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Objective-See** (threat_research_primary)
+  - URL: https://objective-see.com/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **EclecticIQ** (threat_research_primary)
   - URL: https://blog.eclecticiq.com/rss.xml
   - Status: ok
@@ -250,44 +255,54 @@
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **Objective-See** (threat_research_primary)
-  - URL: https://objective-see.com/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **NCSC UK** (government_authoritative)
-  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
 - **Silent Push** (threat_research_primary)
   - URL: https://www.silentpush.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 7
-- **ASEC Blog - AhnLab** (threat_research_primary)
-  - URL: https://asec.ahnlab.com/en/feed/
+- **NCSC UK** (government_authoritative)
+  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
   - Status: ok
-  - Item count: 30
-  - In window count: 3
+  - Item count: 20
+  - In window count: 2
 - **Canadian Centre for Cyber Security** (government_authoritative)
   - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
   - Status: ok
   - Item count: 50
   - In window count: 28
+- **ASEC Blog - AhnLab** (threat_research_primary)
+  - URL: https://asec.ahnlab.com/en/feed/
+  - Status: ok
+  - Item count: 30
+  - In window count: 3
 - **Okta - Threat Intelligence** (threat_research_primary)
   - URL: https://www.okta.com/blog/threat-intelligence.rss
   - Status: ok
   - Item count: 15
   - In window count: 2
+- **BAE Systems Threat Research** (threat_research_primary)
+  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
+- **FBI IC3 Industry Alerts** (government_authoritative)
+  - URL: https://www.ic3.gov/rssIndustry.xml
+  - Status: ok
+  - Item count: 5
+  - In window count: 1
 - **SANS Internet Storm Center** (government_authoritative)
   - URL: https://isc.sans.edu/rssfeed_full.xml
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **McAfee Securing Tomorrow** (threat_research_primary)
-  - URL: https://www.mcafee.com/blogs/feed
-  - Status: fetch_error
+- **CERT-UA** (government_authoritative)
+  - URL: https://cert.gov.ua/api/articles/rss
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
+- **German BfV (Verfassungsschutz)** (government_authoritative)
+  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
+  - Status: parse_error
   - Item count: 0
   - In window count: 0
 - **ANY.RUN** (threat_research_primary)
@@ -295,86 +310,76 @@
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **CERT-UA** (government_authoritative)
-  - URL: https://cert.gov.ua/api/articles/rss
-  - Status: ok
-  - Item count: 9
-  - In window count: 0
 - **JPCERT/CC Blog** (government_authoritative)
   - URL: https://blogs.jpcert.or.jp/en/atom.xml
   - Status: ok
   - Item count: 15
   - In window count: 2
-- **FBI IC3 Industry Alerts** (government_authoritative)
-  - URL: https://www.ic3.gov/rssIndustry.xml
+- **Group-IB Blog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
   - Status: ok
-  - Item count: 5
-  - In window count: 1
-- **German BfV (Verfassungsschutz)** (government_authoritative)
-  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Rockwell Security Advisories** (vendor_security_advisories)
-  - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
-  - Status: parse_error
-  - Item count: 0
+  - Item count: 100
   - In window count: 0
 - **Palo Alto Networks Security Advisories** (vendor_security_advisories)
   - URL: https://security.paloaltonetworks.com/rss.xml
   - Status: ok
   - Item count: 25
   - In window count: 0
-- **Group-IB Blog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **BAE Systems Threat Research** (threat_research_primary)
-  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
 - **Dr.Web** (threat_research_primary)
   - URL: https://news.drweb.com/rss/get/?c=23
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **CERT Poland** (government_authoritative)
-  - URL: https://www.cert.pl/en/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 4
+- **Rockwell Security Advisories** (vendor_security_advisories)
+  - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **McAfee Securing Tomorrow** (threat_research_primary)
+  - URL: https://www.mcafee.com/blogs/feed
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
 - **PortSwigger Research** (offensive_vulnerability_research)
   - URL: https://portswigger.net/research/rss
   - Status: ok
   - Item count: 40
-  - In window count: 2
+  - In window count: 1
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - URL: https://github.blog/category/security/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
+- **CERT Poland** (government_authoritative)
+  - URL: https://www.cert.pl/en/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 4
 - **Horizon3 Attack Research** (offensive_vulnerability_research)
   - URL: https://horizon3.ai/feed/
   - Status: parse_error
   - Item count: 0
-  - In window count: 0
-- **Fortinet PSIRT** (vendor_security_advisories)
-  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
-- **watchTowr Labs** (offensive_vulnerability_research)
-  - URL: https://labs.watchtowr.com/rss/
-  - Status: ok
-  - Item count: 15
   - In window count: 0
 - **AWS Security Bulletins** (vendor_security_advisories)
   - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
   - Status: ok
   - Item count: 27
   - In window count: 5
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 0
+- **Google Cloud Threat Intelligence** (threat_research_primary)
+  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **watchTowr Labs** (offensive_vulnerability_research)
+  - URL: https://labs.watchtowr.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **Assetnote** (offensive_vulnerability_research)
   - URL: https://www.assetnote.io/resources/research/rss.xml
   - Status: ok
@@ -385,6 +390,11 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **CISA Advisories** (government_authoritative)
+  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - Status: ok
+  - Item count: 30
+  - In window count: 12
 - **Exploit-DB** (offensive_vulnerability_research)
   - URL: https://www.exploit-db.com/rss.xml
   - Status: ok
@@ -395,16 +405,11 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Google Cloud Threat Intelligence** (threat_research_primary)
-  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+- **TrustedSec** (detection_response_operations)
+  - URL: https://www.trustedsec.com/feed/
   - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **CISA Advisories** (government_authoritative)
-  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 12
+  - Item count: 10
+  - In window count: 1
 - **Black Hills Information Security** (detection_response_operations)
   - URL: https://www.blackhillsinfosec.com/feed/
   - Status: ok
@@ -415,23 +420,13 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Active Countermeasures** (detection_response_operations)
-  - URL: https://www.activecountermeasures.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **TrustedSec** (detection_response_operations)
-  - URL: https://www.trustedsec.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **Proofpoint Threat Insight** (detection_response_operations)
   - URL: https://www.proofpoint.com/us/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **SpecterOps** (detection_response_operations)
-  - URL: https://medium.com/feed/specter-ops-posts
+- **Active Countermeasures** (detection_response_operations)
+  - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -445,63 +440,53 @@
   - Status: ok
   - Item count: 15
   - In window count: 1
+- **Rapid7** (offensive_vulnerability_research)
+  - URL: https://www.rapid7.com/blog/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 4
+- **SpecterOps** (detection_response_operations)
+  - URL: https://medium.com/feed/specter-ops-posts
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Security Risk Advisors** (detection_response_operations)
   - URL: https://sra.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Expel** (detection_response_operations)
-  - URL: https://expel.com/blog/rss.xml/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **Trail of Bits** (offensive_vulnerability_research)
-  - URL: https://blog.trailofbits.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **Rapid7** (offensive_vulnerability_research)
-  - URL: https://www.rapid7.com/blog/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 5
 - **Sucuri Blog** (detection_response_operations)
   - URL: https://blog.sucuri.net/feed
   - Status: ok
   - Item count: 11
   - In window count: 2
+- **Expel** (detection_response_operations)
+  - URL: https://expel.com/blog/rss.xml/
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
+- **Trail of Bits** (offensive_vulnerability_research)
+  - URL: https://blog.trailofbits.com/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
 - **Arctic Wolf** (detection_response_operations)
   - URL: https://arcticwolf.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Google Project Zero** (offensive_vulnerability_research)
-  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+- **Huntress** (detection_response_operations)
+  - URL: https://www.huntress.com/blog/rss.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 0
+  - Item count: 100
+  - In window count: 7
 - **Datadog Security Labs** (cloud_identity_infrastructure)
   - URL: https://securitylabs.datadoghq.com/rss/feed.xml
   - Status: ok
   - Item count: 30
   - In window count: 1
-- **Huntress** (detection_response_operations)
-  - URL: https://www.huntress.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 8
-- **Orca Security Research** (cloud_identity_infrastructure)
-  - URL: https://orca.security/resources/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **JUMPSEC** (detection_response_operations)
-  - URL: https://www.jumpsec.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Permiso Security** (cloud_identity_infrastructure)
-  - URL: https://permiso.io/blog/rss.xml
+- **Google Project Zero** (offensive_vulnerability_research)
+  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -515,41 +500,61 @@
   - Status: ok
   - Item count: 20
   - In window count: 7
+- **JUMPSEC** (detection_response_operations)
+  - URL: https://www.jumpsec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - URL: https://orca.security/resources/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Pulsedive** (detection_response_operations)
   - URL: https://blog.pulsedive.com/rss/
   - Status: ok
   - Item count: 15
   - In window count: 1
+- **Permiso Security** (cloud_identity_infrastructure)
+  - URL: https://permiso.io/blog/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Vectra** (detection_response_operations)
   - URL: https://www.vectra.ai/blog/rss.xml
   - Status: ok
   - Item count: 100
-  - In window count: 4
-- **Cloudflare Radar** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
-- **Google DeepMind Blog** (ai_security_agentic_risk)
-  - URL: https://deepmind.google/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
+  - In window count: 5
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
+  - Status: ok
+  - Item count: 100
+  - In window count: 100
+- **Cloudflare Radar** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **Wiz Research** (cloud_identity_infrastructure)
   - URL: https://www.wiz.io/feed/rss.xml
   - Status: ok
   - Item count: 100
-  - In window count: 7
+  - In window count: 8
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
+- **Google DeepMind Blog** (ai_security_agentic_risk)
+  - URL: https://deepmind.google/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
 - **Chainalysis** (ransomware_ecrime_financial_crime)
   - URL: https://www.chainalysis.com/blog/feed/
   - Status: ok
@@ -560,16 +565,16 @@
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
-  - Status: ok
-  - Item count: 100
-  - In window count: 100
 - **Coveware** (ransomware_ecrime_financial_crime)
   - URL: https://www.coveware.com/blog?format=rss
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Simon Willison** (ai_security_agentic_risk)
+  - URL: https://simonwillison.net/atom/everything/
+  - Status: ok
+  - Item count: 30
+  - In window count: 24
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
@@ -580,21 +585,16 @@
   - Status: ok
   - Item count: 20
   - In window count: 2
-- **Simon Willison** (ai_security_agentic_risk)
-  - URL: https://simonwillison.net/atom/everything/
-  - Status: ok
-  - Item count: 30
-  - In window count: 23
 - **The Record** (cyber_news_breach_reporting)
   - URL: https://therecord.media/feed
   - Status: ok
   - Item count: 5
   - In window count: 5
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
   - Status: ok
-  - Item count: 20
-  - In window count: 20
+  - Item count: 50
+  - In window count: 0
 - **BleepingComputer** (cyber_news_breach_reporting)
   - URL: https://www.bleepingcomputer.com/feed/
   - Status: ok
@@ -605,11 +605,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
   - Status: ok
-  - Item count: 50
-  - In window count: 0
+  - Item count: 20
+  - In window count: 20
 - **AI Snake Oil** (ai_security_agentic_risk)
   - URL: https://www.aisnakeoil.com/feed
   - Status: ok
@@ -625,48 +625,48 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Cyble** (ransomware_ecrime_financial_crime)
-  - URL: https://cyble.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **Flashpoint** (ransomware_ecrime_financial_crime)
-  - URL: https://flashpoint.io/blog/feed/
-  - Status: ok
-  - Item count: 29
-  - In window count: 6
-- **Dark Reading** (cyber_news_breach_reporting)
-  - URL: https://www.darkreading.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 25
-- **Ars Technica - Security** (cyber_news_breach_reporting)
-  - URL: https://arstechnica.com/tag/security/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **GBHackers** (cyber_news_breach_reporting)
-  - URL: https://gbhackers.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **Team Cymru** (ransomware_ecrime_financial_crime)
   - URL: https://www.team-cymru.com/post/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
+- **Cyble** (ransomware_ecrime_financial_crime)
+  - URL: https://cyble.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
 - **Cyber Security News** (cyber_news_breach_reporting)
   - URL: https://cybersecuritynews.com/feed/
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Dark Reading** (cyber_news_breach_reporting)
+  - URL: https://www.darkreading.com/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 24
+- **GBHackers** (cyber_news_breach_reporting)
+  - URL: https://gbhackers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Ars Technica - Security** (cyber_news_breach_reporting)
+  - URL: https://arstechnica.com/tag/security/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
+- **Flashpoint** (ransomware_ecrime_financial_crime)
+  - URL: https://flashpoint.io/blog/feed/
+  - Status: ok
+  - Item count: 29
+  - In window count: 6
+- **Deutsche Telekom** (cyber_news_breach_reporting)
+  - URL: https://www.telekom.com/service/rss/1714/feed.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -679,24 +679,9 @@
   - URL: https://www.wired.com/feed/category/security/latest/rss
   - Status: ok
   - Item count: 20
-  - In window count: 9
-- **Deutsche Telekom** (cyber_news_breach_reporting)
-  - URL: https://www.telekom.com/service/rss/1714/feed.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Security Affairs** (cyber_news_breach_reporting)
-  - URL: https://securityaffairs.com/feed
-  - Status: ok
-  - Item count: 10
   - In window count: 10
-- **Geopolitical Futures** (policy_strategy_geopolitics)
-  - URL: https://geopoliticalfutures.com/feed/
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -705,18 +690,18 @@
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Al Jazeera English** (policy_strategy_geopolitics)
-  - URL: https://www.aljazeera.com/xml/rss/all.xml
+- **Security Affairs** (cyber_news_breach_reporting)
+  - URL: https://securityaffairs.com/feed
   - Status: ok
-  - Item count: 1
-  - In window count: 1
-- **United Nations News** (policy_strategy_geopolitics)
-  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+  - Item count: 10
+  - In window count: 10
+- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.ft.com/geopolitics?format=rss
+- **United Nations News** (policy_strategy_geopolitics)
+  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -725,11 +710,16 @@
   - Status: ok
   - Item count: 1
   - In window count: 1
-- **The New York Times - World** (policy_strategy_geopolitics)
-  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+- **Al Jazeera English** (policy_strategy_geopolitics)
+  - URL: https://www.aljazeera.com/xml/rss/all.xml
   - Status: ok
   - Item count: 1
   - In window count: 1
+- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.ft.com/geopolitics?format=rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **The Hacker News** (cyber_news_breach_reporting)
   - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
@@ -739,21 +729,31 @@
   - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
-  - In window count: 25
-- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
-  - URL: https://media.rss.com/russian-news-decoded/feed.xml
+  - In window count: 26
+- **The New York Times - World** (policy_strategy_geopolitics)
+  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
   - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **South China Morning Post** (policy_strategy_geopolitics)
-  - URL: https://www.scmp.com/rss/91/feed/
-  - Status: ok
-  - Item count: 2
-  - In window count: 2
+  - Item count: 1
+  - In window count: 1
 - **Embrace the Red** (ai_security_agentic_risk)
   - URL: https://embracethered.com/blog/index.xml
   - Status: ok
   - Item count: 100
+  - In window count: 0
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
+  - Status: ok
+  - Item count: 2
+  - In window count: 2
+- **Geopolitical Futures** (policy_strategy_geopolitics)
+  - URL: https://geopoliticalfutures.com/feed/
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
+  - URL: https://media.rss.com/russian-news-decoded/feed.xml
+  - Status: ok
+  - Item count: 0
   - In window count: 0
 - **US Congressional Hearings** (policy_strategy_geopolitics)
   - URL: https://www.govinfo.gov/rss/chrg.xml
@@ -765,28 +765,43 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
+- **Just Security** (policy_strategy_geopolitics)
+  - URL: https://www.justsecurity.org/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **South China Morning Post** (policy_strategy_geopolitics)
+  - URL: https://www.scmp.com/rss/91/feed/
   - Status: ok
   - Item count: 2
   - In window count: 2
-- **Reddit r/netsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/netsec/.rss
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
   - Status: ok
-  - Item count: 0
-  - In window count: 0
+  - Item count: 10
+  - In window count: 7
 - **NK PRO** (policy_strategy_geopolitics)
   - URL: https://www.nknews.org/pro/feed/
   - Status: ok
   - Item count: 10
   - In window count: 5
-- **Reddit r/blueteamsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/blueteamsec/.rss
+- **Reddit r/cybersecurity** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Reddit r/cybersecurity** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/cybersecurity/.rss
+- **Reddit r/netsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/netsec/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **Reddit r/blueteamsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/blueteamsec/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -810,36 +825,21 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
-  - Status: ok
-  - Item count: 10
-  - In window count: 7
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **Just Security** (policy_strategy_geopolitics)
-  - URL: https://www.justsecurity.org/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **Virus Bulletin** (practitioner_analysis)
   - URL: https://www.virusbulletin.com/rss
   - Status: ok
   - Item count: 10
-  - In window count: 0
-- **SupplyChainAttack** (software_supply_chain)
-  - URL: https://supplychainattack.org/feed.xml
-  - Status: parse_error
-  - Item count: 0
   - In window count: 0
 - **Graham Cluley** (practitioner_analysis)
   - URL: https://grahamcluley.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 5
+- **SupplyChainAttack** (software_supply_chain)
+  - URL: https://supplychainattack.org/feed.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Krebs on Security** (practitioner_analysis)
   - URL: https://krebsonsecurity.com/feed/
   - Status: ok
@@ -850,16 +850,16 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **JFrog** (software_supply_chain)
-  - URL: https://research.jfrog.com/rss.xml
-  - Status: ok
-  - Item count: 9
-  - In window count: 0
 - **Cyren** (vendor_research_secondary)
   - URL: https://www.cyren.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **JFrog** (software_supply_chain)
+  - URL: https://research.jfrog.com/rss.xml
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
 - **Socket** (software_supply_chain)
   - URL: https://socket.dev/api/blog/feed.atom
   - Status: ok
@@ -870,16 +870,16 @@
   - Status: ok
   - Item count: 10
   - In window count: 5
-- **Brandefense** (vendor_research_secondary)
-  - URL: https://brandefense.io/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **tl;dr sec** (practitioner_analysis)
   - URL: https://tldrsec.com/feed.xml
   - Status: ok
   - Item count: 20
   - In window count: 1
+- **Brandefense** (vendor_research_secondary)
+  - URL: https://brandefense.io/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **BforeAI** (vendor_research_secondary)
   - URL: https://bfore.ai/feed/
   - Status: ok
@@ -890,41 +890,41 @@
   - Status: ok
   - Item count: 1
   - In window count: 0
-- **Mimecast** (vendor_research_secondary)
-  - URL: https://www.mimecast.com/blog/rss/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Aikido Security** (software_supply_chain)
   - URL: https://www.aikido.dev/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 11
-- **BushidoToken** (practitioner_analysis)
-  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 25
-  - In window count: 1
-- **Netskope** (vendor_research_secondary)
-  - URL: https://www.netskope.com/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 3
+- **Mimecast** (vendor_research_secondary)
+  - URL: https://www.mimecast.com/blog/rss/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
   - Status: ok
   - Item count: 100
   - In window count: 5
-- **Seqrite** (vendor_research_secondary)
-  - URL: https://www.seqrite.com/blog/feed/
+- **BushidoToken** (practitioner_analysis)
+  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
   - Status: ok
-  - Item count: 10
-  - In window count: 0
+  - Item count: 25
+  - In window count: 1
 - **StepSecurity** (software_supply_chain)
   - URL: https://www.stepsecurity.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 12
+- **Netskope** (vendor_research_secondary)
+  - URL: https://www.netskope.com/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 3
+- **Seqrite** (vendor_research_secondary)
+  - URL: https://www.seqrite.com/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **ThreatMon** (vendor_research_secondary)
   - URL: https://threatmon.io/feed/
   - Status: ok
@@ -935,16 +935,16 @@
   - Status: ok
   - Item count: 100
   - In window count: 4
-- **IRONSCALES** (vendor_research_secondary)
-  - URL: https://ironscales.com/threat-intelligence/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 3
 - **CloudSEK** (vendor_research_secondary)
   - URL: https://www.cloudsek.com/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 4
+- **IRONSCALES** (vendor_research_secondary)
+  - URL: https://ironscales.com/threat-intelligence/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 3
 - **Zscaler Blog** (vendor_research_secondary)
   - URL: https://www.zscaler.com/blogs/feeds
   - Status: ok
@@ -1051,7 +1051,7 @@
 - Anchor signal: CVE-2026-145705
 - Theme key: cve-2026-145705
 - Cluster count: 2
-- Article count: 9
+- Article count: 8
 - Cohesion: 0.2
 - Shared strong signals: CVE-2026-145705
 - Member CVEs: (none)
@@ -1086,32 +1086,13 @@
   - https://isc.sans.edu/diary/rss/33576
   - https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/#new_tab
 
-### CVE-2026-123007 exploitation activity
-- Anchor signal: CVE-2026-123007
-- Theme key: cve-2026-123007
+### CVE-2026-121810 exploitation activity
+- Anchor signal: CVE-2026-121810
+- Theme key: cve-2026-121810
 - Cluster count: 2
 - Article count: 6
 - Cohesion: 0.325
-- Shared strong signals: CVE-2026-123007
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - cve_ids: CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634
-- Cluster IDs: e6d3825450, ec2d838b3e
-- Links:
-  - https://asec.ahnlab.com/en/96989/
-  - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
-  - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
-  - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
-  - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
-
-### CVE-2026-123634 exploitation activity
-- Anchor signal: CVE-2026-123634
-- Theme key: cve-2026-123634
-- Cluster count: 2
-- Article count: 6
-- Cohesion: 0.325
-- Shared strong signals: CVE-2026-123634
+- Shared strong signals: CVE-2026-121810
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -1162,13 +1143,32 @@
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
   - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
 
-### CVE-2026-121810 exploitation activity
-- Anchor signal: CVE-2026-121810
-- Theme key: cve-2026-121810
+### CVE-2026-123007 exploitation activity
+- Anchor signal: CVE-2026-123007
+- Theme key: cve-2026-123007
 - Cluster count: 2
 - Article count: 6
 - Cohesion: 0.325
-- Shared strong signals: CVE-2026-121810
+- Shared strong signals: CVE-2026-123007
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - cve_ids: CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634
+- Cluster IDs: e6d3825450, ec2d838b3e
+- Links:
+  - https://asec.ahnlab.com/en/96989/
+  - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+  - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+  - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
+  - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
+
+### CVE-2026-123634 exploitation activity
+- Anchor signal: CVE-2026-123634
+- Theme key: cve-2026-123634
+- Cluster count: 2
+- Article count: 6
+- Cohesion: 0.325
+- Shared strong signals: CVE-2026-123634
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -1223,26 +1223,11 @@
 ## Forward signals
 
 ### Novelty
-- Novel cves: 15
-  - CVE-2026-142748 (first seen via Rapid7 at 2026-12-09T10:44:57+00:00, cluster 0c745c5279)
-  - CVE-2026-130196 (first seen via Security Affairs at 2026-12-09T08:09:28+00:00, cluster b92177540d)
-  - CVE-2026-135353 (first seen via Security Affairs at 2026-12-09T08:09:28+00:00, cluster b92177540d)
-  - CVE-2026-136562 (first seen via Security Affairs at 2026-12-09T08:09:28+00:00, cluster b92177540d)
-  - CVE-2026-126124 (first seen via BleepingComputer at 2026-12-09T10:50:25+00:00, cluster 341f3e3d59)
-  - CVE-2026-126125 (first seen via BleepingComputer at 2026-12-09T10:50:25+00:00, cluster 341f3e3d59)
-  - CVE-2026-126126 (first seen via BleepingComputer at 2026-12-09T10:50:25+00:00, cluster 341f3e3d59)
-  - CVE-2026-126127 (first seen via BleepingComputer at 2026-12-09T10:50:25+00:00, cluster 341f3e3d59)
-  - CVE-2026-71412 (first seen via CERT Poland at 2026-12-08T13:55:00+00:00, cluster 5398526b20)
-  - CVE-2026-85259 (first seen via Help Net Security at 2026-12-09T12:50:53+00:00, cluster 6bcba7c697)
-  - CVE-2026-113585 (first seen via CERT Poland at 2026-12-04T10:55:00+00:00, cluster 39582a008b)
-  - CVE-2026-141248 (first seen via CERT Poland at 2026-12-08T12:55:00+00:00, cluster abb4896c71)
-  - CVE-2026-141251 (first seen via CERT Poland at 2026-12-08T12:55:00+00:00, cluster abb4896c71)
-  - CVE-2026-40554 (first seen via CERT Poland at 2026-12-08T10:55:00+00:00, cluster 26e991fa37)
-  - CVE-2026-40555 (first seen via CERT Poland at 2026-12-08T10:55:00+00:00, cluster 26e991fa37)
+- Novel cves: 0
 - Novel actors: 0
 - Novel products: 0
 
-### Velocity bursts (5)
+### Velocity bursts (4)
 - **Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware**
   - Cluster: 6bcba7c697
   - Sources in window: 3
@@ -1263,11 +1248,6 @@
   - Sources in window: 3
   - Window hours: 5.2
   - Cohort count: 3
-- **Ivanti warns of max-severity ITSM remote code execution flaw**
-  - Cluster: 341f3e3d59
-  - Sources in window: 3
-  - Window hours: 4.5
-  - Cohort count: 2
 
 ### Leading edge (0)
 
@@ -1289,22 +1269,28 @@
 - Pair: CVE-2026-20961 + Microsoft Entra (cluster 57a7d08831, first observation: True)
 
 ### Drift (1)
-- **ShinyHunters** (cluster c4332cd177)
+- **ShinyHunters** (cluster 52a6e5549f)
   - New industries: manufacturing_industrial
-  - New products: (none)
+  - New products: GitHub, Salesforce, Snowflake
   - Prior top industries: financial_services, government, healthcare
   - Prior top products: Android, Anthropic/Claude, OpenAI/ChatGPT
 
-### Persistence (9)
-- actor_attribution: ShinyHunters (weeks observed: 13, cluster c4332cd177)
+### Persistence (15)
+- actor_attribution: ShinyHunters (weeks observed: 14, cluster 52a6e5549f)
 - cve_ids: CVE-2026-123007 (weeks observed: 4, cluster e6d3825450)
 - cve_ids: CVE-2026-123633 (weeks observed: 4, cluster e6d3825450)
+- cve_ids: CVE-2026-123634 (weeks observed: 4, cluster e6d3825450)
 - cve_ids: CVE-2026-114938 (weeks observed: 4, cluster c59b1aff7a)
 - cve_ids: CVE-2026-119618 (weeks observed: 4, cluster 25779ecf76)
 - cve_ids: CVE-2026-20362 (weeks observed: 4, cluster efaeb0549c)
-- cve_ids: CVE-2026-123634 (weeks observed: 3, cluster e6d3825450)
+- cve_ids: CVE-2026-113425 (weeks observed: 3, cluster e6d3825450)
+- cve_ids: CVE-2026-121810 (weeks observed: 3, cluster e6d3825450)
+- cve_ids: CVE-2026-120705 (weeks observed: 3, cluster 3edf338593)
+- cve_ids: CVE-2026-129243 (weeks observed: 3, cluster 3edf338593)
+- cve_ids: CVE-2026-132165 (weeks observed: 3, cluster 3edf338593)
+- cve_ids: CVE-2026-136716 (weeks observed: 3, cluster 3edf338593)
+- cve_ids: CVE-2026-111357 (weeks observed: 3, cluster 341f3e3d59)
 - cve_ids: CVE-2026-129448 (weeks observed: 3, cluster 25779ecf76)
-- cve_ids: CVE-2026-90436 (weeks observed: 3, cluster 25779ecf76)
 
 ### Tier inversion (10)
 - **IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers**
@@ -1484,7 +1470,7 @@ Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 
 - Published: 2026-12-09T12:17:48+00:00
 - Link: https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/
 - Fetch status: ok
-- Member count: 8
+- Member count: 7
 - Corroborating source count: 5
 - Strong signals: CVE-2026-145705, Microsoft Windows
 
@@ -2164,61 +2150,6 @@ Home Breaking News Hacking Security Microsoft December Patch Tuesday fixes 1,329
   - Link: https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
   - Summary: Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.
 
-### Cluster c4332cd177 — score 21
-
-- Title: Ransom & Dark Web Issues Week 2, December 2026
-- Source: ASEC Blog - AhnLab (threat_research_primary)
-- Published: 2026-12-08T15:00:00+00:00
-- Link: https://asec.ahnlab.com/en/97033/
-- Fetch status: ok
-- Member count: 3
-- Corroborating source count: 3
-- Strong signals: ShinyHunters
-
-#### Cluster taxonomy (union across members)
-- threat_categories: data_breach, ransomware_extortion, supply_chain
-- actor_attribution: ShinyHunters
-- affected_industries: healthcare, manufacturing_industrial
-- content_type: news_report
-- confidence_tier: tier_1_primary_research, tier_2_operator
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion
-- actor_attribution: ShinyHunters
-- affected_industries: healthcare, manufacturing_industrial
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens’ Personal Data MetaEncrypter Claims Ransomware Attacks on Two South […]
-```
-
-#### Full body
-
-```
-ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens’ Personal Data MetaEncrypter Claims Ransomware Attacks on Two South Korean IT Companies Gain access to related IOCs and detailed analysis by subscribing to AhnLab TIP . For subscription details, click the banner below. Tags: DarkWeb DataBreach DataLeak DDW DeepWeb 랜섬웨어 데이터유출 데이터탈취 미국 개인정보 개인정보유출 개인정보탈취 보험 금융 대한민국 딥웹 다크웹 IT 자동차부품 이차전지 인공지능 일본 의료 제조 소프트웨어 Japan Leaked MetaEncrypter Ransom Ransomware Redwire ShinyHunters SouthKorea TheGentlemen USA
-```
-
-#### Corroborating sources (3)
-
-- **ASEC Blog - AhnLab** (threat_research_primary)
-  - Title: Ransom & Dark Web Issues Week 2, December 2026
-  - Published: 2026-12-08T15:00:00+00:00
-  - Link: https://asec.ahnlab.com/en/97033/
-  - Summary: ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens’ Personal Data MetaEncrypter Claims Ransomware Attacks on Two South […]
-- **Cyble** (ransomware_ecrime_financial_crime)
-  - Title: Decoding ShinyHunters: Separating the Real Operators from the Imposters
-  - Published: 2026-12-03T06:06:42+00:00
-  - Link: https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
-  - Summary: Executive Summary ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale data breaches and supply chain attacks. It is one of the most famous groups in 2026. In the past couple of months, several online personas have claimed to be the group, often accusing one another of being imposters. The confusion grew after the arrest of a member known as Rey and the shutdown of the group's Data Leak Site (DLS), a website used to pressure victims by naming them and publishing data after failed extortion attempts. New channels and forum accounts soon appeared under the pretence of ShinyHunters’. On November 23, 2026, a new DLS announced the group's return and rejected several imposters. Cyble Research and Intelligence Labs (CRIL) traced the accounts, digital keys, and infrastructure behind these claims. We assess the returning operation as the real ShinyHunters, and the SHINYCORP 2 and Espeon clusters as imposters. Background Since 2020
-- **Security Risk Advisors** (detection_response_operations)
-  - Title: 🚩 Cyble Separates Real ShinyHunters Operators From Two Imposter Clusters Relisting Old Breaches
-  - Published: 2026-12-04T21:07:47+00:00
-  - Link: https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/#new_tab
-  - Summary: Cyble separates the real ShinyHunters from two imposter crews recycling old breach data as new. The discriminator is cryptographic: verify the PGP key (822E, 89B3, CE51) before you treat an extortion demand as credible. #ThreatIntel #Extortion The post 🚩 Cyble Separates Real ShinyHunters Operators From Two Imposter Clusters Relisting Old Breaches appeared first on Security Risk Advisors .
-
 ### Cluster 341f3e3d59 — score 21
 
 - Title: Ivanti warns of max-severity ITSM remote code execution flaw
@@ -2226,7 +2157,7 @@ ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claim
 - Published: 2026-12-09T10:50:25+00:00
 - Link: https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
 - Fetch status: ok
-- Member count: 4
+- Member count: 5
 - Corroborating source count: 4
 - Strong signals: Ivanti
 
@@ -2271,16 +2202,72 @@ Ivanti warns of max-severity ITSM remote code execution flaw By Sergiu Gatlan De
   - Title: Ivanti security advisory (AV26-1242)
   - Published: 2026-12-08T19:06:37+00:00
   - Link: https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
+  - Published: 2026-12-09T14:23:45+00:00
+  - Link: https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
+  - Summary: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login
   - Published: 2026-12-09T06:22:09+00:00
   - Link: https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
   - Summary: Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities
-  - Published: 2026-12-09T09:11:10+00:00
-  - Link: https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/
-  - Summary: Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek .
+
+### Cluster 52a6e5549f — score 21
+
+- Title: Decoding ShinyHunters: Separating the Real Operators from the Imposters
+- Source: Cyble (ransomware_ecrime_financial_crime)
+- Published: 2026-12-03T06:06:42+00:00
+- Link: https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 3
+- Strong signals: ShinyHunters
+
+#### Cluster taxonomy (union across members)
+- threat_categories: credential_theft, data_breach, phishing_social_eng, ransomware_extortion, supply_chain
+- actor_attribution: ShinyHunters
+- affected_industries: healthcare, manufacturing_industrial
+- affected_products: GitHub, Salesforce, Snowflake
+- content_type: news_report
+- confidence_tier: tier_1_primary_research, tier_2_operator
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, supply_chain, phishing_social_eng, credential_theft, data_breach
+- actor_attribution: ShinyHunters
+- affected_products: Salesforce, GitHub, Snowflake
+- content_type: news_report
+- confidence_tier: tier_2_operator
+
+#### Summary
+
+```
+Executive Summary ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale data breaches and supply chain attacks. It is one of the most famous groups in 2026. In the past couple of months, several online personas have claimed to be the group, often accusing one another of being imposters. The confusion grew after the arrest of a member known as Rey and the shutdown of the group's Data Leak Site (DLS), a website used to pressure victims by naming them and publishing data after failed extortion attempts. New channels and forum accounts soon appeared under the pretence of ShinyHunters’. On November 23, 2026, a new DLS announced the group's return and rejected several imposters. Cyble Research and Intelligence Labs (CRIL) traced the accounts, digital keys, and infrastructure behind these claims. We assess the returning operation as the real ShinyHunters, and the SHINYCORP 2 and Espeon clusters as imposters. Background Since 2020
+```
+
+#### Full body
+
+```
+Executive Summary ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale data breaches and supply chain attacks. It is one of the most famous groups in 2026. In the past couple of months, several online personas have claimed to be the group, often accusing one another of being imposters. The confusion grew after the arrest of a member known as Rey and the shutdown of the group’s Data Leak Site (DLS), a website used to pressure victims by naming them and publishing data after failed extortion attempts. New channels and forum accounts soon appeared under the pretence of ShinyHunters’. On November 23, 2026, a new DLS announced the group’s return and rejected several imposters. Cyble Research and Intelligence Labs (CRIL) traced the accounts, digital keys, and infrastructure behind these claims. We assess the returning operation as the real ShinyHunters, and the SHINYCORP 2 and Espeon clusters as imposters. Background Since 2020, ShinyHunters has claimed responsibility and has been linked to several high-profile cyberattacks, including data breaches targeting Tokopedia, AT&T, and Ticketmaster; the 2024 theft of Snowflake customer data; and a 2025 voice-phishing campaign targeting Salesforce customers. In 2026, the group was also linked to attacks targeting Oracle PeopleSoft systems and the FBI. Sébastien Raoult (aka Sezyo ), an alleged former ShinyHunters member, was arrested in Morocco in May 2022 and subsequently extradited to the United States. In January 2024, he was sentenced to three years in prison and ordered to pay USD 5 million in restitution. Law enforcement action continued, and in June 2025, French police arrested four suspects linked to BreachForums, reportedly known as ShinyHunters , Hollow , Noct, and Depressed . On September 15, 2026, Dutch police arrested a 24-year-old Amsterdam man in an FBI-supported ShinyHunters investigation. Media reports identified him as Pepijn van der Stap (aka Umbreon ), previously convicted of data theft and extortion, and the FBI described the detainee as one of the group’s alleged leaders. By September 28, 2026, a ShinyHunters member known as Rey was in custody in Jordan, where law enforcement was operating on his access. Jordanian authorities arrested him on October 3, and he was cooperating with the FBI. On October 8, 2026, the FBI arrested Canadian cybersecurity executive Edward Dubrovsky in Pennsylvania on extortion conspiracy charges, in a case media reports have linked to the ShinyHunters investigation. Seyzo’s research outlines the group’s evolution: Period Activity 2019 Formed from a small circle within the French “Com” community 2020-2022 Credential stuffing, theft of exposed secrets, vulnerability exploitation, and phishing, with a shift to “pay or leak” extortion in 2021 2023-2025 BreachForums operations, Snowflake and Salesforce campaigns, voice phishing and abuse of Okta Single Sign-On (SSO) 2025-2026 Exploitation of flaws in SAP NetWeaver, Oracle E-Business Suite, Oracle PeopleSoft and Grav CMS. Sale of the group’s signing key and takeover of the DLS by an outside operator Evolution of the Modus Operandi Phase Initial Access Post-Access 2019-2022 Credential stuffing on GitHub, GitLab and Bitbucket; exposed .git folders, .env files, cloud storage and databases; exploitation of public-facing flaws; Sawfish phishing against GitHub users in 2020 Cloning private repositories, searching code for AWS keys and secrets, abusing AWS permissions and copying cloud data 2024 Snowflake logins stolen by infostealer malware or sourced from access brokers, used against accounts without Multi-Factor Authentication (MFA) Reconnaissance with the FROSTBITE tool, followed by bulk staging and download of data 2025 Voice phishing that led employees to authorize a modified Salesforce Data Loader app; abuse of OAuth tokens linked to Salesloft Drift and Gainsight Bulk export of Salesforce data and extortion 2025-2026 Calls paired with l
+```
+
+#### Corroborating sources (3)
+
+- **Cyble** (ransomware_ecrime_financial_crime)
+  - Title: Decoding ShinyHunters: Separating the Real Operators from the Imposters
+  - Published: 2026-12-03T06:06:42+00:00
+  - Link: https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/
+  - Summary: Executive Summary ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale data breaches and supply chain attacks. It is one of the most famous groups in 2026. In the past couple of months, several online personas have claimed to be the group, often accusing one another of being imposters. The confusion grew after the arrest of a member known as Rey and the shutdown of the group's Data Leak Site (DLS), a website used to pressure victims by naming them and publishing data after failed extortion attempts. New channels and forum accounts soon appeared under the pretence of ShinyHunters’. On November 23, 2026, a new DLS announced the group's return and rejected several imposters. Cyble Research and Intelligence Labs (CRIL) traced the accounts, digital keys, and infrastructure behind these claims. We assess the returning operation as the real ShinyHunters, and the SHINYCORP 2 and Espeon clusters as imposters. Background Since 2020
+- **ASEC Blog - AhnLab** (threat_research_primary)
+  - Title: Ransom & Dark Web Issues Week 2, December 2026
+  - Published: 2026-12-08T15:00:00+00:00
+  - Link: https://asec.ahnlab.com/en/97033/
+  - Summary: ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens’ Personal Data MetaEncrypter Claims Ransomware Attacks on Two South […]
+- **Security Risk Advisors** (detection_response_operations)
+  - Title: 🚩 Cyble Separates Real ShinyHunters Operators From Two Imposter Clusters Relisting Old Breaches
+  - Published: 2026-12-04T21:07:47+00:00
+  - Link: https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/#new_tab
+  - Summary: Cyble separates the real ShinyHunters from two imposter crews recycling old breach data as new. The discriminator is cryptographic: verify the PGP key (822E, 89B3, CE51) before you treat an extortion demand as credible. #ThreatIntel #Extortion The post 🚩 Cyble Separates Real ShinyHunters Operators From Two Imposter Clusters Relisting Old Breaches appeared first on Security Risk Advisors .
 
 ### Cluster c59b1aff7a — score 20
 
@@ -2336,51 +2323,6 @@ ICS Advisory Siemens Desigo CC, Siveillance Control Release Date December 08, 20
   - Published: 2026-12-04T17:26:31+00:00
   - Link: https://isc.sans.edu/diary/rss/33576
   - Summary: About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.
-
-### Cluster 5398526b20 — score 19
-
-- Title: Vulnerability in Natec Octopus 2 software
-- Source: CERT Poland (government_authoritative)
-- Published: 2026-12-08T13:55:00+00:00
-- Link: https://cert.pl/en/posts/2026/12/CVE-2026-71412/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-71412
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-71412
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-71412
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Summary
-
-```
-Cleartext Transmission of Sensitive Information vulnerability (CVE-2026-71412) has been found in Natec Octopus 2 software.
-```
-
-#### Full body
-
-```
-Vulnerability in Natec Octopus 2 software 08 December 2026 | CERT Polska | #vulnerability , #warning , #cve CVE ID CVE-2026-71412 Publication date 08 December 2026 Vendor Natec Product Octopus 2 Vulnerable versions all versions Vulnerability type (CWE) Cleartext Transmission of Sensitive Information ( CWE-319 ) Report source Report to CERT Polska Description CERT Polska has received a report about vulnerability in Natec Octopus 2 software and participated in coordination of its disclosure. The vulnerability CVE-2026-71412 : The proprietary 2.4G radio protocol used by the Natec Octopus 2 wireless keyboard and mouse set lacks encryption and authentication for communication between the keyboard and the USB receiver. An unauthenticated attacker within radio range (a few meters) can intercept keystrokes transmitted in cleartext, including sensitive data such as passwords, and (after obtaining the device identifier from the intercepted transmission) inject arbitrary keystrokes, which can lead to execution of arbitrary commands with the privileges of the logged-in user. This product is no longer available for sale and it is impossible to update it. Credits We thank Artur ÅÄ cki for the responsible vulnerability report. More about the coordinated vulnerability disclosure process at CERT Polska can be found at https://cert.pl/en/cvd/ .
-```
-
-#### Corroborating sources (1)
-
-- **CERT Poland** (government_authoritative)
-  - Title: Vulnerability in Natec Octopus 2 software
-  - Published: 2026-12-08T13:55:00+00:00
-  - Link: https://cert.pl/en/posts/2026/12/CVE-2026-71412/
-  - Summary: Cleartext Transmission of Sensitive Information vulnerability (CVE-2026-71412) has been found in Natec Octopus 2 software.
 
 ### Cluster c00d32730e — score 19
 
@@ -2520,6 +2462,51 @@ Sinisa Markovic , Managing Editor, Help Net Security December 9, 2026 Share Hack
   - Published: 2026-12-04T14:43:37+00:00
   - Link: https://socket.dev/blog/automated-remediation-prs?utm_medium=feed
   - Summary: Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.
+
+### Cluster 5398526b20 — score 18
+
+- Title: Vulnerability in Natec Octopus 2 software
+- Source: CERT Poland (government_authoritative)
+- Published: 2026-12-08T13:55:00+00:00
+- Link: https://cert.pl/en/posts/2026/12/CVE-2026-71412/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-71412
+
+#### Cluster taxonomy (union across members)
+- threat_categories: vulnerability_disclosure
+- cve_ids: CVE-2026-71412
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
+- cve_ids: CVE-2026-71412
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Summary
+
+```
+Cleartext Transmission of Sensitive Information vulnerability (CVE-2026-71412) has been found in Natec Octopus 2 software.
+```
+
+#### Full body
+
+```
+Vulnerability in Natec Octopus 2 software 08 December 2026 | CERT Polska | #vulnerability , #warning , #cve CVE ID CVE-2026-71412 Publication date 08 December 2026 Vendor Natec Product Octopus 2 Vulnerable versions all versions Vulnerability type (CWE) Cleartext Transmission of Sensitive Information ( CWE-319 ) Report source Report to CERT Polska Description CERT Polska has received a report about vulnerability in Natec Octopus 2 software and participated in coordination of its disclosure. The vulnerability CVE-2026-71412 : The proprietary 2.4G radio protocol used by the Natec Octopus 2 wireless keyboard and mouse set lacks encryption and authentication for communication between the keyboard and the USB receiver. An unauthenticated attacker within radio range (a few meters) can intercept keystrokes transmitted in cleartext, including sensitive data such as passwords, and (after obtaining the device identifier from the intercepted transmission) inject arbitrary keystrokes, which can lead to execution of arbitrary commands with the privileges of the logged-in user. This product is no longer available for sale and it is impossible to update it. Credits We thank Artur ÅÄ cki for the responsible vulnerability report. More about the coordinated vulnerability disclosure process at CERT Polska can be found at https://cert.pl/en/cvd/ .
+```
+
+#### Corroborating sources (1)
+
+- **CERT Poland** (government_authoritative)
+  - Title: Vulnerability in Natec Octopus 2 software
+  - Published: 2026-12-08T13:55:00+00:00
+  - Link: https://cert.pl/en/posts/2026/12/CVE-2026-71412/
+  - Summary: Cleartext Transmission of Sensitive Information vulnerability (CVE-2026-71412) has been found in Natec Octopus 2 software.
 
 ### Cluster 39582a008b — score 18
 
@@ -4623,58 +4610,6 @@ AI vulnerability discovery pushed CVE disclosures past 100,000 in 2026. Here is 
   - Published: 2026-12-08T18:52:22+00:00
   - Link: https://cyber.gc.ca/en/alerts-advisories/qualcomm-security-advisory-av26-1241
 
-### Cluster 257c28dd38 — score 14
-
-- Title: [Control systems] Hitachi security advisory (AV26-1238)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-08T14:41:24+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238
-- Fetch status: not_attempted
-- Member count: 2
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: [Control systems] Hitachi security advisory (AV26-1238)
-  - Published: 2026-12-08T14:41:24+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1238
-
-### Cluster 4e7c8c0cd0 — score 14
-
-- Title: TeamViewer security advisory (AV26-1237)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-08T14:21:41+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237
-- Fetch status: not_attempted
-- Member count: 2
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: TeamViewer security advisory (AV26-1237)
-  - Published: 2026-12-08T14:21:41+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/teamviewer-security-advisory-av26-1237
-
 ### Cluster abb4896c71 — score 14
 
 - Title: Vulnerabilities in SDMC NME5410_MESH router software
@@ -4855,3 +4790,77 @@ View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 
   - Published: 2026-12-08T12:00:00+00:00
   - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
   - Summary: View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1|<=13.5.4, vers:RTU500_series_CMU_Firmware/>=13.6.1|<=13.6.3, vers:RTU500_series_CMU_Firmware/>=13.7.1|<=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/>=13.8.1|<=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/>=12.7.1|<=12.7.8, 13.8.2, 12.7.9, 13.9.2, 13.8.3 (CVE-2026-118370, CVE-2026-77214, CVE-2026-14569, CVE-2026-13137, CVE-2026-86143, CVE-2026-86139, CVE-2026-102633, CVE-2026-41080, CVE-2026-72522, CVE-2026-45186, CVE-2026-117610, CVE-2026-115506, CVE-2026-86138, CVE-2026-66046, CVE-2026-113351, CVE-2026-10765,
+
+### Cluster e79d60da46 — score 14
+
+- Title: CEFALY Connected
+- Source: CISA Advisories (government_authoritative)
+- Published: 2026-12-08T12:00:00+00:00
+- Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-3414
+
+#### Cluster taxonomy (union across members)
+- affected_industries: critical_infrastructure, healthcare
+- cve_ids: CVE-2026-3414
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- affected_industries: healthcare, critical_infrastructure
+- cve_ids: CVE-2026-3414
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Summary
+
+```
+View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app. Read More 1 Affected Product CEFALY Connected vers:all/* Product Status: known_affected Remediations Vendor fix CEFALY has initiated a field action and distributed
+```
+
+#### Corroborating sources (1)
+
+- **CISA Advisories** (government_authoritative)
+  - Title: CEFALY Connected
+  - Published: 2026-12-08T12:00:00+00:00
+  - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+  - Summary: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app. Read More 1 Affected Product CEFALY Connected vers:all/* Product Status: known_affected Remediations Vendor fix CEFALY has initiated a field action and distributed
+
+### Cluster b890778327 — score 14
+
+- Title: Siemens Mendix Runtime
+- Source: CISA Advisories (government_authoritative)
+- Published: 2026-12-08T12:00:00+00:00
+- Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-135278
+
+#### Cluster taxonomy (union across members)
+- affected_industries: critical_infrastructure, manufacturing_industrial
+- cve_ids: CVE-2026-135278
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- affected_industries: critical_infrastructure, manufacturing_industrial
+- cve_ids: CVE-2026-135278
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Summary
+
+```
+View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:intdot/<11.17.0 (CVE-2026-135278) Mendix Runtime V11.12 vers:intdot/<11.12.9 (CVE-2026-135278) Mendix Runtime V11.6 vers:all/* (CVE-2026-135278) Mendix Runtime V9 vers:intdot/<9.24.45 (CVE-2026-135278) CVSS Vendor Equipment v3 5.4 Siemens Mendix Runtime V10 1 Vulnerability Insufficient Session Expiration Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deploy
+```
+
+#### Corroborating sources (1)
+
+- **CISA Advisories** (government_authoritative)
+  - Title: Siemens Mendix Runtime
+  - Published: 2026-12-08T12:00:00+00:00
+  - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
+  - Summary: View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens Mendix Runtime are affected: Mendix Runtime V10 vers:all/* (CVE-2026-135278) Mendix Runtime V11 vers:intdot/<11.17.0 (CVE-2026-135278) Mendix Runtime V11.12 vers:intdot/<11.12.9 (CVE-2026-135278) Mendix Runtime V11.6 vers:all/* (CVE-2026-135278) Mendix Runtime V9 vers:intdot/<9.24.45 (CVE-2026-135278) CVSS Vendor Equipment v3 5.4 Siemens Mendix Runtime V10 1 Vulnerability Insufficient Session Expiration Background Critical Infrastructure Sectors: Critical Manufacturing, Energy Countries/Areas Deploy
