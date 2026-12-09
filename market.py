@@ -41,6 +41,8 @@ from urllib.parse import quote_plus
 
 import yaml
 
+import compete_intel as CI
+
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
 NOW = datetime.now(timezone.utc)
@@ -637,6 +639,7 @@ def build_stories(items, matchers):
     for st in stories:
         if st["type"] == "acquisition" and st.get("acquirer") and st.get("target"):
             announced.setdefault(st["acquirer"], st)
+            announced.setdefault(st["target"], st)  # a Form 425 can be filed by either side of the deal
     for st in list(stories):
         if st["type"] == "acquisition" and not st.get("target"):
             who = st.get("acquirer") or st.get("primary")
@@ -652,7 +655,8 @@ def build_stories(items, matchers):
         s["summary"] = lead.get("summary", "")[:420]
         s["first_seen"] = s["items"][0].get("published") or NOW.isoformat()
         s["last_seen"] = s["items"][-1].get("published") or NOW.isoformat()
-        s["sources"] = [{"source": i["source"], "title": i["title"], "link": i["link"], "published": i.get("published")}
+        s["sources"] = [{"source": i["source"], "title": i["title"], "link": i["link"], "published": i.get("published"),
+                         **({"form": "425"} if "425" in (i.get("edgar_items") or []) else {})}
                         for i in s["items"]][:8]
         s["source_count"] = len({i["source"] for i in s["items"]})
         s.pop("_tok", None)
@@ -1041,76 +1045,91 @@ LENSES = {
         "seller": "{v} now sells {seg} too. Expect it bundled into renewals. Lead with integration time, roadmap risk, and what happens to {t} customers' contracts.",
         "customer": "If you run {t}, ask for its roadmap and support terms in writing. If you run {v}, ask whether {seg} will be included or charged as an add-on.",
         "marketing": "{v} will tell a platform story about {seg}. Counter with proof of depth: outcomes, benchmarks and time-to-value, not feature lists.",
+        "partner": "Partners of {t} need to know where they stand under {v}: program terms, margins and deal registration can change at close.",
     },
     "tuck_in": {
         "seller": "{v} is filling a gap in {seg}. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
         "customer": "A tuck-in usually takes 2–4 quarters to integrate. Do not let it delay a decision you need today.",
         "marketing": "Expect {v} launch messaging around {seg} within a quarter. Get comparison content out first.",
+        "partner": "Partners selling {seg} should ask whether {v} will route the new product through existing partners or sell it direct.",
     },
     "acquired": {
         "seller": "{v} customers are now in play: ownership changes create renewal uncertainty. Reach out before the acquirer does.",
         "customer": "Check change-of-control terms, price-protection and the product's support commitment.",
         "marketing": "Speak to {v} customers directly: continuity, migration help and no forced bundling.",
+        "partner": "Partners carrying {v} should get program and margin terms confirmed before renewals come up.",
     },
     "ai_push": {
         "seller": "{v} will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
         "customer": "Ask {v} for measured outcomes (time saved, accuracy) from live customers, plus how data is used for training.",
         "marketing": "AI claims are everywhere; differentiate on evidence, governance and what your AI is allowed to do on its own.",
+        "partner": "Partners can package deployment and governance services around it. Check whether {v} pays for that work.",
     },
     "launch": {
         "seller": "New {v} capability in {seg}. Check availability, packaging and price before you treat it as a real competitor.",
         "customer": "Ask whether it is generally available, included in your current license, and supported in your region.",
         "marketing": "Map it against your messaging for {seg}. If it overlaps, publish the honest comparison before the analysts do.",
+        "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives.",
     },
     "ecosystem": {
         "seller": "Partnerships change who gets invited to the deal. Find out which side owns the customer relationship.",
         "customer": "Integrations announced are not integrations shipped. Ask for a reference customer using it.",
         "marketing": "Look for a joint story you can match with your own partners, or a gap the partnership leaves open.",
+        "partner": "The partnership decides who gets the referral. Make sure you're registered with both sides.",
     },
     "numbers": {
         "seller": "Pressure on numbers means pressure on deals: expect aggressive discounting from {v} near quarter end.",
         "customer": "Quarter-end is leverage. Time renewals and multi-year terms with {v}'s fiscal calendar.",
         "marketing": "The market narrative on {v} has shifted. Use analyst and press framing, not your own spin.",
+        "partner": "Pressure on {v}'s numbers usually means richer partner incentives near quarter end. Time deal registrations to it.",
     },
     "numbers_up": {
         "seller": "{v} has momentum and money to spend. Expect confident pricing and more bundling; compete on outcomes, not discounts.",
         "customer": "A strong {v} quarter means investment is likely to continue. It also means less pressure on them to discount.",
         "marketing": "{v} will amplify the win. Don't argue with the numbers; reframe the comparison around your strengths.",
+        "partner": "{v} has budget to spend on partners. Expect bigger market development funds and co-sell pushes.",
     },
     "numbers_down": {
         "seller": "Pressure on {v}'s stock or guidance means pressure on deals: expect aggressive discounting near quarter end.",
         "customer": "Quarter-end is leverage. Time renewals and multi-year terms with {v}'s fiscal calendar.",
         "marketing": "The market narrative on {v} has shifted. Use analyst and press framing, not your own spin.",
+        "partner": "Pressure on {v}'s numbers usually means richer partner incentives near quarter end. Time deal registrations to it.",
     },
     "leadership": {
         "seller": "New leaders re-plan territories and pricing. Expect changes to {v}'s go-to-market within two quarters.",
         "customer": "Ask your {v} account team what changes, and lock any promised terms into the contract.",
         "marketing": "Watch the new leader's first public messages; they signal the next year's positioning.",
+        "partner": "New leaders often rework partner programs. Get current incentives and terms in writing.",
     },
     "restructuring": {
         "seller": "Cuts at {v} can mean thinner support and slower roadmaps. Ask prospects how support has been lately.",
         "customer": "Confirm your {v} support team and named contacts are unchanged; ask about roadmap commitments.",
         "marketing": "Do not gloat. Lead with stability and investment in your own customer success.",
+        "partner": "Partners may be asked to pick up support and services {v} is cutting back. Price that work properly.",
     },
     "funding": {
         "seller": "Freshly funded challengers buy deals. Expect aggressive pricing and free proofs of concept from {v}.",
         "customer": "Well-funded startups can be great partners. Ask about runway, references and exit risk.",
         "marketing": "New money buys share of voice. Expect {v} at every event and in every analyst briefing this quarter.",
+        "partner": "Funded challengers recruit partners with rich margins and free licenses. Weigh that against staying power.",
     },
     "pricing": {
         "seller": "{v} changed how it sells. Reprice your comparison and find the customers it just made more expensive.",
         "customer": "New packaging can raise or lower your bill. Model your actual usage before renewal.",
         "marketing": "Pricing moves get attention fast. Clarify your own packaging so buyers can compare like for like.",
+        "partner": "Repricing changes partner margins. Recalculate before quoting.",
     },
     "channel": {
         "seller": "{v} is courting partners. Check which MSSPs and resellers in your territory now carry it.",
         "customer": "If you buy through a provider, ask which vendors they recommend and why.",
         "marketing": "Partner marketing is now a front. Arm your partners with co-branded content and incentives.",
+        "partner": "{v} is recruiting partners in your space. Compare its terms with your current programs.",
     },
     "public": {
         "seller": "{v} is moving on public sector. Check its authorizations (FedRAMP level, IL) against your deals.",
         "customer": "Verify authorization scope and data residency, not just the announcement.",
         "marketing": "Public-sector proof is a trust signal. Publish your own certifications and case studies.",
+        "partner": "Public-sector authorizations open contract vehicles for partners. Check which vehicles carry {v}.",
     },
 }
 
@@ -1118,6 +1137,7 @@ THEME_SHIFT_LENS = {
     "seller": "Expect {seg} to come up in every competitive deal. Get your proof points and references ready.",
     "customer": "When several vendors push into {seg} at once, prices fall and claims rise. Demand proof before consolidating.",
     "marketing": "{seg} is getting crowded. Differentiate on evidence and outcomes; claims alone will blur together.",
+    "partner": "Customers will want help sorting {seg} claims. Assessments and bake-off services sell well in a crowded segment.",
 }
 
 
@@ -1148,7 +1168,12 @@ def lens_text(play, vendor, seg, target, headline):
     return {k: v.format(v=vendor, seg=seg or "this segment", t=target or "the acquired product", head=headline) for k, v in tpl.items()}
 
 
-def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk):
+def themes_of(text):
+    low = text.lower()
+    return [k for k, (_, pats) in THEMES.items() if any(re.search(p, low) for p in pats)][:3]
+
+
+def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, signals=(), catalysts=()):
     comp = cfg.get("compete") or {}
     bench = list(comp.get("bench") or [])
     home = comp.get("home") or ""
@@ -1180,6 +1205,9 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk):
 
     moves, vendors = [], []
     theme_vendors = defaultdict(set)
+    cutL = (NOW - timedelta(days=ldays)).isoformat()
+    sigs = [g for g in signals if g["vendor"] in bench and (g.get("date") or "") >= cutL]
+    used_sig = set()
     for v in bench:
         mine = [s for s in recent if involved(s, v)]
         vt = []
@@ -1189,19 +1217,65 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk):
             seg = THEMES[seg_key][0] if seg_key in THEMES else ""
             if play in ("expand", "tuck_in", "launch", "ai_push", "ecosystem") and seg_key:
                 theme_vendors[seg_key].add(v)
+            # A first-party signal about the same event wins: it carries the detail the news summary drops.
+            twin = next((g for g in sigs if g["vendor"] == v and g["id"] not in used_sig and CI.same_event(g["title"], s["headline"])
+                         and abs(((parse_dt(g["date"]) or NOW) - (parse_dt(s["first_seen"]) or NOW)).days) <= 4), None)
+            sig = twin or (CI.analyze(s["headline"], s.get("summary", ""), v, s["first_seen"], kind="news") if s["type"] not in ("acquisition", "earnings", "stock", "funding", "people", "layoffs") else None)
+            if twin:
+                used_sig.add(twin["id"])
+            lens = lens_text(play, v, seg, s.get("target"), s["headline"])
             m = {"vendor": v, "story_id": s["id"], "play": play, "play_label": PLAY_LABELS[play], "type_label": s["type_label"],
+                 "group": "deal" if s["type"] == "acquisition" else "numbers" if play.startswith("numbers") or s["type"] == "funding" else "news",
                  "headline": s["headline"], "link": (s["sources"][0] if s["sources"] else {}).get("link"),
                  "source": (s["sources"][0] if s["sources"] else {}).get("source"), "date": s["first_seen"], "theme": seg,
-                 "amount": fmt_musd(s.get("amount_musd")), "lens": lens_text(play, v, seg, s.get("target"), s["headline"])}
+                 "amount": fmt_musd(s.get("amount_musd")), "lens": lens, "first_party": False, "weight": 2.0}
+            if sig and (sig["group"] != "product" or play in ("launch", "ai_push")):
+                # signal detail (stage, dates, pairing, four answers) replaces the generic play framing
+                m.update({k: sig.get(k) for k in ("stage", "effective_date", "effective_label", "pair", "rival_product", "tags", "answers", "weight")})
+                m.update({"play": sig["subtype"], "play_label": sig["subtype_label"], "group": sig["group"], "lens": sig["lens"]})
+                if play == "ai_push" and sig["group"] == "product":
+                    m["lens"] = {**sig["lens"], "seller": LENSES["ai_push"]["seller"].format(v=CI.disp(v))}
+                if twin:
+                    m.update({"first_party": True, "first_party_link": twin["link"], "first_party_source": twin["source"]})
+            if s["type"] == "acquisition":
+                f425 = [x for x in s.get("sources", []) if x.get("form") == "425"]
+                m["answers"] = {"changed": f"{s['headline']}{' (' + fmt_musd(s.get('amount_musd')) + ')' if s.get('amount_musd') else ''}.",
+                                "who": None, "buy": None,
+                                "next": CI.check_next("stated_plans", {"vendor": v}, "") if f425 else
+                                "Track regulatory review and the close date, and map the target's customers in your accounts."}
+                if f425:
+                    m["followups"] = [{"date": x.get("published"), "label": "Form 425: management's stated plans", "link": x.get("link")} for x in f425][:3]
+                    m["tags"] = ["Form 425 on file"]
+            elif "answers" not in m:
+                m["answers"] = {"changed": CI.what_changed(s["headline"], s.get("summary", ""), []), "who": None, "buy": None,
+                                "next": "Check the primary source for dates, packaging and who it applies to."}
             moves.append(m); vt.append(m)
+        # first-party signals with no matching news story
+        for g in sigs:
+            if g["vendor"] != v or g["id"] in used_sig:
+                continue
+            used_sig.add(g["id"])
+            th = themes_of(g["title"] + " " + g.get("summary", ""))
+            if g["group"] in ("product", "switch") and th:
+                theme_vendors[th[0]].add(v)
+            m = {"vendor": v, "signal_id": g["id"], "play": g["subtype"], "play_label": g["subtype_label"], "type_label": g["group_label"],
+                 "group": g["group"], "headline": g["title"], "link": g["link"], "source": g["source"], "date": g["date"],
+                 "theme": THEMES[th[0]][0] if th else "", "amount": None, "lens": g["lens"], "first_party": g.get("first_party", False),
+                 **{k: g.get(k) for k in ("stage", "effective_date", "effective_label", "pair", "rival_product", "tags", "answers", "weight")}}
+            moves.append(m); vt.append(m)
+        vt.sort(key=lambda m: m["date"] or "", reverse=True)
         themes_c = Counter(th for s in mine for th in s.get("themes", []) if th != "platform")
         risk = next((r for r in headline_risk if r["name"] == v), None)
         co = by_name.get(v, {})
+        groups = Counter(m["group"] for m in vt)
         vendors.append({
-            "name": v, "ticker": co.get("ticker"), "segment": co.get("segment"), "home": v == home,
-            "moves": len(mine), "moves_7d": sum(1 for s in wk if involved(s, v)), "moves_prev_7d": sum(1 for s in prev if involved(s, v)),
-            "plays": dict(Counter(m["play_label"] for m in vt)), "themes": [THEMES[k][0] for k, _ in themes_c.most_common(3)],
-            "latest": vt[:3], "research": research[v], "research_7d": research7[v],
+            "name": v, "display": CI.disp(v), "ticker": co.get("ticker"), "segment": co.get("segment"), "home": v == home,
+            "moves": len(vt), "moves_7d": sum(1 for m in vt if (m["date"] or "") >= (NOW - timedelta(days=mdays)).isoformat()),
+            "moves_prev_7d": sum(1 for m in vt if (NOW - timedelta(days=2 * mdays)).isoformat() <= (m["date"] or "") < (NOW - timedelta(days=mdays)).isoformat()),
+            "plays": dict(Counter(m["play_label"] for m in vt)), "groups": dict(groups),
+            "distribution": sum(groups.get(k, 0) for k in ("buy", "sell", "adoption")),
+            "themes": [THEMES[k][0] for k, _ in themes_c.most_common(3)],
+            "latest": sorted(vt, key=lambda m: (m.get("weight", 2), m["date"] or ""), reverse=True)[:3], "research": research[v], "research_7d": research7[v],
             "voice_pct": round(100 * research[v] / total_research), "risk": risk["stories"] if risk else 0,
             "risk_urgent": risk["urgent"] if risk else 0, "quote": quotes.get(co.get("ticker") or ""),
         })
@@ -1231,14 +1305,16 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk):
                        "body": f"{v} made {n} {'acquisition' if n == 1 else 'acquisitions'} in the last {ldays} days; the bench made {sum(acq.values())} in total.",
                        "lens": {"seller": f"Map {v}'s acquired products against your accounts: those customers face integration change.",
                                 "customer": f"If you depend on a product {v} bought, ask now about roadmap, pricing and support continuity.",
-                                "marketing": f"{v} is selling consolidation. Your story should be about outcomes per dollar, not product count."}})
+                                "marketing": f"{v} is selling consolidation. Your story should be about outcomes per dollar, not product count.",
+                                "partner": f"Partners of the companies {v} bought should confirm program terms and deal registration before close."}})
     loud = max(vendors, key=lambda x: x["research"], default=None)
     if loud and loud["research"]:
         shifts.append({"stat": f"{loud['voice_pct']}%", "stat_label": "of bench research output", "headline": f"{loud['name']} owns the research conversation",
                        "body": f"{loud['name']} published {loud['research']} research posts in {ldays} days, the most on the bench.",
                        "lens": {"seller": f"Prospects read {loud['name']} research. Know its latest findings before your call.",
                                 "customer": "Vendor research is marketing too. Weigh it against independent sources.",
-                                "marketing": f"Share of voice is earned with research. Match {loud['name']}'s cadence or out-specialize it in one area."}})
+                                "marketing": f"Share of voice is earned with research. Match {loud['name']}'s cadence or out-specialize it in one area.",
+                                "partner": f"Customers read {loud['name']} research too. Partners can turn it into briefings and assessments."}})
     risky = [vd for vd in vendors if vd["risk_urgent"]]
     if risky:
         r = max(risky, key=lambda x: x["risk_urgent"])
@@ -1246,10 +1322,18 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk):
                        "body": f"{r['risk']} threat stories this week name {r['name']} products; {r['risk_urgent']} are flagged actively exploited or zero-day.",
                        "lens": {"seller": "Customers will ask about it. Stick to facts and patch guidance; fear-based selling backfires.",
                                 "customer": "Check exposure and patch status first; vendor choice is a later conversation.",
-                                "marketing": "Do not exploit a competitor's incident. Publish neutral, useful guidance instead."}})
+                                "marketing": "Do not exploit a competitor's incident. Publish neutral, useful guidance instead.",
+                                "partner": "Customers will want help checking exposure. Offer the assessment, not the pitch."}})
 
+    today = NOW.date().isoformat()
+    upcoming = sorted([m for m in moves if (m.get("effective_date") or "") >= today], key=lambda m: m["effective_date"])[:12]
+    cats = [{**c, "vendors_display": [CI.disp(x) for x in c.get("vendors", [])]} for c in catalysts if (c.get("date") or "") >= cutL]
+    cats.sort(key=lambda c: c["date"] or "", reverse=True)
     return {"bench": vendors, "home": home, "matrix": matrix, "shifts": shifts,
-            "moves": sorted(moves, key=lambda m: m["date"], reverse=True)[:120], "play_labels": PLAY_LABELS}
+            "moves": sorted(moves, key=lambda m: m["date"] or "", reverse=True)[:200], "play_labels": PLAY_LABELS,
+            "groups": CI.GROUPS, "upcoming": upcoming, "catalysts": cats[:8],
+            "intake": {"signals": len(sigs), "first_party_sources": len([x for x in (comp.get("sources") or []) if x.get("vendor")]),
+                       "news_queries": len([x for x in (comp.get("sources") or []) if x.get("google_news")])}}
 
 
 # ---------------------------------------------------------------------------
@@ -1259,6 +1343,7 @@ def main():
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--seed", help="JSON list of extra items for testing")
     ap.add_argument("--out", default=str(DOCS / "market.json"))
+    ap.add_argument("--compete-seed", help="JSON list of compete intake items for testing")
     args = ap.parse_args()
 
     cfg = yaml.safe_load((ROOT / "market_feeds.yaml").read_text())
@@ -1289,6 +1374,15 @@ def main():
             quotes = cached["data"]  # keep yesterday's tape rather than an empty one
     status.update(edgar_status)
     status.update(q_status)
+    ci_items, ci_status = CI.fetch_intake({**cfg, "_ua": UA}, args.offline)
+    # Market news and investor-relations releases also feed Compete (distribution, adoption, switching, catalysts)
+    for it in rss_items:
+        ir = (it.get("via") or "").startswith("IR: ")
+        ci_items.append({"title": it["title"], "summary": it.get("summary", ""), "link": it.get("link", ""), "published": it.get("published"),
+                         "source": it.get("source"), "vendor": it["via"][4:] if ir else None, "kind": "ir" if ir else "news", "first_party": ir})
+    if args.compete_seed:
+        ci_items += json.loads(Path(args.compete_seed).read_text())
+    status.update(ci_status)
 
     # The CTI feed already carries commercial items it hides from CTI views.
     cti_items = [{"title": i.get("title", ""), "link": i.get("link", ""), "source": i.get("source", ""), "via": "CTI feed",
@@ -1317,12 +1411,16 @@ def main():
     elif cached:
         ledger["quotes"] = cached
     all_stories = list(ledger["stories"].values())
+    bench = list((cfg.get("compete") or {}).get("bench") or [])
+    new_sigs, new_cats = CI.build_signals(ci_items, bench, lambda t: find_companies(t, matchers))
+    all_sigs, all_cats = CI.merge_signal_ledger(ledger, new_sigs, new_cats, int(cfg.get("ledger_days", 120)))
 
     desk = build_desk(all_stories, cfg, quotes, feed, watch, matchers)
-    desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk["headline_risk"])
+    desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk["headline_risk"], all_sigs, all_cats)
     desk["source_status"] = [{"name": k, **v} for k, v in status.items()]
     desk["inputs"] = {"rss_items": len(rss_items), "edgar_items": len(edgar_items), "cti_items_scanned": len(cti_items),
-                      "seed_items": len(seed), "pool": len(pool), "stories_this_run": len(stories), "ledger_stories": len(all_stories)}
+                      "seed_items": len(seed), "pool": len(pool), "stories_this_run": len(stories), "ledger_stories": len(all_stories),
+                      "compete_items": len(ci_items), "compete_signals_this_run": len(new_sigs), "compete_signals_ledger": len(all_sigs)}
 
     Path(args.out).write_text(json.dumps(desk, indent=1))
     state_path.write_text(json.dumps(ledger))

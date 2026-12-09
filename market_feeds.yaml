@@ -98,6 +98,36 @@ compete:
   home: ""
   bench: [Microsoft, CrowdStrike, Palo Alto Networks, Alphabet, Zscaler, Fortinet, Cisco, SentinelOne,
           Okta, Cloudflare, CyberArk, Akamai, F5, Proofpoint, Rapid7, Amazon, Wiz, Check Point]
+  # Compete intake: first-party product docs, partner programs and marketplaces (vendor set = attributed to it),
+  # plus news queries for distribution signals (vendor taken from the bench names in the headline).
+  # kind: release_notes | vendor_blog | partner_program | marketplace | news.  split: entries hold several dated items.
+  # include: keep only entries matching this pattern (for broad feeds).
+  sources:
+    - {name: "Google SecOps release notes", vendor: Alphabet, product: Google SecOps, kind: release_notes, split: true,
+       url: "https://docs.cloud.google.com/feeds/chronicle-security-operations-release-notes.xml"}
+    - {name: "Google Cloud security blog", vendor: Alphabet, kind: vendor_blog,
+       url: "https://cloudblog.withgoogle.com/products/identity-security/rss/"}
+    - {name: "Microsoft Sentinel blog", vendor: Microsoft, product: Microsoft Sentinel, kind: vendor_blog,
+       url: "https://aka.ms/MTC/RSS-Board-Footer?board.id=MicrosoftSentinelBlog"}
+    - {name: "Microsoft Defender XDR blog", vendor: Microsoft, product: Microsoft Defender XDR, kind: vendor_blog,
+       url: "https://aka.ms/MTC/RSS-Board-Footer?board.id=MicrosoftThreatProtectionBlog"}
+    - {name: "AWS Partner Network blog", vendor: Amazon, kind: partner_program,
+       url: "https://aws.amazon.com/blogs/apn/feed/",
+       include: "secur|partner central|marketplace|market development|\\bmdf\\b|co-?sell|demand center|mssp|competenc|private offer"}
+    - {name: "AWS Marketplace blog", vendor: Amazon, kind: marketplace, url: "https://aws.amazon.com/blogs/awsmarketplace/feed/",
+       include: "secur|private offer|channel|partner|procure|agent"}
+    - {name: "AWS What's New", vendor: Amazon, kind: release_notes, url: "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+       include: "security hub|guardduty|inspector|macie|detective|security lake|iam\\b|identity center|\\bwaf\\b|shield|network firewall|verified access|kms|secrets manager|marketplace|partner central"}
+    - {name: "Wiz blog", vendor: Wiz, kind: vendor_blog, url: "https://www.wiz.io/feed/rss.xml"}
+    - {name: "Cloudflare changelog", vendor: Cloudflare, kind: release_notes, url: "https://developers.cloudflare.com/changelog/rss/index.xml",
+       include: "zero trust|access\\b|gateway|\\bwaf\\b|api shield|ddos|bot management|email security|casb|\\bdlp\\b|magic (wan|firewall|transit)|turnstile|security center|cloudflare one"}
+    - {name: "Cloudflare blog", vendor: Cloudflare, kind: vendor_blog, url: "https://blog.cloudflare.com/rss/"}
+    # distribution and adoption news (vendor = bench names in the headline)
+    - {name: "Marketplace sales news", kind: news, google_news: '"Marketplace" (sales OR "private offer" OR transactable) (CrowdStrike OR "Palo Alto Networks" OR Zscaler OR Okta OR Wiz OR SentinelOne OR Fortinet OR Cloudflare)'}
+    - {name: "Partner program news", kind: news, google_news: '("partner program" OR "co-sell" OR MSSP OR "market development funds") (Microsoft OR AWS OR Google OR CrowdStrike OR "Palo Alto Networks" OR Zscaler OR Fortinet) security'}
+    - {name: "Public-sector authorization news", kind: news, google_news: '(FedRAMP OR "IL5" OR "contract award") (CrowdStrike OR "Palo Alto Networks" OR Zscaler OR Okta OR Wiz OR Cloudflare OR Fortinet OR SentinelOne)'}
+    - {name: "Customer win news", kind: news, google_news: '(selects OR "standardizes on" OR chooses) (CrowdStrike OR "Palo Alto Networks" OR Zscaler OR Okta OR Wiz OR SentinelOne) security'}
+    - {name: "Industry catalyst news", kind: news, google_news: '("joint statement" OR "industry coalition" OR "publicly back") (Microsoft OR Google OR Amazon OR Cloudflare) security'}
 
 # ------------------------------------------------------------
 # WATCHLIST — companies the desk recognizes in headlines.

@@ -108,6 +108,8 @@
     },
     "compete-bench": () => { const el = $(".bench"); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); },
     "compete-moves": () => { const el = $("#all-moves"); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); },
+    "compete-dist": () => { state.cg = "dist"; viewCompete(); const el = $("#vendor-panel"); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); },
+    "compete-upcoming": () => { const el = $("#upcoming"); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); },
   };
   function runTile(act) {
     if (act.startsWith("vendor:")) { state.vendor = act.slice(7); viewCompete(); const el = $("#vendor-panel"); el && el.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
@@ -798,64 +800,99 @@
   }
 
   /* ------------------------------------------------------------------ 06 compete bench */
-  const LENS_LABEL = { seller: "Seller", customer: "Customer", marketing: "Marketing" };
+  const LENS_LABEL = { seller: "Seller", customer: "Customer", marketing: "Marketing", partner: "Partner" };
+  const CGROUPS = [["all", "All moves"], ["dist", "Distribution"], ["buy", "New way to buy"], ["sell", "New way to sell or deliver"], ["switch", "New reason to switch or act"],
+    ["adoption", "Evidence of adoption"], ["product", "Product"], ["corp", "Deals & numbers"]];
+  const inGroup = (m, g) => g === "all" ? true : g === "corp" ? ["deal", "numbers", "news"].includes(m.group || "news") : g === "dist" ? ["buy", "sell", "adoption"].includes(m.group) : m.group === g;
+  const vName = (n) => ({ Alphabet: "Google", Amazon: "AWS" })[n] || n;
+  const QA = [["changed", "What changed"], ["who", "Who can sell or deliver"], ["buy", "How customers buy"], ["next", "Check next"]];
+  function moveTags(m) {
+    const t = [];
+    if (m.group && m.group !== "news" && (M.compete.groups || {})[m.group]) t.push(`<span class="tag">${esc(M.compete.groups[m.group])}</span>`);
+    t.push(`<span class="tag cy">${esc(m.play_label)}</span>`);
+    if (m.effective_date) t.push(`<span class="tag hot" title="Date given by the source">${esc(m.effective_label || "Effective")} ${esc(fmtDay(m.effective_date))}</span>`);
+    if (m.pair) t.push(`<span class="tag pair">${esc(m.pair)}</span>`);
+    if (m.first_party) t.push(`<span class="tag fp" title="From the vendor's own release notes, blog, partner program or investor relations">First-party</span>`);
+    (m.tags || []).forEach((x) => t.push(`<span class="tag">${esc(x)}</span>`));
+    return t.join("");
+  }
+  function moveCard(m, lens) {
+    const a = m.answers;
+    return `<div class="mv"><div class="mvh"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time>${moveTags(m)}${m.amount ? `<span class="mono" style="color:var(--ink);font-size:12px">${esc(m.amount)}</span>` : ""}</div>
+      <a href="${esc(safe(m.first_party_link || m.link))}" ${ext}>${esc(m.headline)}</a><span class="mono" style="color:var(--t3);font-size:12px"> · ${esc(m.first_party_source || m.source || "")}</span>
+      ${a ? `<dl class="qa">${QA.map(([k, l]) => `<div><dt>${l}</dt><dd class="${a[k] ? "" : "ns"}">${esc(a[k] || "Not stated in the source.")}</dd></div>`).join("")}</dl>` : ""}
+      ${(m.followups || []).length ? `<div class="fu">${m.followups.map((f) => `<a href="${esc(safe(f.link))}" ${ext}>${esc(f.label)}</a><time>${esc(fmtTime(f.date, { month: "short", day: "numeric" }))}</time>`).join("")}</div>` : ""}
+      <p class="take"><b>${LENS_LABEL[lens].toUpperCase()}</b>${esc((m.lens || {})[lens] || (m.lens || {}).seller || "")}</p></div>`;
+  }
   function viewCompete() {
     const v = $("#v-compete");
     const C = M && M.compete;
     if (!C || !C.bench.length) { v.innerHTML = head("06", "Compete", "Compete Bench", "Competitor data appears after the next pipeline run."); return; }
-    const lens = state.lens || "seller";
-    const moves = C.moves.filter((m) => inWin(m.date));
+    const lens = state.lens || "seller", cg = state.cg || "all";
+    const allMoves = C.moves.filter((m) => inWin(m.date));
+    const moves = allMoves.filter((m) => inGroup(m, cg));
     const mc = {}; moves.forEach((m) => mc[m.vendor] = (mc[m.vendor] || 0) + 1);
     const bench = C.bench.map((b) => ({ ...b, moves: mc[b.name] || 0 }));
     const vend = bench.find((b) => b.name === state.vendor) || bench.slice().sort((a, b) => b.moves - a.moves)[0];
     const active = bench.filter((b) => b.moves).length;
-    const top = bench.slice().sort((a, b) => b.moves - a.moves)[0];
-    const loud = C.bench.slice().sort((a, b) => b.research - a.research)[0];
+    const dist = allMoves.filter((m) => inGroup(m, "dist")).length;
+    const upcoming = (C.upcoming || []);
+    const cats = (C.catalysts || []).filter((c) => inWin(c.date));
     const lensBar = `<div class="chips lens" role="tablist" aria-label="Lens">${Object.entries(LENS_LABEL).map(([k, l]) => `<button class="chip ${lens === k ? "on" : ""}" data-lens="${k}">${l} lens</button>`).join("")}</div>`;
+    const gBar = `<div class="chips" aria-label="Signal type">${CGROUPS.map(([k, l]) => { const n = allMoves.filter((m) => inGroup(m, k)).length; return `<button class="chip ${cg === k ? "on" : ""}" data-cg="${k}" ${n || k === "all" ? "" : "disabled"}>${l} <span class="n">${n}</span></button>`; }).join("")}</div>`;
     const mx = Math.max(1, ...C.matrix.rows.flatMap((r) => Object.values(r.cells)));
+    const intake = C.intake || {};
     v.innerHTML = head("06", "Compete", "Compete Bench",
-      `${C.bench.length} competitors tracked across deals, launches, partnerships, earnings, leadership, pricing and channel moves, plus the research they publish. Switch the lens to read every move as a seller, a customer, or a marketer.`,
-      `<span>Showing the last ${winLabel()}</span><span>${plural(moves.length, "competitor move")}</span>`) + `
+      `${C.bench.length} competitors tracked through their own release notes, partner programs, marketplaces, filings and investor relations, plus news coverage. Each move answers what changed, who can sell or deliver it, how customers buy it, and what to check next. Switch the lens to read it as a seller, customer, marketer or partner.`,
+      `<span>Showing the last ${winLabel()}</span><span>${plural(allMoves.length, "competitor move")}</span>${intake.first_party_sources ? `<span>${intake.first_party_sources} first-party sources</span>` : ""}`) + `
       <div class="wrap">
-        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:20px">${lensBar}<button class="btn" id="copy-bc">Copy ${esc(vend.name)} battlecard</button></div>
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px">${lensBar}<button class="btn" id="copy-bc">Copy ${esc(vName(vend.name))} battlecard</button></div>
+        <div style="margin-bottom:20px">${gBar}</div>
         <div class="tiles" style="margin-bottom:24px">
           ${tile("users", "Active competitors", `${active}/${bench.length}`, `made a move · last ${winLabel()}`, "", "compete-bench")}
-          ${tile("target", "Moves logged", moves.length, `last ${winLabel()}`, "", "compete-moves")}
-          ${tile("rocket", "Most active", esc(top.moves ? top.name : "—"), top.moves ? plural(top.moves, "move") : "no moves in window", "", top.moves ? `vendor:${top.name}` : "")}
-          ${tile("mic", "Loudest researcher", esc(loud.name), `${loud.voice_pct}% share of voice (30 days)`, "", `vendor:${loud.name}`)}
+          ${tile("target", "Moves logged", moves.length, cg === "all" ? `last ${winLabel()}` : `${CGROUPS.find((x) => x[0] === cg)[1].toLowerCase()} · last ${winLabel()}`, "", "compete-moves")}
+          ${tile("rocket", "Distribution moves", dist, "new ways to buy, sell or deliver, and adoption", "", "compete-dist")}
+          ${tile("clock", "Dated changes ahead", upcoming.length, upcoming[0] ? `next: ${fmtDay(upcoming[0].effective_date)} · ${vName(upcoming[0].vendor)}` : "none announced", upcoming.length ? "down" : "", "compete-upcoming")}
         </div>
+        ${upcoming.length ? `<div class="panel" id="upcoming"><div class="ptitle"><span class="pill">Dated changes</span>Rollouts, deadlines and end dates the sources give<small>${LENS_LABEL[lens]} lens</small></div>
+          <div class="zebra">${upcoming.map((m) => `<div class="lrow"><time>${esc(fmtDay(m.effective_date))}</time><div class="lst"><b style="color:var(--ink);font-size:13.5px">${esc(vName(m.vendor))}</b><span class="best">${esc(m.effective_label || m.play_label)}</span></div>
+            <div><a href="${esc(safe(m.first_party_link || m.link))}" ${ext}>${esc(m.headline)}</a><div class="lm"><span>${esc((m.answers || {}).next || "")}</span></div><div class="lm"><span><b class="swl">${LENS_LABEL[lens].toUpperCase()}</b> ${esc((m.lens || {})[lens] || "")}</span></div></div></div>`).join("")}</div></div>` : ""}
         ${C.shifts.length ? `<div class="panel"><div class="ptitle"><span class="pill">Market shifts</span>How the field is moving<small>${LENS_LABEL[lens]} lens · last 30 days</small></div>
-          ${briefRows(C.shifts.map((x) => ({ stat: x.stat, sl: x.stat_label, h: x.headline, b: x.body, sw: x.lens[lens], swl: LENS_LABEL[lens].toUpperCase() })))}</div>` : ""}
+          ${briefRows(C.shifts.map((x) => ({ stat: x.stat, sl: x.stat_label, h: x.headline, b: x.body, sw: x.lens[lens] || x.lens.seller, swl: LENS_LABEL[lens].toUpperCase() })))}</div>` : ""}
+        ${cats.length ? `<div class="panel"><div class="ptitle"><span class="pill">Catalysts</span>Changes several bench vendors are backing at once<small>${LENS_LABEL[lens]} lens</small></div>
+          ${briefRows(cats.map((c) => ({ stat: String(c.vendors.length), sl: `bench vendors: ${c.vendors_display.join(", ")}`, h: c.title, b: `${c.answers.changed} Check next: ${c.answers.next}`, sw: c.lens[lens] || c.lens.seller, swl: LENS_LABEL[lens].toUpperCase() })))}</div>` : ""}
         <div class="panel"><div class="ptitle"><span class="pill">Bench</span>Competitors<small>click a vendor for its moves</small></div>
           <div class="bench">${bench.map((b) => `<button class="vcard ${b.name === vend.name ? "sel" : ""} ${b.home ? "home" : ""}" data-v="${esc(b.name)}">
-            <div class="vh"><b>${esc(b.name)}</b>${b.ticker ? `<span class="mono">${esc(b.ticker)}${b.quote && b.quote.d5 != null ? ` <i class="${cls(b.quote.d5)}">${sign(b.quote.d5, 1)}%</i>` : ""}</span>` : ""}</div>
-            <div class="vs"><div><b>${b.moves}</b><span>moves</span></div><div><b>${b.research}</b><span>research</span></div><div><b class="${b.risk_urgent ? "down" : ""}">${b.risk}</b><span>threat news</span></div></div>
-            <div class="vt">${esc(b.themes.slice(0, 2).join(" · ") || "No moves logged this window")}</div></button>`).join("")}</div></div>
-        <div class="panel" id="vendor-panel"><div class="ptitle"><span class="pill">${esc(vend.name)}</span>Moves &amp; what they mean<small>${LENS_LABEL[lens]} lens</small></div>
-          ${moves.some((m) => m.vendor === vend.name) ? `<div class="zebra">${moves.filter((m) => m.vendor === vend.name).map((m) => `
-            <div class="mv"><div class="mvh"><span class="tag cy">${esc(m.play_label)}</span><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time>${m.theme ? `<span class="mono" style="color:var(--t3);font-size:12px">${esc(m.theme)}</span>` : ""}${m.amount ? `<span class="mono" style="color:var(--ink);font-size:12px">${esc(m.amount)}</span>` : ""}</div>
-            <a href="${esc(safe(m.link))}" ${ext}>${esc(m.headline)}</a>${m.source ? `<span class="mono" style="color:var(--t3);font-size:12px"> · ${esc(m.source)}</span>` : ""}
-            <p class="take"><b>${LENS_LABEL[lens].toUpperCase()}</b>${esc(m.lens[lens])}</p></div>`).join("")}</div>`
-            : `<div class="empty">No ${esc(vend.name)} moves in the window. It published ${plural(vend.research, "research post")}${vend.risk ? ` and was named in ${plural(vend.risk, "threat story")}` : ""}.</div>`}
-          ${Object.keys(vend.plays).length ? `<div class="meta" style="margin-top:12px">${Object.entries(vend.plays).map(([k, n]) => `<span>${esc(k)} ${n}</span>`).join("")}</div>` : ""}
+            <div class="vh"><b>${esc(vName(b.name))}</b>${b.ticker ? `<span class="mono">${esc(b.ticker)}${b.quote && b.quote.d5 != null ? ` <i class="${cls(b.quote.d5)}">${sign(b.quote.d5, 1)}%</i>` : ""}</span>` : ""}</div>
+            <div class="vs"><div><b>${b.moves}</b><span>moves</span></div><div><b>${allMoves.filter((m) => m.vendor === b.name && inGroup(m, "dist")).length}</b><span>distribution</span></div><div><b class="${b.risk_urgent ? "down" : ""}">${b.risk}</b><span>threat news</span></div></div>
+            <div class="vt">${esc(b.themes.slice(0, 2).join(" · ") || (b.moves ? "" : "No moves logged this window"))}</div></button>`).join("")}</div></div>
+        <div class="panel" id="vendor-panel"><div class="ptitle"><span class="pill">${esc(vName(vend.name))}</span>Moves, newest first<small>${LENS_LABEL[lens]} lens</small></div>
+          ${moves.some((m) => m.vendor === vend.name) ? `<div class="zebra">${moves.filter((m) => m.vendor === vend.name).map((m) => moveCard(m, lens)).join("")}</div>`
+            : `<div class="empty">No ${esc(vName(vend.name))} moves${cg === "all" ? "" : " of this type"} in the window. It published ${plural(vend.research, "research post")}${vend.risk ? ` and was named in ${plural(vend.risk, "threat story")}` : ""}.</div>`}
         </div>
         <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Matrix</span>Where competitors are showing up<small>stories per segment, last ${M.lookback_days} days</small></div>
           <table class="t heat"><thead><tr><th>Vendor</th>${C.matrix.themes.map((t) => `<th class="n">${esc(t.label)}</th>`).join("")}</tr></thead><tbody>
-          ${C.matrix.rows.map((r) => `<tr class="${r.home ? "home" : ""}"><td><b style="color:var(--ink)">${esc(r.name)}</b></td>${C.matrix.themes.map((t) => { const n = r.cells[t.key] || 0; return `<td class="n"><span class="cell" style="background:rgba(95,208,255,${n ? 0.12 + 0.6 * n / mx : 0})">${n || "·"}</span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
+          ${C.matrix.rows.map((r) => `<tr class="${r.home ? "home" : ""}"><td><b style="color:var(--ink)">${esc(vName(r.name))}</b></td>${C.matrix.themes.map((t) => { const n = r.cells[t.key] || 0; return `<td class="n"><span class="cell" style="background:rgba(95,208,255,${n ? 0.12 + 0.6 * n / mx : 0})">${n || "·"}</span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
         <div class="panel" id="all-moves"><div class="ptitle"><span class="pill">Feed</span>All competitor moves<small>newest first</small></div>
-          <div class="zebra">${moves.slice(0, 60).map((m) => `<div class="lrow"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time><div class="lst"><b style="color:var(--ink);font-size:13.5px">${esc(m.vendor)}</b><span class="best">${esc(m.play_label)}</span></div>
-            <div><a href="${esc(safe(m.link))}" ${ext}>${esc(m.headline)}</a><div class="lm"><span>${esc(m.lens[lens])}</span></div></div></div>`).join("")}</div></div>
+          <div class="zebra">${moves.slice(0, 80).map((m) => `<div class="lrow"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time><div class="lst"><b style="color:var(--ink);font-size:13.5px">${esc(vName(m.vendor))}</b><span class="best">${esc(m.play_label)}</span></div>
+            <div><a href="${esc(safe(m.first_party_link || m.link))}" ${ext}>${esc(m.headline)}</a>${m.effective_date || m.pair || m.first_party ? `<div class="mvh" style="margin:6px 0 0">${m.effective_date ? `<span class="tag hot">${esc(m.effective_label || "Effective")} ${esc(fmtDay(m.effective_date))}</span>` : ""}${m.pair ? `<span class="tag pair">${esc(m.pair)}</span>` : ""}${m.first_party ? `<span class="tag fp">First-party</span>` : ""}</div>` : ""}
+            <div class="lm"><span>${esc((m.answers || {}).next ? `Check next: ${m.answers.next}` : ((m.lens || {})[lens] || ""))}</span></div></div></div>`).join("") || `<div class="empty">No moves of this type in the window.</div>`}</div></div>
       </div>`;
     $$("[data-lens]", v).forEach((b) => b.onclick = () => { state.lens = b.dataset.lens; viewCompete(); });
+    $$("[data-cg]", v).forEach((b) => b.onclick = () => { state.cg = b.dataset.cg; viewCompete(); });
     $$(".vcard", v).forEach((b) => b.onclick = () => { state.vendor = b.dataset.v; viewCompete(); });
     $("#copy-bc").onclick = () => copy(battlecard(vend, { ...C, moves }, lens));
   }
   function battlecard(b, C, lens) {
     const mv = C.moves.filter((m) => m.vendor === b.name);
-    let t = `BATTLECARD — ${b.name}${b.ticker ? ` (${b.ticker})` : ""} — ${LENS_LABEL[lens]} lens — last ${winLabel()}\n`;
-    t += `Moves: ${b.moves} · Research posts: ${b.research} (${b.voice_pct}% of bench) · Threat-story mentions this week: ${b.risk}${b.risk_urgent ? ` (${b.risk_urgent} exploited/zero-day)` : ""}\n`;
+    let t = `BATTLECARD — ${vName(b.name)}${b.ticker ? ` (${b.ticker})` : ""} — ${LENS_LABEL[lens]} lens — last ${winLabel()}\n`;
+    t += `Moves: ${mv.length} · Research posts: ${b.research} (${b.voice_pct}% of bench) · Threat-story mentions this week: ${b.risk}${b.risk_urgent ? ` (${b.risk_urgent} exploited/zero-day)` : ""}\n`;
     if (b.themes.length) t += `Showing up in: ${b.themes.join(", ")}\n`;
-    mv.forEach((m) => { t += `\n• ${m.play_label} — ${m.headline}${m.amount ? ` (${m.amount})` : ""}\n  ${m.link || ""}\n  ${LENS_LABEL[lens]}: ${m.lens[lens]}\n`; });
+    mv.forEach((m) => {
+      t += `\n• ${m.play_label}${m.effective_date ? ` · ${m.effective_label || "Effective"} ${fmtDay(m.effective_date)}` : ""}${m.pair ? ` · ${m.pair}` : ""} — ${m.headline}${m.amount ? ` (${m.amount})` : ""}\n  ${m.first_party_link || m.link || ""}\n`;
+      if (m.answers) QA.forEach(([k, l]) => { t += `  ${l}: ${m.answers[k] || "Not stated in the source."}\n`; });
+      t += `  ${LENS_LABEL[lens]}: ${(m.lens || {})[lens] || ""}\n`;
+    });
     if (!mv.length) t += "\nNo logged moves in the window.\n";
     return t;
   }
@@ -1016,10 +1053,14 @@
   }
   function competeCsv() {
     const C = M && M.compete; if (!C) return toCsv([["Note", () => "No competitor data yet"]], [{}]);
+    const A = (k) => (m) => (m.answers || {})[k] || "", L = (k) => (m) => (m.lens || {})[k] || "";
     return toCsv([
-      ["Date (ET)", (m) => fmtTime(m.date, { year: "numeric", month: "2-digit", day: "2-digit" })], ["Vendor", (m) => m.vendor], ["Move", (m) => m.play_label],
-      ["Segment", (m) => m.theme], ["Amount", (m) => m.amount || ""], ["Headline", (m) => m.headline], ["Source", (m) => m.source || ""], ["Link", (m) => m.link || ""],
-      ["Seller lens", (m) => m.lens.seller], ["Customer lens", (m) => m.lens.customer], ["Marketing lens", (m) => m.lens.marketing],
+      ["Date (ET)", (m) => fmtTime(m.date, { year: "numeric", month: "2-digit", day: "2-digit" })], ["Vendor", (m) => vName(m.vendor)],
+      ["Signal type", (m) => (C.groups || {})[m.group] || ""], ["Move", (m) => m.play_label], ["Effective date", (m) => m.effective_date || ""], ["Date meaning", (m) => m.effective_label || ""],
+      ["Cross-platform", (m) => m.pair || ""], ["First-party", (m) => m.first_party ? "yes" : "no"], ["Segment", (m) => m.theme], ["Amount", (m) => m.amount || ""],
+      ["Headline", (m) => m.headline], ["Source", (m) => m.first_party_source || m.source || ""], ["Link", (m) => m.first_party_link || m.link || ""],
+      ["What changed", A("changed")], ["Who can sell or deliver", A("who")], ["How customers buy", A("buy")], ["Check next", A("next")],
+      ["Seller lens", L("seller")], ["Customer lens", L("customer")], ["Marketing lens", L("marketing")], ["Partner lens", L("partner")],
     ], C.moves.filter((m) => inWin(m.date)));
   }
 
@@ -1070,8 +1111,8 @@ ${kr.length ? `<h2>Added to CISA KEV</h2><table><thead><tr><th>CVE</th><th>Vendo
 ${M ? `<h2>Market: deals &amp; funding</h2>${deals.length ? `<table><thead><tr><th>Date</th><th>Story</th><th>Parties</th><th>Value</th></tr></thead><tbody>${deals.map((x) => `<tr><td class="n">${e(d(x.first_seen))}</td><td><a class="t" href="${e(safe((x.sources[0] || {}).link))}">${e(x.headline)}</a><div class="sm">${e(x.type_label)} · ${x.sources.slice(0, 2).map((y) => e(y.source)).join(", ")}</div></td><td>${e(x.acquirer && x.target ? `${x.acquirer} → ${x.target}` : x.primary || "")}</td><td class="n">${x.amount_musd ? money(x.amount_musd) : "undisclosed"}</td></tr>`).join("")}</tbody></table>` : "<p>No deals in this window.</p>"}
 <h2>Market: earnings &amp; stocks</h2>${earn.length ? `<table><thead><tr><th>Date</th><th>Company</th><th>Story</th><th>Growth</th><th>Guidance</th><th>Shares</th></tr></thead><tbody>${earn.map((x) => `<tr><td class="n">${e(d(x.first_seen))}</td><td>${e(x.primary || "Sector")}</td><td><a href="${e(safe((x.sources[0] || {}).link))}">${e(x.headline)}</a></td><td class="n">${x.growth_pct != null ? `+${x.growth_pct}%` : "—"}</td><td>${e(x.guidance || "—")}</td><td class="n">${x.move_pct != null ? `${sign(x.move_pct)}%` : "—"}</td></tr>`).join("")}</tbody></table>` : "<p>No earnings stories in this window.</p>"}
 <h2>Segment rundown</h2>${M.segment.blocks.map((b) => `<div class="blk"><div class="sm">${e(b.slot)} · ${b.seconds}s · ${e(b.type)}</div><div class="chy">${e(b.chyron)}</div>${b.on_screen.length ? `<div class="sm">${b.on_screen.map((o) => `${e(o.label)}: <b>${e(o.value)}</b>`).join(" · ")}</div>` : ""}${b.talking_points.length ? `<ul>${b.talking_points.map((t) => `<li>${e(t)}</li>`).join("")}</ul>` : ""}</div>`).join("")}` : ""}
-${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><div><div class="s">${e(x.stat)}</div><div class="sl">${e(x.stat_label)}</div></div><div><h3>${e(x.headline)}</h3><p>${e(x.body)}</p><div class="sw"><b>SELLER</b>${e(x.lens.seller)}</div><div class="sw"><b>CUSTOMER</b>${e(x.lens.customer)}</div><div class="sw"><b>MARKETING</b>${e(x.lens.marketing)}</div></div></div>`).join("")}
-<h2>Compete: competitor moves</h2>${moves.length ? `<table><thead><tr><th>Date</th><th>Vendor</th><th>Move</th><th>Story</th></tr></thead><tbody>${moves.map((m) => `<tr><td class="n">${e(d(m.date))}</td><td>${e(m.vendor)}</td><td>${e(m.play_label)}</td><td><a href="${e(safe(m.link))}">${e(m.headline)}</a><div class="sm">${e(m.lens[state.lens || "seller"])}</div></td></tr>`).join("")}</tbody></table>` : "<p>No competitor moves in this window.</p>"}` : ""}
+${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><div><div class="s">${e(x.stat)}</div><div class="sl">${e(x.stat_label)}</div></div><div><h3>${e(x.headline)}</h3><p>${e(x.body)}</p><div class="sw"><b>SELLER</b>${e(x.lens.seller)}</div><div class="sw"><b>CUSTOMER</b>${e(x.lens.customer)}</div><div class="sw"><b>MARKETING</b>${e(x.lens.marketing)}</div>${x.lens.partner ? `<div class="sw"><b>PARTNER</b>${e(x.lens.partner)}</div>` : ""}</div></div>`).join("")}
+<h2>Compete: competitor moves</h2>${moves.length ? `<table><thead><tr><th>Date</th><th>Vendor</th><th>Move</th><th>Story</th></tr></thead><tbody>${moves.map((m) => `<tr><td class="n">${e(d(m.date))}</td><td>${e(vName(m.vendor))}</td><td>${e(m.play_label)}${m.effective_date ? `<div class="sm">${e(m.effective_label || "Effective")} ${e(fmtDay(m.effective_date))}</div>` : ""}</td><td><a href="${e(safe(m.first_party_link || m.link))}">${e(m.headline)}</a>${m.answers ? `<div class="sm"><b>What changed:</b> ${e(m.answers.changed)}</div><div class="sm"><b>Check next:</b> ${e(m.answers.next)}</div>` : ""}<div class="sm">${e((m.lens || {})[state.lens || "seller"] || "")}</div></td></tr>`).join("")}</tbody></table>` : "<p>No competitor moves in this window.</p>"}` : ""}
 <div class="foot">PHANTOMSignal rebuilds hourly from public sources. Rankings, classifications and talking points are generated by fixed rules from headlines, filings and feeds; verify against the linked sources before acting or going on air. Themes and forward signals cover the last 7 days; share of voice and market shifts cover the last 30 days.</div>
 </div></body></html>`;
   }
