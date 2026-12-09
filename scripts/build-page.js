@@ -2531,6 +2531,8 @@ function exportSiteData() {
     .sort((a, b) => (b.first_prioritized || "").localeCompare(a.first_prioritized || "") || (a.best_rank - b.best_rank));
   data.priority_keep_days = PRIORITY_KEEP_DAYS;
   fs.writeFileSync(path.join(__dirname, "../docs/site.json"), JSON.stringify(data));
+  // Tiny file for the README's live version badge (site.json is too large for badge services).
+  fs.writeFileSync(path.join(__dirname, "../docs/version.json"), JSON.stringify({ version: data.version || "unknown", generated_at: data.generated_at }) + "\n");
   return data;
 }
 const __siteData = exportSiteData();

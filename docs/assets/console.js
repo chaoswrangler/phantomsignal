@@ -925,7 +925,7 @@
     };
     const cveCell = (i) => { const c = i.primary_cve || i.cves[0]; return c ? `${cveName(c) ? `<b class="nm">${esc(cveName(c))}</b><br>` : ""}<span class="mono cve">${esc(c)}</span>${i.cves.length > 1 ? `<span class="sub"> +${i.cves.length - 1}</span>` : ""}` : `<span class="sub">—</span>`; };
     const inds = (i) => i.industries.filter((x) => x.key !== "cross_industry").map((x) => esc(x.label)).join(", ") || `<span class="sub">Cross-industry</span>`;
-    $("#feed-list").innerHTML = list.length ? `<div class="ftable-wrap"><table class="t ftable"><colgroup><col style="width:84px"><col><col style="width:112px"><col style="width:118px"><col style="width:118px"><col style="width:146px"><col style="width:150px"><col style="width:100px"><col style="width:78px"></colgroup><thead><tr>
+    $("#feed-list").innerHTML = list.length ? `<div class="ftable-wrap"><table class="t ftable"><thead><tr>
         ${th("when", "When")}${th("title", "Development")}${th("source", "Source")}${th("threat", "Threat")}${th("industry", "Industry")}<th>CVE</th>${th("exploit", "Exploitation")}${th("outlets", "Outlets", 1)}${th("score", "Score", 1)}
       </tr></thead><tbody>${sorted.slice(0, state.limit).map(({ lead: i, others }) => `<tr>
         <td class="f-when"><time datetime="${esc(i.published)}">${esc(fmtTime(i.published, { month: "short", day: "numeric" }))}<span class="sub">${esc(fmtTime(i.published, { hour: "numeric", minute: "2-digit" }))}</span></time></td>
@@ -1313,7 +1313,7 @@
       ${ticks.map((t) => `<line x1="${pad}" x2="${W - 12}" y1="${y(t)}" y2="${y(t)}" class="gl"/><text x="${pad - 6}" y="${y(t) + 4}" text-anchor="end">${usd(t)}</text>`).join("")}
       ${yrs.map((i) => `<text x="${x(i)}" y="${Hh - 6}" text-anchor="middle">Year ${Math.round((i + 1) / 12)}</text>`).join("")}
       <path d="${path(pr.cumCur)}" class="lc"/><path d="${path(pr.cumNew)}" class="ln"/>
-      ${be > 0 ? `<circle cx="${x(be)}" cy="${y(pr.cumNew[be])}" r="4" class="be"/><text x="${x(be) + 8}" y="${y(pr.cumNew[be]) - 8}" class="bet">Break-even, month ${be + 1}</text>` : ""}
+      ${be > 0 ? `<circle cx="${x(be)}" cy="${y(pr.cumNew[be])}" r="4" class="be"/><text x="${x(be) > W * 0.7 ? x(be) - 8 : x(be) + 8}" y="${y(pr.cumNew[be]) - 10}" text-anchor="${x(be) > W * 0.7 ? "end" : "start"}" class="bet">Break-even, month ${be + 1}</text>` : ""}
     </svg><div class="plegend"><span><i class="lc"></i>Current stack</span><span><i class="ln"></i>Scenario</span></div>`;
   }
   function sigList(sg) {
@@ -1345,7 +1345,7 @@
         </div>
         ${costChart(pr)}
         <table class="t pt"><thead><tr><th>Change</th><th class="n">Annual now</th><th class="n">Annual after</th><th class="n">Labor</th><th class="n">Dual running</th><th class="n">Exit fee</th><th class="n">Ops saved / yr</th><th class="n">Net, ${pr.H} yrs</th><th class="n">Payback</th></tr></thead><tbody>
-          ${pr.rows.map((r) => `<tr><td><b class="nm">${esc(r.c.segment)}</b><div class="sub">${esc(vName(r.cur.vendor || "—"))} → ${esc(vName(r.c.to))}${r.c.product ? ` (${esc(r.c.product)})` : ""}</div></td><td class="n">${usd(r.ca)}</td><td class="n">${usd(r.na)}</td><td class="n">${usd(r.labor)}</td><td class="n">${usd(r.dual)}</td><td class="n">${usd(r.exit)}</td><td class="n">${usd(r.ops)}</td><td class="n"><b class="${cls(r.net)}">${usd(r.net)}</b></td><td class="n">${r.payback == null ? "None" : `${Math.ceil(r.payback)} mo`}</td></tr>`).join("")}
+          ${pr.rows.map((r) => `<tr><td><b class="nm">${esc(r.c.segment)}</b><div class="sub">${esc(vName(r.cur.vendor || "—"))} → ${esc(vName(r.c.to))}${r.c.product ? ` (${esc(r.c.product)})` : ""}</div></td><td class="n" data-l="Annual now">${usd(r.ca)}</td><td class="n" data-l="Annual after">${usd(r.na)}</td><td class="n" data-l="Labor">${usd(r.labor)}</td><td class="n" data-l="Dual running">${usd(r.dual)}</td><td class="n" data-l="Exit fee">${usd(r.exit)}</td><td class="n" data-l="Ops saved / yr">${usd(r.ops)}</td><td class="n" data-l="Net"><b class="${cls(r.net)}">${usd(r.net)}</b></td><td class="n" data-l="Payback">${r.payback == null ? "None" : `${Math.ceil(r.payback)} mo`}</td></tr>`).join("")}
         </tbody></table>
         <div class="pshape"><div><span>Vendors</span><b>${pr.before.vendors} → ${pr.aft.vendors}</b></div><div><span>Largest vendor's share of spend</span><b>${esc(vName(pr.before.top))} ${pr.before.pct}% → ${esc(vName(pr.aft.top))} ${pr.aft.pct}%</b></div><div><span>Segments covered</span><b>${Object.keys(P.stack).filter((k) => P.stack[k] && P.stack[k].vendor).length} of ${(M.compete.profiles || { segments: [] }).segments.length || 11}</b></div></div>
         <p class="sub">How it's calculated: labor = migration hours × labor rate (${usd(pr.rate)}/hr); dual running = months running both products × the current annual cost ÷ 12; ops saved = your team's hours saved a year × the labor rate. Cost per employee divides the annual stack cost by total employees. One-time costs are spread over the dual-running months in the chart. Prices are yours to enter; the planner doesn't assume list prices.</p>
@@ -1380,18 +1380,17 @@
           ${f("horizon", "Horizon (years)", "number", 'min="1" max="5"', "How many years to compare.")}
           <label class="pf"><span>Security maturity</span><select data-org="maturity">${Object.entries(MATURITY).map(([k, [l]]) => `<option value="${k}" ${(P.org.maturity || "established") === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select><em>Drives the effort estimate: early programs take longer to migrate; mature ones with automation move faster.</em></label></div>
       </div>
-      <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Current stack</span>What you run today, by segment<small>leave a segment's vendor blank if you don't have one</small></div>
-        <table class="t pstack"><thead><tr><th>Segment</th><th>Vendor</th><th>Product</th><th class="n">Annual cost ($)</th><th>Renewal</th><th>Signals now</th></tr></thead><tbody>
-          ${segs.map((sg) => { const r = P.stack[sg] || {}; const sgn = vendorSignals(r.vendor);
-            return `<tr><td>${esc(sg)}</td><td>${vin(`data-st="${esc(sg)}" data-f="vendor"`, r.vendor)}</td><td><input data-st="${esc(sg)}" data-f="product" value="${esc(r.product || "")}"></td>
-              <td><input class="nin" type="number" min="0" step="1000" data-st="${esc(sg)}" data-f="cost" value="${esc(r.cost ?? "")}"></td><td><input type="date" data-st="${esc(sg)}" data-f="renewal" value="${esc(r.renewal || "")}"></td>
-              <td>${r.vendor ? (sgn.flags.length ? sgn.flags.map((x) => `<span class="tag ${/Exploited|KEV/.test(x.k) ? "hot" : ""}" title="${esc(x.t)}">${esc(x.k)}</span>`).join(" ") : `<span class="sub">None flagged</span>`) : ""}</td></tr>`; }).join("")}
-        </tbody></table></div>
-      <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Scenario</span>Changes you're considering<small>one row per segment you'd move</small></div>
-        <table class="t pchg"><thead><tr><th>Segment</th><th>Move to</th><th>Product</th><th class="n">New annual ($)</th><th class="n" title="Total one-time effort to deploy, migrate policies and cut over, across your staff and any partner">Migration hours</th><th class="n" title="Months you pay for both products while you cut over">Dual-run months</th><th class="n" title="Early-termination or exit fees on the current contract">Exit fee ($)</th><th class="n" title="Hours a year your security team saves running the new tool; negative means extra work">Ops hours saved / yr</th><th></th></tr></thead><tbody>
-          ${P.changes.map((c, i) => `<tr><td><select data-ch="${i}" data-f="segment">${opt(c.segment, segs)}</select></td><td>${vin(`data-ch="${i}" data-f="to"`, c.to)}</td><td><input data-ch="${i}" data-f="product" value="${esc(c.product || "")}"></td>
-            ${["cost", "hours", "dual", "exit", "opsSaved"].map((k) => `<td><input class="nin" type="number" data-ch="${i}" data-f="${k}" value="${esc(c[k] ?? "")}">${(k === "hours" || k === "dual") && c.segment ? `<div class="est">${c.auto !== false ? "estimated" : `<button class="lnk" data-reest="${i}">your figure · re-estimate</button>`}</div>` : ""}</td>`).join("")}<td><button class="btn sm" data-del="${i}" aria-label="Remove this change">Remove</button></td></tr>`).join("")}
-        </tbody></table>
+      <div class="panel"><div class="ptitle"><span class="pill">Current stack</span>What you run today, by segment<small>leave a segment's vendor blank if you don't have one</small></div>
+        <div class="sgrid sgh"><span>Segment</span><span>Vendor</span><span>Product</span><span>Annual cost ($)</span><span>Renewal</span><span>Signals now</span></div>
+        ${segs.map((sg) => { const r = P.stack[sg] || {}; const sgn = vendorSignals(r.vendor);
+          return `<div class="sgrid"><b class="sgl">${esc(sg)}</b><label><i>Vendor</i>${vin(`data-st="${esc(sg)}" data-f="vendor"`, r.vendor)}</label><label><i>Product</i><input data-st="${esc(sg)}" data-f="product" value="${esc(r.product || "")}"></label>
+            <label><i>Annual cost ($)</i><input class="nin" type="number" min="0" step="1000" data-st="${esc(sg)}" data-f="cost" value="${esc(r.cost ?? "")}"></label><label><i>Renewal</i><input type="date" data-st="${esc(sg)}" data-f="renewal" value="${esc(r.renewal || "")}"></label>
+            <div class="sgs">${r.vendor ? (sgn.flags.length ? sgn.flags.map((x) => `<span class="tag ${/Exploited|KEV/.test(x.k) ? "hot" : ""}" title="${esc(x.t)}">${esc(x.k)}</span>`).join(" ") : `<span class="sub">None flagged</span>`) : ""}</div></div>`; }).join("")}
+      </div>
+      <div class="panel"><div class="ptitle"><span class="pill">Scenario</span>Changes you're considering<small>one card per segment you'd move</small></div>
+        ${P.changes.map((c, i) => { const fld = (k, l, tip) => `<label title="${esc(tip)}"><i>${l}</i><input class="nin" type="number" data-ch="${i}" data-f="${k}" value="${esc(c[k] ?? "")}">${(k === "hours" || k === "dual") && c.segment ? `<span class="est">${c.auto !== false ? "estimated" : `<button class="lnk" data-reest="${i}">your figure · re-estimate</button>`}</span>` : ""}</label>`;
+          return `<div class="chg"><div class="chg-top"><label><i>Segment</i><select data-ch="${i}" data-f="segment">${opt(c.segment, segs)}</select></label><label><i>Move to</i>${vin(`data-ch="${i}" data-f="to"`, c.to)}</label><label class="wide"><i>Product</i><input data-ch="${i}" data-f="product" value="${esc(c.product || "")}"></label><button class="btn sm" data-del="${i}" aria-label="Remove this change">Remove</button></div>
+            <div class="chg-nums">${fld("cost", "New annual ($)", "Annual cost of the new product")}${fld("hours", "Migration hours", "Total one-time effort across your staff and any partner")}${fld("dual", "Dual-run months", "Months you pay for both products")}${fld("exit", "Exit fee ($)", "Early-termination fees on the current contract")}${fld("opsSaved", "Ops hours saved / yr", "Your team's hours saved a year; negative means extra work")}</div></div>`; }).join("")}
         <button class="btn" data-pa="add" style="margin-top:12px">Add a change</button>
         ${P.changes.some((c) => c.segment) ? `<div class="estbox"><h5 class="dlh">How the effort is estimated</h5><ul class="pl">${P.changes.filter((c) => c.segment).map((c) => { const e = estimate(c.segment, P.org);
           return `<li><b>${esc(c.segment)}:</b> about ${e.hours.toLocaleString()} hours (${(e.hours / 160).toFixed(1)} person-months), likely range ${e.lo.toLocaleString()}–${e.hi.toLocaleString()}, plus ${e.dual} months running both products. <span class="sub">${esc(e.why)}.</span></li>`; }).join("")}</ul>
@@ -1480,7 +1479,7 @@
             : `<div class="empty">No ${esc(vName(vend.name))} moves${cg === "all" ? "" : " of this type"} in the window. It published ${plural(vend.research, "research post")}${vend.risk ? ` and was named in ${plural(vend.risk, "threat story")}` : ""}.</div>`}
         </div>
         ${headToHead(bench, allMoves)}
-        <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Matrix</span>Where competitors are showing up<small>stories per segment, last ${M.lookback_days} days</small></div>
+        <div class="panel"><div class="ptitle"><span class="pill">Matrix</span>Where competitors are showing up<small>stories per segment, last ${M.lookback_days} days</small></div>
           <table class="t heat"><thead><tr><th>Vendor</th>${C.matrix.themes.map((t) => `<th class="n">${esc(t.label)}</th>`).join("")}</tr></thead><tbody>
           ${C.matrix.rows.map((r) => `<tr class="${r.home ? "home" : ""}"><td><b style="color:var(--ink)">${esc(vName(r.name))}</b></td>${C.matrix.themes.map((t) => { const n = r.cells[t.key] || 0; return `<td class="n"><span class="cell" style="background:rgba(95,208,255,${n ? 0.12 + 0.6 * n / mx : 0})">${n || "·"}</span></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>
         <div class="panel" id="all-moves"><div class="ptitle"><span class="pill">Feed</span>All competitor moves<small>newest first</small></div>
@@ -1559,7 +1558,7 @@
     rows.sort((a, b) => ((a[key] ?? -1e9) - (b[key] ?? -1e9)) * (asc ? 1 : -1) || a.name.localeCompare(b.name));
     const cols = [["moves", "Moves"], ["wk", "7D change"], ["product", "Product"], ["dist", "Distribution"], ["voice", "Research share"], ["risk", "Threat news"], ["d5", "Stock 5D"]];
     const th = (k, l) => `<th class="n sortable ${key === k ? "on" : ""}" data-sort="${k}">${l}${key === k ? (asc ? " ↑" : " ↓") : ""}</th>`;
-    return `<div class="panel" id="scoreboard" style="overflow-x:auto"><div class="ptitle"><span class="pill">Scoreboard</span>Every competitor on one line<small>sort by any column · click a row for its moves</small></div>
+    return `<div class="panel" id="scoreboard"><div class="ptitle"><span class="pill">Scoreboard</span>Every competitor on one line<small>sort by any column · click a row for its moves</small></div>
       <table class="t sb"><thead><tr><th>Vendor</th>${cols.map(([k, l]) => th(k, l)).join("")}<th>Busiest plays</th></tr></thead><tbody>
       ${rows.map((r) => `<tr class="${r.home ? "home" : ""}" data-sb="${esc(r.name)}" tabindex="0"><td><b class="nm">${esc(vName(r.name))}</b>${r.ticker ? `<span class="sub"> ${esc(r.ticker)}</span>` : ""}</td>
         <td class="n">${r.moves}</td><td class="n"><span class="${cls(r.wk)}">${r.wk > 0 ? "+" : ""}${r.wk}</span><span class="sub"> (${r.wkNow})</span></td><td class="n">${r.product}</td><td class="n">${r.dist}</td>
@@ -1888,6 +1887,16 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
     if (jump) setTimeout(() => { const el = document.getElementById(jump); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - (innerWidth > 860 ? 140 : 70) }); }, 50);
   }
 
+  /* Every table.t gets its header text on each cell (data-l) so phones can show it as stacked, labeled rows. */
+  function labelTables(root) {
+    $$("table.t", root || document).forEach((t) => {
+      const hs = [...t.querySelectorAll("thead th")].map((th) => th.textContent.replace(/[↑↓]/g, "").trim());
+      if (!hs.length) return;
+      t.querySelectorAll("tbody tr").forEach((tr) => [...tr.children].forEach((td, k) => { if (!td.hasAttribute("data-l") && hs[k] && k > 0) td.setAttribute("data-l", hs[k]); }));
+    });
+  }
+  let _lt = 0;
+  new MutationObserver(() => { cancelAnimationFrame(_lt); _lt = requestAnimationFrame(() => labelTables()); }).observe(document.documentElement, { childList: true, subtree: true });
   async function load() {
     if (window.__PHANTOM__) { S = window.__PHANTOM__.site; M = window.__PHANTOM__.market; }
     else {

@@ -2,6 +2,17 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.09.13
+- README shows the version: a static build line plus a live badge that reads `docs/version.json`, which every run now publishes.
+
+## 2026.12.09.12
+- README: what each view answers, how the pipeline works, how to refresh, upload and run locally, configuration, how to read the data, repository layout and limits.
+- Editing `compete_profiles.json` now triggers a rebuild on upload (added to the workflow's watched files).
+
+## 2026.12.09.11
+- No horizontal scrolling anywhere (checked at 1880, 1440, 1280, 1024, 768 and 390 px): the planner's scenario is cards and the current stack a wrapping grid; the feed table, scoreboard and matrix fit the page and drop secondary columns as the screen narrows; on phones every table turns into stacked, labeled rows; the header readout wraps at tablet widths.
+- Planner chart: the break-even label no longer clips at the right edge.
+
 ## 2026.12.09.10
 - Stack planner estimates migration hours and dual-run months from organization size, security maturity and industry (regulated +15%), with a likely range and the formula shown. Type your own figure to override; "re-estimate" restores it.
 - Priorities: "What changed" now uses the article's substance (the first summary sentence that adds to the headline) instead of "Source reported this on…". The line is omitted when there's nothing substantive.
