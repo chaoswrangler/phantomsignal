@@ -201,6 +201,19 @@
   }
   const evCount = (list) => new Set(list.map(evOf)).size;
 
+  /* The article's own news: the first summary sentence that adds to the headline (no boilerplate, no restating). */
+  function keySentence(i) {
+    const tk = (t) => new Set((String(t || "").toLowerCase().match(/[a-z0-9]{3,}/g) || []));
+    const tt = tk(i.title);
+    const sents = String(i.summary || "").replace(/\s+/g, " ").split(/(?<=[.!?])\s+(?=[A-Z0-9“"'])/);
+    for (const raw of sents) {
+      const x = raw.trim();
+      if (x.length < 40 || /appeared first on|^the post |read more|click here|continue reading|subscribe|^\[|^overview\b/i.test(x)) continue;
+      const st = tk(x), fresh = [...st].filter((w) => !tt.has(w)).length;
+      if (fresh >= 5) return x.length <= 280 ? x : x.slice(0, 277).replace(/\s+\S*$/, "") + "…";
+    }
+    return null;
+  }
   function developments(n = 5) {
     const ids = byId();
     return winTop().slice(0, n).map((id) => ids[id]).filter(Boolean).map((i) => {
@@ -213,7 +226,7 @@
       else if (k) head = `${prod}: ${cveLbl(k.cve)} is being exploited`;
       const changed = k
         ? `CISA added ${cveLbl(k.cve)} to its Known Exploited Vulnerabilities list on ${fmtDay(k.added)}. Federal deadline: ${fmtDay(k.due)}.`
-        : `${i.source} reported this on ${fmtTime(i.published, { month: "short", day: "numeric" })}.${urgent(i) ? " The source reports active exploitation; it is not on CISA's KEV list." : ""}`;
+        : (() => { const ks = keySentence(i), ex = urgent(i) ? " The source reports active exploitation; it is not on CISA's KEV list." : ""; return ks ? `${ks}${ex}` : ex.trim() || null; })();
       const exploit = k ? `Confirmed by CISA (Known Exploited Vulnerabilities)${k.ransomware ? "; known use in ransomware campaigns" : ""}.`
         : urgent(i) ? "Reported by the source; not on CISA's KEV list. Confirm against a vendor or government advisory."
         : i.primary_cve ? "Unknown in reviewed sources." : null;
@@ -261,7 +274,7 @@
     return devs.length ? `<div class="devs">${devs.map((d, n) => `<article class="dev ${d.exploited ? "hot" : ""}">
       <div class="dn">${String(n + 1).padStart(2, "0")}</div><div>
       <h4><a href="${esc(safe(d.i.link))}" ${ext}>${esc(d.head)}</a></h4>
-      <dl><dt>What changed</dt><dd>${esb(d.changed)}</dd>
+      <dl>${d.changed ? `<dt>What changed</dt><dd>${esb(d.changed)}</dd>` : ""}
       ${d.who ? `<dt>Who should act</dt><dd>${esb(d.who)}</dd>` : ""}
       ${d.action ? `<dt>Action</dt><dd>${d.remLabel ? `<span class="tag ${d.exploited ? "hot" : "cy"}">${esc(d.remLabel)}</span> ` : ""}${esb(d.action)}</dd>` : ""}
       ${d.exploit ? `<dt>Exploitation</dt><dd>${esb(d.exploit)}</dd>` : `<dt>Category</dt><dd>${esc(d.category)}</dd>`}
@@ -274,7 +287,7 @@
     let t = `PHANTOMSignal — ${when} — last ${winLabel()}\n\n`;
     t += devs.length ? `${devs.length === 1 ? "One development" : `${devs.length} developments`} worth your attention.\n\n` : "No new developments worth briefing.\n";
     devs.forEach((d, n) => {
-      t += `${n + 1}. ${d.head}.\n${d.changed}${d.who ? ` This affects ${d.who.replace(/^Teams running /, "teams running ")}.` : ""}${d.action ? ` What to do: ${d.action}` : ""}${d.exploit ? ` Exploitation: ${d.exploit}` : ""}\n`;
+      t += `${n + 1}. ${d.head}.\n${d.changed || ""}${d.who ? ` This affects ${d.who.replace(/^Teams running /, "teams running ")}.` : ""}${d.action ? ` What to do: ${d.action}` : ""}${d.exploit ? ` Exploitation: ${d.exploit}` : ""}\n`;
       t += `Sources: ${[d.i, ...(d.i.evidence || [])].map((x) => `${x.source} ${x.link}`).join(" ; ")}\n\n`;
     });
     return t.trim() + "\n";
@@ -294,7 +307,7 @@
       rows.push({ stat: `${p.weeks_observed} wks`, sl: "in consecutive weekly coverage", h: `Ongoing: ${p.value}`, b: `${humanize(p.axis).replace(/_/g, " ")} seen in coverage for ${p.weeks_observed} straight weeks.`, sw: "" }));
     return rows;
   }
-  function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.exploit || "", swl: d.action ? "ACTION" : "EXPLOITATION" })); }
+  function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed || ""}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.exploit || "", swl: d.action ? "ACTION" : "EXPLOITATION" })); }
   function briefRows(rows) {
     return `<div class="brief">${rows.map((r) => `<div class="brow"><div><div class="stat">${esc(r.stat)}</div><div class="sl">${esc(r.sl)}</div></div>
       <div><h4>${esc(r.h)}</h4><p>${esb(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
@@ -1149,6 +1162,272 @@
       ${(m.followups || []).length ? `<div class="fu">${m.followups.map((f) => `<a href="${esc(safe(f.link))}" ${ext}>${esc(f.label)}</a><time>${esc(fmtTime(f.date, { month: "short", day: "numeric" }))}</time>`).join("")}</div>` : ""}
       <p class="take"><b>${LENS_LABEL[lens].toUpperCase()}</b>${esc((m.lens || {})[lens] || (m.lens || {}).seller || "")}</p></div>`;
   }
+  /* ------------------------------------------------------------------
+     Stack planner: the user's org profile and security stack, a scenario of changes,
+     and a projection — quantitative (multi-year cost, one-time migration, payback) and
+     qualitative (live market and threat signals on every vendor involved, cited).
+     Saved in this browser only; export/import as JSON to share.
+     ------------------------------------------------------------------ */
+  const PLAN_KEY = "ps-stack-v1";
+  const SEG_THEME = { "Endpoint & XDR": "Endpoint", "SIEM & SecOps": "SecOps, SIEM & MDR", "Network & SASE": "Network, SASE & zero trust", "Cloud security": "Cloud security",
+    "Identity": "Identity", "Data security": "Data security", "Email & human risk": "Email & human risk", "App & API security": "AppSec & supply chain",
+    "AI security": "AI & agent security", "Exposure management": "Exposure & vuln management" };
+  const SEG_HOURS = { "Endpoint & XDR": 400, "SIEM & SecOps": 1400, "Network & SASE": 900, "Cloud security": 300, "Identity": 900, "Data security": 500,
+    "Email & human risk": 200, "App & API security": 300, "AI security": 200, "Threat intel & services": 100, "Exposure management": 250 };
+  /* Effort estimator: segment baseline (a 5,000-employee org with established practices), scaled by
+     org size (sub-linear), maturity and regulatory overhead. A planning starting point, not a quote. */
+  const SEG_DUAL = { "Email & human risk": 3, "Endpoint & XDR": 2, "Network & SASE": 4, "Identity": 4, "SIEM & SecOps": 6, "Cloud security": 2, "Data security": 3 };
+  const MATURITY = { early: ["Early: few runbooks, manual changes, little automation", 1.3, 1], established: ["Established: documented policies, some automation", 1, 0], advanced: ["Advanced: policy as code, strong automation, dedicated platform team", 0.8, 0] };
+  const REGULATED = new Set(["Financial services", "Healthcare", "Government & public sector", "Energy & utilities"]);
+  function estimate(seg, org) {
+    const base = SEG_HOURS[seg] || 300, emp = Math.max(50, num(org.employees, 1000));
+    const size = Math.min(3, Math.max(0.4, Math.sqrt(emp / 5000)));
+    const [, mat, extraMo] = MATURITY[org.maturity || "established"] || MATURITY.established;
+    const reg = REGULATED.has(org.industry) ? 1.15 : 1;
+    const hours = Math.round(base * (0.4 + 0.6 * size) * mat * reg / 10) * 10;
+    const dual = (SEG_DUAL[seg] || 2) + extraMo;
+    return { hours, dual, lo: Math.round(hours * 0.7 / 10) * 10, hi: Math.round(hours * 1.4 / 10) * 10,
+      why: `${base} baseline hours × size ${(0.4 + 0.6 * size).toFixed(2)} (${emp.toLocaleString()} employees) × maturity ${mat}${reg > 1 ? ` × regulated ${reg}` : ""}` };
+  }
+  function applyEstimates(P) { (P.changes || []).forEach((c) => { if (c.segment && c.auto !== false) { const e = estimate(c.segment, P.org); c.hours = e.hours; c.dual = e.dual; } }); }
+  const INDUSTRIES = ["Financial services", "Healthcare", "Retail & eCommerce", "Manufacturing & industrial", "Government & public sector", "Technology & SaaS", "Energy & utilities", "Education", "Media & communications", "Professional services", "Other"];
+  const PLAN_EXAMPLE = () => ({
+    example: true, exv: 3,
+    org: { name: "Example: regional bank", industry: "Financial services", employees: 6000, rate: 120, horizon: 3, maturity: "established" },
+    stack: {
+      "Endpoint & XDR": { vendor: "CrowdStrike", product: "Falcon Insight XDR", cost: 540000, renewal: "2027-03-31" },
+      "SIEM & SecOps": { vendor: "Cisco", product: "Splunk Enterprise Security", cost: 1200000, renewal: "2027-06-30" },
+      "Network & SASE": { vendor: "Zscaler", product: "ZIA + ZPA", cost: 780000, renewal: "2027-09-30" },
+      "Identity": { vendor: "Okta", product: "Workforce Identity", cost: 360000, renewal: "2027-01-31" },
+      "Email & human risk": { vendor: "Abnormal", product: "Inbound Email Security", cost: 280000, renewal: "2027-04-30" },
+      "Cloud security": { vendor: "Wiz", product: "Wiz Cloud", cost: 420000, renewal: "2027-02-28" },
+    },
+    changes: [
+      { segment: "Network & SASE", to: "Cloudflare", product: "Cloudflare One (SWG + ZTNA)", cost: 640000, auto: true, exit: 0, opsSaved: 0 },
+    ],
+  });
+  /* What makes a switch in each segment easy or hard. Plain planning guidance, not live data. */
+  const SEG_SWITCH = {
+    "Email & human risk": [
+      "Know which kind of tool you're moving between: API-based products connect to Microsoft 365 or Google Workspace without touching mail routing; gateways need an MX change and connector rules.",
+      "The real risk is detection, not migration: run old and new side by side for 60–90 days and compare what each catches before switching off.",
+      "User-reported phish triage and auto-remediation move to the new tool; budget analyst time to retune.",
+    ],
+    "SIEM & SecOps": ["The hardest switch in the stack: detections, parsers, dashboards and retention all move. Plan on dual running through at least one audit cycle."],
+    "Network & SASE": [
+      "Agent and policy rollout touches every user; phase by site or group and keep the old tunnels until the new ones are proven.",
+      "Translate URL filtering, DLP and private-app access policies first; that's where most of the hours go.",
+      "If the current vendor is being acquired, pricing, packaging and roadmap can change at renewal. If you stay, get price protection in writing; if you move, the deal is leverage either way.",
+    ],
+    "Identity": ["Every app integration (SAML/OIDC), MFA enrollment and lifecycle flow moves; inventory apps first. Expect the long tail to set the timeline."],
+    "Endpoint & XDR": ["Agent swap per device; run both agents briefly on a pilot ring and watch for performance and exclusion conflicts."],
+  };
+  let PLAN = null;
+  function planLoad() {
+    if (PLAN) return PLAN;
+    try { const raw = localStorage.getItem(PLAN_KEY); if (raw) PLAN = JSON.parse(raw); } catch (e) { /* storage unavailable */ }
+    if (!PLAN || !PLAN.org || (PLAN.example && PLAN.exv !== 3)) PLAN = PLAN_EXAMPLE();  // refresh an untouched older example
+    PLAN.stack = PLAN.stack || {}; PLAN.changes = PLAN.changes || [];
+    return PLAN;
+  }
+  const planSave = () => { try { localStorage.setItem(PLAN_KEY, JSON.stringify(PLAN)); } catch (e) { /* storage unavailable */ } };
+  const usd = (n) => n == null || isNaN(n) ? "—" : Math.abs(n) >= 1e6 ? `${n < 0 ? "−" : ""}$${(Math.abs(n) / 1e6).toFixed(Math.abs(n) >= 1e7 ? 1 : 2).replace(/\.?0+$/, "")}M` : Math.abs(n) >= 1e3 ? `${n < 0 ? "−" : ""}$${Math.round(Math.abs(n) / 1e3)}K` : `${n < 0 ? "−" : ""}$${Math.round(Math.abs(n))}`;
+  const num = (x, d = 0) => { const n = parseFloat(String(x).replace(/[^0-9.\-]/g, "")); return isNaN(n) ? d : n; };
+  const vendorNames = () => { const C = M && M.compete; const names = (C ? C.bench.map((b) => b.name) : []); return [...new Set([...names, "Other"])]; };
+  const vAliases = (v) => ({ Alphabet: ["Google", "Alphabet", "Mandiant", "Wiz"], Amazon: ["Amazon", "AWS"], Cisco: ["Cisco", "Splunk"], "Palo Alto Networks": ["Palo Alto Networks", "CyberArk"], Wiz: ["Wiz"], CyberArk: ["CyberArk"] }[v] || [v]);
+
+  /* Live and baseline signals for one vendor, each with its source. */
+  function vendorSignals(v) {
+    const out = { flags: [], notes: [], score: 0 };
+    if (!v || v === "Other" || !M || !M.compete) return out;
+    if (!M.compete.bench.some((x) => x.name === v)) {
+      const re = new RegExp(`\\b${v.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+      const hits = winItems().filter((i) => re.test(i.title));
+      if (hits.length) out.flags.push({ k: "In the news", t: `${plural(hits.length, "headline")} in the last ${winLabel()} name ${v}: ${hits[0].title}`, s: { t: hits[0].source, u: hits[0].link } });
+      out.notes.push({ k: "Not on the Compete bench", t: `No reviewed profile for ${v}. Add it to the bench in market_feeds.yaml to track its moves.` });
+      out.level = hits.some((i) => urgent(i)) ? "Medium" : "Low";
+      return out;
+    }
+    const C = M.compete, P = C.profiles && C.profiles.vendors[v], b = C.bench.find((x) => x.name === v);
+    const src = (i) => P && P.sources[i] ? { t: P.sources[i].t, u: P.sources[i].u } : null;
+    if (P && /Part of|to be acquired/i.test(P.status)) { out.flags.push({ k: "Ownership change", t: P.status, s: src((P.watch[0] || [])[1] ?? 0) }); out.score += 2; }
+    (P ? P.weaknesses : []).slice(0, 2).forEach(([t, i]) => { out.notes.push({ k: "Reported weakness", t, s: src(i) }); out.score += 1; });
+    (P ? P.strengths : []).slice(0, 1).forEach(([t, i]) => out.notes.push({ k: "Reported strength", t, s: src(i), good: true }));
+    if (b && b.risk) {
+      const ex = (b.risk_items || [])[0];
+      out.flags.push({ k: b.risk_urgent ? "Exploited-product headlines" : "Threat headlines", t: `${plural(b.risk, "threat story")} this week name ${vName(v)} products${b.risk_urgent ? `; ${b.risk_urgent} flagged exploited or zero-day` : ""}.`, s: ex ? { t: ex.title, u: ex.link } : null });
+      out.score += b.risk_urgent ? 2 : 1;
+      if (b.risk >= 20) out.notes.push({ k: "Context", t: `${vName(v)} ships so widely that it's named in many threat stories every week; weigh the exploited count, not the total.` });
+    }
+    const al = vAliases(v).map((x) => x.toLowerCase()), today = new Date().toISOString().slice(0, 10);
+    const kev = (S.kev_recent || []).filter((k) => al.some((a) => (k.vendor || "").toLowerCase().includes(a) || (k.product || "").toLowerCase().includes(a)) && (k.due || "") >= today);
+    if (kev.length) { out.flags.push({ k: "Open CISA KEV deadlines", t: `${plural(kev.length, "flaw")} in ${vName(v)} products with a federal deadline still ahead: ${kev.slice(0, 3).map((k) => cveLbl(k.cve)).join(", ")}.`, s: { t: "CISA KEV catalog", u: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" } }); out.score += 1; }
+    const pend = ((M.board || {}).pipeline || {}).pending || [];
+    pend.filter((d) => (vAliases(v).includes(d.acquirer) || vAliases(v).includes(d.target)) && !(vAliases(v).includes(d.target) && out.flags.some((f) => f.k === "Ownership change"))).slice(0, 2).forEach((d) => out.flags.push({ k: vAliases(v).includes(d.target) ? "Being acquired" : "Pending acquisition", t: `${d.acquirer} → ${d.target}${d.amount ? ` (${money(d.amount)})` : ""}, announced ${d.days} days ago, not yet closed.`, s: d.link ? { t: "Deal coverage", u: d.link } : null }));
+    if (b && b.quote && b.quote.y1 != null) out.notes.push({ k: "Stock, 1 year", t: `${sign(b.quote.y1, 1)}%`, good: b.quote.y1 > 0 });
+    out.level = out.score >= 4 ? "High" : out.score >= 2 ? "Medium" : "Low";
+    return out;
+  }
+  function segMarket(seg) {
+    const t = (M && M.themes || []).find((x) => x.label === SEG_THEME[seg]);
+    return t ? `${t.window} market stories in ${M.lookback_days} days (${sign(t.delta)} week on week)${t.money_musd ? `, ${money(t.money_musd)} in deals and rounds` : ""}` : null;
+  }
+  function project(P) {
+    const H = Math.max(1, num(P.org.horizon, 3)), rate = num(P.org.rate, 120), tpa = num(P.org.trainPerAdmin, 0);
+    const segs = Object.keys(P.stack).filter((k) => P.stack[k] && P.stack[k].vendor);
+    const curAnnual = segs.reduce((a, k) => a + num(P.stack[k].cost), 0);
+    const rows = P.changes.filter((c) => c.segment).map((c) => {
+      const cur = P.stack[c.segment] || {}, ca = num(cur.cost), na = num(c.cost);
+      const labor = num(c.hours) * rate, dual = num(c.dual) * ca / 12, train = num(c.admins) * tpa, exit = num(c.exit);
+      const one = labor + dual + train + exit, ops = num(c.opsSaved) * rate;
+      const curT = ca * H, newT = na * H + one - ops * H, net = curT - newT, monthly = (ca - na + ops) / 12;
+      return { c, cur, ca, na, labor, dual, train, exit, one, ops, curT, newT, net, payback: monthly > 0 ? one / monthly : null };
+    });
+    const changed = new Set(rows.map((r) => r.c.segment));
+    const after = {}; segs.forEach((k) => { if (!changed.has(k)) after[k] = { vendor: P.stack[k].vendor, cost: num(P.stack[k].cost) }; });
+    rows.forEach((r) => { after[r.c.segment] = { vendor: r.c.to, cost: r.na }; });
+    const share = (st) => { const tot = Object.values(st).reduce((a, x) => a + x.cost, 0) || 1, by = {}; Object.values(st).forEach((x) => by[x.vendor] = (by[x.vendor] || 0) + x.cost); const top = Object.entries(by).sort((a, b) => b[1] - a[1])[0] || ["—", 0]; return { vendors: Object.keys(by).length, top: top[0], pct: Math.round(100 * top[1] / tot), total: tot }; };
+    const before = share(Object.fromEntries(segs.map((k) => [k, { vendor: P.stack[k].vendor, cost: num(P.stack[k].cost) }])));
+    const aft = share(after);
+    const newAnnual = Object.values(after).reduce((a, x) => a + x.cost, 0);
+    const oneT = rows.reduce((a, r) => a + r.one, 0), opsT = rows.reduce((a, r) => a + r.ops, 0);
+    // monthly cumulative curves: one-time cost spread over each change's dual-run (or first) months
+    const months = H * 12, cumCur = [], cumNew = []; let a = 0, b = 0;
+    for (let m = 1; m <= months; m++) {
+      a += curAnnual / 12;
+      let mm = (curAnnual - rows.reduce((s, r) => s + r.ca, 0)) / 12;
+      rows.forEach((r) => { const span = Math.max(1, num(r.c.dual)); mm += r.na / 12 - r.ops / 12 + (m <= span ? r.one / span : 0); });
+      b += mm; cumCur.push(a); cumNew.push(b);
+    }
+    return { H, rate, rows, curAnnual, newAnnual, oneT, opsT, before, aft, cumCur, cumNew,
+      curT: curAnnual * H, newT: cumNew[cumNew.length - 1] || 0, perEmpBefore: curAnnual / Math.max(1, num(P.org.employees, 1)), perEmpAfter: newAnnual / Math.max(1, num(P.org.employees, 1)) };
+  }
+  function costChart(pr) {
+    const W = 760, Hh = 220, pad = 46, n = pr.cumCur.length, mx = Math.max(...pr.cumCur, ...pr.cumNew, 1);
+    const x = (i) => pad + (W - pad - 12) * (i / Math.max(1, n - 1)), y = (v) => Hh - 26 - (Hh - 46) * (v / mx);
+    const path = (arr) => arr.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+    const ticks = [0, 0.5, 1].map((f) => mx * f);
+    const yrs = Array.from({ length: pr.H }, (_, i) => (i + 1) * 12 - 1);
+    const be = pr.cumNew.findIndex((v, i) => v <= pr.cumCur[i] && i > 0 && pr.cumNew[i - 1] > pr.cumCur[i - 1]);
+    return `<svg viewBox="0 0 ${W} ${Hh}" class="pchart" role="img" aria-label="Cumulative cost, current stack versus scenario">
+      ${ticks.map((t) => `<line x1="${pad}" x2="${W - 12}" y1="${y(t)}" y2="${y(t)}" class="gl"/><text x="${pad - 6}" y="${y(t) + 4}" text-anchor="end">${usd(t)}</text>`).join("")}
+      ${yrs.map((i) => `<text x="${x(i)}" y="${Hh - 6}" text-anchor="middle">Year ${Math.round((i + 1) / 12)}</text>`).join("")}
+      <path d="${path(pr.cumCur)}" class="lc"/><path d="${path(pr.cumNew)}" class="ln"/>
+      ${be > 0 ? `<circle cx="${x(be)}" cy="${y(pr.cumNew[be])}" r="4" class="be"/><text x="${x(be) + 8}" y="${y(pr.cumNew[be]) - 8}" class="bet">Break-even, month ${be + 1}</text>` : ""}
+    </svg><div class="plegend"><span><i class="lc"></i>Current stack</span><span><i class="ln"></i>Scenario</span></div>`;
+  }
+  function sigList(sg) {
+    const it = [...sg.flags, ...sg.notes];
+    return it.length ? `<ul class="pl">${it.map((f) => `<li><b>${esc(f.k)}:</b> ${esb(f.t)}${f.s && f.s.u ? ` <a class="cn" href="${esc(safe(f.s.u))}" ${ext} title="${esc(f.s.t)}">src</a>` : ""}</li>`).join("")}</ul>` : `<p class="sub">No signals on file for this vendor.</p>`;
+  }
+  function planOut() {
+    applyEstimates(PLAN);
+    const P = PLAN, pr = project(P), today = new Date();
+    const qual = pr.rows.map((r) => {
+      const from = vendorSignals(r.cur.vendor), to = vendorSignals(r.c.to), prof = (M.compete.profiles || { vendors: {} }).vendors[r.c.to];
+      const notes = [];
+      if (prof && !prof.portfolio[r.c.segment]) notes.push(`${vName(r.c.to)}'s reported portfolio doesn't list a ${r.c.segment} product. Confirm the capability before committing.`);
+      if (r.cur.renewal) { const mo = Math.round((new Date(r.cur.renewal) - today) / 2.6298e9), need = Math.max(1, num(r.c.dual)) + Math.ceil(num(r.c.hours) / 320);
+        notes.push(mo < 0 ? `The ${r.c.segment} contract renewal date has passed; check the current term.` : need > mo ? `Renewal is in ${mo} months but the migration needs about ${need}. Negotiate a short extension or start now.` : `Renewal is in ${mo} months; the migration (about ${need} months) fits before it.`); }
+      if (pr.aft.top === r.c.to && pr.aft.pct >= 50) notes.push(`After this scenario ${vName(r.c.to)} holds ${pr.aft.pct}% of the security spend. Concentration lowers integration cost but raises the impact of a single vendor's outage, breach or price rise.`);
+      const mk = segMarket(r.c.segment); if (mk) notes.push(`Market activity in ${r.c.segment}: ${mk}.`);
+      notes.unshift(...(SEG_SWITCH[r.c.segment] || []));
+      return { r, from, to, notes };
+    });
+    const totNet = pr.curT - pr.newT, payAll = (pr.curAnnual - pr.newAnnual + pr.opsT) > 0 ? pr.oneT / ((pr.curAnnual - pr.newAnnual + pr.opsT) / 12) : null;
+    $("#plan-out").innerHTML = `
+      <div class="panel"><div class="ptitle"><span class="pill">Projection</span>${esc(P.org.name || "Your organization")}: ${plural(pr.rows.length, "change")} over ${pr.H} years<small>${P.example ? "example figures, replace with your contract numbers" : "your figures"}</small></div>
+        <div class="tiles four">
+          <div class="ptile"><span>Net over ${pr.H} years</span><b class="${cls(totNet)}">${usd(totNet)}</b><i>${totNet >= 0 ? "saved" : "added"} vs keeping the current stack</i></div>
+          <div class="ptile"><span>One-time cost</span><b>${usd(pr.oneT)}</b><i>migration labor, dual running, exit fees</i></div>
+          <div class="ptile"><span>Payback</span><b>${payAll == null ? "None" : `${Math.ceil(payAll)} mo`}</b><i>${payAll == null ? "run-rate doesn't fall" : "months of run-rate savings to recover it"}</i></div>
+          <div class="ptile"><span>Annual run-rate</span><b>${usd(pr.newAnnual)}</b><i>from ${usd(pr.curAnnual)} · ${usd(pr.perEmpAfter)} per employee (was ${usd(pr.perEmpBefore)})</i></div>
+        </div>
+        ${costChart(pr)}
+        <table class="t pt"><thead><tr><th>Change</th><th class="n">Annual now</th><th class="n">Annual after</th><th class="n">Labor</th><th class="n">Dual running</th><th class="n">Exit fee</th><th class="n">Ops saved / yr</th><th class="n">Net, ${pr.H} yrs</th><th class="n">Payback</th></tr></thead><tbody>
+          ${pr.rows.map((r) => `<tr><td><b class="nm">${esc(r.c.segment)}</b><div class="sub">${esc(vName(r.cur.vendor || "—"))} → ${esc(vName(r.c.to))}${r.c.product ? ` (${esc(r.c.product)})` : ""}</div></td><td class="n">${usd(r.ca)}</td><td class="n">${usd(r.na)}</td><td class="n">${usd(r.labor)}</td><td class="n">${usd(r.dual)}</td><td class="n">${usd(r.exit)}</td><td class="n">${usd(r.ops)}</td><td class="n"><b class="${cls(r.net)}">${usd(r.net)}</b></td><td class="n">${r.payback == null ? "None" : `${Math.ceil(r.payback)} mo`}</td></tr>`).join("")}
+        </tbody></table>
+        <div class="pshape"><div><span>Vendors</span><b>${pr.before.vendors} → ${pr.aft.vendors}</b></div><div><span>Largest vendor's share of spend</span><b>${esc(vName(pr.before.top))} ${pr.before.pct}% → ${esc(vName(pr.aft.top))} ${pr.aft.pct}%</b></div><div><span>Segments covered</span><b>${Object.keys(P.stack).filter((k) => P.stack[k] && P.stack[k].vendor).length} of ${(M.compete.profiles || { segments: [] }).segments.length || 11}</b></div></div>
+        <p class="sub">How it's calculated: labor = migration hours × labor rate (${usd(pr.rate)}/hr); dual running = months running both products × the current annual cost ÷ 12; ops saved = your team's hours saved a year × the labor rate. Cost per employee divides the annual stack cost by total employees. One-time costs are spread over the dual-running months in the chart. Prices are yours to enter; the planner doesn't assume list prices.</p>
+      </div>
+      <div class="panel"><div class="ptitle"><span class="pill">Impact</span>What the signals say about each change<small>baseline profiles plus live market and threat evidence</small></div>
+        ${qual.length ? qual.map((q) => `<div class="pq">
+          <h4>${esc(q.r.c.segment)}: ${esc(vName(q.r.cur.vendor || "—"))} → ${esc(vName(q.r.c.to))}</h4>
+          <div class="prof-grid">
+            <div class="pcell"><h5>Leaving ${esc(vName(q.r.cur.vendor || "—"))} <span class="lvl">signal risk ${q.from.level || "n/a"}</span></h5>${sigList(q.from)}</div>
+            <div class="pcell"><h5>Moving to ${esc(vName(q.r.c.to))} <span class="lvl">signal risk ${q.to.level || "n/a"}</span></h5>${sigList(q.to)}</div>
+          </div>
+          ${q.notes.length ? `<h5 class="dlh">How hard is this switch</h5><ul class="pl pnotes">${q.notes.map((n) => `<li>${esb(n)}</li>`).join("")}</ul>` : ""}
+        </div>`).join("") : `<div class="empty">Add a change to the scenario to see its impact.</div>`}
+        <p class="sub" style="margin-top:12px">Signal risk counts ownership changes and pending deals, exploited-product headlines this week, open CISA deadlines and reported weaknesses. It describes news exposure, not product quality.</p>
+      </div>`;
+  }
+  function viewPlanner(v, tabs) {
+    const P = planLoad(); applyEstimates(P);
+    const segs = (M.compete.profiles || {}).segments || Object.keys(SEG_HOURS), vn = vendorNames();
+    const vin = (attrs, cur) => `<input list="pv-list" ${attrs} value="${esc(cur || "")}" placeholder="Vendor">`;
+    const opt = (cur, list) => `<option value="">—</option>` + list.map((x) => `<option value="${esc(x)}" ${x === cur ? "selected" : ""}>${esc(vName(x))}</option>`).join("");
+    const f = (k, l, type = "text", extra = "", help = "") => `<label class="pf"><span>${l}</span><input data-org="${k}" type="${type}" value="${esc(P.org[k] ?? "")}" ${extra}>${help ? `<em>${help}</em>` : ""}</label>`;
+    v.querySelector(".wrap").innerHTML = `${tabs}
+      <div class="panel"><div class="ptitle"><span class="pill">Planner</span>Model a change to your security stack<small>saved in this browser only</small></div>
+        <p class="sub" style="margin:0 0 12px">Describe your organization and what you run today, then add the changes you're weighing. The projection prices the move and pulls in live signals on every vendor involved: pending deals, exploited-product headlines, open CISA deadlines, cited strengths and weaknesses, and market momentum in the segment. ${P.example ? "<b>An example scenario is loaded.</b> Replace it with your own figures, or clear it." : ""}</p>
+        <div class="pbtns"><button class="btn" data-pa="example">Load example</button><button class="btn" data-pa="clear">Start blank</button><button class="btn" data-pa="export">Download JSON</button><label class="btn">Import JSON<input type="file" accept="application/json" data-pa="import" hidden></label><button class="btn" data-pa="copy">Copy summary</button></div>
+      </div>
+      <div class="panel"><div class="ptitle"><span class="pill">Organization</span>Your profile</div>
+        <div class="pform">${f("name", "Name")}<label class="pf"><span>Industry</span><select data-org="industry">${INDUSTRIES.map((x) => `<option ${x === P.org.industry ? "selected" : ""}>${esc(x)}</option>`).join("")}</select></label>
+          ${f("employees", "Total employees", "number", 'min="1"', "Everyone in the organization, not the security team. Used only for cost per employee.")}
+          ${f("rate", "Labor rate ($/hr)", "number", 'min="0"', "Fully loaded hourly cost of the people doing the work: your security and IT staff, or a partner's rate if one runs the migration. Applies to migration hours and ops hours.")}
+          ${f("horizon", "Horizon (years)", "number", 'min="1" max="5"', "How many years to compare.")}
+          <label class="pf"><span>Security maturity</span><select data-org="maturity">${Object.entries(MATURITY).map(([k, [l]]) => `<option value="${k}" ${(P.org.maturity || "established") === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select><em>Drives the effort estimate: early programs take longer to migrate; mature ones with automation move faster.</em></label></div>
+      </div>
+      <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Current stack</span>What you run today, by segment<small>leave a segment's vendor blank if you don't have one</small></div>
+        <table class="t pstack"><thead><tr><th>Segment</th><th>Vendor</th><th>Product</th><th class="n">Annual cost ($)</th><th>Renewal</th><th>Signals now</th></tr></thead><tbody>
+          ${segs.map((sg) => { const r = P.stack[sg] || {}; const sgn = vendorSignals(r.vendor);
+            return `<tr><td>${esc(sg)}</td><td>${vin(`data-st="${esc(sg)}" data-f="vendor"`, r.vendor)}</td><td><input data-st="${esc(sg)}" data-f="product" value="${esc(r.product || "")}"></td>
+              <td><input class="nin" type="number" min="0" step="1000" data-st="${esc(sg)}" data-f="cost" value="${esc(r.cost ?? "")}"></td><td><input type="date" data-st="${esc(sg)}" data-f="renewal" value="${esc(r.renewal || "")}"></td>
+              <td>${r.vendor ? (sgn.flags.length ? sgn.flags.map((x) => `<span class="tag ${/Exploited|KEV/.test(x.k) ? "hot" : ""}" title="${esc(x.t)}">${esc(x.k)}</span>`).join(" ") : `<span class="sub">None flagged</span>`) : ""}</td></tr>`; }).join("")}
+        </tbody></table></div>
+      <div class="panel" style="overflow-x:auto"><div class="ptitle"><span class="pill">Scenario</span>Changes you're considering<small>one row per segment you'd move</small></div>
+        <table class="t pchg"><thead><tr><th>Segment</th><th>Move to</th><th>Product</th><th class="n">New annual ($)</th><th class="n" title="Total one-time effort to deploy, migrate policies and cut over, across your staff and any partner">Migration hours</th><th class="n" title="Months you pay for both products while you cut over">Dual-run months</th><th class="n" title="Early-termination or exit fees on the current contract">Exit fee ($)</th><th class="n" title="Hours a year your security team saves running the new tool; negative means extra work">Ops hours saved / yr</th><th></th></tr></thead><tbody>
+          ${P.changes.map((c, i) => `<tr><td><select data-ch="${i}" data-f="segment">${opt(c.segment, segs)}</select></td><td>${vin(`data-ch="${i}" data-f="to"`, c.to)}</td><td><input data-ch="${i}" data-f="product" value="${esc(c.product || "")}"></td>
+            ${["cost", "hours", "dual", "exit", "opsSaved"].map((k) => `<td><input class="nin" type="number" data-ch="${i}" data-f="${k}" value="${esc(c[k] ?? "")}">${(k === "hours" || k === "dual") && c.segment ? `<div class="est">${c.auto !== false ? "estimated" : `<button class="lnk" data-reest="${i}">your figure · re-estimate</button>`}</div>` : ""}</td>`).join("")}<td><button class="btn sm" data-del="${i}" aria-label="Remove this change">Remove</button></td></tr>`).join("")}
+        </tbody></table>
+        <button class="btn" data-pa="add" style="margin-top:12px">Add a change</button>
+        ${P.changes.some((c) => c.segment) ? `<div class="estbox"><h5 class="dlh">How the effort is estimated</h5><ul class="pl">${P.changes.filter((c) => c.segment).map((c) => { const e = estimate(c.segment, P.org);
+          return `<li><b>${esc(c.segment)}:</b> about ${e.hours.toLocaleString()} hours (${(e.hours / 160).toFixed(1)} person-months), likely range ${e.lo.toLocaleString()}–${e.hi.toLocaleString()}, plus ${e.dual} months running both products. <span class="sub">${esc(e.why)}.</span></li>`; }).join("")}</ul>
+          <p class="sub">Baselines assume a 5,000-employee organization with established practices; effort grows more slowly than headcount. Regulated industries add 15% for change control and audit evidence. Type your own figure in any cell to override; "re-estimate" puts the estimate back.</p></div>` : ""}
+        <p class="sub"><b>Migration hours:</b> total one-time effort to deploy, translate policies and cut over, across your staff and any partner. <b>Dual-run months:</b> how long you pay for both products. <b>Ops hours saved:</b> your security team's time each year after the move (negative means extra work). Hours are priced at the labor rate above.</p>
+
+      </div>
+      <datalist id="pv-list">${vn.filter((x) => x !== "Other").map((x) => `<option value="${esc(x)}">`).join("")}</datalist>
+      <div id="plan-out"></div>`;
+    const W = v.querySelector(".wrap");
+    const touch = () => { PLAN.example = false; planSave(); planOut(); };
+    $$("[data-org]", W).forEach((el) => { el.oninput = () => { const k = el.dataset.org; PLAN.org[k] = el.type === "number" ? num(el.value) : el.value; touch(); };
+      el.onchange = () => { el.oninput(); if (["employees", "industry", "maturity"].includes(el.dataset.org)) { const y = scrollY; viewCompete(); scrollTo(0, y); } }; });
+    $$("[data-st]", W).forEach((el) => { el.oninput = () => { const sg = el.dataset.st; PLAN.stack[sg] = PLAN.stack[sg] || {}; PLAN.stack[sg][el.dataset.f] = el.type === "number" ? num(el.value) : el.value.trim(); touch(); };
+      if (el.dataset.f === "vendor") el.onchange = () => { el.oninput(); viewCompete(); }; });
+    $$("[data-reest]", W).forEach((el) => el.onclick = () => { PLAN.changes[+el.dataset.reest].auto = true; touch(); viewCompete(); });
+    $$("[data-ch]", W).forEach((el) => el.onchange = el.oninput = (ev) => { const c = PLAN.changes[+el.dataset.ch]; c[el.dataset.f] = el.type === "number" ? num(el.value) : el.value.trim();
+      if (el.dataset.f === "hours" || el.dataset.f === "dual") { c.auto = false; if (ev && ev.type === "change") { touch(); const y = scrollY; viewCompete(); scrollTo(0, y); return; } }
+      if (el.dataset.f === "to" && ev && ev.type === "change") { touch(); viewCompete(); return; }
+      if (el.dataset.f === "segment" && el.tagName === "SELECT") { c.auto = true; const cur = PLAN.stack[c.segment]; if (cur && cur.cost != null && !c.cost) c.cost = cur.cost; touch(); viewCompete(); return; } touch(); });
+    $$("[data-del]", W).forEach((el) => el.onclick = () => { PLAN.changes.splice(+el.dataset.del, 1); touch(); viewCompete(); });
+    $$("[data-pa]", W).forEach((el) => {
+      const a = el.dataset.pa;
+      if (a === "import") { el.onchange = () => { const fl = el.files[0]; if (!fl) return; fl.text().then((t) => { try { const j = JSON.parse(t); if (j && j.org) { PLAN = j; PLAN.example = false; planSave(); viewCompete(); } } catch (e) { el.closest(".panel").insertAdjacentHTML("beforeend", `<p class="sub">That file isn't a planner export.</p>`); } }); }; return; }
+      el.onclick = () => {
+        if (a === "example") { PLAN = PLAN_EXAMPLE(); planSave(); viewCompete(); }
+        else if (a === "clear") { PLAN = { example: false, org: { name: "", industry: "Other", employees: 1000, rate: 120, horizon: 3, maturity: "established" }, stack: {}, changes: [] }; planSave(); viewCompete(); }
+        else if (a === "add") { PLAN.changes.push({ segment: "", to: "", product: "", cost: 0, auto: true, exit: 0, opsSaved: 0 }); touch(); viewCompete(); }
+        else if (a === "export") { const blob = new Blob([JSON.stringify(PLAN, null, 2)], { type: "application/json" }); const u = URL.createObjectURL(blob); const ln = document.createElement("a"); ln.href = u; ln.download = `stack-plan-${(PLAN.org.name || "org").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.json`; ln.click(); setTimeout(() => URL.revokeObjectURL(u), 1000); }
+        else if (a === "copy") { const pr = project(PLAN);
+          copy(`STACK PLAN — ${PLAN.org.name || "Organization"} (${PLAN.org.industry}, ${PLAN.org.employees} employees)\nHorizon ${pr.H} years · net ${usd(pr.curT - pr.newT)} · one-time ${usd(pr.oneT)} · run-rate ${usd(pr.curAnnual)} → ${usd(pr.newAnnual)}\n\n` +
+            pr.rows.map((r) => { const fs = vendorSignals(r.cur.vendor), ts = vendorSignals(r.c.to); return `${r.c.segment}: ${vName(r.cur.vendor || "—")} → ${vName(r.c.to)} · net ${usd(r.net)} · payback ${r.payback == null ? "none" : Math.ceil(r.payback) + " months"}\n  Leaving: ${[...fs.flags, ...fs.notes].map((x) => `${x.k}: ${x.t}`).join(" | ") || "no signals"}\n  Moving to: ${[...ts.flags, ...ts.notes].map((x) => `${x.k}: ${x.t}`).join(" | ") || "no signals"}`; }).join("\n\n") + `\n\nGenerated by PHANTOMSignal${S.version ? " v" + S.version : ""} on ${new Date().toLocaleDateString()}.`); }
+      };
+    });
+    planOut();
+  }
   function viewCompete() {
     const v = $("#v-compete");
     const C = M && M.compete;
@@ -1167,10 +1446,13 @@
     const gBar = `<div class="chips" aria-label="Signal type">${CGROUPS.map(([k, l]) => { const n = allMoves.filter((m) => inGroup(m, k)).length; return `<button class="chip ${cg === k ? "on" : ""}" data-cg="${k}" ${n || k === "all" ? "" : "disabled"}>${l} <span class="n">${n}</span></button>`; }).join("")}</div>`;
     const mx = Math.max(1, ...C.matrix.rows.flatMap((r) => Object.values(r.cells)));
     const intake = C.intake || {};
+    const ctab = state.ctab || "bench";
+    const ctabs = `<div class="tabs ctabs" role="tablist" aria-label="Compete views">${[["bench", "Bench"], ["planner", "Stack planner"]].map(([k, l]) => `<button class="tab ${ctab === k ? "on" : ""}" role="tab" aria-selected="${ctab === k}" data-ctab="${k}">${l}</button>`).join("")}</div>`;
     v.innerHTML = head("05", "Compete", "Compete Bench",
       `${C.bench.length} competitors tracked through their own release notes, partner programs, marketplaces, filings and investor relations, plus news coverage. Each move answers what changed, who can sell or deliver it, how customers buy it, and what to check next. Switch the lens to read it as a seller, customer, marketer or partner.`,
       `<span>Showing the last ${winLabel()}</span><span>${plural(allMoves.length, "competitor move")}</span>${intake.first_party_sources ? `<span>${intake.first_party_sources} first-party sources</span>` : ""}`) + `
       <div class="wrap">
+        ${ctabs}
         <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:12px">${lensBar}<button class="btn" id="copy-bc">Copy ${esc(vName(vend.name))} battlecard</button></div>
         <div style="margin-bottom:20px">${gBar}</div>
         <div class="tiles" style="margin-bottom:24px">
@@ -1206,6 +1488,8 @@
             <div><a href="${esc(safe(m.first_party_link || m.link))}" ${ext}>${esc(m.headline)}</a>${m.effective_date || m.pair || m.first_party ? `<div class="mvh" style="margin:6px 0 0">${m.effective_date ? `<span class="tag hot">${esc(m.effective_label || "Effective")} ${esc(fmtDay(m.effective_date))}</span>` : ""}${m.pair ? `<span class="tag pair">${esc(m.pair)}</span>` : ""}${m.first_party ? `<span class="tag fp">First-party</span>` : ""}</div>` : ""}
             <div class="lm"><span>${esc((m.answers || {}).next ? `Check next: ${m.answers.next}` : ((m.lens || {})[lens] || ""))}</span></div></div></div>`).join("") || `<div class="empty">No moves of this type in the window.</div>`}</div></div>
       </div>`;
+    $$("[data-ctab]", v).forEach((b) => b.onclick = () => { state.ctab = b.dataset.ctab; viewCompete(); });
+    if (ctab === "planner") { viewPlanner(v, ctabs); $$("[data-ctab]", v).forEach((b) => b.onclick = () => { state.ctab = b.dataset.ctab; viewCompete(); }); return; }
     $$("[data-lens]", v).forEach((b) => b.onclick = () => { state.lens = b.dataset.lens; viewCompete(); });
     $$("[data-cg]", v).forEach((b) => b.onclick = () => { state.cg = b.dataset.cg; viewCompete(); });
     $$(".vcard", v).forEach((b) => b.onclick = () => { state.vendor = b.dataset.v; viewCompete(); });
@@ -1558,7 +1842,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
 ${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text.replace(/⟦|⟧/g, ""))}${(x.refs[p.rk] || []).length ? `<div class="sm">Sources: ${x.refs[p.rk].slice(0, 5).map((r) => `<a href="${e(safe(r.link))}">${e(r.source)}</a>`).join(" · ")}</div>` : ""}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
-<h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
+<h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3>${dv.changed ? `<p><b>What changed:</b> ${e(dv.changed)}</p>` : ""}${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
 ${top.map((i, n) => `<tr><td class="n">${n + 1}</td><td><a class="t" href="${e(safe(i.link))}">${e(i.title)}</a><div class="sm">${e(i.summary.slice(0, 240))}</div><div><span class="tag ${urgent(i) ? "hot" : ""}">${e(i.threat.label)}</span>${i.kev ? `<span class="tag hot">KEV · due ${e(fmtDay(i.kev.due))}</span>` : ""}${i.epss ? `<span class="tag">EPSS ${Math.round(i.epss * 100)}%</span>` : ""}${i.cves.slice(0, 3).map((c) => `<span class="tag">${e(cveLbl(c))}</span>`).join("")}</div></td><td>${e(i.source)}</td><td class="n">${e(d(i.published))}</td></tr>`).join("")}</tbody></table>

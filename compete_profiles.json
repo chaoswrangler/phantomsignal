@@ -25,7 +25,8 @@
     "Data security": "Purview",
     "Cloud security": "Defender for Cloud",
     "AI security": "Agent 365 security, Defender for AI apps",
-    "Threat intel & services": "Threat intelligence from 100 trillion daily signals"
+    "Threat intel & services": "Threat intelligence from 100 trillion daily signals",
+    "Email & human risk": "Defender for Office 365 (Plan 2 in Microsoft 365 E5)"
    },
    "strengths": [
     [

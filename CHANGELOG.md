@@ -2,6 +2,21 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.09.10
+- Stack planner estimates migration hours and dual-run months from organization size, security maturity and industry (regulated +15%), with a likely range and the formula shown. Type your own figure to override; "re-estimate" restores it.
+- Priorities: "What changed" now uses the article's substance (the first summary sentence that adds to the headline) instead of "Source reported this on…". The line is omitted when there's nothing substantive.
+
+## 2026.12.09.9
+- Stack planner fields explained: total employees means the whole organization (used only for cost per employee); labor rate is the fully loaded hourly cost of whoever does the work (your staff or a partner); migration hours, dual-run months and ops hours defined in place.
+
+## 2026.12.09.8
+- Stack planner example is now vendor-neutral of Microsoft: a regional bank weighing a SASE move from Zscaler (being acquired by CrowdStrike) to Cloudflare One. Any vendor, Microsoft included, can still be chosen.
+- "How hard is this switch" guidance generalized for email and expanded for SASE.
+
+## 2026.12.09.7
+- Compete → **Stack planner**: enter your org and current stack, model changes, get multi-year cost, one-time cost, payback and a cumulative cost chart, plus live signals on every vendor involved and "how hard is this switch" guidance.
+- Microsoft profile lists Defender for Office 365 under email.
+
 ## 2026.12.09.6
 - Deadlines strip split into **Coming due** (next 7 days) and **Recent past deadlines** (last 7 days); "overdue" wording removed.
 - Version number added to build names, the site footer and About.
