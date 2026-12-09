@@ -2,9 +2,9 @@ name: Aggregate Feeds
 
 on:
   schedule:
-    # Hourly at :05 past the hour to avoid contention with other repos
-    # that run at :00. Adjust if you see commit collisions.
-    - cron: "5 * * * *"
+    # Hourly at :17. GitHub runs scheduled jobs on a best-effort basis and
+    # delays or drops them most often near the top of the hour, so stay clear of :00-:10.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       lookback_hours:
@@ -20,6 +20,10 @@ on:
       - "affinity.py"
       - "scoring.py"
       - "signals.py"
+      - "market.py"
+      - "compete_intel.py"
+      - "market_feeds.yaml"
+      - "vulnintel.py"
       - "requirements.txt"
 
 concurrency:
@@ -49,6 +53,28 @@ jobs:
           LOOKBACK_HOURS: ${{ inputs.lookback_hours || '168' }}
         run: python aggregate.py
 
+      - name: Enrich CVEs with CISA KEV and FIRST EPSS
+        continue-on-error: true
+        run: python vulnintel.py
+
+      - name: Build Market Desk
+        # Commercial sources are best-effort; a failure here must never block the CTI feed.
+        continue-on-error: true
+        env:
+          EDGAR_CONTACT: ${{ vars.EDGAR_CONTACT }}
+        run: python market.py
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build console page (index.html + site.json)
+        # Built here as well as in "Build GitHub Pages" so the site never depends
+        # on the second workflow firing.
+        continue-on-error: true
+        run: node scripts/build-page.js
+
       - name: Commit outputs
         run: |
           git config user.name "github-actions[bot]"
@@ -69,6 +95,9 @@ jobs:
             cp docs/briefing_packet.json /tmp/phantom-outputs/briefing_packet.json
             cp docs/briefing_packet.md /tmp/phantom-outputs/briefing_packet.md
             cp docs/rss.xml /tmp/phantom-outputs/rss.xml
+            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json; do
+              if [ -f docs/$f ]; then cp docs/$f /tmp/phantom-outputs/$f; fi
+            done
 
             # Also preserve the signals state file if it exists (created by
             # signals.py for cross-run novelty/persistence tracking).
@@ -86,6 +115,9 @@ jobs:
             cp /tmp/phantom-outputs/briefing_packet.json docs/briefing_packet.json
             cp /tmp/phantom-outputs/briefing_packet.md docs/briefing_packet.md
             cp /tmp/phantom-outputs/rss.xml docs/rss.xml
+            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json; do
+              if [ -f /tmp/phantom-outputs/$f ]; then cp /tmp/phantom-outputs/$f docs/$f; git add docs/$f; fi
+            done
             if [ -f /tmp/phantom-outputs/signals_state.json ]; then
               cp /tmp/phantom-outputs/signals_state.json docs/signals_state.json
             fi
