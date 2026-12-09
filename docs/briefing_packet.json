@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T17:51:12.908263+00:00",
+  "generated_at": "2026-12-09T17:54:46.720726+00:00",
   "lookback_hours": 168,
   "lookback_human": "7 days",
   "total_feeds": 175,
   "feeds_ok": 160,
-  "total_items_in_window": 694,
+  "total_items_in_window": 693,
   "total_clusters_raw": 320,
   "total_clusters_in_packet": 80,
   "dropped_low_score": 123,
@@ -82,13 +82,13 @@
     }
   },
   "feed_status": {
-    "SentinelOne Labs": {
-      "url": "https://www.sentinelone.com/labs/feed/",
+    "Unit 42": {
+      "url": "https://unit42.paloaltonetworks.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-12-02T14:00:03+00:00",
+      "item_count": 15,
+      "in_window_count": 4,
+      "newest": "2026-12-09T17:40:58+00:00",
       "undated": 0
     },
     "CrowdStrike": {
@@ -100,13 +100,13 @@
       "newest": null,
       "undated": 10
     },
-    "Unit 42": {
-      "url": "https://unit42.paloaltonetworks.com/feed/",
+    "Microsoft Threat Intelligence": {
+      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 15,
-      "in_window_count": 4,
-      "newest": "2026-12-09T17:40:58+00:00",
+      "item_count": 10,
+      "in_window_count": 2,
+      "newest": "2026-12-08T19:31:32+00:00",
       "undated": 0
     },
     "Microsoft Security Blog": {
@@ -118,15 +118,6 @@
       "newest": "2026-12-08T19:31:32+00:00",
       "undated": 0
     },
-    "Microsoft Threat Intelligence": {
-      "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 2,
-      "newest": "2026-12-08T19:31:32+00:00",
-      "undated": 0
-    },
     "Sekoia": {
       "url": "https://blog.sekoia.io/feed/",
       "cohort": "threat_research_primary",
@@ -134,6 +125,15 @@
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
+      "undated": 0
+    },
+    "SentinelOne Labs": {
+      "url": "https://www.sentinelone.com/labs/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-12-02T14:00:03+00:00",
       "undated": 0
     },
     "Trend Micro Research": {
@@ -154,15 +154,6 @@
       "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
-    "Citizen Lab": {
-      "url": "https://citizenlab.ca/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 2,
-      "newest": "2026-12-09T16:09:42+00:00",
-      "undated": 0
-    },
     "Check Point Research": {
       "url": "https://research.checkpoint.com/feed/",
       "cohort": "threat_research_primary",
@@ -181,13 +172,13 @@
       "newest": "2026-12-08T07:05:39+00:00",
       "undated": 0
     },
-    "ESET WeLiveSecurity": {
-      "url": "https://www.welivesecurity.com/en/rss/feed/",
+    "Citizen Lab": {
+      "url": "https://citizenlab.ca/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-11-19T08:00:00+00:00",
+      "item_count": 10,
+      "in_window_count": 2,
+      "newest": "2026-12-09T16:09:42+00:00",
       "undated": 0
     },
     "Forcepoint X-Labs": {
@@ -197,24 +188,6 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2024-08-20T12:58:46+00:00",
-      "undated": 0
-    },
-    "Cisco Talos": {
-      "url": "https://feeds.feedburner.com/feedburner/Talos",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 3,
-      "newest": "2026-12-08T21:47:53+00:00",
-      "undated": 0
-    },
-    "Nettitude Labs": {
-      "url": "http://feeds.feedburner.com/NettitudeLabs",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2024-09-18T13:29:21+00:00",
       "undated": 0
     },
     "ClearSky CyberSecurity": {
@@ -235,31 +208,31 @@
       "newest": "2026-10-16T18:27:25+00:00",
       "undated": 0
     },
-    "NETSCOUT ASERT": {
-      "url": "https://www.netscout.com/rss.xml",
+    "Cisco Talos": {
+      "url": "https://feeds.feedburner.com/feedburner/Talos",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 50,
+      "item_count": 15,
       "in_window_count": 3,
-      "newest": "2026-12-08T14:00:00+00:00",
+      "newest": "2026-12-08T21:47:53+00:00",
       "undated": 0
     },
-    "Intezer": {
-      "url": "https://www.intezer.com/feed/",
+    "ESET WeLiveSecurity": {
+      "url": "https://www.welivesecurity.com/en/rss/feed/",
       "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
+      "status": "ok",
+      "item_count": 100,
       "in_window_count": 0,
-      "newest": null,
+      "newest": "2026-11-19T08:00:00+00:00",
       "undated": 0
     },
-    "Gen Digital": {
-      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
+    "Nettitude Labs": {
+      "url": "http://feeds.feedburner.com/NettitudeLabs",
       "cohort": "threat_research_primary",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 2,
-      "newest": "2026-12-09T13:58:00+00:00",
+      "in_window_count": 0,
+      "newest": "2024-09-18T13:29:21+00:00",
       "undated": 0
     },
     "Malwarebytes Blog": {
@@ -280,8 +253,26 @@
       "newest": "2026-12-07T21:36:27+00:00",
       "undated": 0
     },
-    "F5 Labs Threats": {
-      "url": "https://www.f5.com/labs/rss-feeds/threats.xml",
+    "Intezer": {
+      "url": "https://www.intezer.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Gen Digital": {
+      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 2,
+      "newest": "2026-12-09T13:58:00+00:00",
+      "undated": 0
+    },
+    "Cybereason Blog": {
+      "url": "https://www.cybereason.com/blog/rss.xml",
       "cohort": "threat_research_primary",
       "status": "parse_error",
       "item_count": 0,
@@ -298,15 +289,6 @@
       "newest": "2020-06-27T01:49:57+00:00",
       "undated": 0
     },
-    "Cybereason Blog": {
-      "url": "https://www.cybereason.com/blog/rss.xml",
-      "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
     "Cofense Blog": {
       "url": "https://cofense.com/feed/",
       "cohort": "threat_research_primary",
@@ -314,6 +296,15 @@
       "item_count": 12,
       "in_window_count": 1,
       "newest": "2026-12-04T06:00:00+00:00",
+      "undated": 0
+    },
+    "F5 Labs Threats": {
+      "url": "https://www.f5.com/labs/rss-feeds/threats.xml",
+      "cohort": "threat_research_primary",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "G Data SecurityBlog": {
@@ -334,15 +325,6 @@
       "newest": "2026-10-05T15:03:58+00:00",
       "undated": 0
     },
-    "Symantec Threat Intelligence (Broadcom)": {
-      "url": "https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1,
-      "newest": "2026-12-09T11:00:00+00:00",
-      "undated": 0
-    },
     "Akamai Security Intelligence and Threat Research": {
       "url": "https://feeds.feedburner.com/akamai/sitr",
       "cohort": "threat_research_primary",
@@ -352,22 +334,22 @@
       "newest": "2025-04-01T12:00:00+00:00",
       "undated": 0
     },
-    "Objective-See": {
-      "url": "https://objective-see.com/rss.xml",
+    "Symantec Threat Intelligence (Broadcom)": {
+      "url": "https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-10-18T00:00:00+00:00",
-      "undated": 44
+      "item_count": 10,
+      "in_window_count": 1,
+      "newest": "2026-12-09T11:00:00+00:00",
+      "undated": 0
     },
-    "Infoblox": {
-      "url": "https://blogs.infoblox.com/feed/",
+    "NETSCOUT ASERT": {
+      "url": "https://www.netscout.com/rss.xml",
       "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 3,
+      "newest": "2026-12-08T14:00:00+00:00",
       "undated": 0
     },
     "EclecticIQ": {
@@ -379,13 +361,13 @@
       "newest": "2026-09-28T08:05:15+00:00",
       "undated": 0
     },
-    "Silent Push": {
-      "url": "https://www.silentpush.com/feed/",
+    "Infoblox": {
+      "url": "https://blogs.infoblox.com/feed/",
       "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 7,
-      "newest": "2026-12-08T16:08:24+00:00",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Bitdefender Labs": {
@@ -397,13 +379,22 @@
       "newest": "2026-11-26T08:55:20+00:00",
       "undated": 0
     },
-    "ASEC Blog - AhnLab": {
-      "url": "https://asec.ahnlab.com/en/feed/",
+    "Objective-See": {
+      "url": "https://objective-see.com/rss.xml",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 30,
-      "in_window_count": 3,
-      "newest": "2026-12-08T15:00:00+00:00",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": "2026-10-18T00:00:00+00:00",
+      "undated": 44
+    },
+    "Silent Push": {
+      "url": "https://www.silentpush.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 7,
+      "newest": "2026-12-08T16:08:24+00:00",
       "undated": 0
     },
     "NCSC UK": {
@@ -415,13 +406,13 @@
       "newest": "2026-12-09T12:00:00+00:00",
       "undated": 0
     },
-    "Canadian Centre for Cyber Security": {
-      "url": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
-      "cohort": "government_authoritative",
+    "ASEC Blog - AhnLab": {
+      "url": "https://asec.ahnlab.com/en/feed/",
+      "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 50,
-      "in_window_count": 26,
-      "newest": "2026-12-09T16:00:36+00:00",
+      "item_count": 30,
+      "in_window_count": 3,
+      "newest": "2026-12-08T15:00:00+00:00",
       "undated": 0
     },
     "Okta - Threat Intelligence": {
@@ -431,6 +422,15 @@
       "item_count": 15,
       "in_window_count": 2,
       "newest": "2026-12-07T16:00:00+00:00",
+      "undated": 0
+    },
+    "Canadian Centre for Cyber Security": {
+      "url": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 26,
+      "newest": "2026-12-09T16:00:36+00:00",
       "undated": 0
     },
     "BAE Systems Threat Research": {
@@ -451,6 +451,15 @@
       "newest": "2026-12-09T10:50:25+00:00",
       "undated": 0
     },
+    "FBI IC3 Industry Alerts": {
+      "url": "https://www.ic3.gov/rssIndustry.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 5,
+      "in_window_count": 1,
+      "newest": "2026-12-08T21:00:00+00:00",
+      "undated": 0
+    },
     "SANS Internet Storm Center": {
       "url": "https://isc.sans.edu/rssfeed_full.xml",
       "cohort": "government_authoritative",
@@ -469,24 +478,6 @@
       "newest": "2026-09-30T06:41:30+00:00",
       "undated": 0
     },
-    "German BfV (Verfassungsschutz)": {
-      "url": "https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml",
-      "cohort": "government_authoritative",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Group-IB Blog": {
-      "url": "https://feeds.feedburner.com/group-ib/gZDC?format=xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 100
-    },
     "JPCERT/CC Blog": {
       "url": "https://blogs.jpcert.or.jp/en/atom.xml",
       "cohort": "government_authoritative",
@@ -496,18 +487,9 @@
       "newest": "2026-12-08T02:00:00+00:00",
       "undated": 0
     },
-    "FBI IC3 Industry Alerts": {
-      "url": "https://www.ic3.gov/rssIndustry.xml",
+    "German BfV (Verfassungsschutz)": {
+      "url": "https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml",
       "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 5,
-      "in_window_count": 1,
-      "newest": "2026-12-08T21:00:00+00:00",
-      "undated": 0
-    },
-    "Rockwell Security Advisories": {
-      "url": "https://www.rockwellautomation.com/bin/rss/security-advisories.xml",
-      "cohort": "vendor_security_advisories",
       "status": "parse_error",
       "item_count": 0,
       "in_window_count": 0,
@@ -523,22 +505,22 @@
       "newest": "2026-12-01T22:30:00+00:00",
       "undated": 0
     },
-    "Dr.Web": {
-      "url": "https://news.drweb.com/rss/get/?c=23",
+    "Group-IB Blog": {
+      "url": "https://feeds.feedburner.com/group-ib/gZDC?format=xml",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0,
-      "newest": "2026-11-05T05:00:00+00:00",
-      "undated": 0
-    },
-    "CERT Poland": {
-      "url": "https://www.cert.pl/en/feed/",
-      "cohort": "government_authoritative",
-      "status": "ok",
       "item_count": 100,
-      "in_window_count": 4,
-      "newest": "2026-12-08T13:55:00+00:00",
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 100
+    },
+    "Rockwell Security Advisories": {
+      "url": "https://www.rockwellautomation.com/bin/rss/security-advisories.xml",
+      "cohort": "vendor_security_advisories",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "McAfee Securing Tomorrow": {
@@ -550,6 +532,15 @@
       "newest": null,
       "undated": 0
     },
+    "Dr.Web": {
+      "url": "https://news.drweb.com/rss/get/?c=23",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-11-05T05:00:00+00:00",
+      "undated": 0
+    },
     "PortSwigger Research": {
       "url": "https://portswigger.net/research/rss",
       "cohort": "offensive_vulnerability_research",
@@ -559,6 +550,24 @@
       "newest": "2026-12-08T14:28:00+00:00",
       "undated": 0
     },
+    "CERT Poland": {
+      "url": "https://www.cert.pl/en/feed/",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 4,
+      "newest": "2026-12-08T13:55:00+00:00",
+      "undated": 0
+    },
+    "Google Cloud Threat Intelligence": {
+      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-11-19T14:00:00+00:00",
+      "undated": 0
+    },
     "Horizon3 Attack Research": {
       "url": "https://horizon3.ai/feed/",
       "cohort": "offensive_vulnerability_research",
@@ -566,15 +575,6 @@
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
-      "undated": 0
-    },
-    "GitHub Security Lab": {
-      "url": "https://github.blog/category/security/feed/",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 4,
-      "newest": "2026-12-09T17:01:50+00:00",
       "undated": 0
     },
     "Fortinet PSIRT": {
@@ -595,13 +595,13 @@
       "newest": "2026-12-08T20:27:26+00:00",
       "undated": 0
     },
-    "Assetnote": {
-      "url": "https://www.assetnote.io/resources/research/rss.xml",
+    "GitHub Security Lab": {
+      "url": "https://github.blog/category/security/feed/",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 78,
-      "in_window_count": 0,
-      "newest": "2025-03-24T08:22:08+00:00",
+      "item_count": 10,
+      "in_window_count": 4,
+      "newest": "2026-12-09T17:01:50+00:00",
       "undated": 0
     },
     "Red Canary": {
@@ -613,15 +613,6 @@
       "newest": "2026-08-20T20:09:55+00:00",
       "undated": 0
     },
-    "CISA Advisories": {
-      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 12,
-      "newest": "2026-12-08T12:00:00+00:00",
-      "undated": 0
-    },
     "Exploit-DB": {
       "url": "https://www.exploit-db.com/rss.xml",
       "cohort": "offensive_vulnerability_research",
@@ -629,6 +620,15 @@
       "item_count": 50,
       "in_window_count": 0,
       "newest": "2026-11-11T00:00:00+00:00",
+      "undated": 0
+    },
+    "Assetnote": {
+      "url": "https://www.assetnote.io/resources/research/rss.xml",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 78,
+      "in_window_count": 0,
+      "newest": "2025-03-24T08:22:08+00:00",
       "undated": 0
     },
     "watchTowr Labs": {
@@ -640,13 +640,13 @@
       "newest": "2026-11-05T21:19:58+00:00",
       "undated": 0
     },
-    "Google Cloud Threat Intelligence": {
-      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-      "cohort": "threat_research_primary",
+    "CISA Advisories": {
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "cohort": "government_authoritative",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0,
-      "newest": "2026-11-19T14:00:00+00:00",
+      "item_count": 30,
+      "in_window_count": 12,
+      "newest": "2026-12-08T12:00:00+00:00",
       "undated": 0
     },
     "The DFIR Report": {
@@ -658,15 +658,6 @@
       "newest": "2026-08-24T14:28:41+00:00",
       "undated": 0
     },
-    "Calif Blog": {
-      "url": "https://blog.calif.io/feed",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0,
-      "newest": "2026-10-16T13:48:15+00:00",
-      "undated": 0
-    },
     "Black Hills Information Security": {
       "url": "https://www.blackhillsinfosec.com/feed/",
       "cohort": "detection_response_operations",
@@ -674,6 +665,15 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-11-18T21:57:58+00:00",
+      "undated": 0
+    },
+    "Calif Blog": {
+      "url": "https://blog.calif.io/feed",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-10-16T13:48:15+00:00",
       "undated": 0
     },
     "TrustedSec": {
@@ -685,15 +685,6 @@
       "newest": "2026-12-03T14:00:00+00:00",
       "undated": 0
     },
-    "Proofpoint Threat Insight": {
-      "url": "https://www.proofpoint.com/us/rss.xml",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1,
-      "newest": "2026-12-03T11:13:24+00:00",
-      "undated": 0
-    },
     "Active Countermeasures": {
       "url": "https://www.activecountermeasures.com/feed/",
       "cohort": "detection_response_operations",
@@ -701,6 +692,15 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-02-05T17:25:59+00:00",
+      "undated": 0
+    },
+    "Proofpoint Threat Insight": {
+      "url": "https://www.proofpoint.com/us/rss.xml",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1,
+      "newest": "2026-12-03T11:13:24+00:00",
       "undated": 0
     },
     "Cisco PSIRT": {
@@ -712,13 +712,22 @@
       "newest": "2026-12-09T16:00:00+00:00",
       "undated": 0
     },
-    "SpecterOps": {
-      "url": "https://medium.com/feed/specter-ops-posts",
+    "Sophos X-Ops": {
+      "url": "https://news.sophos.com/en-us/category/threat-research/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2025-06-09T17:02:18+00:00",
+      "item_count": 15,
+      "in_window_count": 2,
+      "newest": "2026-12-09T00:00:00+00:00",
+      "undated": 0
+    },
+    "Rapid7": {
+      "url": "https://www.rapid7.com/blog/rss/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 4,
+      "newest": "2026-12-09T10:44:57+00:00",
       "undated": 0
     },
     "Arctic Wolf": {
@@ -730,13 +739,22 @@
       "newest": "2026-12-08T17:35:09+00:00",
       "undated": 0
     },
-    "Rapid7": {
-      "url": "https://www.rapid7.com/blog/rss/",
-      "cohort": "offensive_vulnerability_research",
+    "Expel": {
+      "url": "https://expel.com/blog/rss.xml/",
+      "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 4,
-      "newest": "2026-12-09T10:44:57+00:00",
+      "item_count": 10,
+      "in_window_count": 5,
+      "newest": "2026-12-09T14:00:19+00:00",
+      "undated": 0
+    },
+    "SpecterOps": {
+      "url": "https://medium.com/feed/specter-ops-posts",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2025-06-09T17:02:18+00:00",
       "undated": 0
     },
     "Sucuri Blog": {
@@ -757,15 +775,6 @@
       "newest": "2026-12-09T16:33:36+00:00",
       "undated": 0
     },
-    "Sophos X-Ops": {
-      "url": "https://news.sophos.com/en-us/category/threat-research/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 2,
-      "newest": "2026-12-09T00:00:00+00:00",
-      "undated": 0
-    },
     "Trail of Bits": {
       "url": "https://blog.trailofbits.com/feed/",
       "cohort": "offensive_vulnerability_research",
@@ -773,33 +782,6 @@
       "item_count": 20,
       "in_window_count": 1,
       "newest": "2026-12-08T12:00:00+00:00",
-      "undated": 0
-    },
-    "Expel": {
-      "url": "https://expel.com/blog/rss.xml/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 5,
-      "newest": "2026-12-09T14:00:19+00:00",
-      "undated": 0
-    },
-    "Huntress": {
-      "url": "https://www.huntress.com/blog/rss.xml",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 7,
-      "newest": "2026-12-08T16:00:00+00:00",
-      "undated": 0
-    },
-    "Datadog Security Labs": {
-      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 1,
-      "newest": "2026-12-07T00:00:00+00:00",
       "undated": 0
     },
     "Google Project Zero": {
@@ -811,13 +793,22 @@
       "newest": "2026-11-23T08:00:00+00:00",
       "undated": 0
     },
-    "Sysdig": {
-      "url": "https://sysdig.com/feed/",
+    "Datadog Security Labs": {
+      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 1,
+      "newest": "2026-12-07T00:00:00+00:00",
+      "undated": 0
+    },
+    "Huntress": {
+      "url": "https://www.huntress.com/blog/rss.xml",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 100,
-      "in_window_count": 6,
-      "newest": "2026-12-08T00:00:00+00:00",
+      "in_window_count": 7,
+      "newest": "2026-12-08T16:00:00+00:00",
       "undated": 0
     },
     "Orca Security Research": {
@@ -829,13 +820,13 @@
       "newest": "2026-12-09T12:17:48+00:00",
       "undated": 0
     },
-    "AWS Security Blog": {
-      "url": "https://aws.amazon.com/blogs/security/feed/",
-      "cohort": "cloud_identity_infrastructure",
+    "Sysdig": {
+      "url": "https://sysdig.com/feed/",
+      "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 7,
-      "newest": "2026-12-08T21:36:32+00:00",
+      "item_count": 100,
+      "in_window_count": 6,
+      "newest": "2026-12-08T00:00:00+00:00",
       "undated": 0
     },
     "JUMPSEC": {
@@ -847,6 +838,15 @@
       "newest": "2026-11-03T09:38:41+00:00",
       "undated": 0
     },
+    "AWS Security Blog": {
+      "url": "https://aws.amazon.com/blogs/security/feed/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 7,
+      "newest": "2026-12-08T21:36:32+00:00",
+      "undated": 0
+    },
     "Permiso Security": {
       "url": "https://permiso.io/blog/rss.xml",
       "cohort": "cloud_identity_infrastructure",
@@ -854,15 +854,6 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-07-09T12:27:17+00:00",
-      "undated": 0
-    },
-    "Pulsedive": {
-      "url": "https://blog.pulsedive.com/rss/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 1,
-      "newest": "2026-12-08T17:18:33+00:00",
       "undated": 0
     },
     "Vectra": {
@@ -874,22 +865,31 @@
       "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
-    "Microsoft Security Update Guide": {
-      "url": "https://api.msrc.microsoft.com/update-guide/rss",
-      "cohort": "vendor_security_advisories",
+    "Pulsedive": {
+      "url": "https://blog.pulsedive.com/rss/",
+      "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 100,
-      "newest": "2026-12-08T16:00:00+00:00",
+      "item_count": 15,
+      "in_window_count": 1,
+      "newest": "2026-12-08T17:18:33+00:00",
       "undated": 0
     },
-    "Cloudflare Radar": {
-      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
+    "Protect AI": {
+      "url": "https://protectai.com/blog/rss.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "parse_error",
+      "item_count": 0,
       "in_window_count": 0,
-      "newest": "2026-11-20T01:58:29+00:00",
+      "newest": null,
+      "undated": 0
+    },
+    "Google DeepMind Blog": {
+      "url": "https://deepmind.google/blog/rss.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 1,
+      "newest": "2026-12-08T14:20:38+00:00",
       "undated": 0
     },
     "Cloudflare Security": {
@@ -901,9 +901,36 @@
       "newest": "2026-12-03T12:13:29+00:00",
       "undated": 0
     },
-    "Protect AI": {
-      "url": "https://protectai.com/blog/rss.xml",
-      "cohort": "ai_security_agentic_risk",
+    "Cloudflare Radar": {
+      "url": "https://blog.cloudflare.com/tag/cloudflare-radar/rss/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-11-20T01:58:29+00:00",
+      "undated": 0
+    },
+    "Microsoft Security Update Guide": {
+      "url": "https://api.msrc.microsoft.com/update-guide/rss",
+      "cohort": "vendor_security_advisories",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 100,
+      "newest": "2026-12-08T16:00:00+00:00",
+      "undated": 0
+    },
+    "Wiz Research": {
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 8,
+      "newest": "2026-12-09T14:42:29+00:00",
+      "undated": 0
+    },
+    "Coveware": {
+      "url": "https://www.coveware.com/blog?format=rss",
+      "cohort": "ransomware_ecrime_financial_crime",
       "status": "parse_error",
       "item_count": 0,
       "in_window_count": 0,
@@ -919,24 +946,6 @@
       "newest": "2026-12-08T02:14:36+00:00",
       "undated": 0
     },
-    "Google DeepMind Blog": {
-      "url": "https://deepmind.google/blog/rss.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 1,
-      "newest": "2026-12-08T14:20:38+00:00",
-      "undated": 0
-    },
-    "Wiz Research": {
-      "url": "https://www.wiz.io/feed/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 8,
-      "newest": "2026-12-09T14:42:29+00:00",
-      "undated": 0
-    },
     "Chainalysis": {
       "url": "https://www.chainalysis.com/blog/feed/",
       "cohort": "ransomware_ecrime_financial_crime",
@@ -946,22 +955,13 @@
       "newest": "2026-12-09T13:20:28+00:00",
       "undated": 0
     },
-    "Coveware": {
-      "url": "https://www.coveware.com/blog?format=rss",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Simon Willison": {
-      "url": "https://simonwillison.net/atom/everything/",
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
       "cohort": "ai_security_agentic_risk",
       "status": "ok",
-      "item_count": 30,
-      "in_window_count": 24,
-      "newest": "2026-12-09T05:52:48+00:00",
+      "item_count": 20,
+      "in_window_count": 2,
+      "newest": "2026-12-07T22:01:39+00:00",
       "undated": 0
     },
     "GreyNoise": {
@@ -973,13 +973,31 @@
       "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
+    "Simon Willison": {
+      "url": "https://simonwillison.net/atom/everything/",
       "cohort": "ai_security_agentic_risk",
       "status": "ok",
+      "item_count": 30,
+      "in_window_count": 24,
+      "newest": "2026-12-09T05:52:48+00:00",
+      "undated": 0
+    },
+    "Intel 471": {
+      "url": "https://intel471.com/blog/feed",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 0,
+      "newest": "2026-11-18T18:15:00+00:00",
+      "undated": 0
+    },
+    "Google Cloud Security": {
+      "url": "https://cloudblog.withgoogle.com/rss/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
       "item_count": 20,
-      "in_window_count": 2,
-      "newest": "2026-12-07T22:01:39+00:00",
+      "in_window_count": 20,
+      "newest": "2026-12-09T17:00:00+00:00",
       "undated": 0
     },
     "BankInfoSecurity": {
@@ -1000,33 +1018,6 @@
       "newest": "2026-12-09T17:30:00+00:00",
       "undated": 0
     },
-    "Intel 471": {
-      "url": "https://intel471.com/blog/feed",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 0,
-      "newest": "2026-11-18T18:15:00+00:00",
-      "undated": 0
-    },
-    "BleepingComputer": {
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 15,
-      "newest": "2026-12-09T15:52:58+00:00",
-      "undated": 0
-    },
-    "Google Cloud Security": {
-      "url": "https://cloudblog.withgoogle.com/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 20,
-      "newest": "2026-12-09T17:00:00+00:00",
-      "undated": 0
-    },
     "AI Snake Oil": {
       "url": "https://www.aisnakeoil.com/feed",
       "cohort": "ai_security_agentic_risk",
@@ -1045,13 +1036,13 @@
       "newest": "2026-12-09T14:23:45+00:00",
       "undated": 0
     },
-    "Cyble": {
-      "url": "https://cyble.com/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "BleepingComputer": {
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 5,
-      "newest": "2026-12-09T09:03:38+00:00",
+      "item_count": 15,
+      "in_window_count": 15,
+      "newest": "2026-12-09T15:52:58+00:00",
       "undated": 0
     },
     "CyberScoop": {
@@ -1063,22 +1054,13 @@
       "newest": "2026-12-09T11:00:00+00:00",
       "undated": 0
     },
-    "Team Cymru": {
-      "url": "https://www.team-cymru.com/post/rss.xml",
+    "Cyble": {
+      "url": "https://cyble.com/feed/",
       "cohort": "ransomware_ecrime_financial_crime",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 1,
-      "newest": "2026-12-09T12:30:01+00:00",
-      "undated": 0
-    },
-    "Dark Reading": {
-      "url": "https://www.darkreading.com/rss.xml",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 26,
-      "newest": "2026-12-09T16:58:35+00:00",
+      "item_count": 10,
+      "in_window_count": 5,
+      "newest": "2026-12-09T09:03:38+00:00",
       "undated": 0
     },
     "Cyber Security News": {
@@ -1088,6 +1070,15 @@
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
+      "undated": 0
+    },
+    "Ars Technica - Security": {
+      "url": "https://arstechnica.com/tag/security/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-04T20:09:20+00:00",
       "undated": 0
     },
     "Help Net Security": {
@@ -1108,6 +1099,24 @@
       "newest": "2026-12-08T19:26:40+00:00",
       "undated": 0
     },
+    "Team Cymru": {
+      "url": "https://www.team-cymru.com/post/rss.xml",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 1,
+      "newest": "2026-12-09T12:30:01+00:00",
+      "undated": 0
+    },
+    "Dark Reading": {
+      "url": "https://www.darkreading.com/rss.xml",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 26,
+      "newest": "2026-12-09T16:58:35+00:00",
+      "undated": 0
+    },
     "GBHackers": {
       "url": "https://gbhackers.com/feed/",
       "cohort": "cyber_news_breach_reporting",
@@ -1115,24 +1124,6 @@
       "item_count": 10,
       "in_window_count": 10,
       "newest": "2026-12-09T13:32:46+00:00",
-      "undated": 0
-    },
-    "Ars Technica - Security": {
-      "url": "https://arstechnica.com/tag/security/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-04T20:09:20+00:00",
-      "undated": 0
-    },
-    "WIRED - Security": {
-      "url": "https://www.wired.com/feed/category/security/latest/rss",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 10,
-      "newest": "2026-12-09T14:02:25+00:00",
       "undated": 0
     },
     "RealClearWorld": {
@@ -1153,13 +1144,13 @@
       "newest": null,
       "undated": 0
     },
-    "Infostealers by Hudson Rock": {
-      "url": "https://www.infostealers.com/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "WIRED - Security": {
+      "url": "https://www.wired.com/feed/category/security/latest/rss",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T06:19:49+00:00",
+      "item_count": 20,
+      "in_window_count": 9,
+      "newest": "2026-12-09T14:02:25+00:00",
       "undated": 0
     },
     "Security Affairs": {
@@ -1171,9 +1162,9 @@
       "newest": "2026-12-09T14:31:59+00:00",
       "undated": 0
     },
-    "United Nations News": {
-      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "cohort": "policy_strategy_geopolitics",
+    "Deutsche Telekom": {
+      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1198,9 +1189,54 @@
       "newest": "2026-12-04T06:01:00+00:00",
       "undated": 0
     },
-    "Deutsche Telekom": {
-      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
+    "United Nations News": {
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Infostealers by Hudson Rock": {
+      "url": "https://www.infostealers.com/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T06:19:49+00:00",
+      "undated": 0
+    },
+    "Infosecurity Magazine": {
+      "url": "https://www.infosecurity-magazine.com/rss/news/",
       "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 26,
+      "newest": "2026-12-09T16:00:00+00:00",
+      "undated": 0
+    },
+    "Financial Times - Geopolitics": {
+      "url": "https://www.ft.com/geopolitics?format=rss",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Al Jazeera English": {
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 1,
+      "in_window_count": 1,
+      "newest": "2026-12-09T13:05:41+00:00",
+      "undated": 0
+    },
+    "Geopolitical Futures": {
+      "url": "https://geopoliticalfutures.com/feed/",
+      "cohort": "policy_strategy_geopolitics",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1216,18 +1252,81 @@
       "newest": "2026-12-09T14:54:01+00:00",
       "undated": 0
     },
-    "Al Jazeera English": {
-      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "The New York Times - World": {
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
       "item_count": 1,
       "in_window_count": 1,
-      "newest": "2026-12-09T13:05:41+00:00",
+      "newest": "2026-12-09T08:11:58+00:00",
       "undated": 0
     },
-    "Financial Times - Geopolitics": {
-      "url": "https://www.ft.com/geopolitics?format=rss",
+    "Russia Decoded - Podcast": {
+      "url": "https://media.rss.com/russian-news-decoded/feed.xml",
       "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "ReliefWeb": {
+      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "South China Morning Post": {
+      "url": "https://www.scmp.com/rss/91/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 1,
+      "in_window_count": 1,
+      "newest": "2026-12-09T08:53:43+00:00",
+      "undated": 0
+    },
+    "US Congressional Hearings": {
+      "url": "https://www.govinfo.gov/rss/chrg.xml",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 2,
+      "in_window_count": 0,
+      "newest": "2026-11-25T14:53:00+00:00",
+      "undated": 0
+    },
+    "The Guardian - World": {
+      "url": "https://www.theguardian.com/world/rss",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 2,
+      "in_window_count": 2,
+      "newest": "2026-12-09T11:45:11+00:00",
+      "undated": 0
+    },
+    "Just Security": {
+      "url": "https://www.justsecurity.org/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-09T17:35:20+00:00",
+      "undated": 0
+    },
+    "NK PRO": {
+      "url": "https://www.nknews.org/pro/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 5,
+      "newest": "2026-12-09T07:57:36+00:00",
+      "undated": 0
+    },
+    "Reddit r/netsec": {
+      "url": "https://www.reddit.com/r/netsec/.rss",
+      "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1243,107 +1342,8 @@
       "newest": "2026-10-13T22:00:40+00:00",
       "undated": 0
     },
-    "Infosecurity Magazine": {
-      "url": "https://www.infosecurity-magazine.com/rss/news/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 26,
-      "newest": "2026-12-09T16:00:00+00:00",
-      "undated": 0
-    },
-    "The New York Times - World": {
-      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 1,
-      "in_window_count": 1,
-      "newest": "2026-12-09T08:11:58+00:00",
-      "undated": 0
-    },
-    "South China Morning Post": {
-      "url": "https://www.scmp.com/rss/91/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 1,
-      "in_window_count": 1,
-      "newest": "2026-12-09T08:53:43+00:00",
-      "undated": 0
-    },
-    "The Guardian - World": {
-      "url": "https://www.theguardian.com/world/rss",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 2,
-      "in_window_count": 2,
-      "newest": "2026-12-09T11:45:11+00:00",
-      "undated": 0
-    },
-    "Geopolitical Futures": {
-      "url": "https://geopoliticalfutures.com/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Russia Decoded - Podcast": {
-      "url": "https://media.rss.com/russian-news-decoded/feed.xml",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "US Congressional Hearings": {
-      "url": "https://www.govinfo.gov/rss/chrg.xml",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 2,
-      "in_window_count": 0,
-      "newest": "2026-11-25T14:53:00+00:00",
-      "undated": 0
-    },
-    "ReliefWeb": {
-      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Just Security": {
-      "url": "https://www.justsecurity.org/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-09T17:35:20+00:00",
-      "undated": 0
-    },
-    "Troy Hunt": {
-      "url": "https://www.troyhunt.com/rss/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 1,
-      "newest": "2026-12-08T07:33:31+00:00",
-      "undated": 0
-    },
     "Reddit r/cybersecurity": {
       "url": "https://www.reddit.com/r/cybersecurity/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Reddit r/netsec": {
-      "url": "https://www.reddit.com/r/netsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1360,6 +1360,33 @@
       "newest": null,
       "undated": 0
     },
+    "Reddit r/msp": {
+      "url": "https://www.reddit.com/r/msp/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Troy Hunt": {
+      "url": "https://www.troyhunt.com/rss/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 1,
+      "newest": "2026-12-08T07:33:31+00:00",
+      "undated": 0
+    },
+    "Reddit r/sysadmin": {
+      "url": "https://www.reddit.com/r/sysadmin/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
     "Schneier on Security": {
       "url": "https://www.schneier.com/feed/atom/",
       "cohort": "practitioner_analysis",
@@ -1369,8 +1396,8 @@
       "newest": "2026-12-09T12:03:32+00:00",
       "undated": 0
     },
-    "Reddit r/msp": {
-      "url": "https://www.reddit.com/r/msp/.rss",
+    "Reddit r/netsecstudents": {
+      "url": "https://www.reddit.com/r/netsecstudents/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1387,31 +1414,22 @@
       "newest": null,
       "undated": 0
     },
-    "Reddit r/sysadmin": {
-      "url": "https://www.reddit.com/r/sysadmin/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
+    "SupplyChainAttack": {
+      "url": "https://supplychainattack.org/feed.xml",
+      "cohort": "software_supply_chain",
+      "status": "parse_error",
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
       "undated": 0
     },
-    "Reddit r/netsecstudents": {
-      "url": "https://www.reddit.com/r/netsecstudents/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "NK PRO": {
-      "url": "https://www.nknews.org/pro/feed/",
-      "cohort": "policy_strategy_geopolitics",
+    "Virus Bulletin": {
+      "url": "https://www.virusbulletin.com/rss",
+      "cohort": "practitioner_analysis",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 5,
-      "newest": "2026-12-09T07:57:36+00:00",
+      "in_window_count": 0,
+      "newest": "2026-09-16T10:22:00+00:00",
       "undated": 0
     },
     "Graham Cluley": {
@@ -1423,15 +1441,6 @@
       "newest": "2026-12-08T19:45:38+00:00",
       "undated": 0
     },
-    "SupplyChainAttack": {
-      "url": "https://supplychainattack.org/feed.xml",
-      "cohort": "software_supply_chain",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
     "Krebs on Security": {
       "url": "https://krebsonsecurity.com/feed/",
       "cohort": "practitioner_analysis",
@@ -1439,15 +1448,6 @@
       "item_count": 10,
       "in_window_count": 1,
       "newest": "2026-12-09T00:42:14+00:00",
-      "undated": 0
-    },
-    "Virus Bulletin": {
-      "url": "https://www.virusbulletin.com/rss",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-09-16T10:22:00+00:00",
       "undated": 0
     },
     "Aryaka": {
@@ -1522,6 +1522,24 @@
       "newest": "2026-12-07T18:27:12+00:00",
       "undated": 0
     },
+    "Mimecast": {
+      "url": "https://www.mimecast.com/blog/rss/",
+      "cohort": "vendor_research_secondary",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "SecurityScorecard": {
+      "url": "https://securityscorecard.com/feed/",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 1,
+      "in_window_count": 0,
+      "newest": "2025-12-16T18:54:35+00:00",
+      "undated": 0
+    },
     "Aikido Security": {
       "url": "https://www.aikido.dev/blog/rss.xml",
       "cohort": "software_supply_chain",
@@ -1540,24 +1558,6 @@
       "newest": "2026-12-09T03:58:13+00:00",
       "undated": 0
     },
-    "SecurityScorecard": {
-      "url": "https://securityscorecard.com/feed/",
-      "cohort": "vendor_research_secondary",
-      "status": "ok",
-      "item_count": 1,
-      "in_window_count": 0,
-      "newest": "2025-12-16T18:54:35+00:00",
-      "undated": 0
-    },
-    "Mimecast": {
-      "url": "https://www.mimecast.com/blog/rss/",
-      "cohort": "vendor_research_secondary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
     "BushidoToken": {
       "url": "https://blog.bushidotoken.net/feeds/posts/default?alt=rss",
       "cohort": "practitioner_analysis",
@@ -1565,15 +1565,6 @@
       "item_count": 25,
       "in_window_count": 1,
       "newest": "2026-12-09T10:00:00+00:00",
-      "undated": 0
-    },
-    "StepSecurity": {
-      "url": "https://www.stepsecurity.io/blog/rss.xml",
-      "cohort": "software_supply_chain",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 12,
-      "newest": "2026-12-09T14:29:39+00:00",
       "undated": 0
     },
     "Netskope": {
@@ -1585,13 +1576,13 @@
       "newest": "2026-12-09T13:30:15+00:00",
       "undated": 0
     },
-    "ThreatMon": {
-      "url": "https://threatmon.io/feed/",
-      "cohort": "vendor_research_secondary",
+    "StepSecurity": {
+      "url": "https://www.stepsecurity.io/blog/rss.xml",
+      "cohort": "software_supply_chain",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T16:09:22+00:00",
+      "item_count": 100,
+      "in_window_count": 12,
+      "newest": "2026-12-09T14:29:39+00:00",
       "undated": 0
     },
     "Seqrite": {
@@ -1601,6 +1592,15 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-11-30T07:37:58+00:00",
+      "undated": 0
+    },
+    "ThreatMon": {
+      "url": "https://threatmon.io/feed/",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T16:09:22+00:00",
       "undated": 0
     },
     "Elastic Security Labs": {
@@ -11131,45 +11131,6 @@
       ]
     },
     {
-      "label": "CVE-2026-58072 exploitation activity",
-      "anchor_signal": "CVE-2026-58072",
-      "theme_key": "cve-2026-58072",
-      "dominant_features": {
-        "threat_categories": [
-          "credential_theft",
-          "web_shell_backdoor",
-          "active_exploitation"
-        ],
-        "affected_industries": [
-          "healthcare"
-        ],
-        "cve_ids": [
-          "CVE-2026-58072",
-          "CVE-2026-58073"
-        ],
-        "urgency_signals": [
-          "actively_exploited",
-          "preauth_unauth"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 2,
-      "cohesion": 0.371,
-      "shared_strong_signals": [
-        "CVE-2026-58072"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "2c5b2b4c99",
-        "c5b960fae9"
-      ],
-      "links": [
-        "https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/",
-        "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-      ]
-    },
-    {
       "label": "CVE-2026-58073 exploitation activity",
       "anchor_signal": "CVE-2026-58073",
       "theme_key": "cve-2026-58073",
@@ -11196,6 +11157,45 @@
       "cohesion": 0.371,
       "shared_strong_signals": [
         "CVE-2026-58073"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "2c5b2b4c99",
+        "c5b960fae9"
+      ],
+      "links": [
+        "https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/",
+        "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      ]
+    },
+    {
+      "label": "CVE-2026-58072 exploitation activity",
+      "anchor_signal": "CVE-2026-58072",
+      "theme_key": "cve-2026-58072",
+      "dominant_features": {
+        "threat_categories": [
+          "credential_theft",
+          "web_shell_backdoor",
+          "active_exploitation"
+        ],
+        "affected_industries": [
+          "healthcare"
+        ],
+        "cve_ids": [
+          "CVE-2026-58072",
+          "CVE-2026-58073"
+        ],
+        "urgency_signals": [
+          "actively_exploited",
+          "preauth_unauth"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 2,
+      "cohesion": 0.371,
+      "shared_strong_signals": [
+        "CVE-2026-58072"
       ],
       "member_cves": [],
       "also_targets": [],
@@ -11237,39 +11237,6 @@
       ]
     },
     {
-      "label": "CVE-2026-113425 exploitation activity",
-      "anchor_signal": "CVE-2026-113425",
-      "theme_key": "cve-2026-113425",
-      "dominant_features": {
-        "cve_ids": [
-          "CVE-2026-113425",
-          "CVE-2026-121810",
-          "CVE-2026-123007",
-          "CVE-2026-123633",
-          "CVE-2026-123634"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 6,
-      "cohesion": 0.325,
-      "shared_strong_signals": [
-        "CVE-2026-113425"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "e6d3825450",
-        "ec2d838b3e"
-      ],
-      "links": [
-        "https://asec.ahnlab.com/en/96989/",
-        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
-      ]
-    },
-    {
       "label": "CVE-2026-123007 exploitation activity",
       "anchor_signal": "CVE-2026-123007",
       "theme_key": "cve-2026-123007",
@@ -11287,39 +11254,6 @@
       "cohesion": 0.325,
       "shared_strong_signals": [
         "CVE-2026-123007"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "e6d3825450",
-        "ec2d838b3e"
-      ],
-      "links": [
-        "https://asec.ahnlab.com/en/96989/",
-        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
-      ]
-    },
-    {
-      "label": "CVE-2026-123634 exploitation activity",
-      "anchor_signal": "CVE-2026-123634",
-      "theme_key": "cve-2026-123634",
-      "dominant_features": {
-        "cve_ids": [
-          "CVE-2026-113425",
-          "CVE-2026-121810",
-          "CVE-2026-123007",
-          "CVE-2026-123633",
-          "CVE-2026-123634"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 6,
-      "cohesion": 0.325,
-      "shared_strong_signals": [
-        "CVE-2026-123634"
       ],
       "member_cves": [],
       "also_targets": [],
@@ -11386,6 +11320,72 @@
       "cohesion": 0.325,
       "shared_strong_signals": [
         "CVE-2026-121810"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "e6d3825450",
+        "ec2d838b3e"
+      ],
+      "links": [
+        "https://asec.ahnlab.com/en/96989/",
+        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+      ]
+    },
+    {
+      "label": "CVE-2026-123634 exploitation activity",
+      "anchor_signal": "CVE-2026-123634",
+      "theme_key": "cve-2026-123634",
+      "dominant_features": {
+        "cve_ids": [
+          "CVE-2026-113425",
+          "CVE-2026-121810",
+          "CVE-2026-123007",
+          "CVE-2026-123633",
+          "CVE-2026-123634"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 6,
+      "cohesion": 0.325,
+      "shared_strong_signals": [
+        "CVE-2026-123634"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "e6d3825450",
+        "ec2d838b3e"
+      ],
+      "links": [
+        "https://asec.ahnlab.com/en/96989/",
+        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
+      ]
+    },
+    {
+      "label": "CVE-2026-113425 exploitation activity",
+      "anchor_signal": "CVE-2026-113425",
+      "theme_key": "cve-2026-113425",
+      "dominant_features": {
+        "cve_ids": [
+          "CVE-2026-113425",
+          "CVE-2026-121810",
+          "CVE-2026-123007",
+          "CVE-2026-123633",
+          "CVE-2026-123634"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 6,
+      "cohesion": 0.325,
+      "shared_strong_signals": [
+        "CVE-2026-113425"
       ],
       "member_cves": [],
       "also_targets": [],
