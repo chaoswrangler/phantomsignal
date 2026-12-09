@@ -570,3 +570,40 @@ b.nm{font:inherit !important;font-weight:650 !important;letter-spacing:inherit !
 }
 #hbar .hb-data em{font-style:normal;color:var(--t3)}
 @media (max-width:1300px){#hbar .hb-data em{display:none}}
+.row .also{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px}
+.row .also b{font:600 11px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--t3);margin-right:2px}
+.row .also a{color:var(--cy2)}
+.chyline{display:flex;gap:10px;align-items:baseline;margin:8px 0 2px;font:500 12.5px var(--mono);color:var(--t2)}
+.chyline b{font:600 11px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+
+/* market overview */
+.ov-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ov-card{display:flex;flex-direction:column;gap:6px;padding:14px 16px;background:var(--L6);border:1px solid var(--line2);border-radius:10px}
+.ov-card b{font:600 16px/1.35 var(--sans);color:var(--t1)}
+.ov-card .rtag{font:600 11px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--cy)}
+.ov-num{font:700 20px var(--disp);color:var(--cy)}.ov-num i{font:500 12px var(--sans);font-style:normal;color:var(--t3);margin-left:4px}
+.ov-tape{display:grid;grid-template-columns:260px 1fr;gap:20px;margin-bottom:18px}
+.ov-basket{display:flex;flex-direction:column;gap:4px;padding:16px;border:1px solid var(--line2);border-radius:10px;background:var(--L6)}
+.ov-basket b{font:700 34px var(--disp)}.ov-k{font:600 11px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+.ov-mini{display:flex;gap:12px;margin-top:6px;font:500 13px var(--mono);color:var(--t2)}
+.ov-two,.ov-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ov-grid{margin-top:0}.ov-grid .panel{margin-bottom:16px}
+.ov-two h5{margin:0 0 6px;font:600 12px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+table.t .sub,.ov-basket .sub,.sub{font-size:12px;color:var(--t3)}
+table.t tbody tr:nth-child(even){background:rgba(95,208,255,.035)}
+@media (max-width:1100px){.ov-top,.ov-two,.ov-grid,.ov-tape{grid-template-columns:1fr}}
+
+/* compete scoreboard + head to head */
+table.sb th.sortable{cursor:pointer;user-select:none}table.sb th.sortable.on{color:var(--cy)}
+table.sb tbody tr{cursor:pointer}table.sb tbody tr:hover,table.sb tbody tr:focus{background:rgba(95,208,255,.09);outline:none}
+table.sb tr.home td:first-child b,table.h2h th{color:var(--cy)}
+.h2h-pick{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px;font:600 12px var(--disp);letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+.h2h-pick select{background:var(--L6);color:var(--t1);border:1px solid var(--line2);border-radius:8px;padding:8px 12px;font:500 14px var(--sans);min-width:200px}
+table.h2h td:first-child{color:var(--t3);width:22%}table.h2h td:not(:first-child){width:39%}
+table.h2h td.lead{color:var(--cy);font-weight:700}
+@media (max-width:760px){
+  #desk-body table.t,#scoreboard table.t,#h2h table.t{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #desk-body .ptitle small{display:block}
+  .h2h-pick select{min-width:0;flex:1}
+}
+.ov-two>div,.ov-grid>.panel,.ov-tape>*{min-width:0}

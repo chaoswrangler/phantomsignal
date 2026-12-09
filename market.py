@@ -374,25 +374,54 @@ def fetch_edgar(cfg, watch, offline=False):
 
 
 def fetch_quotes(cfg, watch, offline=False):
-    """Daily closes from Stooq CSV (no key). Returns {ticker: {...}} and a status dict."""
+    """Daily closes for tracked tickers and benchmark ETFs. Yahoo Finance's public chart endpoint first
+    (works from GitHub Actions without a key), Stooq CSV as a per-ticker fallback. Returns ({ticker: {...}}, status)."""
     q = cfg.get("quotes") or {}
     if offline or not q.get("enabled"):
         return {}, {}
     import requests
 
-    tickers = [c["ticker"] for c in watch if c.get("ticker")] + list(q.get("benchmarks", []))
-    out, ok, fail = {}, 0, 0
+    hdr = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+           "Accept": "application/json,text/csv,*/*"}
+    tickers = list(dict.fromkeys([c["ticker"] for c in watch if c.get("ticker")] + list(q.get("benchmarks", []))))
+    out, used, errors = {}, Counter(), []
+
+    def from_yahoo(tk):
+        for host in ("query1", "query2"):
+            r = requests.get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{tk}", params={"range": "1y", "interval": "1d"}, headers=hdr, timeout=15)
+            if r.status_code != 200:
+                errors.append(f"yahoo {tk} {r.status_code}")
+                continue
+            res = (r.json().get("chart") or {}).get("result") or []
+            if not res:
+                continue
+            ts, cl = res[0].get("timestamp") or [], ((res[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
+            rows = [(datetime.fromtimestamp(t, timezone.utc).date().isoformat(), c) for t, c in zip(ts, cl) if c is not None]
+            if len(rows) >= 2:
+                return rows
+        return []
+
+    def from_stooq(tk):
+        r = requests.get(f"https://stooq.com/q/d/l/?s={tk.lower()}.us&i=d", headers=hdr, timeout=15)
+        rows = [(row["Date"], float(row["Close"])) for row in csv.DictReader(io.StringIO(r.text)) if row.get("Close") not in (None, "", "null")]
+        if len(rows) < 2:
+            errors.append(f"stooq {tk}: {r.text[:60].strip()!r}")
+        return rows
+
     for tk in tickers:
-        url = f"https://stooq.com/q/d/l/?s={tk.lower()}.us&i=d"
-        try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=15)
-            rows = list(csv.DictReader(io.StringIO(r.text)))
-            closes = [(row["Date"], float(row["Close"])) for row in rows if row.get("Close") not in (None, "", "null")]
-        except Exception:
-            closes = []
-        if len(closes) < 2:
-            fail += 1
+        closes, src = [], None
+        for name, fn in (("Yahoo", from_yahoo), ("Stooq", from_stooq)):
+            try:
+                closes = fn(tk)
+            except Exception as e:  # network, JSON or CSV failure: try the next source
+                errors.append(f"{name.lower()} {tk}: {type(e).__name__}")
+                closes = []
+            if len(closes) >= 2:
+                src = name
+                break
+        if not src:
             continue
+        used[src] += 1
         closes = closes[-260:]
         last_d, last = closes[-1]
 
@@ -403,10 +432,14 @@ def fetch_quotes(cfg, watch, offline=False):
             return None
 
         out[tk] = {"date": last_d, "close": round(last, 2), "d1": chg(1), "d5": chg(5), "m1": chg(21), "y1": chg(252),
-                   "spark": [round(c, 2) for _, c in closes[-30:]]}
-        ok += 1
-        time.sleep(0.25)
-    return out, {"Stooq quotes": {"status": "ok" if ok else "fetch_error", "url": "https://stooq.com", "items": ok, "failed": fail}}
+                   "hi52": round(max(c for _, c in closes), 2), "lo52": round(min(c for _, c in closes), 2),
+                   "spark": [round(c, 2) for _, c in closes[-30:]], "source": src}
+        time.sleep(0.2)
+    status = {"status": "ok" if out else "fetch_error", "url": "https://finance.yahoo.com", "items": len(out), "failed": len(tickers) - len(out),
+              "by_source": dict(used)}
+    if errors and not out:
+        status["error"] = "; ".join(errors[:4])
+    return out, {"Stock quotes": status}
 
 
 # ---------------------------------------------------------------------------
@@ -445,7 +478,7 @@ def strip_descriptors(phrase):
         toks.pop(0)
     while toks and toks[-1].lower().strip(",.") in DESCRIPTOR_WORDS | {"inc", "inc.", "ltd", "corp", "llc"}:
         toks.pop()
-    name = " ".join(toks).strip(" ,.'’s")
+    name = " ".join(toks).strip(" ,.'’")
     name = re.sub(r"[’']s$", "", name)
     return name if 1 <= len(name) <= 40 and len(toks) <= 5 else None
 
@@ -601,7 +634,11 @@ def tokens(s):
 
 def story_key(info, item):
     if info["type"] == "acquisition" and info["acquirer"] and info["target"]:
-        return f"acq:{slug(info['acquirer'])}>{slug(info['target'])}"
+        return f"acq:{key_word(info['acquirer']) or slug(info['acquirer'])}>{key_word(info['target']) or slug(info['target'])}"
+    if info["type"] == "ipo":
+        kw = key_word(info.get("primary") or subject_name(item["title"]))
+        if kw:
+            return f"ipo:{kw}"
     if info["type"] in ("earnings", "stock") and info["primary"]:
         d = parse_dt(item.get("published")) or NOW
         # one earnings story per company per ~10-day window (stock moves fold into it)
@@ -618,23 +655,48 @@ def story_key(info, item):
     return None
 
 
-GENERIC_FIRST = {"israeli", "us", "u.s.", "uk", "european", "french", "german", "indian", "chinese", "cybersecurity", "cyber", "security",
+GENERIC_FIRST = {"japan", "japans", "japan's", "japan’s", "japanese", "tokyo", "bain-backed", "backed", "exclusive", "report", "sources", "israeli", "us", "u.s.", "uk", "european", "french", "german", "indian", "chinese", "cybersecurity", "cyber", "security",
                  "ai", "startup", "start-up", "unicorn", "the", "a", "an", "new", "stealth"}
 
 
-def funding_subject(title, primary=None):
-    """One short, stable name for the company a funding story is about: its first distinctive word."""
-    name = primary
-    if not name:
-        # the capitalized name right before the money verb ("...startup Formal raises", "Method Security Funding:")
-        m = re.search(r"((?:[A-Z][\w.&-]*\s+){0,2}[A-Z][\w.&-]*)[’']?s?\s+(?i:raises|raised|secures|secured|lands|landed|closes|closed|bags|nabs|"
-                      r"gets|hits|reaches|funding|valuation|series [a-h]|seed round|emerges)\b", title)
-        if m:
-            name = m.group(1)
-    if not name:
+SUBJECT_VERBS = (r"raises|raised|secures|secured|lands|landed|closes|closed|bags|nabs|gets|hits|reaches|funding|valuation|series [a-h]|seed round|"
+                 r"emerges|cancels|cancelled|canceled|pulls|postpones|delays|withdraws|files|filed|prices|priced|plans|ipo|debuts")
+
+
+def subject_name(title):
+    """Display name of the company a headline is about: the capitalized run right before the action verb."""
+    m = re.search(r"((?:[A-Z][\w.&-]*\s+){0,2}[A-Z][\w.&-]*)[’']?s?\s+(?i:" + SUBJECT_VERBS + r")\b", title or "")
+    if not m:
         return None
-    words = [w for w in re.findall(r"[a-z0-9]+", name.lower()) if w not in GENERIC_FIRST]
+    words = [w for w in m.group(1).split() if w.lower().strip("’'s") not in GENERIC_FIRST and w.lower() not in GENERIC_FIRST
+             and w.lower() not in NAME_STOP and not re.search(r"-(backed|based|led|owned|funded)$", w, re.I)]
+    name = " ".join(words).strip(" ,.:")
+    return name if name and not re.fullmatch(r"[\d$.,]+", name) else None
+
+
+NAME_STOP = {"series", "round", "funding", "firm", "company", "companies", "lab", "labs", "startup", "software", "stock", "exchange", "ipo", "cfo", "ceo", "following",
+             "successful", "of", "planned", "largest", "biggest", "foil", "maker", "provider", "vendor", "giant", "unicorn", "platform"}
+
+
+def key_word(name):
+    words = [w for w in re.findall(r"[a-z0-9]+", (name or "").lower()) if w not in GENERIC_FIRST and w not in ("inc", "corp", "holdings", "the")]
     return words[0] if words else None
+
+
+def clean_party(n):
+    """Acquirer/target names from older parses can carry verbs or amounts ("Visa completes $2.4bn")."""
+    if not n:
+        return None
+    n = re.split(r"\s+(?:completes?|completed|agrees?|agreed|to|buys?|bought|acquires?|acquired|in|for)\b|\$", n)[0].strip(" ,.:'’")
+    n = re.sub(r"\bBusinesse\b", "Businesses", n)
+    if n.lower().rstrip("s") in ("companie", "company", "firm", "startup", "business", "asset", "unit"):
+        return None
+    return n if len(n) >= 2 and not re.fullmatch(r"[\d\W]+", n) else None
+
+
+def funding_subject(title, primary=None):
+    """One short, stable key word for the company a funding story is about."""
+    return key_word(primary or subject_name(title))
 
 
 def build_stories(items, matchers):
@@ -729,6 +791,15 @@ def consolidate(book):
                 del book[k]
     def ckey(v):
         d = parse_dt(v.get("first_seen")) or NOW
+        if v.get("type") == "acquisition":
+            a, t = clean_party(v.get("acquirer")), clean_party(v.get("target"))
+            v["acquirer"], v["target"] = a, t
+            if a and t:
+                return f"acq:{key_word(a)}>{key_word(t)}"
+        if v.get("type") == "ipo":
+            kw = key_word(v.get("primary") or subject_name(v.get("headline", "")))
+            if kw:
+                return f"ipo:{kw}"
         if v.get("type") == "funding":
             sj = funding_subject(v.get("headline", ""), v.get("primary"))
             return f"fund:{sj}:{d.strftime('%Y')}-{(d.timetuple().tm_yday // 21):02d}" if sj else None
@@ -873,14 +944,38 @@ def chyron(s):
         return " · ".join(bits) if len(bits) > 1 else f"{p} REPORTS RESULTS"
     if t == "stock" and p and s.get("move_pct") is not None:
         return f"{p} SHARES {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%"
-    h = re.sub(r"\s+", " ", s["headline"]).upper()
-    return h if len(h) <= 64 else h[:61].rsplit(" ", 1)[0] + "…"
+    if t == "ipo" and p:
+        st = ipo_status(s)
+        return f"{p} {dict(filed='FILES FOR IPO', priced='IPO PRICES', pulled='PULLS IPO').get(st, 'IPO')}" + (f" · {amt}" if amt else "")
+    return clause_cut(re.sub(r"\s+", " ", s["headline"]).upper(), 64)
+
+
+def clause_cut(h, n):
+    """Shorten at a natural break (" as ", " amid ", ":", " - " ...) so a chyron never stops mid-thought."""
+    if len(h) <= n:
+        return h
+    for sep in (" AS ", " AMID ", " AFTER ", " WITH ", " WHILE ", ": ", " - ", " — ", ", ", " TO "):
+        i = h.find(sep)
+        if 18 <= i <= n:
+            return h[:i].rstrip(" ,:-—")
+    return h[:n].rsplit(" ", 1)[0].rstrip(" ,:-—")
+
+
+def ipo_status(s):
+    text = " ".join([s.get("headline", "")] + [x.get("title", "") for x in s.get("sources", [])]).lower()
+    if re.search(r"\b(cancel|postpone|withdraw|pull|shelve|delay)", text):
+        return "pulled"
+    if re.search(r"\b(prices|priced|debut|begins trading|starts trading|surges|soars|jumps|opens at)", text):
+        return "priced"
+    if re.search(r"\b(files?|filed|confidential|plans?|prepar|s-1)\b", text):
+        return "filed"
+    return None
 
 
 def on_screen(s, ctx):
     out = []
     if s.get("amount_musd"):
-        out.append({"label": "Deal value" if s["type"] == "acquisition" else "Reported total" if s["type"] == "market_stat" else "Raised", "value": fmt_musd(s["amount_musd"])})
+        out.append({"label": {"acquisition": "Deal value", "market_stat": "Reported total", "ipo": "Offering size"}.get(s["type"], "Raised"), "value": fmt_musd(s["amount_musd"])})
     if s.get("valuation_musd"):
         out.append({"label": "Valuation", "value": fmt_musd(s["valuation_musd"])})
     if s.get("round"):
@@ -935,14 +1030,30 @@ def talking_points(s, ctx):
                 pts.append(f"Shares moved {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}% on the print.")
     if t == "stock" and s.get("move_pct") is not None:
         pts.append(f"Shares moved {'+' if s['move_pct'] > 0 else ''}{s['move_pct']:g}%.")
+    if t == "market_stat":
+        pts.append("This is a sector-wide total, not a single round: use it as the backdrop for the deals that follow.")
+    if t == "funding" and amt:
+        rr = ctx.get("round_rank", {}).get(s["id"])
+        if rr and rr <= 5 and ctx.get("round_count", 0) > 5:
+            pts.insert(0, f"At {amt}, it is the {ordinal(rr)}-largest security round in the last {ctx['ledger_span']} days.")
+    if t == "ipo":
+        st = ipo_status(s)
+        if st == "pulled":
+            pts.append(f"A pulled offering{' of ' + amt if amt else ''} is a read on risk appetite: ask what changed between filing and pricing.")
+        elif st == "priced":
+            pts.append(f"It priced{' at ' + amt if amt else ''}; the first weeks of trading set the bar for the next security IPO.")
+        elif st == "filed":
+            pts.append("It has filed, not priced: watch for the range, the timing and how much is primary versus secondary.")
     for tk in s.get("tickers", [])[:1]:
         q = ctx["quotes"].get(tk)
         if q and q.get("m1") is not None:
             pts.append(f"{tk} is {'up' if q['m1'] >= 0 else 'down'} {abs(q['m1']):.1f}% over the past month.")
-    if s.get("source_count", 1) >= 3:
-        pts.append(f"Covered by {s['source_count']} outlets, so expect it to lead the trade press.")
-    theme = next((th for th in s.get("themes", []) if th in THEME_FRAMING), None)
+    if s.get("source_count", 1) >= 5:
+        pts.append(f"Widely covered: {s['source_count']} outlets ran it, so viewers may already have seen it.")
+    framed = ctx.setdefault("framed", set())
+    theme = next((th for th in s.get("themes", []) if th in THEME_FRAMING and th not in framed), None)
     if theme:
+        framed.add(theme)
         pts.append(THEME_FRAMING[theme])
     return pts[:4]
 
@@ -1042,8 +1153,10 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
         key=lambda r: (r["urgent"], r["stories"]), reverse=True)[:8]
 
     # ---- segment rundown ----
+    rounds_valued = [s for s in recent if s["type"] == "funding" and s.get("amount_musd")]
     ctx = {"quotes": quotes, "deal_rank": deal_rank, "deal_count_with_value": len(valued), "ledger_span": ldays,
-           "acquirer_counts": acquirer_counts, "funding_by_theme": funding_by_theme, "momentum_days": mdays}
+           "acquirer_counts": acquirer_counts, "funding_by_theme": funding_by_theme, "momentum_days": mdays,
+           "round_rank": {s["id"]: i + 1 for i, s in enumerate(sorted(rounds_valued, key=lambda s: -s["amount_musd"]))}, "round_count": len(rounds_valued)}
     picks, used_cos = [], set()
     for s in recent:
         cos = set(s["companies"][:2])
@@ -1295,6 +1408,144 @@ def themes_of(text):
     return [k for k, (_, pats) in THEMES.items() if any(re.search(p, low) for p in pats)][:3]
 
 
+INVESTOR_RE = re.compile(r"\b(?:led by|co-led by|backed by|with participation from|participation from|from investors(?: including)?|investors including|"
+                         r"(?:raise[sd]?|raising|secures?|secured|lands?|landed)\s+\S+(?:\s+(?:million|billion))?\s+from)\s+"
+                         r"([A-Za-z0-9][^.;:()]{1,140}?)(?=[.;:()]|\s+(?:to|at|as|after|with|for|bringing|valuing|in a)\b|$)")
+NOT_INVESTOR = re.compile(r"^(the|its|existing|new|other|several|a|an|investors?|funds?|partners?|participation|series)\b", re.I)
+
+
+def investors_of(s):
+    """Lead and named investors from the headline, summary and coverage titles ("led by a16z and Thrive")."""
+    text = " ".join([s.get("headline", ""), s.get("summary", "")] + [x.get("title", "") for x in s.get("sources", [])])
+    names = []
+    for m in INVESTOR_RE.finditer(text):
+        for part in re.split(r",\s*|\s+and\s+|\s*&\s*(?=[A-Z])", m.group(1)):
+            n = re.sub(r"^(?:and|plus|including)\s+", "", part.strip()).strip(" .,'’")
+            n = re.sub(r"\s+(?:Capital|Ventures|Partners|VC)$", lambda mm: mm.group(0), n)
+            if 2 <= len(n) <= 40 and (n[0].isupper() or re.search(r"\d", n)) and not NOT_INVESTOR.search(n) and len(n.split()) <= 5:
+                names.append(n)
+    alias = {"Andreessen Horowitz": "a16z", "Andreessen": "a16z"}
+    return list(dict.fromkeys(alias.get(n, n) for n in names))
+
+
+def build_board(stories, quotes, watch, cfg):
+    """The analyst's board: tape (cyber stocks vs benchmarks, movers and their catalysts), numbers week over week,
+    league tables, and the deal and IPO pipeline. Everything comes from tracked stories and daily closes."""
+    mdays = int(cfg.get("momentum_days", 7))
+    ldays = int(cfg.get("lookback_days", 30))
+    now_w, prev_w, month = window(stories, mdays), window(stories, 2 * mdays, mdays), window(stories, ldays)
+    by_tk = {c["ticker"]: c for c in watch if c.get("ticker")}
+    bench = list((cfg.get("quotes") or {}).get("benchmarks", []))
+
+    # ---- tape ----
+    basket = [tk for tk, c in by_tk.items() if c.get("segment") not in ("platform",) and c["name"] not in ("Cisco",) and tk in quotes]
+    def avg(k, tks):
+        v = [quotes[t][k] for t in tks if quotes[t].get(k) is not None]
+        return round(sum(v) / len(v), 2) if v else None
+    def catalyst(tk):
+        name = by_tk[tk]["name"]
+        cands = [x for x in window(stories, mdays) if tk in (x.get("tickers") or []) or name in (x.get("companies") or [])]
+        cands.sort(key=lambda x: (x.get("score") or 0, x.get("first_seen") or ""), reverse=True)
+        if not cands:
+            return None
+        c = cands[0]
+        return {"headline": c["headline"], "type": c.get("type_label"), "link": (c.get("sources") or [{}])[0].get("link"), "date": c.get("first_seen")}
+    movers = [{"ticker": tk, "name": by_tk[tk]["name"], "segment": by_tk[tk].get("segment"), **{k: quotes[tk].get(k) for k in ("close", "d1", "d5", "m1", "y1", "hi52", "lo52", "spark")}}
+              for tk in basket if quotes[tk].get("d5") is not None]
+    movers.sort(key=lambda m: m["d5"], reverse=True)
+    for m in movers[:5] + movers[-5:]:
+        m["catalyst"] = catalyst(m["ticker"])
+    tape = {"basket": {"tickers": len(basket), "d1": avg("d1", basket), "d5": avg("d5", basket), "m1": avg("m1", basket), "y1": avg("y1", basket)},
+            "benchmarks": [{"ticker": b, **{k: quotes[b].get(k) for k in ("close", "d1", "d5", "m1", "y1")}} for b in bench if b in quotes],
+            "up": movers[:5], "down": list(reversed(movers[-5:])) if len(movers) > 5 else [], "all": movers}
+
+    # ---- numbers, this week vs the week before ----
+    def nums(ss):
+        rounds = [x for x in ss if x["type"] == "funding"]
+        amts = sorted(x["amount_musd"] for x in rounds if x.get("amount_musd"))
+        return {"deals": sum(1 for x in ss if x["type"] == "acquisition"),
+                "deal_value": round(sum(x.get("amount_musd") or 0 for x in ss if x["type"] == "acquisition"), 1),
+                "rounds": len(rounds), "raised": round(sum(amts), 1),
+                "mega": sum(1 for a in amts if a >= 100), "median": amts[len(amts) // 2] if amts else None,
+                "unicorns": sum(1 for x in rounds if (x.get("valuation_musd") or 0) >= 1000),
+                "ipos": sum(1 for x in ss if x["type"] == "ipo" and ipo_status(x)), "layoffs": sum(1 for x in ss if x["type"] == "layoffs"),
+                "incidents": sum(1 for x in ss if x["type"] == "incident")}
+    a, b = nums(now_w), nums(prev_w)
+    numbers = [{"key": k, "label": l, "now": a[k], "prev": b[k], "money": k in ("deal_value", "raised", "median")} for k, l in (
+        ("deals", "M&A deals"), ("deal_value", "Disclosed M&A value"), ("rounds", "Funding rounds"), ("raised", "Disclosed funding"),
+        ("mega", "Rounds of $100M+"), ("median", "Median round"), ("unicorns", "Rounds at $1B+ valuation"), ("ipos", "IPOs filed, priced or pulled"),
+        ("layoffs", "Layoff stories"), ("incidents", "SEC cyber incident filings"))]
+
+    # ---- league tables (last ldays) ----
+    acq = defaultdict(lambda: {"deals": 0, "value": 0.0, "targets": []})
+    for x in month:
+        a_, t_ = clean_party(x.get("acquirer")), clean_party(x.get("target"))
+        if x["type"] == "acquisition" and a_:
+            r = acq[a_]; r["deals"] += 1; r["value"] += x.get("amount_musd") or 0
+            if t_:
+                r["targets"].append(t_)
+    acquirers = sorted([{"name": k, **v, "value": round(v["value"], 1)} for k, v in acq.items()], key=lambda r: (-r["deals"], -r["value"]))[:8]
+    def row(x):
+        nm = subject_name(x["headline"])
+        if not nm or re.search(r"\b(million|billion|mn|bn)\b", nm, re.I):
+            nm = x.get("primary") or (x.get("companies") or [None])[0] or ""
+        return {"name": nm, "amount": x.get("amount_musd"),
+                "valuation": x.get("valuation_musd"), "round": x.get("round"), "headline": x["headline"], "date": x.get("first_seen"),
+                "link": (x.get("sources") or [{}])[0].get("link"), "sources": x.get("source_count") or 1, "investors": investors_of(x)[:3]}
+    SEC = re.compile(r"secur|cyber|identity|zero trust|threat|soc\b|firewall|siem|xdr|edr|fraud|privacy|encryption|ai agent|agentic", re.I)
+    VC_FUND = re.compile(r"\b(?:opportunity|venture|vc|growth|new|second|third|fourth|early-stage)?\s*funds?\b(?!ing)", re.I)
+    def is_round(x):  # a company's own round about security, not a VC raising a fund
+        h = x["headline"]
+        return x["type"] == "funding" and not VC_FUND.search(h) and bool(SEC.search(h) or x.get("companies"))
+    funded = [x for x in month if is_round(x) and x.get("amount_musd")]
+    def once(rows, n):  # one row per company
+        seen, out = set(), []
+        for r in rows:
+            k = key_word(r["name"])
+            if r["name"] and k not in seen:
+                seen.add(k); out.append(r)
+        return out[:n]
+    rounds = once((row(x) for x in sorted(funded, key=lambda x: -x["amount_musd"])), 10)
+    valuations = once((row(x) for x in sorted([x for x in month if is_round(x) and x.get("valuation_musd")], key=lambda x: -x["valuation_musd"])), 8)
+    inv = defaultdict(lambda: {"rounds": 0, "amount": 0.0, "companies": []})
+    for x in month:
+        if not is_round(x):
+            continue
+        for n in investors_of(x):
+            r = inv[n]; r["rounds"] += 1; r["amount"] += x.get("amount_musd") or 0
+            nm = row(x)["name"]
+            if nm and nm not in r["companies"]:
+                r["companies"].append(nm)
+    investors = sorted([{"name": k, **v, "amount": round(v["amount"], 1)} for k, v in inv.items()], key=lambda r: (-r["rounds"], -r["amount"]))[:10]
+
+    # ---- pipeline: announced deals not yet closed, and IPOs by status ----
+    pending = []
+    for x in window(stories, 120):
+        if x["type"] != "acquisition" or not (clean_party(x.get("acquirer")) and clean_party(x.get("target"))):
+            continue
+        txt = " ".join([x["headline"]] + [y.get("title", "") for y in x.get("sources", [])]).lower()
+        closed = bool(re.search(r"\b(completes?|completed|closes|closed|finaliz\w*)\b", txt))
+        if closed:
+            continue
+        d = parse_dt(x.get("first_seen")) or NOW
+        pending.append({"acquirer": clean_party(x["acquirer"]), "target": clean_party(x["target"]), "amount": x.get("amount_musd"), "announced": x.get("first_seen"),
+                        "days": (NOW - d).days, "link": (x.get("sources") or [{}])[0].get("link"), "headline": x["headline"],
+                        "followups": sum(1 for y in x.get("sources", []) if y.get("form") == "425")})
+    pending.sort(key=lambda r: (-(r["amount"] or 0), r["days"]))
+    ipos = [{"name": subject_name(x["headline"]) or x.get("primary") or (x.get("companies") or [""])[0], "status": ipo_status(x) or "reported", "amount": x.get("amount_musd"),
+             "date": x.get("first_seen"), "headline": x["headline"], "link": (x.get("sources") or [{}])[0].get("link"), "sources": x.get("source_count") or 1}
+            for x in sorted(window(stories, 60), key=lambda x: x.get("first_seen") or "", reverse=True) if x["type"] == "ipo"]
+    ipos = [i for i in ipos if i["name"] and i["status"] != "reported"]
+    seen_ipo, uniq_ipo = set(), []
+    for i in ipos:
+        k = key_word(i["name"])
+        if k and k not in seen_ipo:
+            seen_ipo.add(k); uniq_ipo.append(i)
+    ipos = uniq_ipo[:10]
+    return {"tape": tape, "numbers": numbers, "league": {"acquirers": acquirers, "rounds": rounds, "valuations": valuations, "investors": investors},
+            "pipeline": {"pending": pending[:12], "ipos": ipos}, "momentum_days": mdays, "lookback_days": ldays}
+
+
 def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, signals=(), catalysts=()):
     comp = cfg.get("compete") or {}
     bench = list(comp.get("bench") or [])
@@ -1489,7 +1740,7 @@ def main():
     cached = prior.get("quotes") or {}
     fresh_enough = cached.get("fetched_at") and (NOW - parse_dt(cached["fetched_at"])) < timedelta(hours=4)
     if fresh_enough or args.offline:
-        quotes, q_status = cached.get("data", {}), ({"Stooq quotes": {"status": "ok", "url": "https://stooq.com", "items": len(cached.get("data", {})), "cached": True}} if cached.get("data") else {})
+        quotes, q_status = cached.get("data", {}), ({"Stock quotes": {"status": "ok", "url": "https://finance.yahoo.com", "items": len(cached.get("data", {})), "cached": True}} if cached.get("data") else {})
     else:
         quotes, q_status = fetch_quotes(cfg, watch, args.offline)
         if not quotes and cached.get("data"):
@@ -1538,6 +1789,7 @@ def main():
     all_sigs, all_cats = CI.merge_signal_ledger(ledger, new_sigs, new_cats, int(cfg.get("ledger_days", 120)))
 
     desk = build_desk(all_stories, cfg, quotes, feed, watch, matchers)
+    desk["board"] = build_board(all_stories, quotes, watch, cfg)
     desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk["headline_risk"], all_sigs, all_cats)
     desk["source_status"] = [{"name": k, **v} for k, v in status.items()]
     desk["inputs"] = {"rss_items": len(rss_items), "edgar_items": len(edgar_items), "cti_items_scanned": len(cti_items),

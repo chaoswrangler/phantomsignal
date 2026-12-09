@@ -22,14 +22,44 @@ function itemCves(item) {
 // ---- Event model: one development, many articles ----
 // The event key is the CVE the article is actually about: the first CVE in title+summary order
 // (taxonomy order as fallback). Articles that merely mention another CVE don't merge into it.
+// Roundups (Patch Tuesday, weekly vulnerability reports) list many CVEs; none of them is the subject.
+const ROUNDUP = /patch tuesday|vulnerability (prioritization )?(report|roundup|recap|digest)|week(ly)? in review|weekly (recap|roundup|digest)|this week in|threat (roundup|digest)/i;
 function primaryCve(item) {
+  if (ROUNDUP.test(item.title || "")) return null;
   const text = `${item.title || ""} ${stripHtml(item.summary || "")}`;
   const inText = (text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase());
   return inText[0] || (((item.taxonomy || {}).cve_ids || [])[0] || "").toUpperCase() || null;
 }
 function eventKey(item) {
+  if (item._ev) return item._ev;
   const c = primaryCve(item);
   return c ? `cve:${c}` : `item:${canonicalUrl(item.link || item.url || item.title || "")}`;
+}
+// One event per real-world development, across outlets:
+//  - Patch Tuesday roundups share one monthly event (they list many CVEs; the first one isn't their subject)
+//  - otherwise the primary CVE
+//  - otherwise headlines from different sources within 72 hours that share most of their words and a proper name
+const EV_STOP = new Set("the a an of to in for and on with at by from as is are be its it this that new how why what after amid over into via says said report reports warns warn update updates".split(" "));
+const evTokens = (t) => new Set(((t || "").toLowerCase().match(/[a-z0-9]+/g) || []).filter((w) => w.length > 2 && !EV_STOP.has(w)));
+const properTokens = (t) => new Set(((t || "").match(/\b[A-Z][A-Za-z0-9]{1,}\b/g) || []).map((w) => w.toLowerCase()).filter((w) => !EV_STOP.has(w)));
+function assignEvents(list) {
+  const clusters = [];
+  [...list].sort((a, b) => (a.published || "").localeCompare(b.published || "")).forEach((it) => {
+    const title = it.title || "";
+    if (/patch tuesday/i.test(title)) { const d = new Date(it.published || Date.now()); it._ev = `pt:${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`; return; }
+    const c = primaryCve(it);
+    if (c) { it._ev = `cve:${c}`; return; }
+    const tk = evTokens(title), pr = properTokens(title), t = Date.parse(it.published || 0) || 0;
+    let best = null, bj = 0;
+    for (const cl of clusters) {
+      if (Math.abs(t - cl.t) > 72 * 36e5 || cl.sources.has(it.source)) continue;
+      const inter = [...tk].filter((w) => cl.toks.has(w)).length;
+      const j = inter / Math.max(1, new Set([...tk, ...cl.toks]).size);
+      if (j >= 0.4 && [...pr].some((w) => cl.props.has(w)) && j > bj) { best = cl; bj = j; }
+    }
+    if (best) { it._ev = best.key; best.sources.add(it.source); }
+    else { const key = `ev:${canonicalUrl(it.link || it.url || title)}`; it._ev = key; clusters.push({ key, toks: tk, props: pr, t, sources: new Set([it.source]) }); }
+  });
 }
 const AUTHORITY = { vendor_security_advisories: 0, government_authoritative: 1, threat_research_primary: 2, offensive_vulnerability_research: 3,
   detection_response_operations: 4, cloud_identity_infrastructure: 4, ransomware_ecrime_financial_crime: 4, ai_security_agentic_risk: 5,
@@ -1863,6 +1893,7 @@ function renderLineItem(item, index) {
 const allItems = Array.isArray(feed.items) ? feed.items : [];
 
 const languageFilteredItems = allItems.filter(isEnglishEnoughItem);
+assignEvents(languageFilteredItems);
 const dateFilteredItems = languageFilteredItems.filter((item) => isWithinLookbackWindow(item, LOOKBACK_DAYS));
 
 const items = dateFilteredItems
@@ -2247,6 +2278,7 @@ function exportSiteData() {
     const t = tx(item);
     return {
       id: idOf(item),
+      ev: eventKey(item),
       title: item.title || "Untitled item",
       link: item.link || item.url || "",
       source: item.source || "Unknown source",
@@ -2295,7 +2327,7 @@ function exportSiteData() {
     },
     sources: { total: totalSources, ok: okSources, errors: parseErrors.map((e) => ({ name: e.name, status: e.status, url: e.url || "" })) },
     cohorts: Object.fromEntries(Object.entries(cohorts).map(([k, c]) => [k, { label: formatCategory(k), description: c.description || "", source_count: c.source_count || 0, items: dedupedLatestItems.filter((i) => i.category === k).length }])),
-    source_status: Object.entries(feedStatus).map(([name, s]) => ({ name, cohort: s.cohort || "uncategorized", status: s.status || "unknown", url: s.url || "", items: s.item_count || 0, in_window: s.in_window_count || 0 })),
+    source_status: Object.entries(feedStatus).map(([name, s]) => ({ name, cohort: s.cohort || "uncategorized", status: s.status || "unknown", url: s.url || "", items: s.item_count || 0, in_window: s.in_window_count || 0, newest: s.newest || null, undated: s.undated || 0 })),
     top: topInsights.map(idOf),
     threat_categories: threatCategoryGroups.map((g) => ({ key: g.key, label: g.label, count: g.items.length })),
     industries: industryGroups.map((g) => ({ key: g.key, label: g.label, count: g.items.length })),
@@ -2342,8 +2374,11 @@ function exportSiteData() {
   let ledger = { items: {} };
   try { ledger = JSON.parse(fs.readFileSync(statePath, "utf8")); } catch (e) { /* first run */ }
   // Normalize keys (older entries, e.g. the history backfill, used raw links) and merge their history.
+  // Entries are keyed by event (CVE or clustered story). Older entries used the lead article's link.
   for (const [k, v] of Object.entries(ledger.items)) {
-    const ck = canonicalUrl(v.link || k);
+    const cveIn = (((v.title || "").match(/CVE-\d{4}-\d{4,7}/i) || [])[0] || (v.cves || [])[0] || "").toUpperCase();
+    const pt = /patch tuesday/i.test(v.title || "") && v.published ? `pt:${v.published.slice(0, 7)}` : null;
+    const ck = v.ev || pt || (v.primary_cve ? `cve:${v.primary_cve}` : cveIn && !ROUNDUP.test(v.title || "") ? `cve:${cveIn}` : /^(cve|pt|ev|item):/.test(k) ? k : `ev:${canonicalUrl(v.link || k)}`);
     if (ck === k) continue;
     const cur = ledger.items[ck];
     ledger.items[ck] = !cur ? v : {
@@ -2358,13 +2393,13 @@ function exportSiteData() {
   const stamp = new Date().toISOString();
   const liveKeys = new Map();
   topInsights.forEach((item, idx) => {
-    const key = canonicalUrl(item.link || item.url || item.title || "");
+    const key = eventKey(item);
     const slim = slimItem(item);
     const prev = ledger.items[key] || {};
     liveKeys.set(key, idx + 1);
     ledger.items[key] = {
       ...prev,
-      link: slim.link, title: slim.title, source: slim.source, published: slim.published,
+      ev: key, link: slim.link, title: slim.title, source: slim.source, published: slim.published,
       summary: slim.summary.slice(0, 360), threat: slim.threat.label, threat_key: slim.threat.key, theme: slim.theme.label,
       industries: slim.industries.map((i) => i.label), cves: slim.cves, urgency: slim.urgency, kev: slim.kev, epss: slim.epss,
       primary_cve: slim.primary_cve, remediation: slim.remediation, audience: (slim.kev || slim.cves.length) ? slim.audience : null,

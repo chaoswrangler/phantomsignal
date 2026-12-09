@@ -882,6 +882,8 @@ def main():
                 "status": status,
                 "item_count": len(items),
                 "in_window_count": in_window,
+                "newest": max((i["published"] for i in items if i.get("published")), default=None),
+                "undated": sum(1 for i in items if not i.get("published")),
             }
             all_items.extend(items)
 
