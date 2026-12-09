@@ -35,22 +35,22 @@
   "@type": "ItemList",
   "name": "PHANTOMSignal Feed",
   "description": "Threat signal. Not threat noise. Curated cyber news and threat insight feed. Items are limited to the last 7 days, filtered for CTI relevance, deduplicated, tagged by likely affected industry and threat category, and dynamically filterable.",
-  "dateModified": "2026-12-09T20:19:08.216747+00:00",
-  "numberOfItems": 142,
+  "dateModified": "2026-12-09T22:58:39.403803+00:00",
+  "numberOfItems": 140,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
       "item": {
         "@type": "Article",
-        "headline": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
-        "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
-        "datePublished": "2026-12-09T10:44:57+00:00",
-        "author": "Rapid7",
-        "publisher": "Rapid7",
+        "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+        "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "datePublished": "2026-12-09T22:30:29+00:00",
+        "author": "Unit 42",
+        "publisher": "Unit 42",
         "articleSection": "Active Exploitation",
-        "description": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. CVE-2026-142748 was added to CISA KEV on December 9, 2026. The issue is in the ASP.NET runtime compilation pipeline rather than a specific application. Microsoft notes that third-party applications and frameworks that use this pipeline may also be affected. Microsoft's CVE FAQ states that .NET 5+ and .NET Core are not affected. Searchlight Cyber separately identifies ASP.NET Core as outside the vulnerability's scope. Microsoft's December 8 advisory states t",
-        "keywords": "nemesiis, 142748, critical, unauthenticated, remote, execution, microsoft, framework, overview, december, microsoft, published, security, advisory, 142748, critical, injection, vulnerability, affecting, microsoft, framework, vulnerability, dubbed, nemesiis, Active Exploitation, Cross-Industry"
+        "description": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
+        "keywords": "nemesiis, critical, unauthenticated, vulnerability, microsoft, actively, exploited, analysis, 142748, nemesiis, critical, unauthenticated, microsoft, framework, analysis, patching, guidance, nemesiis, critical, unauthenticated, vulnerability, microsoft, actively, exploited, Active Exploitation, Cross-Industry"
       }
     },
     {
@@ -58,14 +58,14 @@
       "position": 2,
       "item": {
         "@type": "Article",
-        "headline": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
-        "url": "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate",
-        "datePublished": "2026-12-09T11:00:00+00:00",
-        "author": "Symantec Threat Hunter Team",
-        "publisher": "Symantec Threat Intelligence (Broadcom)",
-        "articleSection": "Ransomware / Extortion",
-        "description": "Attackers used a breach at a financial services firm to reach an affiliated manufacturer, then prepared both for encryption at the same time. The group uses custom tooling built to shut down security software from at least 30 vendors.",
-        "keywords": "breach, victims, emperador, ransomware, group, pivots, sister, company, attackers, breach, financial, services, reach, affiliated, manufacturer, prepared, encryption, group, custom, tooling, built, security, software, least, Ransomware / Extortion, Financial Services, Technology & SaaS, Manufacturing & Industrial"
+        "headline": "Attackers Exploit Critical ASP.NET Flaw on Internet-Facing IIS Servers (CVE-2026-142748)",
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab",
+        "datePublished": "2026-12-09T21:07:09+00:00",
+        "author": "TIGR Threat Watch",
+        "publisher": "Security Risk Advisors",
+        "articleSection": "Active Exploitation",
+        "description": "CVE-2026-142748 (NemesIIS) is under active exploitation. A web request can run code on vulnerable classic http://ASP.NET servers without a login. Patch .NET Framework, restart IIS hosts, and check for web shells or credential access. ASP.NET Core is unaffected. The post Attackers Exploit Critical ASP.NET Flaw on Internet-Facing IIS Servers (CVE-2026-142748) appeared first on Security Risk Advisors .",
+        "keywords": "attackers, exploit, critical, internet, facing, servers, 142748, 142748, nemesiis, active, exploitation, request, vulnerable, classic, servers, without, login, patch, framework, restart, hosts, check, shells, credential, Active Exploitation, Cross-Industry"
       }
     },
     {
@@ -103,21 +103,6 @@
       "position": 5,
       "item": {
         "@type": "Article",
-        "headline": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-        "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-        "datePublished": "2026-12-09T11:26:24+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
-        "keywords": "critical, nemesiis, draws, exploitation, attempts, hours, disclosure, newly, patched, critical, security, impacting, classic, already, witnessing, active, exploitation, efforts, hours, public, disclosure, vulnerability, question, 142748, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 6,
-      "item": {
-        "@type": "Article",
         "headline": "International Bank of Commerce says hackers stole customer data before extortion threat",
         "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
         "datePublished": "2026-12-09T17:30:00+00:00",
@@ -130,7 +115,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
+      "position": 6,
       "item": {
         "@type": "Article",
         "headline": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
@@ -145,7 +130,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 8,
+      "position": 7,
       "item": {
         "@type": "Article",
         "headline": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
@@ -160,7 +145,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 9,
+      "position": 8,
       "item": {
         "@type": "Article",
         "headline": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
@@ -175,22 +160,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 10,
+      "position": 9,
       "item": {
         "@type": "Article",
-        "headline": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-        "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-        "datePublished": "2026-12-08T21:47:53+00:00",
-        "author": "Cisco Talos",
-        "publisher": "Cisco Talos",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
-        "keywords": "microsoft, patch, tuesday, december, snort, rules, prominent, vulnerabilities, microsoft, released, monthly, security, update, december, which, includes, vulnerabilities, affecting, range, products, including, microsoft, marked, critical, Vulnerability / Exploitability, Cross-Industry"
+        "headline": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
+        "url": "https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate",
+        "datePublished": "2026-12-09T11:00:00+00:00",
+        "author": "Symantec Threat Hunter Team",
+        "publisher": "Symantec Threat Intelligence (Broadcom)",
+        "articleSection": "Ransomware / Extortion",
+        "description": "Attackers used a breach at a financial services firm to reach an affiliated manufacturer, then prepared both for encryption at the same time. The group uses custom tooling built to shut down security software from at least 30 vendors.",
+        "keywords": "breach, victims, emperador, ransomware, group, pivots, sister, company, attackers, breach, financial, services, reach, affiliated, manufacturer, prepared, encryption, group, custom, tooling, built, security, software, least, Ransomware / Extortion, Financial Services, Technology & SaaS, Manufacturing & Industrial"
       }
     },
     {
       "@type": "ListItem",
-      "position": 11,
+      "position": 10,
       "item": {
         "@type": "Article",
         "headline": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
@@ -205,7 +190,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 12,
+      "position": 11,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk",
@@ -220,7 +205,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 12,
       "item": {
         "@type": "Article",
         "headline": "Chrome update fixes six critical vulnerabilities",
@@ -235,7 +220,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 13,
       "item": {
         "@type": "Article",
         "headline": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
@@ -250,22 +235,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 15,
-      "item": {
-        "@type": "Article",
-        "headline": "Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit",
-        "url": "https://cyble.com/blog/post-quantum-cryptography-in-the-cloud/",
-        "datePublished": "2026-12-09T09:03:38+00:00",
-        "author": "Cyble",
-        "publisher": "Cyble",
-        "articleSection": "Identity / Cloud Abuse",
-        "description": "Your cloud provider is migrating to PQC. Your configuration probably is not. Migration towards post-quantum cryptography in the cloud environments has already begun. AWS, Google Cloud, and Microsoft Azure have all begun integrating PQC into their platforms. AWS has enabled PQC support in its Transfer Family service and core libraries like AWS Libcrypto. Google has deployed hybrid post-quantum key exchange in Chrome and internal services. Microsoft has released open-source PQCrypto-VPN. But here is the gap most organizations miss: your cloud provider upgrading their platform does not automatically upgrade your configuration. The TLS policies on your load balancers, the encryption settings on your storage buckets, the KMS keys protecting your databases, the certificate algorithms on your CloudFront distributions - these are your responsibility, and they are almost certainly still using classical, quantum-vulnerable cryptography. Post-quantum cryptography migration in the cloud is not a s",
-        "keywords": "quantum, cryptography, cloud, azure, environments, quantum, audit, cloud, provider, migrating, configuration, probably, migration, towards, quantum, cryptography, cloud, environments, already, begun, google, cloud, microsoft, azure, Identity / Cloud Abuse, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 16,
+      "position": 14,
       "item": {
         "@type": "Article",
         "headline": "Inside the NVIDIA Leak Claims: Exposed AI Hardware Designs & the Infostealer Log Behind",
@@ -280,12 +250,12 @@
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 15,
       "item": {
         "@type": "Article",
         "headline": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
         "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-        "datePublished": "2026-12-09T14:30:00+00:00",
+        "datePublished": "2026-12-09T21:00:00+00:00",
         "author": "",
         "publisher": "Huntress",
         "articleSection": "Active Exploitation",
@@ -295,22 +265,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 18,
-      "item": {
-        "@type": "Article",
-        "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-        "datePublished": "2026-12-09T09:00:37+00:00",
-        "author": "Ionut Ilascu",
-        "publisher": "BleepingComputer",
-        "articleSection": "Active Exploitation",
-        "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-        "keywords": "nemesiis, exposes, microsoft, servers, click, attacks, critical, vulnerability, dubbed, nemesiis, 142748, microsoft, internet, information, services, server, exploited, single, unauthenticated, request, breach, corporate, applications, built, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 19,
+      "position": 16,
       "item": {
         "@type": "Article",
         "headline": "Update Windows now to fix a flaw that lets attackers bypass sign-in",
@@ -325,7 +280,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 20,
+      "position": 17,
       "item": {
         "@type": "Article",
         "headline": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
@@ -340,7 +295,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 18,
       "item": {
         "@type": "Article",
         "headline": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
@@ -355,37 +310,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 22,
-      "item": {
-        "@type": "Article",
-        "headline": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-        "datePublished": "2026-12-08T22:26:09+00:00",
-        "author": "Bill Toulas",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-        "keywords": "assisted, hackers, stole, secrets, apereo, attacks, threat, actor, using, assisted, attack, framework, compromised, three, organizations, running, apereo, central, authentication, service, source, single, solution, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 23,
-      "item": {
-        "@type": "Article",
-        "headline": "Patch Tuesday - December 2026",
-        "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
-        "datePublished": "2026-12-08T21:50:16+00:00",
-        "author": "Adam Barnett",
-        "publisher": "Rapid7",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today. Exchange OWA: zero-day spoofing By its very nature, Microsoft Exchange must expect to receive input from anyone anywhere on the internet. It’s a tough job at the best of times, and these are perhaps not the best of times. Microsoft typically publishes vulnerabilities for most products on a predictable cadence: the second Tuesday of every month. Sometimes, however, Microsoft publishes an out-of-cycle vulnerability. Exchan",
-        "keywords": "patch, tuesday, december, microsoft, publishing, product, vulnerabilities, december, patch, tuesday, including, vulnerabilities, windows, december, historically, quieter, month, where, microsoft, often, avoided, publishing, large, swathes, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 24,
+      "position": 19,
       "item": {
         "@type": "Article",
         "headline": "🚩 Fake Windows Apps on GitHub Found Containing Infostealers",
@@ -400,7 +325,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 25,
+      "position": 20,
       "item": {
         "@type": "Article",
         "headline": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
@@ -415,7 +340,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 26,
+      "position": 21,
       "item": {
         "@type": "Article",
         "headline": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
@@ -430,7 +355,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 27,
+      "position": 22,
       "item": {
         "@type": "Article",
         "headline": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
@@ -445,7 +370,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 28,
+      "position": 23,
       "item": {
         "@type": "Article",
         "headline": "Redwire Extortion Gang Exploits Healthcare Vendor Breaches to Threaten Patient Data Exposure",
@@ -460,7 +385,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 29,
+      "position": 24,
       "item": {
         "@type": "Article",
         "headline": "Best Antivirus Software for the Financial Services Sector: Top 10 (2027)",
@@ -475,7 +400,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 30,
+      "position": 25,
+      "item": {
+        "@type": "Article",
+        "headline": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+        "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+        "datePublished": "2026-12-08T21:47:53+00:00",
+        "author": "Cisco Talos",
+        "publisher": "Cisco Talos",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.",
+        "keywords": "microsoft, patch, tuesday, december, snort, rules, prominent, vulnerabilities, microsoft, released, monthly, security, update, december, which, includes, vulnerabilities, affecting, range, products, including, microsoft, marked, critical, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
       "item": {
         "@type": "Article",
         "headline": "DoorDash customer and driver details stolen in AI-assisted attack",
@@ -490,22 +430,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 31,
+      "position": 27,
       "item": {
         "@type": "Article",
-        "headline": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-        "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-        "datePublished": "2026-12-08T21:19:05+00:00",
-        "author": "Alexander Culafi",
-        "publisher": "Dark Reading",
-        "articleSection": "Malware / Infrastructure",
-        "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-        "keywords": "massive, github, infostealer, campaign, faked, legitimacy, months, sprawling, stealer, campaign, spent, months, building, github, activity, unleashing, malicious, repositories, Malware / Infrastructure, Technology & SaaS"
+        "headline": "Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit",
+        "url": "https://cyble.com/blog/post-quantum-cryptography-in-the-cloud/",
+        "datePublished": "2026-12-09T09:03:38+00:00",
+        "author": "Cyble",
+        "publisher": "Cyble",
+        "articleSection": "Identity / Cloud Abuse",
+        "description": "Your cloud provider is migrating to PQC. Your configuration probably is not. Migration towards post-quantum cryptography in the cloud environments has already begun. AWS, Google Cloud, and Microsoft Azure have all begun integrating PQC into their platforms. AWS has enabled PQC support in its Transfer Family service and core libraries like AWS Libcrypto. Google has deployed hybrid post-quantum key exchange in Chrome and internal services. Microsoft has released open-source PQCrypto-VPN. But here is the gap most organizations miss: your cloud provider upgrading their platform does not automatically upgrade your configuration. The TLS policies on your load balancers, the encryption settings on your storage buckets, the KMS keys protecting your databases, the certificate algorithms on your CloudFront distributions - these are your responsibility, and they are almost certainly still using classical, quantum-vulnerable cryptography. Post-quantum cryptography migration in the cloud is not a s",
+        "keywords": "quantum, cryptography, cloud, azure, environments, quantum, audit, cloud, provider, migrating, configuration, probably, migration, towards, quantum, cryptography, cloud, environments, already, begun, google, cloud, microsoft, azure, Identity / Cloud Abuse, Technology & SaaS"
       }
     },
     {
       "@type": "ListItem",
-      "position": 32,
+      "position": 28,
+      "item": {
+        "@type": "Article",
+        "headline": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
+        "url": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
+        "datePublished": "2026-12-09T20:08:01+00:00",
+        "author": "Ruben Groenewoud,Bryan Porras Blanch,Jonhnathan Ribeiro,Samir Bousseaden",
+        "publisher": "Elastic Security Labs",
+        "articleSection": "Active Exploitation",
+        "description": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.",
+        "keywords": "shell, never, lands, detecting, nemesiis, iis2bleed, rules, catch, nemesiis, iis2bleed, exploit, attempts, access, error, range, header, iis2bleed, hides, first, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
       "item": {
         "@type": "Article",
         "headline": "Hackers Use Fake DocSend Download Prompts to Target Crypto Wallet Passwords and Recovery Phrases",
@@ -520,22 +475,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 33,
-      "item": {
-        "@type": "Article",
-        "headline": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
-        "url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
-        "datePublished": "2026-12-09T09:00:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
-        "keywords": "microsoft, patches, including, microsoft, fixed, vulnerabilities, final, patch, tuesday, including, taking, total, security, fixes, beyond, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 34,
+      "position": 30,
       "item": {
         "@type": "Article",
         "headline": "Phishing Defense During Critical Service Outages",
@@ -550,22 +490,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 35,
+      "position": 31,
       "item": {
         "@type": "Article",
-        "headline": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-        "datePublished": "2026-12-08T22:35:06+00:00",
-        "author": "Jai Vijayan",
-        "publisher": "Dark Reading",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-        "keywords": "microsoft, closes, patch, tuesday, fixes, december, release, included, patches, active, exploitation, critical, dubbed, nemesiis, Vulnerability / Exploitability, Cross-Industry"
+        "headline": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "datePublished": "2026-12-09T09:00:37+00:00",
+        "author": "Ionut Ilascu",
+        "publisher": "BleepingComputer",
+        "articleSection": "Active Exploitation",
+        "description": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+        "keywords": "nemesiis, exposes, microsoft, servers, click, attacks, critical, vulnerability, dubbed, nemesiis, 142748, microsoft, internet, information, services, server, exploited, single, unauthenticated, request, breach, corporate, applications, built, Active Exploitation, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 36,
+      "position": 32,
+      "item": {
+        "@type": "Article",
+        "headline": "Bare metal host Latitude.sh breach led to customer server hacks",
+        "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+        "datePublished": "2026-12-09T20:57:15+00:00",
+        "author": "Bill Toulas",
+        "publisher": "BleepingComputer",
+        "articleSection": "Breach / Incident",
+        "description": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+        "keywords": "metal, latitude, breach, customer, server, hacks, cloud, infrastructure, provider, latitude, cyberattack, caused, service, disruption, management, platform, virtual, machines, Breach / Incident, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
       "item": {
         "@type": "Article",
         "headline": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
@@ -580,7 +535,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 37,
+      "position": 34,
       "item": {
         "@type": "Article",
         "headline": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -595,7 +550,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 38,
+      "position": 35,
       "item": {
         "@type": "Article",
         "headline": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
@@ -610,7 +565,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 39,
+      "position": 36,
       "item": {
         "@type": "Article",
         "headline": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
@@ -625,82 +580,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 40,
-      "item": {
-        "@type": "Article",
-        "headline": "Emperador ransomware uses new SystemKiller tool to disable security",
-        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-        "datePublished": "2026-12-09T11:00:00+00:00",
-        "author": "Bill Toulas",
-        "publisher": "BleepingComputer",
-        "articleSection": "Ransomware / Extortion",
-        "description": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-        "keywords": "emperador, ransomware, systemkiller, disable, security, relatively, ransomware, group, called, emperador, using, microsoft, signed, custom, called, systemkiller, disable, security, products, vendors, encrypting, files, Ransomware / Extortion, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 41,
-      "item": {
-        "@type": "Article",
-        "headline": "Emerging ransomware gang uses custom tool to take out security software",
-        "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
-        "datePublished": "2026-12-09T11:00:00+00:00",
-        "author": "Tim Starks",
-        "publisher": "CyberScoop",
-        "articleSection": "Ransomware / Extortion",
-        "description": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec. The post Emerging ransomware gang uses custom tool to take out security software appeared first on CyberScoop .",
-        "keywords": "emerging, ransomware, custom, security, software, emperador, employs, systemkiller, which, relies, fewer, steps, usual, according, symantec, emerging, ransomware, custom, security, software, appeared, first, cyberscoop, Ransomware / Extortion, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 42,
-      "item": {
-        "@type": "Article",
-        "headline": "Cyberattacks Hit Several Munich Re Group Companies",
-        "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-        "datePublished": "2026-12-09T10:54:02+00:00",
-        "author": "Eduard Kovacs",
-        "publisher": "SecurityWeek",
-        "articleSection": "Breach / Incident",
-        "description": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
-        "keywords": "cyberattacks, several, munich, group, companies, reinsurance, giant, internet, facing, systems, offline, worldwide, investigating, whether, customer, compromised, cyberattacks, several, munich, group, companies, appeared, first, securityweek, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 43,
-      "item": {
-        "@type": "Article",
-        "headline": "Ivanti warns of max-severity ITSM remote code execution flaw",
-        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-        "datePublished": "2026-12-09T10:50:25+00:00",
-        "author": "Sergiu Gatlan",
-        "publisher": "BleepingComputer",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
-        "keywords": "ivanti, warns, severity, remote, execution, ivanti, patched, maximum, severity, service, management, platforms, exploited, remote, execution, unpatched, systems, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 44,
-      "item": {
-        "@type": "Article",
-        "headline": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-        "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-        "datePublished": "2026-12-09T08:25:38+00:00",
-        "author": "Sergiu Gatlan",
-        "publisher": "BleepingComputer",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-        "keywords": "patches, severity, flaws, commerce, cloud, gateway, released, december, security, updates, patches, vulnerabilities, including, maximum, severity, issues, affecting, commerce, cloud, software, gateway, Vulnerability / Exploitability, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 45,
+      "position": 37,
       "item": {
         "@type": "Article",
         "headline": "ClickFix campaign targets crypto users with AI coding agent",
@@ -715,7 +595,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 38,
       "item": {
         "@type": "Article",
         "headline": "Weekly Vulnerability Prioritization Report",
@@ -730,7 +610,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 39,
+      "item": {
+        "@type": "Article",
+        "headline": "Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure",
+        "url": "https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html",
+        "datePublished": "2026-12-09T22:02:18+00:00",
+        "author": "Pierluigi Paganini",
+        "publisher": "Security Affairs",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Attackers attempt to exploit a critical Ivanti ITSM flaw (CVE-2026-126124), prompting warnings to patch and check for suspicious activity. Ivanti ‘s critical vulnerability CVE-2026-126124 is already facing exploitation attempts. Threat intelligence firm Previdian reports that its global honeypot network detected an attack targeting Ivanti IT Service Management (ITSM) shortly after the company disclosed the flaw. […]",
+        "keywords": "attackers, target, critical, ivanti, vulnerability, disclosure, attackers, attempt, exploit, critical, ivanti, 126124, prompting, warnings, patch, check, suspicious, activity, ivanti, critical, vulnerability, 126124, already, facing, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
       "item": {
         "@type": "Article",
         "headline": "Racing past HTTPS-First",
@@ -745,7 +640,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
+      "position": 41,
       "item": {
         "@type": "Article",
         "headline": "A patching playbook built from 500+ merged fixes",
@@ -760,22 +655,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 49,
-      "item": {
-        "@type": "Article",
-        "headline": "🚩 Unpatched Apereo CAS SpEL Injection Exploited in LLM-Assisted Intrusions Against US Logistics and Insurance Firms",
-        "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/#new_tab",
-        "datePublished": "2026-12-07T20:41:07+00:00",
-        "author": "TIGR Threat Watch",
-        "publisher": "Security Risk Advisors",
-        "articleSection": "Active Exploitation",
-        "description": "CrowdStrike tracked three LLM-driven intrusions through an unpatched Apereo CAS SpEL injection — 9,000 TOTP seeds, SAML IdP private keys, and a wildcard cert stolen. One case hit Active Directory in 74 minutes. #ThreatIntel #SSO The post 🚩 Unpatched Apereo CAS SpEL Injection Exploited in LLM-Assisted Intrusions Against US Logistics and Insurance Firms appeared first on Security Risk Advisors .",
-        "keywords": "unpatched, apereo, injection, exploited, assisted, intrusions, against, logistics, insurance, firms, crowdstrike, tracked, three, driven, intrusions, through, unpatched, apereo, injection, seeds, private, wildcard, stolen, active, Active Exploitation, Financial Services, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 50,
+      "position": 42,
       "item": {
         "@type": "Article",
         "headline": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
@@ -790,7 +670,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 51,
+      "position": 43,
       "item": {
         "@type": "Article",
         "headline": "Neural Override AI Malware Can Encrypt Files and Disable Windows Defender Without Human Commands",
@@ -805,7 +685,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 52,
+      "position": 44,
       "item": {
         "@type": "Article",
         "headline": "UK Government Unveils National Cyber Action Plan to Combat AI-Enabled Cyberattacks",
@@ -820,22 +700,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 53,
-      "item": {
-        "@type": "Article",
-        "headline": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-        "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-        "datePublished": "2026-12-09T11:41:47+00:00",
-        "author": "Ionut Arghire",
-        "publisher": "SecurityWeek",
-        "articleSection": "Active Exploitation",
-        "description": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .",
-        "keywords": "microsoft, nemesiis, vulnerability, exploited, within, hours, disclosure, tracked, 142748, security, defect, allow, unauthenticated, attackers, execute, remotely, microsoft, nemesiis, vulnerability, exploited, within, hours, disclosure, appeared, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 54,
+      "position": 45,
       "item": {
         "@type": "Article",
         "headline": "Best Free Antivirus Software: Top 10 No-Cost Tools (2027)",
@@ -850,22 +715,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 55,
-      "item": {
-        "@type": "Article",
-        "headline": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
-        "url": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
-        "datePublished": "2026-12-09T09:35:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Policy / Strategy",
-        "description": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
-        "keywords": "government, unveils, national, cyber, action, urgent, action, national, cyber, action, includes, ransomware, payment, legislative, reforms, Policy / Strategy, Financial Services, Government & Public Sector"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 56,
+      "position": 46,
       "item": {
         "@type": "Article",
         "headline": "Ransom & Dark Web Issues Week 2, December 2026",
@@ -880,7 +730,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 57,
+      "position": 47,
       "item": {
         "@type": "Article",
         "headline": "Kaspersky Security Bulletin 2026. Statistics",
@@ -895,7 +745,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 58,
+      "position": 48,
       "item": {
         "@type": "Article",
         "headline": "Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days",
@@ -910,7 +760,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 59,
+      "position": 49,
       "item": {
         "@type": "Article",
         "headline": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
@@ -925,7 +775,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 60,
+      "position": 50,
       "item": {
         "@type": "Article",
         "headline": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
@@ -940,7 +790,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 61,
+      "position": 51,
+      "item": {
+        "@type": "Article",
+        "headline": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+        "datePublished": "2026-12-08T22:26:09+00:00",
+        "author": "Bill Toulas",
+        "publisher": "BleepingComputer",
+        "articleSection": "Breach / Incident",
+        "description": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+        "keywords": "assisted, hackers, stole, secrets, apereo, attacks, threat, actor, using, assisted, attack, framework, compromised, three, organizations, running, apereo, central, authentication, service, source, single, solution, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "item": {
+        "@type": "Article",
+        "headline": "Patch Tuesday - December 2026",
+        "url": "https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026",
+        "datePublished": "2026-12-08T21:50:16+00:00",
+        "author": "Adam Barnett",
+        "publisher": "Rapid7",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today. Exchange OWA: zero-day spoofing By its very nature, Microsoft Exchange must expect to receive input from anyone anywhere on the internet. It’s a tough job at the best of times, and these are perhaps not the best of times. Microsoft typically publishes vulnerabilities for most products on a predictable cadence: the second Tuesday of every month. Sometimes, however, Microsoft publishes an out-of-cycle vulnerability. Exchan",
+        "keywords": "patch, tuesday, december, microsoft, publishing, product, vulnerabilities, december, patch, tuesday, including, vulnerabilities, windows, december, historically, quieter, month, where, microsoft, often, avoided, publishing, large, swathes, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
       "item": {
         "@type": "Article",
         "headline": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -955,7 +835,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 62,
+      "position": 54,
       "item": {
         "@type": "Article",
         "headline": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
@@ -970,7 +850,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 63,
+      "position": 55,
       "item": {
         "@type": "Article",
         "headline": "How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means",
@@ -985,7 +865,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 64,
+      "position": 56,
       "item": {
         "@type": "Article",
         "headline": "Actively Exploited Exchange OWA Flaw CVE-2026-145693 Has No Patch; CISA Sets December 10 Remediation Deadline",
@@ -1000,7 +880,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 65,
+      "position": 57,
       "item": {
         "@type": "Article",
         "headline": "TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments.",
@@ -1015,22 +895,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 66,
-      "item": {
-        "@type": "Article",
-        "headline": "🚩 Group-IB Details India-Nexus Patchwork Operations Against Pakistani Government and Telecom Using LNK-to-BADNEWS Side-Loading Chains",
-        "url": "https://www.group-ib.com/blog/patchwork-exposed/#new_tab",
-        "datePublished": "2026-12-07T20:42:00+00:00",
-        "author": "TIGR Threat Watch",
-        "publisher": "Security Risk Advisors",
-        "articleSection": "APT / Geopolitical",
-        "description": "Group-IB maps 2026 Patchwork operations: password-protected RARs holding a single LNK, DLL side-loading into signed binaries, BADNEWS over HTTPS, and scheduled tasks posing as Google updaters that fire every minute. #ThreatIntel #APT The post 🚩 Group-IB Details India-Nexus Patchwork Operations Against Pakistani Government and Telecom Using LNK-to-BADNEWS Side-Loading Chains appeared first on Security Risk Advisors .",
-        "keywords": "group, details, india, nexus, patchwork, operations, against, pakistani, government, telecom, using, badnews, loading, chains, group, patchwork, operations, password, protected, holding, single, loading, signed, binaries, APT / Geopolitical, Government & Public Sector, Media & Communications"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 67,
+      "position": 58,
       "item": {
         "@type": "Article",
         "headline": "Net Defender Playbook, Volume I",
@@ -1045,7 +910,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 68,
+      "position": 59,
       "item": {
         "@type": "Article",
         "headline": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
@@ -1060,7 +925,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 69,
+      "position": 60,
       "item": {
         "@type": "Article",
         "headline": "AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027",
@@ -1075,22 +940,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 70,
+      "position": 61,
       "item": {
         "@type": "Article",
-        "headline": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-        "datePublished": "2026-12-08T21:38:32+00:00",
-        "author": "Rob Wright",
-        "publisher": "Dark Reading",
-        "articleSection": "AI Security",
-        "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-        "keywords": "insecure, coded, servers, jeopardizing, ecosystem, researchers, found, vulnerabilities, widely, servers, which, threat, actors, ability, manipulate, systems, infiltrate, corporate, networks, AI Security, Cross-Industry"
+        "headline": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+        "url": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/",
+        "datePublished": "2026-12-09T09:00:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
+        "keywords": "microsoft, patches, including, microsoft, fixed, vulnerabilities, final, patch, tuesday, including, taking, total, security, fixes, beyond, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 71,
+      "position": 62,
+      "item": {
+        "@type": "Article",
+        "headline": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+        "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+        "datePublished": "2026-12-08T21:19:05+00:00",
+        "author": "Alexander Culafi",
+        "publisher": "Dark Reading",
+        "articleSection": "Malware / Infrastructure",
+        "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+        "keywords": "massive, github, infostealer, campaign, faked, legitimacy, months, sprawling, stealer, campaign, spent, months, building, github, activity, unleashing, malicious, repositories, Malware / Infrastructure, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
       "item": {
         "@type": "Article",
         "headline": "DoorDash data breach exposes information on over 273 million customers",
@@ -1105,7 +985,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 72,
+      "position": 64,
       "item": {
         "@type": "Article",
         "headline": "HashiCorp restricts new software releases after credential theft in its build systems",
@@ -1120,7 +1000,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 73,
+      "position": 65,
       "item": {
         "@type": "Article",
         "headline": "QuickBooks Tech Support Scam Hides an Account in QBO",
@@ -1135,7 +1015,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 74,
+      "position": 66,
+      "item": {
+        "@type": "Article",
+        "headline": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+        "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+        "datePublished": "2026-12-09T21:04:30+00:00",
+        "author": "Greg Otto",
+        "publisher": "CyberScoop",
+        "articleSection": "Active Exploitation",
+        "description": "Security firms are sounding the alarm as honeypots light up across the globe and warn that this vulnerability is worth urgent attention. The post NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability appeared first on CyberScoop .",
+        "keywords": "nemesiis, living, hackers, scanning, servers, latest, microsoft, vulnerability, security, firms, sounding, alarm, honeypots, light, across, globe, vulnerability, worth, urgent, attention, nemesiis, living, hackers, scanning, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 67,
       "item": {
         "@type": "Article",
         "headline": "The Top 5 Predictions for AI Penetration Testing in 2027",
@@ -1150,7 +1045,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 75,
+      "position": 68,
       "item": {
         "@type": "Article",
         "headline": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -1165,7 +1060,82 @@
     },
     {
       "@type": "ListItem",
-      "position": 76,
+      "position": 69,
+      "item": {
+        "@type": "Article",
+        "headline": "Emperador ransomware uses new SystemKiller tool to disable security",
+        "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+        "datePublished": "2026-12-09T11:00:00+00:00",
+        "author": "Bill Toulas",
+        "publisher": "BleepingComputer",
+        "articleSection": "Ransomware / Extortion",
+        "description": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+        "keywords": "emperador, ransomware, systemkiller, disable, security, relatively, ransomware, group, called, emperador, using, microsoft, signed, custom, called, systemkiller, disable, security, products, vendors, encrypting, files, Ransomware / Extortion, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 70,
+      "item": {
+        "@type": "Article",
+        "headline": "Emerging ransomware gang uses custom tool to take out security software",
+        "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+        "datePublished": "2026-12-09T11:00:00+00:00",
+        "author": "Tim Starks",
+        "publisher": "CyberScoop",
+        "articleSection": "Ransomware / Extortion",
+        "description": "Emperador employs SystemKiller, which relies on fewer steps than usual to do its job, according to Symantec. The post Emerging ransomware gang uses custom tool to take out security software appeared first on CyberScoop .",
+        "keywords": "emerging, ransomware, custom, security, software, emperador, employs, systemkiller, which, relies, fewer, steps, usual, according, symantec, emerging, ransomware, custom, security, software, appeared, first, cyberscoop, Ransomware / Extortion, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 71,
+      "item": {
+        "@type": "Article",
+        "headline": "Cyberattacks Hit Several Munich Re Group Companies",
+        "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+        "datePublished": "2026-12-09T10:54:02+00:00",
+        "author": "Eduard Kovacs",
+        "publisher": "SecurityWeek",
+        "articleSection": "Breach / Incident",
+        "description": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+        "keywords": "cyberattacks, several, munich, group, companies, reinsurance, giant, internet, facing, systems, offline, worldwide, investigating, whether, customer, compromised, cyberattacks, several, munich, group, companies, appeared, first, securityweek, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 72,
+      "item": {
+        "@type": "Article",
+        "headline": "Ivanti warns of max-severity ITSM remote code execution flaw",
+        "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+        "datePublished": "2026-12-09T10:50:25+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+        "keywords": "ivanti, warns, severity, remote, execution, ivanti, patched, maximum, severity, service, management, platforms, exploited, remote, execution, unpatched, systems, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 73,
+      "item": {
+        "@type": "Article",
+        "headline": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+        "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+        "datePublished": "2026-12-09T08:25:38+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+        "keywords": "patches, severity, flaws, commerce, cloud, gateway, released, december, security, updates, patches, vulnerabilities, including, maximum, severity, issues, affecting, commerce, cloud, software, gateway, Vulnerability / Exploitability, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 74,
       "item": {
         "@type": "Article",
         "headline": "Infostealers Weekly Report: 2026-11-30 – 2026-12-07",
@@ -1180,7 +1150,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 77,
+      "position": 75,
       "item": {
         "@type": "Article",
         "headline": "30 new rules for GitHub attacks that start with a stolen identity",
@@ -1195,7 +1165,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 78,
+      "position": 76,
+      "item": {
+        "@type": "Article",
+        "headline": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+        "datePublished": "2026-12-08T22:35:06+00:00",
+        "author": "Jai Vijayan",
+        "publisher": "Dark Reading",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
+        "keywords": "microsoft, closes, patch, tuesday, fixes, december, release, included, patches, active, exploitation, critical, dubbed, nemesiis, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 77,
       "item": {
         "@type": "Article",
         "headline": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
@@ -1210,7 +1195,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 79,
+      "position": 78,
       "item": {
         "@type": "Article",
         "headline": "Agentic AI framework drives web application attack",
@@ -1225,7 +1210,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 80,
+      "position": 79,
       "item": {
         "@type": "Article",
         "headline": "Node.js Vulnerabilities Allow Hackers to Bypass Authentication and Launch DoS Attacks",
@@ -1240,7 +1225,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 81,
+      "position": 80,
       "item": {
         "@type": "Article",
         "headline": "Cyber Threat Trends in 2026 and Outlook for 2027",
@@ -1251,6 +1236,21 @@
         "articleSection": "Active Exploitation",
         "description": "Overview Based on analyses by AhnLab TIP and ASEC, this report summarizes cyber threat trends from the fourth quarter of 2025 through the third quarter of 2026 and presents an outlook for 2027. In 2026, AI was integrated into attack planning and execution; accounts and supply chains were exploited as primary entry points; and the […]",
         "keywords": "cyber, threat, trends, outlook, overview, based, analyses, ahnlab, report, summarizes, cyber, threat, trends, fourth, quarter, through, third, quarter, presents, outlook, integrated, attack, planning, execution, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 81,
+      "item": {
+        "@type": "Article",
+        "headline": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+        "url": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/",
+        "datePublished": "2026-12-09T09:35:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Policy / Strategy",
+        "description": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+        "keywords": "government, unveils, national, cyber, action, urgent, action, national, cyber, action, includes, ransomware, payment, legislative, reforms, Policy / Strategy, Financial Services, Government & Public Sector"
       }
     },
     {
@@ -1303,21 +1303,6 @@
       "position": 85,
       "item": {
         "@type": "Article",
-        "headline": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
-        "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
-        "datePublished": "2026-12-07T14:00:00+00:00",
-        "author": "Greg Otto",
-        "publisher": "CyberScoop",
-        "articleSection": "Breach / Incident",
-        "description": "Exclusive research from CrowdStrike reveals how an AI-assisted campaign breached three organizations in five days - getting better every time via human feedback. The post Apereo hacks show how hard an experienced hacker can go with open-source AI tools appeared first on CyberScoop .",
-        "keywords": "apereo, hacks, experienced, hacker, source, tools, exclusive, research, crowdstrike, reveals, assisted, campaign, breached, three, organizations, getting, better, every, human, feedback, apereo, hacks, experienced, hacker, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 86,
-      "item": {
-        "@type": "Article",
         "headline": "Analysis of the nginx2root Vulnerability and Attack Traces",
         "url": "https://asec.ahnlab.com/en/96989/",
         "datePublished": "2026-12-06T15:00:00+00:00",
@@ -1330,7 +1315,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 87,
+      "position": 86,
       "item": {
         "@type": "Article",
         "headline": "Extortion gang emails LifeStance patients a link to leaked data",
@@ -1345,7 +1330,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 88,
+      "position": 87,
       "item": {
         "@type": "Article",
         "headline": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
@@ -1360,7 +1345,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 89,
+      "position": 88,
       "item": {
         "@type": "Article",
         "headline": "SCMBANKER - Analysis of PowerShell Toolkit",
@@ -1375,7 +1360,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 90,
+      "position": 89,
       "item": {
         "@type": "Article",
         "headline": "TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution",
@@ -1386,6 +1371,21 @@
         "articleSection": "Vulnerability / Exploitability",
         "description": "TeamViewer fixes a critical flaw that could allow remote code execution and urges users to update all clients immediately. TeamViewer released security updates for a critical vulnerability chain in its clients. The company’s bulletin, TV-2026-1017, tracks it as CVE-2026-125690 (CVSS score of 10.0). The updates cover all supported platforms. “A critical vulnerability chain in TeamViewer […]",
         "keywords": "teamviewer, fixes, maximum, severity, vulnerability, chain, allowing, remote, execution, teamviewer, fixes, critical, allow, remote, execution, urges, users, update, clients, immediately, teamviewer, released, security, updates, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 90,
+      "item": {
+        "@type": "Article",
+        "headline": "🚩 Group-IB Details India-Nexus Patchwork Operations Against Pakistani Government and Telecom Using LNK-to-BADNEWS Side-Loading Chains",
+        "url": "https://www.group-ib.com/blog/patchwork-exposed/#new_tab",
+        "datePublished": "2026-12-07T20:42:00+00:00",
+        "author": "TIGR Threat Watch",
+        "publisher": "Security Risk Advisors",
+        "articleSection": "APT / Geopolitical",
+        "description": "Group-IB maps 2026 Patchwork operations: password-protected RARs holding a single LNK, DLL side-loading into signed binaries, BADNEWS over HTTPS, and scheduled tasks posing as Google updaters that fire every minute. #ThreatIntel #APT The post 🚩 Group-IB Details India-Nexus Patchwork Operations Against Pakistani Government and Telecom Using LNK-to-BADNEWS Side-Loading Chains appeared first on Security Risk Advisors .",
+        "keywords": "group, details, india, nexus, patchwork, operations, against, pakistani, government, telecom, using, badnews, loading, chains, group, patchwork, operations, password, protected, holding, single, loading, signed, binaries, APT / Geopolitical, Government & Public Sector, Media & Communications"
       }
     },
     {
@@ -1528,6 +1528,21 @@
       "position": 100,
       "item": {
         "@type": "Article",
+        "headline": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+        "datePublished": "2026-12-08T21:38:32+00:00",
+        "author": "Rob Wright",
+        "publisher": "Dark Reading",
+        "articleSection": "AI Security",
+        "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+        "keywords": "insecure, coded, servers, jeopardizing, ecosystem, researchers, found, vulnerabilities, widely, servers, which, threat, actors, ability, manipulate, systems, infiltrate, corporate, networks, AI Security, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 101,
+      "item": {
+        "@type": "Article",
         "headline": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
         "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
         "datePublished": "2026-12-07T13:44:30+00:00",
@@ -1536,21 +1551,6 @@
         "articleSection": "Detection / Response",
         "description": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
         "keywords": "detection, driven, attackers, exploiting, close, attackers, using, change, thing, single, stage, detection, effective, detections, those, detections, focus, isolated, indicators, attackers, change, tactics, intrusion, distribute, Detection / Response, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 101,
-      "item": {
-        "@type": "Article",
-        "headline": "Texas Workforce Commission down for days amid account hijack reports",
-        "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-        "datePublished": "2026-12-08T19:34:56+00:00",
-        "author": "Ax Sharma",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-        "keywords": "texas, workforce, commission, account, hijack, reports, texas, workforce, commission, unemployment, benefits, portal, other, online, systems, offline, citing, emergency, maintenance, outage, followed, reports, texas, residents, Breach / Incident, Financial Services"
       }
     },
     {
@@ -1813,21 +1813,6 @@
       "position": 119,
       "item": {
         "@type": "Article",
-        "headline": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-        "datePublished": "2026-12-07T22:53:21+00:00",
-        "author": "Jai Vijayan",
-        "publisher": "Dark Reading",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-        "keywords": "critical, azure, catalog, microsoft, already, issued, platform, vulnerability, november, details, remain, unavailable, Vulnerability / Exploitability, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 120,
-      "item": {
-        "@type": "Article",
         "headline": "What Is Social Engineering? Tactics, Examples & How to Defend Your Website",
         "url": "https://blog.sucuri.net/2026/12/what-is-social-engineering-tactics-examples-how-to-defend-your-website.html",
         "datePublished": "2026-12-07T19:56:48+00:00",
@@ -1840,7 +1825,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 121,
+      "position": 120,
       "item": {
         "@type": "Article",
         "headline": "Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence",
@@ -1855,7 +1840,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 122,
+      "position": 121,
       "item": {
         "@type": "Article",
         "headline": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
@@ -1870,7 +1855,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 123,
+      "position": 122,
       "item": {
         "@type": "Article",
         "headline": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -1885,7 +1870,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 124,
+      "position": 123,
       "item": {
         "@type": "Article",
         "headline": "DoorDash Hit by AI Attack, Customer Data Breached",
@@ -1900,7 +1885,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 125,
+      "position": 124,
       "item": {
         "@type": "Article",
         "headline": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
@@ -1915,7 +1900,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 126,
+      "position": 125,
       "item": {
         "@type": "Article",
         "headline": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
@@ -1930,7 +1915,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 127,
+      "position": 126,
       "item": {
         "@type": "Article",
         "headline": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
@@ -1945,7 +1930,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 128,
+      "position": 127,
       "item": {
         "@type": "Article",
         "headline": "Four AWS containment workflows that run on one analyst approval",
@@ -1960,7 +1945,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 129,
+      "position": 128,
       "item": {
         "@type": "Article",
         "headline": "Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks by Snehal Patel",
@@ -1975,7 +1960,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 130,
+      "position": 129,
       "item": {
         "@type": "Article",
         "headline": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -1990,7 +1975,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 131,
+      "position": 130,
       "item": {
         "@type": "Article",
         "headline": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
@@ -2005,7 +1990,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 132,
+      "position": 131,
       "item": {
         "@type": "Article",
         "headline": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
@@ -2020,7 +2005,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 133,
+      "position": 132,
       "item": {
         "@type": "Article",
         "headline": "Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians",
@@ -2035,7 +2020,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 134,
+      "position": 133,
       "item": {
         "@type": "Article",
         "headline": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -2050,7 +2035,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 135,
+      "position": 134,
       "item": {
         "@type": "Article",
         "headline": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
@@ -2061,6 +2046,21 @@
         "articleSection": "Vulnerability / Exploitability",
         "description": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
         "keywords": "threatsday, attacks, firms, exploit, hackers, hackers, stories, takes, months, build, trust, business, takes, minutes, vulnerable, server, criminals, making, money, speeds, stories, differently, using, collect, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 135,
+      "item": {
+        "@type": "Article",
+        "headline": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+        "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+        "datePublished": "2026-12-07T22:53:21+00:00",
+        "author": "Jai Vijayan",
+        "publisher": "Dark Reading",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+        "keywords": "critical, azure, catalog, microsoft, already, issued, platform, vulnerability, november, details, remain, unavailable, Vulnerability / Exploitability, Technology & SaaS"
       }
     },
     {
@@ -2128,36 +2128,6 @@
       "position": 140,
       "item": {
         "@type": "Article",
-        "headline": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-        "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
-        "datePublished": "2026-12-02T21:57:23+00:00",
-        "author": "Jai Vijayan",
-        "publisher": "Dark Reading",
-        "articleSection": "Breach / Incident",
-        "description": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games.",
-        "keywords": "hugging, kills, pages, pushing, cheats, gamers, directed, download, information, stealing, malware, disguised, cheats, tools, popular, games, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 141,
-      "item": {
-        "@type": "Article",
-        "headline": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-        "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-        "datePublished": "2026-12-02T20:53:15+00:00",
-        "author": "Alexander Culafi",
-        "publisher": "Dark Reading",
-        "articleSection": "Breach / Incident",
-        "description": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch.",
-        "keywords": "noisy, cyberstrikeai, assisted, attack, agents, subscriber, seven, minutes, speed, adaptation, bigger, footprint, defenders, catch, Breach / Incident, Media & Communications"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 142,
-      "item": {
-        "@type": "Article",
         "headline": "The State of Cybersecurity in the Age of AI",
         "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
         "datePublished": "2026-12-05T11:16:48+00:00",
@@ -2218,12 +2188,12 @@
     <noscript>
       <div style="padding:20px 0;max-width:900px">
         <h2>PHANTOMSignal: top signals</h2>
-        <p>Updated Dec 09, 2026, 3:19 PM EST. Enable JavaScript for the full console.</p>
-        <ol><li><a href="https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities">NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk</a> (Symantec Threat Intelligence (Broadcom))</li><li><a href="https://socradar.io/blog/exchange-owa-cve-2026-145693/#new_tab">Actively Exploited Exchange OWA Flaw CVE-2026-145693 Has No Patch; CISA Sets December 10 Remediation Deadline</a> (Security Risk Advisors)</li><li><a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a> (The Hacker News)</li><li><a href="https://asec.ahnlab.com/en/96989/">Analysis of the nginx2root Vulnerability and Attack Traces</a> (ASEC Blog - AhnLab)</li><li><a href="https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate">One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company</a> (Symantec Threat Intelligence (Broadcom))</li><li><a href="https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html">5.3 Million People Affected by Australia Post Data Breach</a> (Security Affairs)</li><li><a href="https://flashpoint.io/blog/financial-sector-threat-landscape-ransomware-attacks-rise-51-in-2026/">Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026</a> (Flashpoint)</li><li><a href="https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/">Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</a> (Help Net Security)</li><li><a href="https://www.huntress.com/blog/drupal-webshell-attack">Drupal Webshell Attack Builds a Microsoft 365 Phishing Page</a> (Huntress)</li><li><a href="https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities">Chrome update fixes six critical vulnerabilities</a> (Malwarebytes Blog)</li></ol>
+        <p>Updated Dec 09, 2026, 5:58 PM EST. Enable JavaScript for the full console.</p>
+        <ol><li><a href="https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities">NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk</a> (Symantec Threat Intelligence (Broadcom))</li><li><a href="https://socradar.io/blog/exchange-owa-cve-2026-145693/#new_tab">Actively Exploited Exchange OWA Flaw CVE-2026-145693 Has No Patch; CISA Sets December 10 Remediation Deadline</a> (Security Risk Advisors)</li><li><a href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a> (The Hacker News)</li><li><a href="https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html">5.3 Million People Affected by Australia Post Data Breach</a> (Security Affairs)</li><li><a href="https://flashpoint.io/blog/financial-sector-threat-landscape-ransomware-attacks-rise-51-in-2026/">Financial Sector Threat Landscape: Ransomware Attacks Rise 51% in 2026</a> (Flashpoint)</li><li><a href="https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/">Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware</a> (Help Net Security)</li><li><a href="https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/">Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight</a> (Help Net Security)</li><li><a href="https://www.huntress.com/blog/drupal-webshell-attack">Drupal Webshell Attack Builds a Microsoft 365 Phishing Page</a> (Huntress)</li><li><a href="https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities">Chrome update fixes six critical vulnerabilities</a> (Malwarebytes Blog)</li><li><a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/">Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</a> (BleepingComputer)</li></ol>
       </div></noscript>
 
     <footer>
-      <span>PHANTOMSignal · rebuilt hourly from public sources</span>
+      <span id="ps-ver">PHANTOMSignal · rebuilt hourly from public sources</span>
       <a href="./rss.xml">RSS</a><a href="./feed.json">JSON</a><a href="./market.json">Market JSON</a>
       <a href="https://www.linkedin.com/in/raaewolfram/" target="_blank" rel="noopener noreferrer">Raae Wolfram ↗</a>
     </footer>
