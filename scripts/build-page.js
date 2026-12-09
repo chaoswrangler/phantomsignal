@@ -33,7 +33,8 @@ function eventKey(item) {
 }
 const AUTHORITY = { vendor_security_advisories: 0, government_authoritative: 1, threat_research_primary: 2, offensive_vulnerability_research: 3,
   detection_response_operations: 4, cloud_identity_infrastructure: 4, ransomware_ecrime_financial_crime: 4, ai_security_agentic_risk: 5,
-  practitioner_analysis: 6, policy_strategy_geopolitics: 6, cyber_news_breach_reporting: 7, reddit_practitioner_osint: 9 };
+  practitioner_analysis: 6, policy_strategy_geopolitics: 6, cyber_news_breach_reporting: 7, reddit_practitioner_osint: 9,
+  software_supply_chain: 3, vendor_research_secondary: 5 };
 const authority = (item) => AUTHORITY[item.category || item.cohort] ?? 8;
 const CLOUD_PRODUCT = /\b(azure|microsoft 365|m365|exchange online|entra|aws|amazon web services|google cloud|gcp|salesforce|okta|cloudflare|github\.com|sharepoint online|onedrive|copilot)\b/i;
 // Remediation state comes from the KEV required action and explicit language in the sources, never from severity alone.
@@ -106,7 +107,9 @@ function formatCategory(value) {
     cyber_news_breach_reporting: "Cyber News & Breach Reporting",
     policy_strategy_geopolitics: "Policy, Strategy & Geopolitics",
     practitioner_analysis: "Practitioner Analysis",
-    reddit_practitioner_osint: "Reddit Practitioner OSINT"
+    reddit_practitioner_osint: "Reddit Practitioner OSINT",
+    software_supply_chain: "Software Supply Chain",
+    vendor_research_secondary: "Vendor Research (Secondary)"
   };
 
   if (labels[value]) return labels[value];

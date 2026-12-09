@@ -24,6 +24,9 @@
 # - Reddit RSS feeds are practitioner-chatter inputs, not primary validation.
 # ============================================================
 
+# Shared filter for general-interest feeds (world news, business, telecom): keep only cyber stories.
+cyber_only_filter: &cyber_only "cyber|hack(?:er|ers|ed|ing)?\\b|ransomware|malware|spyware|data breach|phishing|espionage|disinformation|influence operation|zero-day|vulnerabilit|ddos|botnet|infostealer|state-sponsored|critical infrastructure|lazarus|typhoon|crypto(?:currency)? (?:theft|heist)|surveillance software|encryption backdoor"
+
 source_cohorts:
 
   # ------------------------------------------------------------
@@ -66,6 +69,63 @@ source_cohorts:
         url: https://blog.sekoia.io/feed/
       - name: Citizen Lab
         url: https://citizenlab.ca/feed/
+      # added Dec 2026
+      - name: "McAfee Securing Tomorrow"
+        url: https://www.mcafee.com/blogs/feed
+      - name: "ClearSky CyberSecurity"
+        url: https://www.clearskysec.com/feed/
+      - name: "NETSCOUT ASERT"
+        url: https://www.netscout.com/rss.xml
+      - name: "Nettitude Labs"
+        url: http://feeds.feedburner.com/NettitudeLabs
+      - name: "Forcepoint X-Labs"
+        url: http://feeds.feedburner.com/forcepoint/YTuM
+      - name: "Malwarebytes Blog"
+        url: https://blog.malwarebytes.com/feed/
+      - name: "BAE Systems Threat Research"
+        url: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
+      - name: "Intezer"
+        url: https://www.intezer.com/feed/
+      - name: "Objective-See"
+        url: https://objective-see.com/rss.xml
+      - name: "Cofense Blog"
+        url: https://cofense.com/feed/
+      - name: "Cybereason Blog"
+        url: https://www.cybereason.com/blog/rss.xml
+      - name: "F5 Labs Threats"
+        url: https://www.f5.com/labs/rss-feeds/threats.xml
+      - name: "LevelBlue"
+        url: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
+      - name: "Gen Digital"
+        url: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
+      - name: "Epic Turla - The Lost Reports"
+        url: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+      - name: "G Data SecurityBlog"
+        url: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
+      - name: "Group-IB Blog"
+        url: https://feeds.feedburner.com/group-ib/gZDC?format=xml
+      - name: "Lab52"
+        url: https://feeds.feedburner.com/Lab52?format=xml
+      - name: "Akamai Security Intelligence and Threat Research"
+        url: https://feeds.feedburner.com/akamai/sitr
+      - name: "Infoblox"
+        url: https://blogs.infoblox.com/feed/
+      - name: "Dr.Web"
+        url: https://news.drweb.com/rss/get/?c=23
+      - name: "Symantec Threat Intelligence (Broadcom)"
+        url: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
+      - name: "ASEC Blog - AhnLab"
+        url: https://asec.ahnlab.com/en/feed/
+      - name: "EclecticIQ"
+        url: https://blog.eclecticiq.com/rss.xml
+      - name: "ANY.RUN"
+        url: https://any.run/cybersecurity-blog/feed/
+      - name: "Bitdefender Labs"
+        url: https://www.bitdefender.com/nuxt/api/en-us/rss/labs/
+      - name: "Silent Push"
+        url: https://www.silentpush.com/feed/
+      - name: "Okta - Threat Intelligence"
+        url: https://www.okta.com/blog/threat-intelligence.rss
 
   # ------------------------------------------------------------
   # Tier 2: Government, Regulatory, and Public Interest Sources
@@ -84,6 +144,17 @@ source_cohorts:
         url: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
       - name: CISA Advisories
         url: https://www.cisa.gov/cybersecurity-advisories/all.xml
+      # added Dec 2026
+      - name: "JPCERT/CC Blog"
+        url: https://blogs.jpcert.or.jp/en/atom.xml
+      - name: "CERT Poland"
+        url: https://www.cert.pl/en/feed/
+      - name: "CERT-UA"
+        url: https://cert.gov.ua/api/articles/rss
+      - name: "FBI IC3 Industry Alerts"
+        url: https://www.ic3.gov/rssIndustry.xml
+      - name: "German BfV (Verfassungsschutz)"
+        url: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
 
   # ------------------------------------------------------------
   # Tier 2b: First-party vendor security advisories (PSIRTs)
@@ -103,6 +174,9 @@ source_cohorts:
         url: https://filestore.fortinet.com/fortiguard/rss/ir.xml
       - name: AWS Security Bulletins
         url: https://aws.amazon.com/security/security-bulletins/rss/feed/
+      # added Dec 2026
+      - name: "Rockwell Security Advisories"
+        url: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
 
   # ------------------------------------------------------------
   # Tier 3: Offensive Research, Vulnerability Discovery, and Exploitability
@@ -130,6 +204,9 @@ source_cohorts:
         url: https://www.rapid7.com/blog/rss/
       - name: Exploit-DB
         url: https://www.exploit-db.com/rss.xml
+      # added Dec 2026
+      - name: "Calif Blog"
+        url: https://blog.calif.io/feed
 
   # ------------------------------------------------------------
   # Tier 4: Detection Engineering, SOC Operations, MDR, and Incident Response
@@ -161,6 +238,21 @@ source_cohorts:
         url: https://www.proofpoint.com/us/rss.xml
       - name: Sophos X-Ops
         url: https://news.sophos.com/en-us/category/threat-research/feed/
+      # added Dec 2026
+      - name: "Sucuri Blog"
+        url: https://blog.sucuri.net/feed
+      - name: "Security Risk Advisors"
+        url: https://sra.io/feed/
+      - name: "Arctic Wolf"
+        url: https://arcticwolf.com/feed/
+      - name: "Expel"
+        url: https://expel.com/blog/rss.xml/
+      - name: "JUMPSEC"
+        url: https://www.jumpsec.com/feed/
+      - name: "Pulsedive"
+        url: https://blog.pulsedive.com/rss/
+      - name: "Vectra"
+        url: https://www.vectra.ai/blog/rss.xml
 
   # ------------------------------------------------------------
   # Tier 5: Cloud, Identity, SaaS, and Infrastructure Security
@@ -228,6 +320,15 @@ source_cohorts:
         url: https://intel471.com/blog/feed
       - name: Team Cymru
         url: https://www.team-cymru.com/post/rss.xml
+      # added Dec 2026
+      - name: "BankInfoSecurity"
+        url: https://www.bankinfosecurity.com/rss-feeds
+      - name: "Cyble"
+        url: https://cyble.com/feed/
+      - name: "Flashpoint"
+        url: https://flashpoint.io/blog/feed/
+      - name: "Infostealers by Hudson Rock"
+        url: https://www.infostealers.com/feed/
 
   # ------------------------------------------------------------
   # Tier 8: Cyber News and Breach Reporting
@@ -253,6 +354,23 @@ source_cohorts:
         url: https://www.helpnetsecurity.com/feed/
       - name: Infosecurity Magazine
         url: https://www.infosecurity-magazine.com/rss/news/
+      # added Dec 2026
+      - name: "GBHackers"
+        url: https://gbhackers.com/feed/
+      - name: "Ars Technica - Security"
+        url: https://arstechnica.com/tag/security/feed/
+      - name: "Cyber Security News"
+        url: https://cybersecuritynews.com/feed/
+      - name: "Security Affairs"
+        url: https://securityaffairs.com/feed
+      - name: "WIRED - Security"
+        url: https://www.wired.com/feed/category/security/latest/rss
+      - name: "Deutsche Telekom"
+        url: https://www.telekom.com/service/rss/1714/feed.rss
+        include: *cyber_only
+      - name: "Morning Brew"
+        url: https://www.morningbrew.com/feed
+        include: *cyber_only
 
   # ------------------------------------------------------------
   # Tier 9: Policy, Strategy, Geopolitics, and Cyber Norms
@@ -264,6 +382,48 @@ source_cohorts:
     sources:
       - name: Just Security
         url: https://www.justsecurity.org/feed/
+      # added Dec 2026
+      - name: "RealClearWorld"
+        url: https://www.realclearworld.com/index.xml
+        include: *cyber_only
+      - name: "Crisis Group"
+        url: https://www.crisisgroup.org/rss
+        include: *cyber_only
+      - name: "Geopolitical Futures"
+        url: https://geopoliticalfutures.com/feed/
+        include: *cyber_only
+      - name: "United Nations News"
+        url: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+        include: *cyber_only
+      - name: "Foreign Affairs - Geopolitics"
+        url: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+        include: *cyber_only
+      - name: "Financial Times - Geopolitics"
+        url: https://www.ft.com/geopolitics?format=rss
+        include: *cyber_only
+      - name: "The New York Times - World"
+        url: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+        include: *cyber_only
+      - name: "Al Jazeera English"
+        url: https://www.aljazeera.com/xml/rss/all.xml
+        include: *cyber_only
+      - name: "The Guardian - World"
+        url: https://www.theguardian.com/world/rss
+        include: *cyber_only
+      - name: "South China Morning Post"
+        url: https://www.scmp.com/rss/91/feed/
+        include: *cyber_only
+      - name: "NK PRO"
+        url: https://www.nknews.org/pro/feed/
+      - name: "ReliefWeb"
+        url: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
+        include: *cyber_only
+      - name: "Russia Decoded - Podcast"
+        url: https://media.rss.com/russian-news-decoded/feed.xml
+        include: *cyber_only
+      - name: "US Congressional Hearings"
+        url: https://www.govinfo.gov/rss/chrg.xml
+        include: *cyber_only
 
   # ------------------------------------------------------------
   # Tier 10: Independent Practitioner Voices and Strategic Commentary
@@ -285,6 +445,11 @@ source_cohorts:
         url: https://risky.biz/feeds/risky-business-news/
       - name: tl;dr sec
         url: https://tldrsec.com/feed.xml
+      # added Dec 2026
+      - name: "Virus Bulletin"
+        url: https://www.virusbulletin.com/rss
+      - name: "BushidoToken"
+        url: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
 
   # ------------------------------------------------------------
   # Tier 11: Reddit Practitioner OSINT
@@ -309,3 +474,57 @@ source_cohorts:
         url: https://www.reddit.com/r/netsecstudents/.rss
       - name: Reddit r/AskNetsec
         url: https://www.reddit.com/r/AskNetsec/.rss
+
+  # ------------------------------------------------------------
+  # Software supply chain and package security (added Dec 2026)
+  # ------------------------------------------------------------
+  software_supply_chain:
+    description: "Open-source package, CI/CD and API supply-chain attacks: malicious packages, compromised build pipelines, dependency abuse."
+    sources:
+      - name: "API Security News"
+        url: https://apisecurity.io/feed/index.xml
+      - name: "StepSecurity"
+        url: https://www.stepsecurity.io/blog/rss.xml
+      - name: "SupplyChainAttack"
+        url: https://supplychainattack.org/feed.xml
+      - name: "Aikido Security"
+        url: https://www.aikido.dev/blog/rss.xml
+      - name: "Socket"
+        url: https://socket.dev/api/blog/feed.atom
+      - name: "JFrog"
+        url: https://research.jfrog.com/rss.xml
+
+  # ------------------------------------------------------------
+  # Secondary vendor research (added Dec 2026)
+  # ------------------------------------------------------------
+  vendor_research_secondary:
+    description: "Product-adjacent vendor blogs with occasional original research. Weighted below primary research; marketing posts are filtered out."
+    sources:
+      - name: "Cyren"
+        url: https://www.cyren.com/feed/
+      - name: "Zscaler Blog"
+        url: https://www.zscaler.com/blogs/feeds
+      - name: "Aryaka"
+        url: https://www.aryaka.com/blog/feed/
+      - name: "Barracuda"
+        url: https://blog.barracuda.com/feed
+      - name: "BforeAI"
+        url: https://bfore.ai/feed/
+      - name: "Brandefense"
+        url: https://brandefense.io/feed/
+      - name: "CloudSEK"
+        url: https://www.cloudsek.com/blog/rss.xml
+      - name: "IRONSCALES"
+        url: https://ironscales.com/threat-intelligence/rss.xml
+      - name: "Mimecast"
+        url: https://www.mimecast.com/blog/rss/
+      - name: "Netskope"
+        url: https://www.netskope.com/feed
+      - name: "SecurityScorecard"
+        url: https://securityscorecard.com/feed/
+      - name: "Seqrite"
+        url: https://www.seqrite.com/blog/feed/
+      - name: "ThreatMon"
+        url: https://threatmon.io/feed/
+      - name: "WatchGuard - Secplicity"
+        url: https://www.watchguard.com/wgrd-security-hub/secplicity-blog/feed

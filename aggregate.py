@@ -63,7 +63,9 @@ def clean_text(s):
     return re.sub(r"\s+", " ", unescape(text)).strip()
 
 
-def parse_feed(name, url, cohort, lookback_hours):
+def parse_feed(name, url, cohort, lookback_hours, include=None):
+    """include: optional regex; general-interest feeds keep only entries whose title or summary matches it."""
+    include_re = re.compile(include, re.IGNORECASE) if include else None
     try:
         parsed = feedparser.parse(url, agent=UA)
     except Exception as e:
@@ -92,6 +94,8 @@ def parse_feed(name, url, cohort, lookback_hours):
         link = entry.get("link", "")
 
         if not title or not link:
+            continue
+        if include_re and not include_re.search(f"{title} {summary}"):
             continue
 
         item = {
@@ -857,7 +861,7 @@ def main():
 
     with ThreadPoolExecutor(max_workers=12) as executor:
         futures = {
-            executor.submit(parse_feed, src["name"], src["url"], cohort, lookback_hours): (src, cohort)
+            executor.submit(parse_feed, src["name"], src["url"], cohort, lookback_hours, src.get("include")): (src, cohort)
             for src, cohort in fetch_tasks
         }
         for future in as_completed(futures):

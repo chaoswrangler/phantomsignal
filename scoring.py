@@ -60,6 +60,8 @@ COHORT_BASE = {
     "practitioner_analysis": 5,
     "cyber_news_breach_reporting": 4,
     "reddit_practitioner_osint": 2,
+    "software_supply_chain": 8,
+    "vendor_research_secondary": 6,
 }
 
 # Urgency / exploitation signals (matched against title+summary+body head)
