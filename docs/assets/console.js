@@ -134,7 +134,10 @@
   function frame() {
     const gen = new Date(S.generated_at);
     const ageH = (Date.now() - gen) / 36e5;
-    $("#ro-data").innerHTML = `<i class="dot ${ageH > 3 ? "stale" : ""}"></i>${ageH < 1 ? "<1H OLD" : `${Math.round(ageH)}H OLD`}`;
+    const ageWords = ageH < 1 ? `${Math.max(1, Math.round(ageH * 60))} minutes` : ageH < 48 ? `${Math.round(ageH)} ${Math.round(ageH) === 1 ? "hour" : "hours"}` : `${Math.round(ageH / 24)} days`;
+    const at = fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+    $("#ro-data").innerHTML = `<i class="dot ${ageH > 3 ? "stale" : ""}"></i>${ageH < 1 ? "<1H AGO" : `${Math.round(ageH)}H AGO`}`;
+    DATA_AGE = `<i class="dot ${ageH > 3 ? "stale" : ""}"></i>${ageH > 3 ? `Data is ${ageWords} old` : `Data collected ${ageWords} ago`} <em>(last collected ${esc(at)} ET)</em>`;
     $("#ro-data").title = `Last successful collection: ${fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET. Page built: ${fmtTime(S.built_at || S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET.`;
     $("#ro-upd").textContent = fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
     frameWin();
@@ -155,18 +158,19 @@
 
   }
 
+  let DATA_AGE = "";
   function frameWin() {
     $("#ro-win").innerHTML = Object.entries(WIN_LABEL).map(([w, l]) => `<button class="wbtn ${+w === state.win ? "on" : ""}" data-w="${w}" title="Show the last ${l}">${w === "1" ? "24H" : `${w}D`}</button>`).join("");
     $$("#ro-win .wbtn").forEach((b) => b.onclick = () => setWin(+b.dataset.w));
     if ($("#hb-win")) {
       $("#hb-win").innerHTML = $("#ro-win").innerHTML;
       $$("#hb-win .wbtn").forEach((b) => b.onclick = () => setWin(+b.dataset.w));
-      $("#hb-data").innerHTML = $("#ro-data").innerHTML;
+      $("#hb-data").innerHTML = DATA_AGE;
     }
     const n = winItems().length;
     $("#ro-items").textContent = `${n} SIGNALS`;
     $("#bar-main").textContent = `CTI · last ${winLabel()} · ${n} deduplicated signals · ${S.themes.length} themes · ${S.sources.total} sources`;
-    if ($("#hb-text")) $("#hb-text").textContent = `Last ${winLabel()} · ${n} signals`;
+    if ($("#hb-text")) $("#hb-text").textContent = `Showing the last ${winLabel()}: ${n} ${n === 1 ? "signal" : "signals"}`;
     $("#rail-fill").innerHTML = `WIN ${state.win === 1 ? "24H" : state.win + "D"}<br>SIG ${n}<br>THM ${S.themes.length}<br>SRC ${S.sources.ok}/${S.sources.total}${M ? `<br>MKT ${mStories().length}` : ""}`;
   }
 
@@ -504,6 +508,7 @@
     if (kev.length) pitch.push({ label: "Exploitation", key: "exploitation", text: `${surfaces[0] ? `Confirmed exploitation is concentrated on ${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}` : `CISA confirmed ${nw(kev.length)} exploited ${kev.length === 1 ? "flaw" : "flaws"}`}.${mitK.length ? ` ${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"} no patch yet (${mitK.length > 2 ? "including " : ""}${names(mitK.slice(0, 2))}).` : ""}${ransomK.length ? ` CISA ties ${nw(ransomK.length)} to ransomware.` : ""}` });
     else if (urgentNonKev.length) pitch.push({ label: "Exploitation", key: "exploitreports", refs: urgentNonKev.slice(0, 8), text: `Reported but not yet confirmed by CISA: ${urgentNonKev.slice(0, 2).map(head).join("; ")}.` });
     // 3 · Storylines, biggest first
+    const mk = (n) => `⟦${n}⟧`;
     const victimOf = (t) => {
       let m = t.match(/^(?:the\s+)?(.{3,50}?)\s+(?:says|discloses?|confirms?|reports?|suffers?|hit by|hits?|warns|notif\w*|restricts|data breach|breach\b)/i)
         || t.match(/(?:attack|breach|incident|outage) (?:on|at) ((?:[A-Z][\w&.'-]*\s*){1,4})/);
@@ -515,17 +520,18 @@
         .filter((f) => !/^(GitHub|PowerShell|JavaScript|TypeScript|WordPress|YouTube|LinkedIn|OpenAI|ChatGPT|DeepSeek|iPhone|MacOS|SharePoint|OneDrive|FortiGate|PortSwigger|CrowdStrike|SentinelOne|HashiCorp|CloudSEK|ThreatLabz|LastPass|PayPal|TikTok|WhatsApp|FortiOS|NetScaler|VMware|BitLocker)$/i.test(f))
         .filter((f) => f.length >= 5 && !/^(IoT|iOS|OAuth|DevOps|SecOps|MacBook|McAfee|AirDrop|AirTag|PlayStation|JetBrains|GitLab|DocuSign)$/i.test(f))
         .forEach((f) => c[f] = (c[f] || 0) + 1)); return Object.entries(c).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
+    const lead = (i) => { const h = head(i), v = victimOf(i.title); return v && h.startsWith(v) ? mk(v) + h.slice(v.length) : h; };
     const topProducts = (g, n) => { const c = {}; g.forEach((i) => (i.products || []).filter((p) => !/openai|chatgpt|anthropic|claude|gemini|copilot/i.test(p)).forEach((p) => c[p] = (c[p] || 0) + 1));
       return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n).map((x) => x[0]); };
     const STORYTEXT = {
       breach: (g) => { const v = [...new Set(g.map((i) => victimOf(i.title)).filter(Boolean))].slice(0, 3);
-        return v.length ? `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}, including ${listJoin(v)}.` : `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}; the biggest: ${head(g[0])}.`; },
-      supply: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
-      malware: (g) => { const f = families(g).slice(0, 3); return f.length ? `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"}${f.length ? `, naming ${listJoin(f)}` : ""}.` : `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more ${g.length === 2 ? "report" : "reports"}` : ""}.`; },
-      phish: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
-      vuln: (g) => { const p = topProducts(g, 3); return `${Nw(g.length)} ${g.length === 1 ? "disclosure" : "disclosures"}${p.length ? `, most around ${listJoin(p)}` : `, led by ${head(g[0])}`}.`; },
-      policy: (g) => `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
-      research: (g) => `${head(g[0])} (${g[0].source})${g.length > 1 ? `, among ${nw(g.length)} research pieces` : ""}.`,
+        return v.length ? `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}, including ${listJoin(v.map(mk))}.` : `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}; the biggest: ${head(g[0])}.`; },
+      supply: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      malware: (g) => { const f = families(g).slice(0, 3); return f.length ? `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"}${f.length ? `, naming ${listJoin(f.map(mk))}` : ""}.` : `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more ${g.length === 2 ? "report" : "reports"}` : ""}.`; },
+      phish: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      vuln: (g) => { const p = topProducts(g, 3); return `${Nw(g.length)} ${g.length === 1 ? "disclosure" : "disclosures"}${p.length ? `, most around ${listJoin(p.map(mk))}` : `, led by ${head(g[0])}`}.`; },
+      policy: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      research: (g) => `${head(g[0])} (${mk(g[0].source)})${g.length > 1 ? `, among ${nw(g.length)} research pieces` : ""}.`,
     };
     const extras = [actors.length, !!((shift && aiRounds) || (bigDeal && bigDeal.amount_musd >= 300)), true].filter(Boolean).length;
     const room = Math.max(1, 6 - pitch.length - extras);
@@ -606,7 +612,7 @@
   }
   const citeBtn = (rk, refs) => refs && refs.length ? `<button type="button" class="cite" data-refs="${esc(rk)}" aria-label="Show the ${refs.length} sources behind this line">Sources · ${refs.length}</button>` : "";
   function pitchHtml(x) {
-    return `<div class="panel exec pitch"><ul class="pitchl">${x.pitch.map((p) => `<li><b>${esc(p.label)}</b><span>${esb(p.text)} ${citeBtn(p.rk, x.refs[p.rk])}</span></li>`).join("")}</ul></div>`;
+    return `<div class="panel exec pitch"><ul class="pitchl">${x.pitch.map((p) => `<li><b>${esc(p.label)}</b><span>${esb(p.text).replace(/⟦(.+?)⟧/g, '<b class="nm">$1</b>').replace(/⟦|⟧/g, "")} ${citeBtn(p.rk, x.refs[p.rk])}</span></li>`).join("")}</ul></div>`;
   }
   function execHtml(x) {
     return `<div class="panel exec">
@@ -617,7 +623,7 @@
         ${x.watch.length ? `<div class="exwatch"><h5>Watch next</h5>${x.watch.map((w) => `<div class="wrow"><span class="when">${esc(w.when)}</span><span>${esb(w.text)}</span></div>`).join("")}</div>` : ""}
       </div></div>`;
   }
-  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text}${(x.refs[p.rk] || []).length ? `\n  Sources: ${x.refs[p.rk].slice(0, 4).map((r) => `${r.source} ${r.link}`).join(" ; ")}` : ""}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
+  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text.replace(/⟦|⟧/g, "")}${(x.refs[p.rk] || []).length ? `\n  Sources: ${x.refs[p.rk].slice(0, 4).map((r) => `${r.source} ${r.link}`).join(" ; ")}` : ""}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
 
   // Brief sections: numbered header, one-line description, actions, then the content, with clear space between.
   const BSECS = [["summary", "Executive summary"], ["analysis", "Analysis"], ["glance", "At a glance"], ["developments", "Key developments"], ["watch", "Ongoing watch"]];
@@ -1303,7 +1309,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <div class="wrap">
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
-${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text)}${(x.refs[p.rk] || []).length ? `<div class="sm">Sources: ${x.refs[p.rk].slice(0, 5).map((r) => `<a href="${e(safe(r.link))}">${e(r.source)}</a>`).join(" · ")}</div>` : ""}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
+${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text.replace(/⟦|⟧/g, ""))}${(x.refs[p.rk] || []).length ? `<div class="sm">Sources: ${x.refs[p.rk].slice(0, 5).map((r) => `<a href="${e(safe(r.link))}">${e(r.source)}</a>`).join(" · ")}</div>` : ""}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
 <h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
