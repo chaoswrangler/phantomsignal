@@ -20,7 +20,7 @@
   const sign = (n, d = 0) => n == null ? "—" : `${n > 0 ? "+" : ""}${Number(n).toFixed(d)}`;
   const cls = (n) => n > 0 ? "up" : n < 0 ? "down" : "flat";
   const fmtDay = (d) => { try { return new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }); } catch { return d; } };
-  const plural = (n, w) => `${n} ${n === 1 ? w : w.replace(/y$/, "ie") + "s"}`;
+  const plural = (n, w, pl) => `${n} ${n === 1 ? w : (pl || w.replace(/y$/, "ie") + "s")}`;
   const humanize = (s) => String(s || "").replace(/_/g, " ");
 
   let S = null; // site.json
@@ -136,8 +136,8 @@
     $("#ro-data").title = `Last successful collection: ${fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET. Page built: ${fmtTime(S.built_at || S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" })} ET.`;
     $("#ro-upd").textContent = fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) + " ET";
     frameWin();
-    document.addEventListener("click", (e) => { const t = e.target.closest(".tile[data-act]"); if (t) runTile(t.dataset.act); });
-    document.addEventListener("keydown", (e) => { const t = e.target.closest && e.target.closest(".tile[data-act]"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); runTile(t.dataset.act); } if (e.key === "Escape") $("#drawer").classList.remove("on"); });
+    document.addEventListener("click", (e) => { const t = e.target.closest(".tile[data-act], .read[data-act]"); if (t) runTile(t.dataset.act); });
+    document.addEventListener("keydown", (e) => { const t = e.target.closest && e.target.closest(".tile[data-act], .read[data-act]"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); runTile(t.dataset.act); } if (e.key === "Escape") $("#drawer").classList.remove("on"); });
     $("#drawer-x").onclick = () => $("#drawer").classList.remove("on");
     $("#drawer").onclick = (e) => { if (e.target.id === "drawer") $("#drawer").classList.remove("on"); };
     const menu = (open) => { $("#snap-menu").classList.toggle("on", open); $("#snap-btn").setAttribute("aria-expanded", String(open)); };
@@ -238,6 +238,208 @@
   }
   const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` ${(r.swl || "Note").charAt(0) + (r.swl || "Note").slice(1).toLowerCase()}: ${r.sw}` : ""}`).join("\n");
 
+  /* ------------------------------------------------------------------ executive summary */
+  // A synthesis of every collected signal in the window, written from verified fields: dates, products,
+  // remediation state and counts come from data; the practitioner framing is fixed per pattern.
+  const SURFACES = [
+    { k: "email", label: "email and collaboration servers", re: /exchange|outlook|\bowa\b|sharepoint|zimbra|roundcube|webmail|teams/i,
+      note: "On-prem Exchange is still one of the most reliable ways into an enterprise, and a compromised mail server hands over credentials, tokens and sensitive conversations.",
+      hunt: "Check OWA and IIS logs for unusual requests, and look for new mailbox forwarding rules" },
+    { k: "identity", label: "identity systems", re: /entra|okta|ping ?(identity|idm)|pingidm|identity|\bsso\b|saml|active directory|ldap|\biam\b/i,
+      note: "Identity is the control plane now. A foothold there looks like legitimate access, which is what makes it slow to detect.",
+      hunt: "Review new app registrations, MFA changes and unusual token issuance" },
+    { k: "cloud", label: "cloud management planes and APIs", re: /azure|\baws\b|amazon web services|google cloud|\bgcp\b|api management|\bapim\b|kubernetes/i,
+      note: "Management-plane access exposes keys and secrets, and misuse tends to blend into normal API traffic.",
+      hunt: "Review management-plane and API logs for unusual key, secret or role access" },
+    { k: "edge", label: "network edge devices", re: /fortinet|fortios|fortigate|pan-os|globalprotect|ivanti|citrix|netscaler|sonicwall|\bvpn\b|firewall|big-ip|\basa\b|gateway/i,
+      note: "Edge devices sit outside EDR coverage, which is exactly why ransomware crews and state actors keep going after them.",
+      hunt: "Check edge devices for new admin accounts, config changes or implants" },
+    { k: "backup", label: "backup, virtualization and hosting tools", re: /backup|veeam|acronis|vmware|vsphere|esxi|vcenter|cpanel|\bwhm\b|hyper-v/i,
+      note: "Backup and virtualization platforms control recovery, so ransomware operators go after them early.",
+      hunt: "Look for unexpected changes to backup jobs, snapshots and hypervisor admin access" },
+    { k: "web", label: "public web applications", re: /drupal|wordpress|joomla|apache|tomcat|struts|roller|\bcms\b|php/i,
+      note: "Internet-facing web apps are scanned constantly, and exploitation usually follows disclosure within days.",
+      hunt: "Review web logs for exploitation attempts and newly written web shells" },
+    { k: "os", label: "operating systems", re: /windows|linux kernel|\bkernel\b|macos|\bios\b|android/i,
+      note: "OS and kernel flaws are usually step two of an intrusion: privilege escalation after the initial foothold.",
+      hunt: "Look for privilege escalation on hosts that already raised initial-access alerts" },
+    { k: "ai", label: "AI and developer tooling", re: /\bai\b|\bllm\b|copilot|github|\bnpm\b|pypi|pipeline|\bci\b/i,
+      note: "AI and developer tooling is a growing route to source code, secrets and build pipelines.",
+      hunt: "Audit the tokens and secrets used by CI pipelines and AI tooling" },
+  ];
+  const surfaceOf = (txt) => SURFACES.find((x) => x.re.test(txt || ""));
+  const listJoin = (a) => a.length <= 1 ? (a[0] || "") : a.length === 2 ? `${a[0]} and ${a[1]}` : `${a.slice(0, -1).join(", ")} and ${a[a.length - 1]}`;
+  function execSummary() {
+    const items = winItems(), N = items.length, W = state.win;
+    const etDay = (t) => new Date(t).toLocaleDateString("en-CA", { timeZone: ET });
+    const today = etDay(Date.now());
+    const kevDays = S.kev_recent_days || 14;
+    const span = Math.min(W, kevDays);
+    const spanLabel = span === W ? winLabel() : `${span} days`;
+    const cutDay = etDay(Date.now() - span * 864e5);
+    const KEV = S.kev_recent || [];
+    const kev = KEV.filter((k) => (k.added || "") >= cutDay);
+    // Same-length window before this one, when the data reaches back far enough
+    const prevKev = 2 * span <= kevDays ? KEV.filter((k) => (k.added || "") >= etDay(Date.now() - 2 * span * 864e5) && (k.added || "") < cutDay).length : null;
+    const kevLabel = (k) => (k.product || "").toLowerCase().startsWith((k.vendor || "").toLowerCase()) ? k.product : `${k.vendor} ${k.product}`;
+    const remOf = (cve) => { const it = S.items.find((i) => i.kev && i.kev.cve === cve); return it ? (it.remediation || {}).state : null; };
+    const mitK = kev.filter((k) => remOf(k.cve) === "mitigation_only");
+    const cloudK = kev.filter((k) => (remOf(k.cve) || "").startsWith("vendor_managed"));
+    const patched = kev.filter((k) => remOf(k.cve) === "patch_available").length;
+    const unk = kev.length - mitK.length - cloudK.length - patched;
+    const upcoming = kev.filter((k) => (k.due || "") >= today).sort((a, b) => a.due.localeCompare(b.due));
+    const allOpen = KEV.filter((k) => (k.due || "") >= today).sort((a, b) => a.due.localeCompare(b.due));
+    const overdue = kev.filter((k) => (k.due || "") < today);
+    const ransomK = kev.filter((k) => k.ransomware);
+    const vendors = Object.entries(kev.reduce((a, k) => (a[k.vendor] = (a[k.vendor] || 0) + 1, a), {})).sort((a, b) => b[1] - a[1]);
+    // Attack surfaces: a KEV entry weighs 2, an exploitation report 1; examples come only from KEV fields
+    const surf = new Map();
+    const addS = (txt, label, w) => { const sf = surfaceOf(txt); if (!sf) return; const e = surf.get(sf.k) || { sf, ex: new Set(), n: 0 }; e.n += w; label && e.ex.add(label); surf.set(sf.k, e); };
+    kev.forEach((k) => addS(`${k.vendor} ${k.product} ${k.name}`, kevLabel(k), 2));
+    items.filter((i) => urgent(i) || i.kev).forEach((i) => addS(i.kev ? `${i.kev.vendor} ${i.kev.product}` : i.title, null, 1));
+    const surfaces = [...surf.values()].sort((a, b) => b.n - a.n);
+    // Coverage vs CISA: when did the collected sources first mention each newly confirmed CVE?
+    const firstSeen = (cve) => S.items.filter((i) => (i.cves || []).includes(cve) || i.primary_cve === cve).map((i) => etDay(i.published)).sort()[0] || null;
+    const cov = kev.map((k) => ({ k, first: firstSeen(k.cve) }));
+    const silent = cov.filter((c) => !c.first), covered = cov.filter((c) => c.first);
+    const cisaFirst = covered.filter((c) => c.first >= c.k.added).length;
+    // Actors in the window, with targeting drift and persistence
+    const actN = {}; items.forEach((i) => (i.actors || []).forEach((a) => actN[a] = (actN[a] || 0) + 1));
+    const actors = Object.entries(actN).sort((a, b) => b[1] - a[1]).map((x) => x[0]);
+    const persistOf = (a) => (S.forward_signals.persistence || []).find((p) => p.axis === "actor_attribution" && p.value === a);
+    const driftOf = (a) => (S.forward_signals.drift || []).find((d) => d.actor === a);
+    const indLabel = (k) => ((S.industries || []).find((x) => x.key === k) || {}).label || k.replace(/_/g, " ").replace(/\b\w/g, (m) => m.toUpperCase());
+    // Market and competition
+    const ms = M ? mStories() : [];
+    const deals = ms.filter((x) => x.type === "acquisition"), rounds = ms.filter((x) => x.type === "funding");
+    const raised = rounds.reduce((a, x) => a + (x.amount_musd || 0), 0);
+    const bigDeal = deals.slice().sort((a, b) => (b.amount_musd || 0) - (a.amount_musd || 0))[0];
+    const aiRounds = rounds.filter((x) => (x.themes || []).includes("ai")).length;
+    const earn = ms.filter((x) => x.type === "earnings");
+    const earnUp = earn.filter((x) => x.guidance === "raised" || x.vs_estimates === "beat").length;
+    const shift = M && M.compete && (M.compete.shifts || []).find((x) => /converging/i.test(x.headline));
+    const dealName = (d) => d.acquirer && d.target ? `${d.acquirer} buying ${d.target}` : d.headline;
+    const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+
+    // ---------------- Plain-language helpers
+    const NUM = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+    const nw = (n) => n <= 10 ? NUM[n] : String(n);
+    const Nw = (n) => cap(nw(n));
+    const per = W === 1 ? { now: "in the last 24 hours", prev: "the day before" } : W === 7 ? { now: "this past week", prev: "the week before" } : { now: `in the past ${spanLabel}`, prev: null };
+    const delta = prevKev == null || !per.prev ? "" : kev.length >= prevKev + 2 && kev.length >= prevKev * 1.5 ? `, up from ${nw(prevKev)} ${per.prev}` : kev.length + 2 <= prevKev ? `, down from ${nw(prevKev)} ${per.prev}` : prevKev === 0 ? `, after none ${per.prev}` : `, against ${nw(prevKev)} ${per.prev}`;
+    const short = (k) => kevLabel(k).replace(/^Microsoft /, "").replace(/ \(([A-Z]+)\)$/, "");
+    const names = (arr) => listJoin(arr.map(short));
+    const incl = (arr, total) => total > arr.length ? `including ${names(arr)}` : names(arr);
+
+    // ---------------- Bottom line: 3-4 bullets a leader can repeat
+    const bottom = [];
+    if (kev.length) {
+      bottom.push(`<b>${Nw(kev.length)} newly exploited ${kev.length === 1 ? "flaw" : "flaws"}</b> added to CISA's KEV list ${per.now}${delta}${ransomK.length ? `, ${nw(ransomK.length)} tied to ransomware` : ""}.`);
+      if (surfaces[0]) bottom.push(`Most of the activity targets <b>${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}</b>.`);
+      if (mitK.length) bottom.push(`<b>${mitK.length === kev.length ? (kev.length === 1 ? "It has" : "None has") : `${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"}`} no patch yet</b>${mitK.length < kev.length ? ` (${incl(mitK.slice(0, 2), mitK.length)})` : ""}, so mitigations are carrying the load${upcoming[0] ? `. The nearest federal deadline is ${fmtDay(upcoming[0].due)}, for ${short(upcoming[0])}` : ""}.`);
+      else if (upcoming[0]) bottom.push(`The nearest federal deadline is <b>${fmtDay(upcoming[0].due)}</b>, for ${short(upcoming[0])}.`);
+    } else if (allOpen.length) bottom.push(`<b>No newly exploited flaws</b> ${per.now}. ${Nw(allOpen.length)} earlier KEV ${allOpen.length === 1 ? "deadline is" : "deadlines are"} still open, the next on ${fmtDay(allOpen[0].due)}.`);
+    else bottom.push(`<b>A quiet stretch</b> for confirmed exploitation: no new KEV entries and no open deadlines.`);
+    if (shift && aiRounds) bottom.push(`In the market, <b>money and competitors are both moving toward AI security</b>${bigDeal && bigDeal.amount_musd ? `; ${bigDeal.acquirer && bigDeal.target ? `${bigDeal.acquirer}'s ${money(bigDeal.amount_musd)} purchase of ${bigDeal.target}` : bigDeal.headline} is the biggest deal` : ""}.`);
+    else if (bigDeal && bigDeal.amount_musd >= 500) bottom.push(`In the market, the biggest move is <b>${dealName(bigDeal)}</b> for ${money(bigDeal.amount_musd)}.`);
+
+    // ---------------- Key reads
+    const reads = [];
+    if (kev.length) {
+      const vnames = vendors.slice(0, 3).map(([v]) => v);
+      const lead = vendors[0] && vendors[0][1] > 1 && vendors[1] && vendors[1][1] > 1 ? `Mostly ${vendors[0][0]} and ${vendors[1][0]}${vendors.length > 2 ? `, plus ${listJoin([...vendors.slice(2, 4).map((x) => x[0]), ...(vendors.length > 4 ? [`${vendors.length - 4} other vendors`] : [])])}` : ""}.`
+        : vendors[0] && vendors[0][1] > 1 ? `${vendors[0][0]} leads with ${nw(vendors[0][1])}${vendors.length > 1 ? `; the rest span ${vendors.length - 1 === 1 ? vendors[1][0] : `${vendors.length - 1} other vendors`}` : ""}.`
+        : vendors.length === 1 ? (kev.length === 1 ? `It's a ${vendors[0][0]} flaw.` : `All ${vendors[0][0]}.`)
+        : `Spread across ${listJoin(vnames)}${vendors.length > 3 ? ` and ${vendors.length - 3} others` : ""}.`;
+      reads.push({ tag: "Exploitation", act: "feed-kev",
+        claim: `${Nw(kev.length)} newly exploited ${kev.length === 1 ? "flaw" : "flaws"}${delta}`,
+        detail: `${lead} ${ransomK.length ? `CISA ties ${nw(ransomK.length)} to ransomware campaigns.` : (kev.length === 1 ? "CISA hasn't tied it to ransomware yet." : "CISA hasn't tied any of them to ransomware yet.")}` });
+      if (mitK.length) reads.push({ tag: "Remediation gap", act: "feed-kev",
+        claim: `${mitK.length === kev.length ? (kev.length === 1 ? "No patch yet" : "None has a patch yet") : `${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"} no patch yet`}`,
+        detail: `${mitK.length > 2 ? `They include ${names(mitK.slice(0, 2))}, all` : `${names(mitK)} ${mitK.length === 1 ? "is" : "are"}`} mitigation-only for now. Until the ${mitK.length === 1 ? "vendor ships a fix" : "vendors ship fixes"}, your exposure is only as good as your mitigation coverage.${cloudK.length ? ` ${Nw(cloudK.length)} more ${cloudK.length === 1 ? "is a cloud service" : "are cloud services"} the provider patches on its side.` : ""}` });
+      else if (overdue.length) reads.push({ tag: "Remediation gap", act: "feed-kev",
+        claim: `${Nw(overdue.length)} already past CISA's deadline`,
+        detail: "CISA gives agencies days to a few weeks on these. Anything still unpatched past that point is what auditors and insurers will ask about." });
+      else reads.push({ tag: "Remediation", act: "feed-kev",
+        claim: patched === kev.length ? "Fixes exist for all of them" : `${Nw(unk)} without a confirmed fix`,
+        detail: patched === kev.length ? "The risk is rollout speed, not fix availability." : "Check the vendor advisory before closing these out; don't assume a patch exists." });
+    }
+    if (surfaces[0]) { const s0 = surfaces[0], s1 = surfaces[1];
+      reads.push({ tag: "Attack surface", act: "feed-hot",
+        claim: `${cap(s0.sf.label)}${s1 ? ` and ${s1.sf.label}` : ""} are taking the brunt`,
+        detail: s0.sf.note }); }
+    if (kev.length && (silent.length || covered.length)) {
+      if (silent.length && silent.length / kev.length >= 0.3) reads.push({ tag: "Visibility", act: "feed-kev",
+        claim: `${silent.length === kev.length ? "None" : silent.length / kev.length >= 0.5 ? "Most" : "Many"} of these never made the news`,
+        detail: `${Nw(silent.length)} of ${nw(kev.length)} never appeared in any of the ${S.sources.total} sources tracked here. If your patch queue isn't fed straight from KEV, these are easy to miss.` });
+      else if (covered.length && cisaFirst / covered.length >= 0.5) reads.push({ tag: "Visibility", act: "feed-kev",
+        claim: covered.length === 1 ? "CISA flagged it before the press did" : "CISA flagged these before the press did",
+        detail: `${covered.length === 1 ? "The KEV listing came before any coverage." : `In ${nw(cisaFirst)} of ${nw(covered.length)} cases the KEV listing came first.`} If patch priority keys off news coverage, it's already running behind.` });
+      else if (covered.length) reads.push({ tag: "Visibility", act: "feed-hot",
+        claim: "Researchers spotted exploitation before CISA",
+        detail: `Reporting came first in ${nw(covered.length - cisaFirst)} of ${nw(covered.length)} cases. Credible exploitation reports are worth acting on before the KEV listing lands.` });
+    }
+    if (actors.length) {
+      const lead = actors.find((a) => { const d = driftOf(a); return d && (d.new_industries.length || d.new_products.length); }) || actors[0];
+      const d = driftOf(lead), p = persistOf(lead);
+      const newInd = d ? d.new_industries.map((k) => indLabel(k).toLowerCase().replace(/ & industrial$/, "")) : [], newProd = d ? d.new_products : [];
+      const others = actors.filter((a) => a !== lead).slice(0, 2).map((a) => { const dd = driftOf(a); return dd && dd.new_products.length ? `${a} is turning up against ${listJoin(dd.new_products.slice(0, 2))} targets` : `${a} is also active`; });
+      reads.push({ tag: "Threat actors", act: "themes",
+        claim: newInd.length ? `${lead} is branching into new sectors` : newProd.length ? `${lead} is going after new products` : `${lead} leads named-actor reporting`,
+        detail: `${newInd.length ? `Reporting now links it to ${listJoin(newInd.slice(0, 3))}` : newProd.length ? `Reporting now links it to ${listJoin(newProd.slice(0, 2))}` : `Named in ${plural(actN[lead], "report")}`}${p ? `, and it's been in the news ${nw(p.weeks_observed)} weeks running` : ""}.${others.length ? ` ${others.join("; ")}.` : ""}` });
+    }
+    if (M && (deals.length || rounds.length || earn.length)) {
+      const claim = shift && aiRounds ? "Money and competitors are moving toward AI security"
+        : bigDeal ? `${dealName(bigDeal)} is the biggest move` : rounds.length ? `${Nw(rounds.length)} funding ${rounds.length === 1 ? "round" : "rounds"}${raised ? ` totaling ${money(raised)}` : ""}` : `${Nw(earn.length)} earnings ${earn.length === 1 ? "report" : "reports"}`;
+      const bits = [];
+      if (bigDeal && bigDeal.acquirer && bigDeal.target) bits.push(`${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}`);
+      if (rounds.length && aiRounds) bits.push(`${nw(aiRounds)} of ${nw(rounds.length)} funding ${rounds.length === 1 ? "round" : "rounds"} went to AI-related security`);
+      if (earn.length) bits.push(earn.length === 1 ? (earnUp ? "the one earnings report beat or raised" : "the one earnings report missed") : earnUp === earn.length ? `all ${nw(earn.length)} earnings reports beat or raised` : `${nw(earnUp)} of ${nw(earn.length)} earnings reports beat or raised`);
+      const comp = shift ? (() => { const m = shift.body.match(/^(.+?) all made moves in (.+?) in the last (\d+) days/); return m ? `${listJoin(m[1].split(/,\s*/))} all made ${m[2]} moves in the last ${m[3]} days.` : shift.body; })() : "";
+      reads.push({ tag: "Market", act: bigDeal ? "market-deals" : "market-earnings", claim,
+        detail: `${bits.length ? cap(listJoin(bits)) + ". " : ""}${comp}`.trim() });
+    }
+
+    // ---------------- Implications
+    const ops = [], risk = [], biz = [];
+    const nextUp = (upcoming.length ? upcoming : allOpen).slice(0, 2);
+    if (nextUp.length) ops.push(upcoming.length
+      ? (nextUp[1] && nextUp[1].due === nextUp[0].due ? `Get ${short(nextUp[0])} (${nextUp[0].cve}) and ${short(nextUp[1])} (${nextUp[1].cve}) patched or mitigated by ${fmtDay(nextUp[0].due)}.`
+        : `Get ${short(nextUp[0])} (${nextUp[0].cve}) patched or mitigated by ${fmtDay(nextUp[0].due)}${nextUp[1] ? `, then ${short(nextUp[1])} (${nextUp[1].cve}) by ${fmtDay(nextUp[1].due)}` : ""}.`)
+      : `Nothing new this period, but ${short(nextUp[0])} (${nextUp[0].cve}) is still due ${fmtDay(nextUp[0].due)}.`);
+    if (mitK.length) ops.push(`Confirm the ${names(mitK.slice(0, 2))} ${mitK.length === 1 ? "mitigation is" : "mitigations are"} in place on every instance, and recheck after updates. Mitigations are easy to undo by accident.`);
+    surfaces.slice(0, 2).forEach((x) => ops.push(`${x.sf.hunt}.`));
+    if (mitK.length) risk.push(`Treat the ${mitK.length === 1 ? "mitigation-only exposure as a formal exception" : `${nw(mitK.length)} mitigation-only exposures as formal exceptions`}, with an owner and a date to revisit once the fix ships.`);
+    if (overdue.length) risk.push(`${Nw(overdue.length)} of ${per.now === "this past week" ? "this week's" : "these"} entries ${overdue.length === 1 ? "is" : "are"} already past CISA's deadline. If any are running unpatched in your environment, expect it to come up in audits and insurance renewals.`);
+    if (cloudK.length) risk.push(`For ${names(cloudK.slice(0, 2))}, get written confirmation that the provider's fix covers your tenant.`);
+    if (vendors[0] && vendors[0][1] >= 2 && vendors[0][1] / kev.length >= 0.3) risk.push(`${vendors[0][0]} accounts for ${nw(vendors[0][1])} of the ${nw(kev.length)}. If it's central to your estate, its patch cadence is effectively your exposure window.`);
+    if (silent.length && silent.length / Math.max(kev.length, 1) >= 0.3) risk.push("Ask whether patch priority comes from the KEV list or from the news cycle. This period shows what relying on the news misses.");
+    if (surfaces[0]) biz.push(`Expect customers to ask about their exposure on ${surfaces[0].sf.label}. Lead with how to check and validate it, not with product features.`);
+    if (bigDeal && bigDeal.target && bigDeal.amount_musd >= 300) biz.push(`${bigDeal.target} customers will be weighing renewals and roadmap under ${bigDeal.acquirer}, and some will shop around.`);
+    if (aiRounds && rounds.length) biz.push(`With ${aiRounds === rounds.length ? "all" : `${nw(aiRounds)} of ${nw(rounds.length)}`} funding ${rounds.length === 1 ? "round" : "rounds"} going to AI-related security, buyers will want to know how their current tools govern AI agents before they add new ones.`);
+
+    // ---------------- Watch next
+    const watch = [];
+    (upcoming.length ? upcoming : allOpen).slice(0, 2).forEach((k) => watch.push({ when: fmtDay(k.due), text: `Federal deadline for ${short(k)} (${k.cve})` }));
+    KEV.filter((k) => remOf(k.cve) === "mitigation_only" && (k.due || "") >= cutDay).slice(0, 1).forEach((k) => watch.push({ when: "Open", text: `A vendor fix for ${short(k)} (${k.cve})` }));
+    if (actors[0]) { const d = driftOf(actors[0]); watch.push({ when: "Ongoing", text: `${actors[0]}'s next victims${d && d.new_industries.length ? ", and whether it keeps moving into new sectors" : ""}` }); }
+    if (bigDeal && bigDeal.target) watch.push({ when: "Next", text: `How ${bigDeal.target} customers and partners react to the ${bigDeal.acquirer} deal` });
+    return { bottom, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
+  }
+  const stripB = (t) => t.replace(/<\/?b>/g, "");
+  const safeB = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
+  function execHtml(x) {
+    return `<div class="panel exec"><div class="ptitle"><span class="pill">Executive summary</span>Last ${esc(winLabel())}<small><button class="btn copy" id="copy-exec">Copy summary</button></small></div>
+      <ul class="exhead">${x.bottom.map((b) => `<li>${safeB(b)}</li>`).join("")}</ul>
+      <h5>Key reads</h5>
+      <div class="reads">${x.reads.map((r) => `<div class="read" data-act="${esc(r.act)}" role="button" tabindex="0" aria-label="${esc(r.tag)}: open details"><span class="rtag">${esc(r.tag)}</span><b>${esc(r.claim)}</b><p>${esc(r.detail)}</p><i class="go-arrow" aria-hidden="true">→</i></div>`).join("")}</div>
+      <div class="exbottom">
+        <div class="eximp">${x.imp.map((g) => `<div class="excol"><h5>${esc(g.who)}</h5><ul>${g.items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`).join("")}</div>
+        ${x.watch.length ? `<div class="exwatch"><h5>Watch next</h5>${x.watch.map((w) => `<div class="wrow"><span class="when">${esc(w.when)}</span><span>${esc(w.text)}</span></div>`).join("")}</div>` : ""}
+      </div></div>`;
+  }
+  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nBOTTOM LINE\n${x.bottom.map((b) => `• ${stripB(b)}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
+
   function viewBrief() {
     const items = winItems();
     const hot = items.filter(urgent).length;
@@ -247,10 +449,12 @@
     const mk = M ? mKpis() : null;
     const tcount = new Set(items.flatMap((i) => i.themes)).size;
     const novel = ((S.forward_signals.novelty || {}).cves || []).filter((n) => inWin(n.first_published)).length;
+    const ex = execSummary();
     $("#v-brief").innerHTML = head("01", "Brief", "Signal Brief",
       "Threat signal, not threat noise. Distinct developments from public sources, ranked, with the articles behind each one as evidence.",
       `<span>Window: last ${winLabel()}</span>${freshness()}`) + `
       <div class="wrap">
+        ${execHtml(ex)}
         <div class="tiles" style="margin-bottom:26px">
           ${tile("pulse", "Signals", items.length, `deduplicated · last ${winLabel()}`, "", "feed")}
           ${tile("alert", "Exploited", hot, `actively exploited or zero-day${kevN ? ` · ${kevN} on CISA KEV` : ""}`, hot ? "down" : "", "feed-hot")}
@@ -262,6 +466,7 @@
         ${watch.length ? `<div class="panel"><div class="ptitle"><span class="pill">Ongoing watch</span>Longer-running activity</div>${briefRows(watch)}</div>` : ""}
       </div>`;
     $("#copy-brief").onclick = () => copy(devScript(devs));
+    $("#copy-exec").onclick = () => copy(execText(ex));
   }
   function freshness() {
     const ok = new Date(S.generated_at), built = new Date(S.built_at || S.generated_at);
@@ -856,6 +1061,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <div class="wrap">
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
+${(() => { const x = execSummary(); return `<h2>Executive summary</h2><ul style="font-size:11.5pt;line-height:1.5">${x.bottom.map((b) => `<li>${e(b.replace(/<\/?b>/g, "")).replace(/^/, "")}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
 <h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>

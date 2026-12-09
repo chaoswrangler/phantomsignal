@@ -87,7 +87,7 @@ def main():
     if kev_doc:
         catalog = {v["cveID"].upper(): v for v in kev_doc.get("vulnerabilities", [])}
         status["kev"] = {"status": "ok", "source": kev_src, "catalog_version": kev_doc.get("catalogVersion"), "count": len(catalog)}
-        recent_cut = (NOW - timedelta(days=14)).date().isoformat()
+        recent_cut = (NOW - timedelta(days=31)).date().isoformat()
         kev_recent = sorted(
             [{"cve": c, "vendor": v.get("vendorProject"), "product": v.get("product"), "name": v.get("vulnerabilityName"),
               "added": v.get("dateAdded"), "due": v.get("dueDate"), "ransomware": v.get("knownRansomwareCampaignUse") == "Known"}
@@ -107,7 +107,7 @@ def main():
     if not ok:
         epss = {**prior.get("epss", {}), **epss}
 
-    out = {"generated_at": NOW.isoformat(), "cves_seen": len(cves), "kev": kev, "kev_recent": kev_recent, "epss": epss, "status": status}
+    out = {"generated_at": NOW.isoformat(), "kev_recent_days": 31, "cves_seen": len(cves), "kev": kev, "kev_recent": kev_recent, "epss": epss, "status": status}
     OUT.write_text(json.dumps(out))
     print(f"Vuln intel: {len(cves)} CVEs in feed · {len(kev)} in KEV · {len(kev_recent)} KEV additions in 14 days · {len(epss)} EPSS scores")
 

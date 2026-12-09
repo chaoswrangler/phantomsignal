@@ -2303,7 +2303,8 @@ function exportSiteData() {
     forward_signals: feed.forward_signals || {},
     items: [], // filled below with the union of every window
     windows: {},
-    kev_recent: (vulnIntel.kev_recent || []).slice(0, 20).map((k) => ({ ...k, epss: (vulnIntel.epss[k.cve] || {}).epss || null })),
+    kev_recent_days: vulnIntel.kev_recent_days || 14,
+    kev_recent: (vulnIntel.kev_recent || []).slice(0, 60).map((k) => ({ ...k, epss: (vulnIntel.epss[k.cve] || {}).epss || null })),
     vuln_status: { ...(vulnIntel.status || {}), generated_at: vulnIntel.generated_at || null, cves_seen: vulnIntel.cves_seen || 0, kev_matched: Object.keys(vulnIntel.kev || {}).length },
   };
 
