@@ -28,7 +28,51 @@ function primaryCve(item) {
   if (ROUNDUP.test(item.title || "")) return null;
   const text = `${item.title || ""} ${stripHtml(item.summary || "")}`;
   const inText = (text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase());
-  return inText[0] || (((item.taxonomy || {}).cve_ids || [])[0] || "").toUpperCase() || null;
+  return inText[0] || (((item.taxonomy || {}).cve_ids || [])[0] || "").toUpperCase() || namedCveIn(item.title) || null;
+}
+/* Named vulnerabilities ("NemesIIS", "IIS2Bleed", "Java4Shell"): learn the name from headlines that carry
+   both the name and the CVE, then use it everywhere that CVE appears, and to tie name-only headlines to the CVE. */
+const CVE_NAMES = {}, NAME_TO_CVE = {};
+const NICK_PRODUCTS = new Set("pingidm powershell screenconnect openjdk openemr cpanel iphone ipados macos ios github gitlab wordpress sharepoint fortios fortigate fortiweb fortimanager netscaler moveit vcenter vsphere esxi javascript typescript crowdstrike sentinelone teamviewer openssh openssl papercut connectwise sonicwall sonicos globalprotect chatgpt openai deepseek linkedin youtube airdrop ipv6 ipv4 asp.net dotnet nodejs node.js mongodb mysql postgresql mariadb jenkins kubernetes ollama langchain bleepingcomputer securityweek darkreading cyberscoop clickfix filefix n-central n-able pipewire weblogic activemq beyondtrust sharefile cloudtest citrix confluence jira bitbucket fortinet paloalto netweaver sapnetweaver struts tomcat websphere coldfusion exchange sharepoint onedrive outlook whatsapp wifi bluetooth macbook windows11 windows10 x64 x86 cve-".split(" "));
+const VULN_NEXT = /^(?:flaw|flaws|vulnerability|vulnerabilities|bug|bugs|exploit|exploits|exploitation|exploit chain|exploit chains|chain|zero-day|rce|attack|attacks)\b/i;
+function nicknameIn(title) {
+  const t = String(title || "");
+  const cands = [];
+  for (const m of t.matchAll(/[‘'"“]([A-Za-z][A-Za-z0-9.-]{3,24})[’'"”]/g)) cands.push({ w: m[1], strong: true, at: m.index + m[0].length });
+  for (const m of t.matchAll(/\b([A-Za-z]*[a-z][A-Z][A-Za-z0-9]*|[A-Za-z]+\d[A-Za-z][A-Za-z0-9]*|[A-Z][a-z]+[A-Z]{2,}[A-Za-z0-9]*)\b/g)) cands.push({ w: m[1], strong: false, at: m.index + m[0].length });
+  for (const c of cands) {
+    if (NICK_PRODUCTS.has(c.w.toLowerCase()) || /^CVE/i.test(c.w)) continue;
+    const after = t.slice(c.at).replace(/^[’'"”]?\s*/, "");
+    const lead = t.slice(0, c.at - c.w.length).trim() === "" && /^[:(]|^\(?CVE-/i.test(after);
+    if (VULN_NEXT.test(after) || lead || /^\(CVE-/i.test(after) || (c.strong && /^(?:vulnerability|flaw|bug|exploit)/i.test(after))) return c.w;
+  }
+  const d = t.match(/\b(?:dubbed|named|nicknamed|codenamed|called)\s+[‘'"“]?([A-Z][A-Za-z0-9.-]{3,24})/);
+  return d && !NICK_PRODUCTS.has(d[1].toLowerCase()) ? d[1] : null;
+}
+function learnCveNames(list) {
+  const votes = {};
+  list.forEach((it) => {
+    const nick = nicknameIn(it.title);
+    if (!nick) return;
+    const text = `${it.title || ""} ${stripHtml(it.summary || "")}`;
+    const cves = [...new Set((text.match(/CVE-\d{4}-\d{4,7}/gi) || []).map((c) => c.toUpperCase()))];
+    if (cves.length !== 1) return;  // only when the article is clearly about one CVE
+    const kv = vulnIntel.kev[cves[0]] || {};
+    const prodText = `${kv.vendor || kv.vendorProject || ""} ${kv.product || ""} ${kv.name || kv.vulnerabilityName || ""}`.toLowerCase().replace(/\s+/g, "");
+    if (prodText && prodText.includes(nick.toLowerCase())) return;  // that's the product, not a nickname
+    const k = `${cves[0]}|${nick}`; votes[k] = (votes[k] || 0) + 1;
+    if (/\d/.test(nick) || /[‘'"“]/.test(it.title.slice(Math.max(0, it.title.indexOf(nick) - 1), it.title.indexOf(nick)))) votes[k] += 1;  // coined forms count double
+  });
+  Object.entries(votes).sort((a, b) => b[1] - a[1]).forEach(([k, n]) => {
+    const [cve, nick] = k.split("|");
+    if (n < 2) return;  // a plain CamelCase word needs two headlines before it counts as a name
+    if (!CVE_NAMES[cve] && !NAME_TO_CVE[nick.toLowerCase()]) { CVE_NAMES[cve] = nick; NAME_TO_CVE[nick.toLowerCase()] = cve; }
+  });
+}
+function namedCveIn(title) {
+  const t = String(title || "");
+  for (const [n, c] of Object.entries(NAME_TO_CVE)) if (new RegExp(`(?<![A-Za-z0-9])${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z0-9])`, "i").test(t)) return c;
+  return null;
 }
 function eventKey(item) {
   if (item._ev) return item._ev;
@@ -1040,6 +1084,18 @@ function getThemeKey(item) {
   };
 }
 
+/* Whole-word match: "port" must not hit "report", "ot" must not hit "not". */
+const _wordRe = new Map();
+function hasTerm(text, term) {
+  let re = _wordRe.get(term);
+  if (!re) {
+    const esc = term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    re = new RegExp(`(?<![a-z0-9])${esc}${/[a-z0-9]$/.test(term) ? "(?![a-z0-9])" : ""}`);
+    _wordRe.set(term, re);
+  }
+  return re.test(text);
+}
+
 function getThreatCategory(item) {
   const title = String(item.title || "").toLowerCase();
   const summary = stripHtml(item.summary || "").toLowerCase();
@@ -1051,25 +1107,32 @@ function getThreatCategory(item) {
     {
       key: "breach_incident",
       label: "Breach / Incident",
-      priority: 100,
+      priority: 90,
       patterns: [
         "breach",
+        "breached",
         "data breach",
         "data leak",
-        "leaked",
-        "exposed",
-        "stolen",
+        "leaked data",
+        "data stolen",
+        "stolen data",
+        "customer data",
+        "personal data",
         "unauthorized access",
         "intrusion",
-        "incident",
-        "compromised",
-        "exfiltration"
+        "cyberattack",
+        "cyberattacks",
+        "cyber attack",
+        "security incident",
+        "hacked",
+        "exfiltration",
+        "dark web"
       ]
     },
     {
       key: "active_exploitation",
       label: "Active Exploitation",
-      priority: 95,
+      priority: 100,
       patterns: [
         "active exploitation",
         "actively exploited",
@@ -1079,7 +1142,13 @@ function getThreatCategory(item) {
         "zero day",
         "0-day",
         "weaponized",
-        "mass exploitation"
+        "mass exploitation",
+        "exploited",
+        "under attack",
+        "under active attack",
+        "hackers target",
+        "hackers exploit",
+        "attackers exploit"
       ]
     },
     {
@@ -1096,21 +1165,31 @@ function getThreatCategory(item) {
         "exploit",
         "exploitation",
         "critical vulnerability",
-        "high-severity vulnerability"
+        "high-severity vulnerability",
+        "vulnerability",
+        "vulnerabilities",
+        "flaw",
+        "flaws",
+        "bug",
+        "bugs",
+        "security update",
+        "patch",
+        "patches",
+        "patched",
+        "zero-click"
       ]
     },
     {
       key: "ransomware_extortion",
       label: "Ransomware / Extortion",
-      priority: 80,
+      priority: 95,
       patterns: [
         "ransomware",
         "extortion",
         "double extortion",
         "encryptor",
         "ransom note",
-        "leak site",
-        "victim"
+        "leak site"
       ]
     },
     {
@@ -1143,7 +1222,14 @@ function getThreatCategory(item) {
         "clickfix",
         "fake captcha",
         "qr code",
-        "credential harvesting"
+        "credential harvesting",
+        "lure",
+        "lures",
+        "fake download",
+        "fake update",
+        "impersonat",
+        "smishing",
+        "vishing"
       ]
     },
     {
@@ -1237,9 +1323,20 @@ function getThreatCategory(item) {
     }
   ];
 
-  const matches = rules
-    .filter((rule) => rule.patterns.some((pattern) => text.includes(pattern)))
+  // The headline decides; the summary only breaks a tie when the headline says nothing.
+  // Known exploitation (CISA KEV) always wins.
+  const _pc = primaryCve(item);
+  if (_pc && vulnIntel.kev[_pc]) {
+    return { key: "active_exploitation", label: "Active Exploitation" };
+  }
+  const pick = (t) => rules
+    .filter((rule) => rule.priority != null && rule.patterns.some((pattern) => hasTerm(t, pattern)))
     .sort((a, b) => b.priority - a.priority);
+  if (/\b(?:action plan|national (?:cyber(?:security)? )?strategy|cyber strategy|executive order|legislation|bill would|new law|regulator|regulation|sanctions?|guidance for|framework for)\b/.test(title)) {
+    return { key: "policy_strategy", label: "Policy / Strategy" };
+  }
+  let matches = pick(title);
+  if (!matches.length) matches = pick(`${summary} ${category}`);
 
   if (matches.length) {
     return {
@@ -1259,7 +1356,7 @@ function getIndustryTags(item) {
   const summary = stripHtml(item.summary || "").toLowerCase();
   const source = String(item.source || "").toLowerCase();
   const category = String(item.category || "").toLowerCase();
-  const text = `${title} ${summary} ${source} ${category}`;
+  const text = `${title} ${summary}`;
 
   const industryRules = [
     {
@@ -1279,7 +1376,8 @@ function getIndustryTags(item) {
         "brokerage",
         "crypto",
         "cryptocurrency",
-        "exchange",
+        "crypto exchange",
+        "stock exchange",
         "wallet",
         "trading",
         "financial"
@@ -1335,7 +1433,7 @@ function getIndustryTags(item) {
         "student",
         "students",
         "k-12",
-        "district",
+        "school district",
         "education"
       ]
     },
@@ -1351,16 +1449,21 @@ function getIndustryTags(item) {
         "power grid",
         "water",
         "wastewater",
-        "pipeline",
-        "oil",
-        "gas",
-        "telecom",
+        "oil and gas",
+        "natural gas",
+        "gas pipeline",
+        "oil pipeline",
         "transportation",
-        "rail",
+        "railway",
         "airport",
-        "aviation",
         "maritime",
-        "port"
+        "seaport",
+        "port authority",
+        "nuclear",
+        "dam",
+        "ics",
+        "scada",
+        "operational technology"
       ]
     },
     {
@@ -1401,7 +1504,8 @@ function getIndustryTags(item) {
         "pos",
         "point of sale",
         "shopping",
-        "customer data",
+        "online store",
+        "supermarket",
         "payment card",
         "loyalty program"
       ]
@@ -1414,12 +1518,13 @@ function getIndustryTags(item) {
         "manufacturer",
         "industrial",
         "factory",
-        "plant",
-        "ot",
+        "manufacturing plant",
+        "ot network",
+        "ot security",
+        "operational technology",
         "ics",
         "scada",
         "plc",
-        "supply chain",
         "automotive",
         "aerospace"
       ]
@@ -1428,7 +1533,8 @@ function getIndustryTags(item) {
       key: "media_communications",
       label: "Media & Communications",
       patterns: [
-        "media",
+        "media company",
+        "media outlet",
         "journalist",
         "newsroom",
         "broadcast",
@@ -1455,7 +1561,7 @@ function getIndustryTags(item) {
   ];
 
   const matched = industryRules.filter((rule) =>
-    rule.patterns.some((pattern) => text.includes(pattern))
+    rule.patterns.some((pattern) => hasTerm(text, pattern))
   );
 
   if (matched.length) {
@@ -1893,6 +1999,7 @@ function renderLineItem(item, index) {
 const allItems = Array.isArray(feed.items) ? feed.items : [];
 
 const languageFilteredItems = allItems.filter(isEnglishEnoughItem);
+learnCveNames(languageFilteredItems);
 assignEvents(languageFilteredItems);
 const dateFilteredItems = languageFilteredItems.filter((item) => isWithinLookbackWindow(item, LOOKBACK_DAYS));
 
@@ -2314,6 +2421,7 @@ function exportSiteData() {
   const themeKeyOf = (g) => g.theme_key || (g.anchor_signal || g.label || "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "");
   const data = {
     generated_at: generatedAt,
+    cve_names: CVE_NAMES,
     lookback_days: LOOKBACK_DAYS,
     brief_exists: briefExists,
     built_at: new Date().toISOString(),

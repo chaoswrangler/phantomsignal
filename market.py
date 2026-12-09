@@ -687,7 +687,7 @@ def clean_party(n):
     """Acquirer/target names from older parses can carry verbs or amounts ("Visa completes $2.4bn")."""
     if not n:
         return None
-    n = re.split(r"\s+(?:completes?|completed|agrees?|agreed|to|buys?|bought|acquires?|acquired|in|for)\b|\$", n)[0].strip(" ,.:'’")
+    n = re.split(r"\s+(?:completes?|completed|agrees?|agreed|to|buys?|bought|acquires?|acquired|in|for|signs?|signed|executes?|explores?|enters?|nears?|eyes|announces?|officially|plans?|set|reaches?|inks?|closes?)\b|\$", n)[0].strip(" ,.:'’")
     n = re.sub(r"\bBusinesse\b", "Businesses", n)
     if n.lower().rstrip("s") in ("companie", "company", "firm", "startup", "business", "asset", "unit"):
         return None
@@ -784,6 +784,15 @@ def consolidate(book):
         h = v.get("headline", "")
         if v.get("type") == "funding" and any(r.search(h) for r in stat_re):
             v["type"], v["type_label"] = "market_stat", STORY_TYPES["market_stat"][0]
+        # Stock commentary that mentions a deal is not a deal: reclassify it as market commentary.
+        strong = r"\b(?:franchise|short(?:s|ed|ing)?|record high|price target|levels to|buy the dip|wrap|roundup|recap|is it time|should you|redefin\w+|what (?:it|this) means|spotlight|merger talks end|end merger talks|sells \$[\d.]+\s*(?:million|billion|m|bn) in)\b"
+        weak = r"\b(?:shares?|stocks?|surges?|soars?|slumps?|dives?|plunges?|analysts?|rating)\b"
+        deal = r"\b(?:to acquire|acquires?|acquired|acquisition of|to buy|agrees? to buy|buys|definitive agreement|merger agreement|takeover|to merge)\b"
+        if v.get("type") == "acquisition" and (
+                re.search(strong, h, re.I) or (re.search(weak, h, re.I) and not re.search(deal, h, re.I))
+                or not (re.search(secure_words + r"|security|cyber", h, re.I) or v.get("companies") or v.get("tickers")
+                        or set(v.get("themes") or []) & {"endpoint", "network", "identity", "cloud", "data", "secops", "email", "quantum"})):
+            v["type"], v["type_label"] = "stock", STORY_TYPES.get("stock", ("Stock move",))[0]
         if v.get("type") in ("funding", "market_stat"):
             if re.search(r"\bin (orders|contracts|revenue|sales|bookings)\b", h, re.I) or \
                (v["type"] == "market_stat" and not re.search(secure_words, h, re.I)) or \
@@ -793,9 +802,12 @@ def consolidate(book):
         d = parse_dt(v.get("first_seen")) or NOW
         if v.get("type") == "acquisition":
             a, t = clean_party(v.get("acquirer")), clean_party(v.get("target"))
+            h = v.get("headline", "")
+            fix = lambda n: (n + "s") if n and re.search(rf"\b{re.escape(n)}s\b", h) and not re.search(rf"\b{re.escape(n)}\b", h) else n  # "Airbu" -> "Airbus"
+            a, t = fix(a), fix(t)
             v["acquirer"], v["target"] = a, t
-            if a and t:
-                return f"acq:{key_word(a)}>{key_word(t)}"
+            if t:  # one target, one deal: different outlets name the buyer differently (GCAC vs Global Compliance)
+                return f"acq:>{key_word(t)}"
         if v.get("type") == "ipo":
             kw = key_word(v.get("primary") or subject_name(v.get("headline", "")))
             if kw:
@@ -827,6 +839,41 @@ def consolidate(book):
               if k:
                   break
         groups.setdefault(k or v["id"], []).append(v)
+    ACQ_STOP = {"cybersecurity", "cyber", "security", "acquisition", "acquires", "acquire", "proposed", "signs", "mou", "memorandum",
+                "understanding", "definitive", "agreement", "deal", "firm", "company", "corp", "inc", "the", "and", "for", "with", "to",
+                "of", "a", "an", "in", "its", "non-binding", "executes", "announces", "completes", "set", "close", "friday", "expansion",
+                "enters", "explores", "fifth", "tech", "pillar", "could", "make", "israeli", "startup", "business", "businesses", "solutions", "solution"}
+    def anames(v):
+        return {w.lower().strip(".,:;()'’s") for w in re.findall(r"\b(?:[A-Z][A-Za-z0-9&.-]{2,}|[A-Z]{3,})\b", v.get("headline", ""))} - ACQ_STOP
+    acq_groups = [k for k, g in groups.items() if g[0].get("type") == "acquisition"]
+    def gdate(g):
+        return min((parse_dt(x.get("first_seen")) or NOW) for x in g)
+    def gtargets(g):
+        return {key_word(x["target"]) for x in g if x.get("target")}
+    def gacq(g):
+        return {key_word(x["acquirer"]) for x in g if x.get("acquirer")}
+    merged = True
+    while merged:
+        merged = False
+        for i, ka in enumerate(acq_groups):
+            for kb in acq_groups[i + 1:]:
+                if ka not in groups or kb not in groups:
+                    continue
+                A, B = groups[ka], groups[kb]
+                if abs((gdate(A) - gdate(B)).days) > 10:
+                    continue
+                ta, tb = gtargets(A), gtargets(B)
+                swapped = ta and tb and ta == gacq(B) and tb == gacq(A)
+                if ta and tb and not (ta & tb) and not swapped:
+                    continue  # two named targets: two deals
+                if swapped:
+                    groups[ka] = A + B; del groups[kb]; merged = True
+                    continue
+                na = set().union(*(anames(x) for x in A)); nb = set().union(*(anames(x) for x in B))
+                shared = (na & nb) | (gacq(A) & gacq(B)) | (ta & nb) | (tb & na)
+                # a buyer name alone is not enough if that buyer has another deal in the window
+                if shared and (ta & tb or not (shared <= (gacq(A) | gacq(B))) or len(ta | tb) <= 1):
+                    groups[ka] = A + B; del groups[kb]; merged = True
     for g in groups.values():
         if len(g) < 2:
             continue
@@ -834,6 +881,13 @@ def consolidate(book):
         base = g[0]
         best = max(g, key=lambda x: (x.get("source_count") or 1, bool(funding_subject(x.get("headline", ""), x.get("primary")))))
         best_headline, best_amount = best.get("headline"), best.get("amount_musd")
+        if base.get("type") == "acquisition":  # parties by majority, weighted by coverage: one garbled parse can't flip a deal
+            votes = Counter()
+            for x in g:
+                if x.get("acquirer") and x.get("target"):
+                    votes[(x["acquirer"], x["target"])] += x.get("source_count") or 1
+            if votes:
+                base["acquirer"], base["target"] = votes.most_common(1)[0][0]
         vals = [x.get("valuation_musd") for x in g if x.get("valuation_musd")]
         amts = [x.get("amount_musd") for x in g if x.get("amount_musd") and not any(abs(x["amount_musd"] - vv) <= 0.02 * vv for vv in vals)]
         links = set()
@@ -1147,10 +1201,11 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
             if co.get("ticker"):
                 risk[co["name"]].append({"title": it.get("title"), "link": it.get("link"), "source": it.get("source"),
                                          "urgent": bool(set(tx.get("urgency_signals") or []) & {"actively_exploited", "zero_day"})})
-    headline_risk = sorted(
+    hr_all = sorted(
         [{"name": n, "ticker": by_name[n]["ticker"], "stories": len(v), "urgent": sum(x["urgent"] for x in v),
-          "examples": v[:3], "quote": quotes.get(by_name[n]["ticker"])} for n, v in risk.items()],
-        key=lambda r: (r["urgent"], r["stories"]), reverse=True)[:8]
+          "examples": v[:3], "items": sorted(v, key=lambda x: not x["urgent"])[:8], "quote": quotes.get(by_name[n]["ticker"])} for n, v in risk.items()],
+        key=lambda r: (r["urgent"], r["stories"]), reverse=True)
+    headline_risk = [{k: r[k] for k in r if k != "items"} for r in hr_all[:8]]
 
     # ---- segment rundown ----
     rounds_valued = [s for s in recent if s["type"] == "funding" and s.get("amount_musd")]
@@ -1248,6 +1303,7 @@ def build_desk(stories, cfg, quotes, feed, watch, matchers):
         "deals": [slim(s) for s in deals[:40]],
         "earnings": [slim(s) for s in earnings[:20]],
         "headline_risk": headline_risk,
+        "_risk_all": hr_all,
         "stories": [slim(s) for s in recent[:150]],
         "quotes": quotes,
         "type_labels": {k: v[0] for k, v in STORY_TYPES.items()},
@@ -1470,8 +1526,29 @@ def build_board(stories, quotes, watch, cfg):
                 "unicorns": sum(1 for x in rounds if (x.get("valuation_musd") or 0) >= 1000),
                 "ipos": sum(1 for x in ss if x["type"] == "ipo" and ipo_status(x)), "layoffs": sum(1 for x in ss if x["type"] == "layoffs"),
                 "incidents": sum(1 for x in ss if x["type"] == "incident")}
+    def members(ss):  # the stories each figure was counted from, so every number can be traced
+        f = {"deals": lambda x: x["type"] == "acquisition", "deal_value": lambda x: x["type"] == "acquisition" and x.get("amount_musd"),
+             "rounds": lambda x: x["type"] == "funding", "raised": lambda x: x["type"] == "funding" and x.get("amount_musd"),
+             "mega": lambda x: x["type"] == "funding" and (x.get("amount_musd") or 0) >= 100,
+             "median": lambda x: x["type"] == "funding" and x.get("amount_musd"),
+             "unicorns": lambda x: x["type"] == "funding" and (x.get("valuation_musd") or 0) >= 1000,
+             "ipos": lambda x: x["type"] == "ipo" and ipo_status(x), "layoffs": lambda x: x["type"] == "layoffs",
+             "incidents": lambda x: x["type"] == "incident"}
+        def ref(x):
+            src = (x.get("sources") or [{}])
+            return {"title": x["headline"], "link": src[0].get("link"), "source": src[0].get("source") or src[0].get("name"),
+                    "date": x.get("first_seen"), "amount": x.get("amount_musd"), "valuation": x.get("valuation_musd"),
+                    "outlets": len(src), "status": ipo_status(x) if x["type"] == "ipo" else None}
+        out = {}
+        for k, fn in f.items():
+            hit = [x for x in ss if fn(x)]
+            hit.sort(key=lambda x: (-(x.get("amount_musd") or 0), x.get("first_seen") or ""))
+            out[k] = [ref(x) for x in hit]
+        return out
     a, b = nums(now_w), nums(prev_w)
-    numbers = [{"key": k, "label": l, "now": a[k], "prev": b[k], "money": k in ("deal_value", "raised", "median")} for k, l in (
+    ma, mb = members(now_w), members(prev_w)
+    numbers = [{"key": k, "label": l, "now": a[k], "prev": b[k], "money": k in ("deal_value", "raised", "median"),
+                "refs_now": ma[k], "refs_prev": mb[k]} for k, l in (
         ("deals", "M&A deals"), ("deal_value", "Disclosed M&A value"), ("rounds", "Funding rounds"), ("raised", "Disclosed funding"),
         ("mega", "Rounds of $100M+"), ("median", "Median round"), ("unicorns", "Rounds at $1B+ valuation"), ("ipos", "IPOs filed, priced or pulled"),
         ("layoffs", "Layoff stories"), ("incidents", "SEC cyber incident filings"))]
@@ -1559,8 +1636,11 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, si
 
     def involved(s, v):
         # A move belongs to the vendor that made it (or the deal's target); a passing mention doesn't count.
-        if v in (s.get("acquirer"), s.get("target"), s.get("primary")):
+        if v in (s.get("acquirer"), s.get("target")):
             return True
+        if v == s.get("primary"):
+            # the headline has to name the vendor: a launch by Enclave that mentions Microsoft in its summary isn't Microsoft's move
+            return any(co["name"] == v for co in find_companies(s.get("headline", ""), matchers))
         return s["type"] == "partnership" and v in s.get("companies", [])[:2]
 
     # research share of voice: posts the vendor itself published (vendor blogs in the CTI feed)
@@ -1612,7 +1692,8 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, si
                     m.update({"first_party": True, "first_party_link": twin["link"], "first_party_source": twin["source"]})
             if s["type"] == "acquisition":
                 f425 = [x for x in s.get("sources", []) if x.get("form") == "425"]
-                m["answers"] = {"changed": f"{s['headline']}{' (' + fmt_musd(s.get('amount_musd')) + ')' if s.get('amount_musd') else ''}.",
+                m["answers"] = {"changed": (f"{s.get('acquirer') or v} agreed to buy {s['target']}" + (f" for {fmt_musd(s['amount_musd'])}" if s.get('amount_musd') else "") + ".")
+                                if s.get("target") else (f"Deal value: {fmt_musd(s['amount_musd'])}." if s.get("amount_musd") else None),
                                 "who": None, "buy": None,
                                 "next": CI.check_next("stated_plans", {"vendor": v}, "") if f425 else
                                 "Track regulatory review and the close date, and map the target's customers in your accounts."}
@@ -1651,6 +1732,7 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, si
             "latest": sorted(vt, key=lambda m: (m.get("weight", 2), m["date"] or ""), reverse=True)[:3], "research": research[v], "research_7d": research7[v],
             "voice_pct": round(100 * research[v] / total_research), "risk": risk["stories"] if risk else 0,
             "risk_urgent": risk["urgent"] if risk else 0, "quote": quotes.get(co.get("ticker") or ""),
+            "risk_items": risk["items"] if risk and risk.get("items") else [],
         })
     vendors.sort(key=lambda x: (x["home"], x["moves"], x["research"]), reverse=True)
 
@@ -1702,7 +1784,11 @@ def build_compete(stories, cfg, quotes, feed, watch, matchers, headline_risk, si
     upcoming = sorted([m for m in moves if (m.get("effective_date") or "") >= today], key=lambda m: m["effective_date"])[:12]
     cats = [{**c, "vendors_display": [CI.disp(x) for x in c.get("vendors", [])]} for c in catalysts if (c.get("date") or "") >= cutL]
     cats.sort(key=lambda c: c["date"] or "", reverse=True)
-    return {"bench": vendors, "home": home, "matrix": matrix, "shifts": shifts,
+    try:
+        profiles = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "compete_profiles.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        profiles = None
+    return {"bench": vendors, "home": home, "matrix": matrix, "shifts": shifts, "profiles": profiles,
             "moves": sorted(moves, key=lambda m: m["date"] or "", reverse=True)[:200], "play_labels": PLAY_LABELS,
             "groups": CI.GROUPS, "upcoming": upcoming, "catalysts": cats[:8],
             "intake": {"signals": len(sigs), "first_party_sources": len([x for x in (comp.get("sources") or []) if x.get("vendor")]),
@@ -1790,7 +1876,7 @@ def main():
 
     desk = build_desk(all_stories, cfg, quotes, feed, watch, matchers)
     desk["board"] = build_board(all_stories, quotes, watch, cfg)
-    desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk["headline_risk"], all_sigs, all_cats)
+    desk["compete"] = build_compete(all_stories, cfg, quotes, feed, watch, matchers, desk.pop("_risk_all"), all_sigs, all_cats)
     desk["source_status"] = [{"name": k, **v} for k, v in status.items()]
     desk["inputs"] = {"rss_items": len(rss_items), "edgar_items": len(edgar_items), "cti_items_scanned": len(cti_items),
                       "seed_items": len(seed), "pool": len(pool), "stories_this_run": len(stories), "ledger_stories": len(all_stories),

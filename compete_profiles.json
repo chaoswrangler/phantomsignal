@@ -1,0 +1,859 @@
+{
+ "_about": "Reviewed baseline profiles for the Compete bench. Every strength, weakness and watch item cites a public source by index into that vendor's sources list. Live evidence from the pipeline is layered on top in the console. Re-review when a vendor reports results, closes a deal or changes ownership.",
+ "reviewed": "2026-12-09",
+ "segments": [
+  "Endpoint & XDR",
+  "SIEM & SecOps",
+  "Network & SASE",
+  "Cloud security",
+  "Identity",
+  "Data security",
+  "Email & human risk",
+  "App & API security",
+  "AI security",
+  "Threat intel & services",
+  "Exposure management"
+ ],
+ "vendors": {
+  "Microsoft": {
+   "status": "Public · MSFT",
+   "position": "The largest installed base in enterprise security. Security is sold largely inside Microsoft 365 and Azure agreements, with Defender, Entra, Purview, Intune, Sentinel and Security Copilot sharing one data and identity layer.",
+   "portfolio": {
+    "Endpoint & XDR": "Defender XDR, Defender for Endpoint",
+    "SIEM & SecOps": "Sentinel (data lake, agentic SIEM), Security Copilot agents",
+    "Identity": "Entra",
+    "Data security": "Purview",
+    "Cloud security": "Defender for Cloud",
+    "AI security": "Agent 365 security, Defender for AI apps",
+    "Threat intel & services": "Threat intelligence from 100 trillion daily signals"
+   },
+   "strengths": [
+    [
+     "Nearly 1.5 million security customers after fiscal 2025.",
+     1
+    ],
+    [
+     "Processes 100 trillion security signals a day; Entra passed one billion monthly active users.",
+     2
+    ],
+    [
+     "Sentinel's unified data lake is pitched at up to 50% lower ingestion cost than traditional SIEM.",
+     3
+    ]
+   ],
+   "weaknesses": [
+    [
+     "The US Cyber Safety Review Board (2024) called Microsoft's security culture inadequate and in need of an overhaul after the Storm-0558 intrusion.",
+     4
+    ]
+   ],
+   "watch": [
+    [
+     "Agent 365 integrations position Microsoft to secure customers' own AI agents and identities.",
+     2
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Microsoft Security for business",
+     "u": "https://www.microsoft.com/en-ww/security/business"
+    },
+    {
+     "t": "Microsoft Expands Security Offering: Is it the Next Revenue Pillar? (Nasdaq/Zacks)",
+     "u": "https://www.nasdaq.com/articles/microsoft-expands-security-offering-it-next-revenue-pillar"
+    },
+    {
+     "t": "Microsoft Expands Security Footprint (Zacks, 2026)",
+     "u": "https://www.zacks.com/stock/news/2945433/microsoft-expands-security-footprint-is-it-the-next-revenue-pillar"
+    },
+    {
+     "t": "Microsoft security revenue pillar (TradingView/Zacks)",
+     "u": "https://de.tradingview.com/news/zacks:19ebbe955094b:0-microsoft-expands-security-offering-is-it-the-next-revenue-pillar"
+    },
+    {
+     "t": "Cyber Safety Review Board slams Microsoft security failures (TechTarget)",
+     "u": "https://www.techtarget.com/cybersecurity/news/366577765/Cyber-Safety-Review-Board-slams-Microsoft-security-failures"
+    }
+   ]
+  },
+  "Alphabet": {
+   "status": "Public · GOOGL · Wiz part of Google Cloud since Mar 11, 2026",
+   "position": "Google Cloud security pairs Google Threat Intelligence (Mandiant) and Google Security Operations with Wiz, which keeps its brand and keeps supporting AWS, Azure and Oracle Cloud.",
+   "portfolio": {
+    "Cloud security": "Wiz (CNAPP, code to cloud)",
+    "SIEM & SecOps": "Google Security Operations",
+    "Threat intel & services": "Google Threat Intelligence, Mandiant",
+    "AI security": "Wiz AI security, Gemini-powered security agents"
+   },
+   "strengths": [
+    [
+     "Wiz crossed $1 billion in ARR in 2025 before the $32 billion close, Google's largest acquisition.",
+     1
+    ],
+    [
+     "Wiz stays multicloud: compatible with AWS, Azure and Oracle Cloud and sold through partners.",
+     2
+    ]
+   ],
+   "weaknesses": [],
+   "watch": [
+    [
+     "Whether Wiz keeps winning on AWS and Azure under Google ownership is the competitive test for 2027.",
+     0
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Wiz Joins Google Cloud as Landmark Acquisition Closes (SecurityWeek)",
+     "u": "https://www.securityweek.com/wiz-joins-google-cloud-as-landmark-acquisition-closes/"
+    },
+    {
+     "t": "Google completes $32B acquisition of Wiz (TechCrunch)",
+     "u": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz/"
+    },
+    {
+     "t": "Google Acquires Wiz in Biggest Deal Ever (GuruFocus via Yahoo Finance)",
+     "u": "https://finance.yahoo.com/news/google-acquires-wiz-biggest-deal-150230622.html"
+    }
+   ]
+  },
+  "Wiz": {
+   "status": "Part of Google Cloud (closed Mar 11, 2026, $32B)",
+   "parent": "Alphabet",
+   "position": "Cloud and AI security platform (CNAPP) that now sits inside Google Cloud but keeps its brand and multicloud support.",
+   "portfolio": {
+    "Cloud security": "Wiz Cloud, Wiz Code, Wiz Defend",
+    "AI security": "AI security posture"
+   },
+   "strengths": [
+    [
+     "Passed $1 billion in ARR in 2025.",
+     0
+    ],
+    [
+     "Remains compatible with AWS, Azure and Oracle Cloud and available through partners.",
+     1
+    ]
+   ],
+   "weaknesses": [],
+   "watch": [
+    [
+     "Gemini-powered enhancements were promised after the close.",
+     2
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Google completes $32B acquisition of Wiz (TechCrunch)",
+     "u": "https://techcrunch.com/2026/03/11/google-completes-32b-acquisition-of-wiz/"
+    },
+    {
+     "t": "Google Acquires Wiz in Biggest Deal Ever (Yahoo Finance)",
+     "u": "https://finance.yahoo.com/news/google-acquires-wiz-biggest-deal-150230622.html"
+    },
+    {
+     "t": "Wiz Joins Google Cloud as Landmark Acquisition Closes (SecurityWeek)",
+     "u": "https://www.securityweek.com/wiz-joins-google-cloud-as-landmark-acquisition-closes/"
+    }
+   ]
+  },
+  "Amazon": {
+   "status": "Public · AMZN",
+   "position": "Security is sold as native AWS services and through AWS Marketplace. The re-imagined Security Hub unifies GuardDuty, Inspector, Macie and posture management; Security Hub Extended bundles curated partner tools for everything outside AWS.",
+   "portfolio": {
+    "Cloud security": "GuardDuty, Inspector, Security Hub CSPM",
+    "Data security": "Macie",
+    "SIEM & SecOps": "Security Hub (unified operations), Continuum for threats (preview)",
+    "App & API security": "AWS Security Agent (preview)",
+    "Identity": "IAM, agent-centric identity and access"
+   },
+   "strengths": [
+    [
+     "Security Hub correlates GuardDuty, Inspector, Macie and posture findings in near real time across accounts and regions.",
+     0
+    ],
+    [
+     "Security Hub Extended lets customers buy 21 curated partner tools across nine categories in one AWS motion.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Native services cover AWS environments; endpoint, identity, email and browser coverage comes from partners through Security Hub Extended.",
+     1
+    ]
+   ],
+   "watch": [
+    [
+     "AWS is putting agents to work on security (Continuum for threats) while selling controls for customers' own agents.",
+     2
+    ]
+   ],
+   "sources": [
+    {
+     "t": "AWS rolls out Security Agent and strengthens GuardDuty and Security Hub (SiliconANGLE)",
+     "u": "https://siliconangle.com/2025/12/02/aws-rolls-security-agent-strengthens-guardduty-security-hub-reinvent/"
+    },
+    {
+     "t": "AWS Security Hub Extended offers full-stack enterprise security (AWS News Blog)",
+     "u": "https://aws.amazon.com/blogs/aws/aws-security-hub-extended-offers-full-stack-enterprise-security-with-curated-partner-solutions/"
+    },
+    {
+     "t": "AWS is making a higher standard of security possible (AWS News Blog)",
+     "u": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/"
+    }
+   ]
+  },
+  "CrowdStrike": {
+   "status": "Public · CRWD · agreed to acquire Zscaler (Nov 2026, pending)",
+   "position": "Endpoint-led platform (Falcon) that has grown into SIEM, cloud, identity and AI security, and is now buying Zscaler to add network security and zero trust.",
+   "portfolio": {
+    "Endpoint & XDR": "Falcon Insight XDR",
+    "SIEM & SecOps": "Falcon Next-Gen SIEM, Charlotte AI",
+    "Cloud security": "Falcon Cloud Security",
+    "Identity": "Falcon Identity, SGNL (privileged access)",
+    "Threat intel & services": "Counter Adversary Operations, services",
+    "Network & SASE": "Zscaler (pending)"
+   },
+   "strengths": [
+    [
+     "Q3 FY27: record net new ARR of $419M (+58%); ending ARR $6.26B, growth accelerating for a fifth straight quarter to 27%.",
+     0
+    ],
+    [
+     "Record free cash flow of $474M in Q3 FY27; customers consolidating through Falcon Flex.",
+     0
+    ],
+    [
+     "The Zscaler deal adds a path to about 8,000 Zscaler customers and more than $10B in combined ARR.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Its 10-Q warns the Zscaler deal may not close on time or at all, and that its pendency could hurt the business.",
+     2
+    ]
+   ],
+   "watch": [
+    [
+     "Regulatory review and integration of Zscaler; CrowdStrike shares fell when the talks were reported.",
+     3
+    ]
+   ],
+   "sources": [
+    {
+     "t": "CrowdStrike Reports Third Quarter Fiscal Year 2027 Results (8-K)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000035/crwd-20261123xex991.htm"
+    },
+    {
+     "t": "CrowdStrike to Acquire Zscaler (8-K exhibit 99.1)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm"
+    },
+    {
+     "t": "CrowdStrike Form 10-Q, quarter ended Oct 31, 2026",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001535527/000153552726000038/crwd-20261031.htm"
+    },
+    {
+     "t": "CrowdStrike-Zscaler Acquisition Talks Reported: 5 Things To Know (CRN)",
+     "u": "https://www.crnasia.com/news-network/2026/crowdstrike-zscaler-acquisition-talks-reported-5-things-to-know"
+    }
+   ]
+  },
+  "Zscaler": {
+   "status": "Public · ZS · agreed to be acquired by CrowdStrike (pending)",
+   "position": "The zero trust and SASE leader (Zero Trust Exchange), widening into agentic SecOps through Red Canary, data security and security for AI.",
+   "portfolio": {
+    "Network & SASE": "Zero Trust Exchange (ZIA, ZPA), Zero Trust SASE",
+    "SIEM & SecOps": "Red Canary MDR, agentic SecOps",
+    "Data security": "Data protection",
+    "AI security": "Security for AI"
+   },
+   "strengths": [
+    [
+     "FY26 revenue and ARR both grew 25%; ARR reached $3.77B with a record 24% non-GAAP operating margin.",
+     0
+    ],
+    [
+     "785 customers above $1M in ARR (+18%).",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Organic net new ARR growth was 7% in FY25 before recovering to 17% in Q4 FY26.",
+     1
+    ],
+    [
+     "Has not reported an annual GAAP profit since listing in 2018.",
+     2
+    ]
+   ],
+   "watch": [
+    [
+     "Pending all-stock acquisition by CrowdStrike.",
+     3
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Zscaler Q4 and Fiscal 2026 Results (8-K)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001713683/000171368326000156/zs-07312026_991.htm"
+    },
+    {
+     "t": "Zscaler Q4 Earnings Call Highlights (Nasdaq)",
+     "u": "https://www.nasdaq.com/articles/zscaler-q4-earnings-call-highlights"
+    },
+    {
+     "t": "CrowdStrike considers Zscaler acquisition (Verdict)",
+     "u": "https://www.verdict.co.uk/?p=405054"
+    },
+    {
+     "t": "CrowdStrike to Acquire Zscaler (8-K exhibit 99.1)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm"
+    }
+   ]
+  },
+  "Palo Alto Networks": {
+   "status": "Public · PANW · owns CyberArk (closed Feb 11, 2026)",
+   "position": "The broadest platform vendor: network and AI security, Cortex security operations and cloud, and now identity through CyberArk. Sells consolidation ('platformization').",
+   "portfolio": {
+    "Network & SASE": "ML-powered NGFWs, Prisma Access, Prisma SD-WAN, Prisma Browser",
+    "SIEM & SecOps": "Cortex XSIAM, XSOAR, Chronosphere observability",
+    "Endpoint & XDR": "Cortex XDR",
+    "Cloud security": "Cortex Cloud",
+    "Exposure management": "Xpanse",
+    "Identity": "CyberArk identity security",
+    "AI security": "Prisma AIRS; Applied Compute (pending)"
+   },
+   "strengths": [
+    [
+     "Q1 FY27 revenue rose 39% to $3.44B; Next-Generation Security ARR rose 66% to $9.73B; RPO $21.0B.",
+     0
+    ],
+    [
+     "About 170 net new platformizations in the quarter; AI security ARR near $170M.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "GAAP operating income fell to $96M from $309M a year earlier as deal costs landed.",
+     0
+    ],
+    [
+     "Analysts flag transition friction from CyberArk: roadmap shifts, interface changes and bundle pricing worries.",
+     2
+    ],
+    [
+     "Shares fell on fiscal 2027 guidance despite the beat.",
+     3
+    ]
+   ],
+   "watch": [
+    [
+     "$4.5B all-stock agreement to acquire Applied Compute.",
+     4
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Palo Alto Networks Reports Fiscal First Quarter 2027 Results (Benzinga/PR Newswire)",
+     "u": "https://www.benzinga.com/node/63413814"
+    },
+    {
+     "t": "PANW Q1 Earnings Beat Estimates (Zacks)",
+     "u": "https://www.zacks.com/stock/news/3032539/"
+    },
+    {
+     "t": "Palo Alto closes privileged access gap with $25B CyberArk acquisition (CSO Online)",
+     "u": "https://www.csoonline.com/article/4131325/palo-alto-closes-privileged-access-gap-with-25b-cyberark-acquisition.html"
+    },
+    {
+     "t": "Palo Alto Networks Posts Record Q1 and a Rare NGS ARR Beat (24/7 Wall St.)",
+     "u": "https://247wallst.com/cards/arora-is-pointing-at-next-gen-security-arr-the-metric-that-panw-quote-01m7r7t18crdmhbrp5cf6kwxkg"
+    },
+    {
+     "t": "PANW Q1 FY2027 Earnings Call (TradingKey)",
+     "u": "https://www.tradingkey.com/news/transcripts/262311927-"
+    }
+   ]
+  },
+  "CyberArk": {
+   "status": "Part of Palo Alto Networks (closed Feb 11, 2026, about $25B)",
+   "parent": "Palo Alto Networks",
+   "position": "Privileged access and identity security, now Palo Alto Networks' identity pillar for human, machine and agentic identities.",
+   "portfolio": {
+    "Identity": "Privileged access, secrets and machine identity, workforce identity"
+   },
+   "strengths": [
+    [
+     "Analysts say it adds a capability that was not deeply native to Palo Alto's platform.",
+     0
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Transition risk: product roadmaps may shift, interfaces change, and customers worry about bundle pricing.",
+     0
+    ]
+   ],
+   "watch": [
+    [
+     "Existing customers were promised no disruption and an accelerated roadmap.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Palo Alto closes privileged access gap with $25B CyberArk acquisition (CSO Online)",
+     "u": "https://www.csoonline.com/article/4131325/palo-alto-closes-privileged-access-gap-with-25b-cyberark-acquisition.html"
+    },
+    {
+     "t": "Palo Alto Networks Completes Acquisition of CyberArk (investor release)",
+     "u": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-cyberark-secure--ai-era"
+    }
+   ]
+  },
+  "Fortinet": {
+   "status": "Public · FTNT",
+   "position": "Network security built on its own ASICs, converging firewall, SD-WAN and SASE, with a growing OT and AI-driven security operations business.",
+   "portfolio": {
+    "Network & SASE": "FortiGate NGFW, SD-WAN, FortiSASE",
+    "SIEM & SecOps": "AI-driven security operations",
+    "AI security": "AI security across the Fortinet Security Fabric"
+   },
+   "strengths": [
+    [
+     "Q3 2026 revenue grew 20% to $2.08B; billings guidance raised for the third time this year.",
+     0
+    ],
+    [
+     "A Leader in the 2026 Gartner Magic Quadrant for Hybrid Mesh Firewall, highest for Ability to Execute.",
+     1
+    ],
+    [
+     "SASE firewall billings grew 31% in Q3; free cash flow margin near 42%.",
+     2
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Service revenue growth slowed to 12.7% and the full-year service outlook was cut; gross margin fell 2 points.",
+     3
+    ],
+    [
+     "Shares fell more than 20% the day after Q3 despite the beat.",
+     4
+    ]
+   ],
+   "watch": [],
+   "sources": [
+    {
+     "t": "Fortinet reports strong third-quarter 2026 results (ITWeb)",
+     "u": "https://www.itweb.co.za/article/fortinet-reports-strong-third-quarter-2026-financial-results/PmxVE7KE5ylqQY85"
+    },
+    {
+     "t": "Fortinet Q3 2026 results (iTWire)",
+     "u": "https://itwire.com/guest-articles/company-news/fortinet-reports-strong-third-quarter-2026-financial-results"
+    },
+    {
+     "t": "Fortinet Q3 earnings call highlights (MarketBeat)",
+     "u": "https://www.marketbeat.com/instant-alerts/transcript-fortinet-q3-earnings-call-highlights-2026-10-28/"
+    },
+    {
+     "t": "Fortinet Q3 2026 earnings review (Finsee)",
+     "u": "https://finsee.ai/earnings/ftnt/2026/q3/en/"
+    },
+    {
+     "t": "Why Fortinet Stock Plunged More Than 20% Today (Motley Fool)",
+     "u": "https://www.fool.com/investing/2026/10/29/why-fortinet-stock-plunged-more-than-20-today/"
+    }
+   ]
+  },
+  "Cisco": {
+   "status": "Public · CSCO",
+   "position": "The networking incumbent, selling security alongside the network: firewalls, Duo, Secure Access (SASE), XDR and Splunk for SIEM and observability.",
+   "portfolio": {
+    "Network & SASE": "Secure Firewall, Secure Access (SASE)",
+    "Identity": "Duo",
+    "SIEM & SecOps": "Splunk Enterprise Security, Cisco XDR",
+    "Threat intel & services": "Talos"
+   },
+   "strengths": [
+    [
+     "Over 1,000 new customers for new and refreshed security products in Q2 FY26; a third straight quarter of double-digit firewall unit growth.",
+     1
+    ],
+    [
+     "Splunk ARR and product RPO kept growing double digits through the shift to cloud subscriptions.",
+     0
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Security revenue fell 2% in Q1 FY26 and 4% in Q2 FY26 on legacy product declines and the Splunk cloud transition.",
+     1
+    ]
+   ],
+   "watch": [],
+   "sources": [
+    {
+     "t": "Cisco (CSCO) Q1 2026 Earnings Call Transcript (AOL)",
+     "u": "https://www.aol.com/articles/cisco-csco-q1-2026-earnings-172518485.html"
+    },
+    {
+     "t": "Cisco (CSCO) Q2 2026 Earnings Call Transcript (AOL)",
+     "u": "https://www.aol.com/finance/cisco-csco-q2-2026-earnings-015514734.html"
+    }
+   ]
+  },
+  "SentinelOne": {
+   "status": "Public · S",
+   "position": "AI-native endpoint and XDR platform (Singularity) expanding into cloud, data and AI security, increasingly through partners and MSSPs.",
+   "portfolio": {
+    "Endpoint & XDR": "Singularity Endpoint, XDR",
+    "SIEM & SecOps": "Singularity AI SIEM, Purple AI",
+    "Cloud security": "Singularity Cloud",
+    "AI security": "AI security"
+   },
+   "strengths": [
+    [
+     "Q3 FY27 revenue +22% to $314.7M; ARR +21% to $1.276B; record 14% non-GAAP operating margin; raised outlook.",
+     0
+    ],
+    [
+     "Total RPO hit a record $2.2B (+68%) on larger multi-year deals.",
+     1
+    ],
+    [
+     "Partnerships with LevelBlue and ConnectWise extend reach; a curated endpoint option in AWS Security Hub Extended.",
+     2
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Still GAAP loss-making: Q3 FY27 GAAP net loss of $40.8M.",
+     3
+    ],
+    [
+     "ARR of about $1.3B is roughly a fifth of CrowdStrike's $6.26B.",
+     0
+    ]
+   ],
+   "watch": [
+    [
+     "Guided share count rises in Q4, making dilution a watch item.",
+     4
+    ]
+   ],
+   "sources": [
+    {
+     "t": "SentinelOne Q3 FY2027 Financial Results",
+     "u": "https://last10k.com/sec-filings/s/0001583708-26-000062.htm"
+    },
+    {
+     "t": "SentinelOne Q3 FY2027 earnings call transcript (Singju Post)",
+     "u": "https://singjupost.com/sentinelone-q3-fy2027-earnings-call-transcript/"
+    },
+    {
+     "t": "SentinelOne Q3 CY2026 deep dive (StockStory)",
+     "u": "https://stockstory.org/us/stocks/nyse/s/news/earnings-call/sentinelone-q3-cy2026-deep-dive-ai-security-adoption-accelerates-margin-expansion-highlighted"
+    },
+    {
+     "t": "SentinelOne (S) Q3 2027 earnings summary (Quartr)",
+     "u": "https://quartr.com/events/sentinelone-inc-s-q3-2027_ojOOVaxF"
+    },
+    {
+     "t": "S Posts 22% FY2027 Q3 Revenue Growth (StockHub)",
+     "u": "https://stockhub.kr/en/insights/view_1796334530621_6ql8ds5rt-sentinelone-fy2027-q3-earnings"
+    }
+   ]
+  },
+  "Okta": {
+   "status": "Public · OKTA",
+   "position": "The leading independent identity provider for workforce and customer identity (Auth0), now pushing identity security for AI agents.",
+   "portfolio": {
+    "Identity": "Workforce Identity, Customer Identity (Auth0), Identity Governance, Privileged Access, Identity Security Posture Management",
+    "AI security": "Identity for AI agents"
+   },
+   "strengths": [
+    [
+     "Q3 FY27 revenue +12% to $834M; RPO passed $5B (+17%); GAAP operating margin up to 12%.",
+     0
+    ],
+    [
+     "AI customer base more than doubled; newer products are over 30% of bookings.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Q4 guidance disappointed: cRPO growth expected to slow to 12–13% and margins to dip on higher spending; shares slid.",
+     2
+    ]
+   ],
+   "watch": [
+    [
+     "Signed its first AI agent security deal with a customer that uses another identity provider.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Okta Announces Third Quarter Fiscal Year 2027 Results (Business Wire via Finviz)",
+     "u": "https://finviz.com/news/428822/okta-announces-third-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+     "t": "Okta Q3 Earnings Beat Estimates (Zacks)",
+     "u": "https://www.zacks.com/stock/news/3038736/okta-q3-earnings-beat-estimates-strong-enterprise-demand-lifts-sales"
+    },
+    {
+     "t": "Okta shares slide as higher spending and weaker margin outlook overshadow beat (Proactive)",
+     "u": "https://proactiveinvestors.com/companies/news/1102829"
+    }
+   ]
+  },
+  "Proofpoint": {
+   "status": "Private · Thoma Bravo (since 2021)",
+   "position": "Email and human-risk security leader expanding into data security and the MSP market, assembling a larger platform ahead of a return to public markets.",
+   "portfolio": {
+    "Email & human risk": "Email protection, security awareness, Hornetsecurity (Microsoft 365, MSP)",
+    "Data security": "DLP, Normalyze (DSPM), Varonis (pending)"
+   },
+   "strengths": [
+    [
+     "Closing Hornetsecurity opened a large MSP opportunity, especially in the US.",
+     0
+    ],
+    [
+     "Agreed in October 2026 to buy Varonis for about $6.3B, adding data security at scale.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "The IPO keeps slipping: 2026 was the target, and deal watchers now list Proofpoint as a 2027 candidate.",
+     2
+    ]
+   ],
+   "watch": [
+    [
+     "Varonis acquisition pending.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Proofpoint CEO on closing Hornetsecurity deal, IPO plans (CRN)",
+     "u": "https://www.crnasia.com/news-network/2025/proofpoint-ceo-on-closing-watershed-1"
+    },
+    {
+     "t": "Proofpoint to Buy Varonis for $6.3 Billion (Bloomberg Government)",
+     "u": "https://news.bgov.com/private-equity/proofpoint-to-buy-varonis-for-6-3-billion-as-tech-m-a-rebounds"
+    },
+    {
+     "t": "Cybersecurity IPO hopefuls face AI test as 2027 pipeline takes shape (Mergermarket)",
+     "u": "https://ionanalytics.com/insights/mergermarket/cybersecurity-ipo-hopefuls-face-ai-test-as-2027-pipeline-takes-shape/"
+    }
+   ]
+  },
+  "Akamai": {
+   "status": "Public · AKAM",
+   "position": "The CDN pioneer turned security and cloud company: web app and API protection, Guardicore segmentation, and a fast-growing cloud infrastructure business.",
+   "portfolio": {
+    "App & API security": "App & API Protector (WAF), API Security",
+    "Network & SASE": "Guardicore Segmentation",
+    "AI security": "Akamai Agent Sandbox"
+   },
+   "strengths": [
+    [
+     "Security revenue $622M in Q3 2026 (+9%), led by API Security, Guardicore and WAF.",
+     0
+    ],
+    [
+     "More than $14B in multi-year cloud commitments signed in 2026, including an $11.6B Anthropic deal.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Delivery revenue fell 3%; non-GAAP operating margin dropped 6 points to 25% on infrastructure investment.",
+     2
+    ]
+   ],
+   "watch": [
+    [
+     "Guides to 17–22% revenue growth in 2027 as cloud infrastructure ramps.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Akamai Q3 2026 results (Zacks)",
+     "u": "https://www.zacks.com/stock/news/3025704/"
+    },
+    {
+     "t": "Akamai Technologies (AKAM) Q3 2026 earnings summary (Quartr)",
+     "u": "https://quartr.com/events/akamai-technologies-inc-akam-q3-2026_3sZTcYHu"
+    },
+    {
+     "t": "Akamai Reports Third Quarter 2026 Financial Results (Morningstar/GlobeNewswire)",
+     "u": "https://www.morningstar.com/news/globe-newswire/9871603/akamai-reports-third-quarter-2026-financial-results"
+    }
+   ]
+  },
+  "Cloudflare": {
+   "status": "Public · NET",
+   "position": "A 'connectivity cloud' combining DDoS, WAF and CDN with SASE (Cloudflare One) and a developer platform for AI applications and agents.",
+   "portfolio": {
+    "App & API security": "WAF, DDoS protection, bot management, API Shield",
+    "Network & SASE": "Cloudflare One (SASE)",
+    "AI security": "AI Gateway, crawler controls"
+   },
+   "strengths": [
+    [
+     "Q3 2026 revenue +39% to $782.5M, fastest growth in nearly four years; passed $3B annualized.",
+     0
+    ],
+    [
+     "Added 158,000 paying customers in the quarter (+110%); won a five-year federal SASE contract.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "GAAP operating loss of $67.9M; non-GAAP gross margin down 290 basis points to 72.4% on rising third-party and network costs.",
+     2
+    ]
+   ],
+   "watch": [],
+   "sources": [
+    {
+     "t": "Cloudflare Announces Third Quarter 2026 Financial Results (8-K)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm"
+    },
+    {
+     "t": "Cloudflare helped OpenAI save token expenses in blowout quarter (SDxCentral)",
+     "u": "https://www.sdxcentral.com/news/cloudflare-helped-openai-save-token-expenses-in-blowout-quarter"
+    },
+    {
+     "t": "Cloudflare revenue gains 39% (PPC Land)",
+     "u": "https://ppc.land/cloudflare-revenue-gains-39-to-782-5m-fastest-growth-in-nearly-four-years/"
+    }
+   ]
+  },
+  "F5": {
+   "status": "Public · FFIV",
+   "position": "Application delivery and security (BIG-IP, NGINX, Distributed Cloud), moving into API and AI agent security.",
+   "portfolio": {
+    "App & API security": "BIG-IP, NGINX, F5 Distributed Cloud Services",
+    "AI security": "AI agent security (Zenity, pending)"
+   },
+   "strengths": [],
+   "weaknesses": [
+    [
+     "In October 2025 F5 disclosed that a nation-state actor stole BIG-IP source code and details of undisclosed vulnerabilities.",
+     0
+    ]
+   ],
+   "watch": [
+    [
+     "NGINX, Distributed Cloud and Silverline source code were reported not compromised.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Nation-state hackers breached cybersecurity firm F5, stole source code (Axios)",
+     "u": "https://axios.com/2025/10/15/f5-nation-state-cyberattack-warning"
+    },
+    {
+     "t": "F5 says hackers stole undisclosed BIG-IP flaws, source code (BleepingComputer)",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-f5-to-steal-undisclosed-big-ip-flaws-source-code/"
+    }
+   ]
+  },
+  "Check Point": {
+   "status": "Public · CHKP",
+   "position": "Firewall veteran rebuilding around the Infinity platform and an AI security stack assembled through acquisitions (Lakera, Cyata, Cyclops, Deepchecks).",
+   "portfolio": {
+    "Network & SASE": "Quantum firewalls, Harmony SASE",
+    "AI security": "Lakera AI red teaming and agent security, Cyata agent governance",
+    "Exposure management": "Cyclops (CTEM)",
+    "Email & human risk": "Harmony Email"
+   },
+   "strengths": [
+    [
+     "Built an end-to-end AI security stack through the Lakera acquisition and 2026 tuck-ins.",
+     0
+    ],
+    [
+     "The Rotate deal aims to grow adoption among MSPs.",
+     1
+    ]
+   ],
+   "weaknesses": [
+    [
+     "Q1 2026 revenue grew 5%, slower than platform peers.",
+     2
+    ],
+    [
+     "Raymond James downgraded the stock to Market Perform in July 2026.",
+     3
+    ]
+   ],
+   "watch": [],
+   "sources": [
+    {
+     "t": "Check Point Acquires Lakera (press release)",
+     "u": "https://www.checkpoint.com/fr/press-releases/check-point-acquires-lakera-to-deliver-end-to-end-ai-security-for-enterprises/"
+    },
+    {
+     "t": "Check Point announces three startup acquisitions (SiliconANGLE)",
+     "u": "https://siliconangle.com/2026/02/12/check-point-announces-three-startup-acquisitions-mixed-quarter"
+    },
+    {
+     "t": "Check Point 2026 First Quarter Results (press release)",
+     "u": "https://www.checkpoint.com/de/press-releases/check-point-software-reports-2026-first-quarter-financial-results/"
+    },
+    {
+     "t": "Check Point acquired Deepchecks (MarketScreener)",
+     "u": "https://uk.marketscreener.com/news/check-point-software-technologies-ltd-acquired-deepchecks-ltd-for-estimated-20-million-ce7f5ad9dd80fe21"
+    }
+   ]
+  },
+  "Rapid7": {
+   "status": "Public · RPD",
+   "position": "Exposure management and managed detection and response on the Command Platform, adding agentic AI investigations through Kenzo Security.",
+   "portfolio": {
+    "Exposure management": "Exposure Command",
+    "SIEM & SecOps": "Incident Command, MDR",
+    "Threat intel & services": "Threat research, MDR services"
+   },
+   "strengths": [
+    [
+     "ARR of $832M at Q1 2026; bought Kenzo Security to automate investigations.",
+     0
+    ]
+   ],
+   "weaknesses": [],
+   "watch": [
+    [
+     "New CEO Wael Mohamed from June 2026; Corey Thomas became executive chairman.",
+     1
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Rapid7 Announces First Quarter 2026 Financial Results",
+     "u": "https://investors.rapid7.com/news/news-details/2026/Rapid7-Announces-First-Quarter-2026-Financial-Results/default.aspx"
+    },
+    {
+     "t": "Rapid7 Appoints Wael Mohamed CEO (press release)",
+     "u": "https://www.rapid7.com/about/press-releases/rapid7-appoints-wael-mohamed-chief-executive-officer-corey-thomas-to-become-executive-chairman"
+    }
+   ]
+  }
+ }
+}

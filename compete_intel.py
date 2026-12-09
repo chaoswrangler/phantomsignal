@@ -348,7 +348,17 @@ def what_changed(title, summary, subs):
         tt, kt = tok(t), tok(ks)
         if tt and len(tt & kt) / len(tt) >= 0.6:
             return ks  # the detail sentence already says what the title says
-    return f"{lead}. {ks}" if ks and ks.rstrip(".").lower() not in lead.lower() else f"{lead}."
+    if ks and ks.rstrip(".").lower() not in lead.lower():
+        return f"{lead}. {ks}"
+    if lead != t:
+        return f"{lead}."
+    # No capability sentence: take the first summary sentence that says something the title doesn't.
+    tt = tok(t)
+    for sen in sentences(summary):
+        st = tok(sen)
+        if st and len(st - tt) >= 4 and not re.match(r"(the post|this post|read more|click|learn more|continue reading|appeared first)", sen, re.I):
+            return sen if len(sen) <= 260 else sen[:257].rsplit(" ", 1)[0] + "…"
+    return None  # the title is all there is; the card shows the headline once
 
 
 # ---------------------------------------------------------------------------
@@ -604,13 +614,11 @@ def attribute(item, bench, matchers_find):
     """Vendor for a news item: the first bench vendor named in the title (then the summary)."""
     if item.get("vendor"):
         return [item["vendor"]]
+    # Title only: a vendor named just in the summary is usually context (a partner, a platform it runs on), not the actor.
     names = []
-    for part in (item["title"], item.get("summary", "")):
-        for co in matchers_find(part):
-            if co["name"] in bench and co["name"] not in names:
-                names.append(co["name"])
-        if names and part == item["title"]:
-            break
+    for co in matchers_find(item["title"]):
+        if co["name"] in bench and co["name"] not in names:
+            names.append(co["name"])
     return names
 
 
