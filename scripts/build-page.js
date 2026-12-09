@@ -2421,6 +2421,7 @@ function exportSiteData() {
   const themeKeyOf = (g) => g.theme_key || (g.anchor_signal || g.label || "").toLowerCase().replace(/[^a-z0-9._-]+/g, "-").replace(/^-+|-+$/g, "");
   const data = {
     generated_at: generatedAt,
+    version: (() => { try { return fs.readFileSync(path.join(__dirname, "../VERSION"), "utf8").trim(); } catch (e) { return null; } })(),
     cve_names: CVE_NAMES,
     lookback_days: LOOKBACK_DAYS,
     brief_exists: briefExists,

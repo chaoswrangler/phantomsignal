@@ -425,7 +425,7 @@ table.ptable tbody tr:hover td{background:rgba(95,208,255,.1)}
 .dl{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid var(--line2);background:rgba(5,12,25,.6);color:var(--t1)}
 .dl:hover{border-color:var(--cy)}
 .dl b{font:600 15px var(--disp);letter-spacing:.06em;text-transform:uppercase}
-.dl.soon b{color:#FFB3C3}.dl.over b{color:#FFE3A3}.dl.later b{color:var(--cy2)}
+.dl.soon b{color:#FFB3C3}.dl.over b{color:var(--t2)}.dl.later b{color:var(--cy2)}
 .dl span{font:500 12.5px var(--mono);color:var(--cy)}.dl em{font-style:normal;font-size:13px;color:var(--ink)}.dl i{font-style:normal;font-size:11.5px;color:var(--t3);margin-top:auto}
 .mv2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .mv2 .panel{margin:0}
@@ -650,3 +650,9 @@ table.h2h .cov{color:var(--cy);font-weight:700}
 .btn.sm{padding:4px 10px;font-size:12px}
 @media (max-width:1100px){.prof-grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:760px){.prof-grid,.prof-grid.four{grid-template-columns:1fr}}
+
+.dl strong.nm{display:block;font:600 14px var(--sans);color:var(--t1);margin-top:2px}
+
+h5.dlh{margin:14px 0 8px;font:600 12px var(--disp);letter-spacing:.16em;text-transform:uppercase;color:var(--t2)}
+h5.dlh .sub{letter-spacing:.04em;text-transform:none;font-family:var(--sans)}
+.dlstrip.past .dl{opacity:.82}

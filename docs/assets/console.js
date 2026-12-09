@@ -745,11 +745,12 @@
       const last = g.items.map((x) => x.last_prioritized).sort().pop();
       const prod = g.kev ? ((g.kev.product || "").toLowerCase().startsWith((g.kev.vendor || "").toLowerCase()) ? g.kev.product : `${g.kev.vendor || ""}${g.kev.product ? " " + g.kev.product : ""}`.trim()) : "";
       let status, cls2;
-      if (g.due != null && g.due < 0) { status = `${-g.due}d overdue`; cls2 = "over"; }
-      else if (g.due != null && g.due <= 2) { status = g.due === 0 ? "Due today" : `Due in ${g.due}d`; cls2 = "soon"; }
-      else if (g.due != null) { status = `Due in ${g.due}d`; cls2 = "later"; }
+      const dd = (n) => n === 1 ? "1 day" : `${n} days`;
+      if (g.due != null && g.due < 0) { status = `Was due ${dd(-g.due)} ago`; cls2 = "over"; }
+      else if (g.due != null && g.due <= 2) { status = g.due === 0 ? "Deadline today" : g.due === 1 ? "Deadline tomorrow" : `Deadline in ${dd(g.due)}`; cls2 = "soon"; }
+      else if (g.due != null) { status = `Deadline in ${dd(g.due)}`; cls2 = "later"; }
       else { status = g.rem === "mitigation_only" ? "No fix yet" : "Exploited"; cls2 = "nofix"; }
-      const head = g.kev ? `${prod || lead.title} (${g.kev.cve})` : lead.title;
+      const head = g.kev ? `${prod || lead.title} (${cveLbl(g.kev.cve)})` : lead.title;
       const action = (lead.remediation || {}).action || (g.kev ? "Apply the vendor guidance listed in the KEV entry." : "Check the vendor advisory for fix status.");
       return { g, lead, live, first, last, status, cls2, head, action, prod,
         sources: [...new Set(g.items.flatMap((x) => [x.source, ...((x.evidence || []).map((e) => e.source))]))], articles: g.items.length };
@@ -809,8 +810,13 @@
     return `${withHead ? `<div class="head" style="margin:44px 0 12px"><div class="idx"><i>02.2</i>How the priority picture is changing</div>
         <p style="margin-top:12px">Patterns across the last 30 days of priorities, federal deadlines coming due, and what entered or left the top 10.</p></div>` : ""}
       ${rows.length ? `<div class="panel"><div class="ptitle"><span class="pill">Shifts</span>Last 15 days vs the 15 before</div>${briefRows(rows)}</div>` : ""}
-      ${dl.length ? `<div class="panel"><div class="ptitle"><span class="pill">Deadlines</span>CISA federal deadlines, ±7 days</div><div class="dlstrip">${dl.map((o) => `
-        <a class="dl ${o.cls2}" href="${esc(safe(o.lead.link))}" ${ext}><b>${esc(o.status)}</b><span>${esc(o.g.kev.cve)}</span><em>${esc(o.prod || o.lead.title)}</em><i>${esc(REM_LABEL[o.g.rem] || "")}</i></a>`).join("")}</div></div>` : ""}
+      ${dl.length ? `<div class="panel"><div class="ptitle"><span class="pill">Deadlines</span>CISA patch-by dates for federal agencies<small>coming due and recently passed</small></div>
+        <p class="sub" style="margin:0 0 12px">When CISA adds a flaw to its Known Exploited Vulnerabilities list, US federal civilian agencies must fix it by a set date. Other organizations aren't bound by it, but every entry is confirmed exploited, so the date is a useful outside benchmark. A recent past deadline only means the federal date is behind us; it doesn't say whether anyone has patched.</p>
+        ${(() => { const card = (o) => `
+          <a class="dl ${o.cls2}" href="${esc(safe(o.lead.link))}" ${ext} title="Federal deadline ${esc(fmtDay(o.g.kev.due))}; added to KEV ${esc(fmtDay(o.g.kev.added))}"><b>${esc(o.g.due < 0 ? `Was due ${fmtDay(o.g.kev.due)}` : o.status)}</b><span>${esc(o.g.kev.cve)}</span>${cveName(o.g.kev.cve) ? `<strong class="nm">${esc(cveName(o.g.kev.cve))}</strong>` : ""}<em>${esc(o.prod || o.lead.title)}</em><i>${esc(o.g.due < 0 ? `${o.g.due === -1 ? "1 day" : `${-o.g.due} days`} ago` : fmtDay(o.g.kev.due))}${REM_LABEL[o.g.rem] ? ` · ${esc(REM_LABEL[o.g.rem])}` : ""}</i></a>`;
+          const up = dl.filter((o) => o.g.due >= 0).sort((a, b) => a.g.due - b.g.due), past = dl.filter((o) => o.g.due < 0).sort((a, b) => b.g.due - a.g.due);
+          return `${up.length ? `<h5 class="dlh">Coming due <span class="sub">next 7 days · ${up.length}</span></h5><div class="dlstrip">${up.map(card).join("")}</div>` : ""}
+            ${past.length ? `<h5 class="dlh">Recent past deadlines <span class="sub">last 7 days · ${past.length}</span></h5><div class="dlstrip past">${past.map(card).join("")}</div>` : ""}`; })()}</div>` : ""}
       <div class="mv2">
         <div class="panel"><div class="ptitle"><span class="pill">New</span>Entered in the last 24 hours<small>${fresh.length}</small></div>
           ${fresh.length ? `<ul class="mlist zebra">${fresh.slice(0, 10).map((x) => line(x, `${esc(x.source)} · peaked at #${x.best_rank}${x.live ? " · on the list now" : ""}`)).join("")}</ul>` : `<div class="empty">Nothing new in the last 24 hours.</div>`}</div>
@@ -1609,6 +1615,7 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
       (S.themes || []).forEach((t) => { t.label = nameCves(t.label); });
       (S.items || []).forEach((i) => { if (i.theme && i.theme.label) i.theme.label = nameCves(i.theme.label); });
     }
+    const ver = $("#ps-ver"); if (ver && S.version) ver.textContent = `PHANTOMSignal v${S.version} · rebuilt hourly from public sources`;
     let saved = null; try { saved = +localStorage.getItem("ps-win"); } catch (e) { /* storage unavailable */ }
     state.win = (S.windows && S.windows[saved]) ? saved : (S.default_window || 7);
     // Desktop: a compact header pins to the top once the full header scrolls away.
