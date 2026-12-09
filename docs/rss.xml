@@ -6,9 +6,31 @@
 <atom:link href="https://chaoswrangler.github.io/phantomsignal/rss.xml" rel="self" type="application/rss+xml" />
 <description>Curated CTI from 81 sources over 7 days. Filtered for relevance, deduplicated, tagged by threat category and likely affected industry.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 22:29:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:24:51 +0000</lastBuildDate>
 <generator>PHANTOMSignal aggregator</generator>
 <ttl>60</ttl>
+<item>
+<title>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
+<link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
+<description><![CDATA[Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.<br/><br/><em>Tags: Azure · Ivanti · CVE-2026-145693 · CVE-2026-42897 · CVE-2026-139934 · CVE-2026-145705 · zero_day · active_exploitation</em>]]></description>
+<pubDate>Wed, 09 Dec 2026 00:42:14 +0000</pubDate>
+<guid isPermaLink="true">https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</guid>
+<source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
+<category>practitioner_analysis</category>
+<category>Azure</category>
+<category>Ivanti</category>
+<category>CVE-2026-145693</category>
+<category>CVE-2026-42897</category>
+</item>
+<item>
+<title>Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes</title>
+<link>https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes</link>
+<description><![CDATA[December&apos;s release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;]]></description>
+<pubDate>Tue, 08 Dec 2026 22:35:06 +0000</pubDate>
+<guid isPermaLink="true">https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes</guid>
+<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
+<category>cyber_news_breach_reporting</category>
+</item>
 <item>
 <title>AI-assisted hackers stole auth secrets in Apereo CAS attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/</link>
@@ -35,6 +57,32 @@
 <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/</guid>
 <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
 <category>cyber_news_breach_reporting</category>
+</item>
+<item>
+<title>Patch Tuesday - December 2026</title>
+<link>https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026</link>
+<description><![CDATA[Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today. Exchange OWA: zero-day spoofing By its very nature, Microsoft Exchange must expect to receive input from anyone anywhere on the internet. It’s a tough job at the best of times, and these are perhaps not the best of times. Microsoft typically publishes vulnerabilities for most products on a predictable cadence: the second Tuesday of every month. Sometimes, however, Microsoft publishes an out-of-cycle vulnerability. Exchan<br/><br/><em>Tags: Microsoft Entra · Azure · CVE-2026-145693 · CVE-2026-20961 · zero_day · active_exploitation</em>]]></description>
+<pubDate>Tue, 08 Dec 2026 21:50:16 +0000</pubDate>
+<guid isPermaLink="true">https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026</guid>
+<source url="https://www.rapid7.com/blog/rss/">Rapid7</source>
+<category>offensive_vulnerability_research</category>
+<category>Microsoft Entra</category>
+<category>Azure</category>
+<category>CVE-2026-145693</category>
+<category>CVE-2026-20961</category>
+</item>
+<item>
+<title>Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities</title>
+<link>https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/</link>
+<description><![CDATA[Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as &quot;critical.&quot; Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.<br/><br/><em>Tags: Azure · Cisco · CVE-2026-145693 · CVE-2026-139934 · CVE-2026-130134 · CVE-2026-116709 · CVE-2026-118284 · active_exploitation</em>]]></description>
+<pubDate>Tue, 08 Dec 2026 21:47:53 +0000</pubDate>
+<guid isPermaLink="true">https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/</guid>
+<source url="https://feeds.feedburner.com/feedburner/Talos">Cisco Talos</source>
+<category>threat_research_primary</category>
+<category>Azure</category>
+<category>Cisco</category>
+<category>CVE-2026-145693</category>
+<category>CVE-2026-139934</category>
 </item>
 <item>
 <title>Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem</title>
@@ -91,11 +139,12 @@
 <item>
 <title>Microsoft security advisory – December 2026 monthly rollup (AV26-1243)</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243</link>
-<description><![CDATA[]]></description>
+<description><![CDATA[<br/><br/><em>Tags: Azure</em>]]></description>
 <pubDate>Tue, 08 Dec 2026 19:58:54 +0000</pubDate>
 <guid isPermaLink="true">https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243</guid>
 <source url="https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&amp;lang=en">Canadian Centre for Cyber Security</source>
 <category>government_authoritative</category>
+<category>Azure</category>
 </item>
 <item>
 <title>Microsoft releases Windows 10 KB5134642 extended security update</title>
@@ -159,12 +208,14 @@
 <item>
 <title>Ivanti security advisory (AV26-1242)</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242</link>
-<description><![CDATA[<br/><br/><em>Tags: Ivanti</em>]]></description>
+<description><![CDATA[<br/><br/><em>Tags: Ivanti · CVE-2026-141275 · CVE-2026-142393</em>]]></description>
 <pubDate>Tue, 08 Dec 2026 19:06:37 +0000</pubDate>
 <guid isPermaLink="true">https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242</guid>
 <source url="https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&amp;lang=en">Canadian Centre for Cyber Security</source>
 <category>government_authoritative</category>
 <category>Ivanti</category>
+<category>CVE-2026-141275</category>
+<category>CVE-2026-142393</category>
 </item>
 <item>
 <title>Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days</title>
@@ -1450,7 +1501,7 @@
 <item>
 <title>Hitachi Energy RTU500 series CMU</title>
 <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</link>
-<description><![CDATA[View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/&gt;=13.5.1|&lt;=13.5.4, vers:RTU500_series_CMU_Firmware/&gt;=13.6.1|&lt;=13.6.3, vers:RTU500_series_CMU_Firmware/&gt;=13.7.1|&lt;=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/&gt;=13.8.1|&lt;=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/&gt;=12.7.1|&lt;=12.7.8, 13.8.2, 12.7.9, 13.9.2, 13.8.3 (CVE-2026-118370, CVE-2026-77214, CVE-2026-14569, CVE-2026-13137, CVE-2026-86143, CVE-2026-86139, CVE-2026-102633, CVE-2026-41080, CVE-2026-72522, CVE-2026-45186, CVE-2026-117610, CVE-2026-115506, CVE-2026-86138, CVE-2026-66046, CVE-2026-113351, CVE-2026-10765, <br/><br/><em>Tags: CVE-2026-118370 · CVE-2026-77214 · CVE-2026-14569 · CVE-2026-13137 · CVE-2026-86143 · ddos</em>]]></description>
+<description><![CDATA[View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation. The following versions of Hitachi Energy RTU500 series CMU are affected: RTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/&gt;=13.5.1|&lt;=13.5.4, vers:RTU500_series_CMU_Firmware/&gt;=13.6.1|&lt;=13.6.3, vers:RTU500_series_CMU_Firmware/&gt;=13.7.1|&lt;=13.7.8, 13.8.1, vers:RTU500_series_CMU_Firmware/&gt;=13.8.1|&lt;=13.8.2, 13.9.1, vers:RTU500_series_CMU_Firmware/&gt;=12.7.1|&lt;=12.7.8, 13.8.2, 12.7.9, 13.9.2, 13.8.3 (CVE-2026-118370, CVE-2026-77214, CVE-2026-14569, CVE-2026-13137, CVE-2026-86143, CVE-2026-86139, CVE-2026-102633, CVE-2026-41080, CVE-2026-72522, CVE-2026-45186, CVE-2026-117610, CVE-2026-115506, CVE-2026-86138, CVE-2026-66046, CVE-2026-113351, CVE-2026-10765, <br/><br/><em>Tags: CVE-2026-118370 · CVE-2026-77214 · CVE-2026-14569 · CVE-2026-13137 · CVE-2026-86143</em>]]></description>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
 <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">CISA Advisories</source>
@@ -1473,13 +1524,12 @@
 <item>
 <title>CEFALY Connected</title>
 <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link>
-<description><![CDATA[View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app. Read More 1 Affected Product CEFALY Connected vers:all/* Product Status: known_affected Remediations Vendor fix CEFALY has initiated a field action and distributed <br/><br/><em>Tags: CVE-2026-3414 · phishing_social_eng</em>]]></description>
+<description><![CDATA[View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFALY Connected 1 Vulnerability Use of Hard-coded Credentials Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: North America, Europe, Australia Company Headquarters Location: Belgium Vulnerabilities CVE-2026-3414 CEFALY Connected uses a 6-digit Bluetooth pairing PIN that is unique to each device but does not change between pairing sessions. Under certain conditions, this could allow an unauthorized person nearby to interfere with communication between the device and the companion app. Read More 1 Affected Product CEFALY Connected vers:all/* Product Status: known_affected Remediations Vendor fix CEFALY has initiated a field action and distributed <br/><br/><em>Tags: CVE-2026-3414</em>]]></description>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</guid>
 <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">CISA Advisories</source>
 <category>government_authoritative</category>
 <category>CVE-2026-3414</category>
-<category>phishing_social_eng</category>
 </item>
 <item>
 <title>Siemens Industrial Edge Management Pro/Virtual</title>
@@ -3193,14 +3243,13 @@
 <item>
 <title>Cacti 4HTTP2SHELL Zero-Day: Unauthenticated RCE in Cacti 1.2.31 Exploited in the Wild</title>
 <link>https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/</link>
-<description><![CDATA[A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, […]<br/><br/><em>Tags: credential_theft · zero_day · data_breach · active_exploitation</em>]]></description>
+<description><![CDATA[A high-severity SQL injection vulnerability (CVSS 8.8) in Cacti 1.2.31, the popular open-source network monitoring platform, lets attackers achieve full remote code execution with just four HTTP requests when the guest account is enabled. A public proof-of-concept exploit is available and active exploitation has been observed, so the risk of complete system compromise, credential theft, […]<br/><br/><em>Tags: credential_theft · zero_day · active_exploitation</em>]]></description>
 <pubDate>Wed, 02 Dec 2026 00:31:45 +0000</pubDate>
 <guid isPermaLink="true">https://orca.security/resources/research/cacti-4http2shell-zero-day-unauthenticated-rce/</guid>
 <source url="https://orca.security/resources/blog/feed/">Orca Security Research</source>
 <category>cloud_identity_infrastructure</category>
 <category>credential_theft</category>
 <category>zero_day</category>
-<category>data_breach</category>
 <category>active_exploitation</category>
 </item>
 <item>
@@ -3220,6 +3269,24 @@
 <guid isPermaLink="true">https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign</guid>
 <source url="https://news.sophos.com/en-us/category/threat-research/feed/">Sophos X-Ops</source>
 <category>detection_response_operations</category>
+</item>
+<item>
+<title>Large CSV imports in Datasette (Datasette Advent Day 1)</title>
+<link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
+<description><![CDATA[Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven&apos;t done a great job in explaining. I&apos;ve decided to fix that this December through an advent calendar format: every day up to Christmas I&apos;ll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today&apos;s video covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches. In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table. Tags: csv , youtube , datasette , inaturalist]]></description>
+<pubDate>Tue, 01 Dec 2026 23:59:01 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
+</item>
+<item>
+<title>datasette 1.0a46</title>
+<link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
+<description><![CDATA[Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I&apos;m planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez : Tags: datasette]]></description>
+<pubDate>Tue, 01 Dec 2026 23:08:10 +0000</pubDate>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette-2/</guid>
+<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
+<category>ai_security_agentic_risk</category>
 </item>
 <item>
 <title>Pushing the Boundaries of PPL: EDR Tampering via PPLhost</title>
@@ -4019,24 +4086,6 @@
 <category>ai_security_agentic_risk</category>
 </item>
 <item>
-<title>datasette-charts-pie 0.1a0</title>
-<link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
-<description><![CDATA[Release: datasette-charts-pie 0.1a0 I don&apos;t like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization]]></description>
-<pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
-<title>datasette-charts 0.5a0</title>
-<link>https://simonwillison.net/2026/Nov/28/datasette-charts/</link>
-<description><![CDATA[Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here&apos;s a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. Tags: datasette-charts , datasette , visualization]]></description>
-<pubDate>Sat, 28 Nov 2026 02:50:55 +0000</pubDate>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts/</guid>
-<source url="https://simonwillison.net/atom/everything/">Simon Willison</source>
-<category>ai_security_agentic_risk</category>
-</item>
-<item>
 <title>Drupal security advisory (AV26-1209) – Update 1</title>
 <link>https://cyber.gc.ca/en/alerts-advisories/drupal-security-advisory-av26-1209</link>
 <description><![CDATA[<br/><br/><em>Tags: Drupal</em>]]></description>
@@ -4711,15 +4760,6 @@
 <category>cyber_news_breach_reporting</category>
 </item>
 <item>
-<title>PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)</title>
-<link>https://security.paloaltonetworks.com/PAN-SA-2026-0015</link>
-<description><![CDATA[]]></description>
-<pubDate>Tue, 24 Nov 2026 23:10:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/PAN-SA-2026-0015</guid>
-<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
-<category>vendor_security_advisories</category>
-</item>
-<item>
 <title>CVE-2026-123633 Portfolio Status: Impact of NGINX Vulnerabilities (CVE-2026-123633, CVE-2026-123007) on Palo Alto Networks Products (Severity: CRITICAL)</title>
 <link>https://security.paloaltonetworks.com/CVE-2026-123633</link>
 <description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-123633 · CVE-2026-123007</em>]]></description>
@@ -4730,6 +4770,15 @@
 <category>Palo Alto Networks</category>
 <category>CVE-2026-123633</category>
 <category>CVE-2026-123007</category>
+</item>
+<item>
+<title>PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS (Severity: INFORMATIONAL)</title>
+<link>https://security.paloaltonetworks.com/PAN-SA-2026-0015</link>
+<description><![CDATA[]]></description>
+<pubDate>Tue, 24 Nov 2026 23:10:00 +0000</pubDate>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/PAN-SA-2026-0015</guid>
+<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
+<category>vendor_security_advisories</category>
 </item>
 <item>
 <title>NGINX HTTP/2 Use-After-Free: CVE-2026-123633</title>
@@ -5279,16 +5328,6 @@
 <category>ai_security_agentic_risk</category>
 </item>
 <item>
-<title>AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</link>
-<description><![CDATA[A China-nexus actor used the Cairn penetration testing tool in attacks against East Asian universities, exploiting a zero-day in a medical imaging app.<br/><br/><em>Tags: zero_day</em>]]></description>
-<pubDate>Mon, 23 Nov 2026 16:17:21 +0000</pubDate>
-<guid isPermaLink="true">https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes</guid>
-<source url="https://www.darkreading.com/rss.xml">Dark Reading</source>
-<category>cyber_news_breach_reporting</category>
-<category>zero_day</category>
-</item>
-<item>
 <title>Bots Hide Behind AI Agent Names to Hunt for Secrets</title>
 <link>https://www.infosecurity-magazine.com/news/secrethunting-trafficai-agent/</link>
 <description><![CDATA[Cequence found bots using AI agent names to probe for secrets as agents moved from reading to acting]]></description>
@@ -5477,15 +5516,6 @@
 <category>ai_security</category>
 </item>
 <item>
-<title>Why Resilience Has to Come First</title>
-<link>https://www.huntress.com/blog/why-resilience-has-to-come-first</link>
-<description><![CDATA[Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.]]></description>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.huntress.com/blog/why-resilience-has-to-come-first</guid>
-<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
-<category>detection_response_operations</category>
-</item>
-<item>
 <title>VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?</title>
 <link>https://projectzero.google/2026/11/virtualbox-process-hardening.html</link>
 <description><![CDATA[Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post. Fast forward to 2026 and I decided to look at VirtualBox again to see if much had changed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows.]]></description>
@@ -5493,6 +5523,15 @@
 <guid isPermaLink="true">https://projectzero.google/2026/11/virtualbox-process-hardening.html</guid>
 <source url="https://googleprojectzero.blogspot.com/feeds/posts/default">Google Project Zero</source>
 <category>offensive_vulnerability_research</category>
+</item>
+<item>
+<title>Why Resilience Has to Come First</title>
+<link>https://www.huntress.com/blog/why-resilience-has-to-come-first</link>
+<description><![CDATA[Recent outages at Microsoft, the FAA and major banks show why recovery planning matters more than blame. Learn how to define downtime, test alternatives and keep the business running.]]></description>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.huntress.com/blog/why-resilience-has-to-come-first</guid>
+<source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
+<category>detection_response_operations</category>
 </item>
 <item>
 <title>Here&apos;s Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies</title>
@@ -5993,6 +6032,15 @@
 <category>detection_response_operations</category>
 </item>
 <item>
+<title>Internet traffic and attacks during the 2026 U.S. midterm elections</title>
+<link>https://blog.cloudflare.com/internet-traffic-2026-us-election/</link>
+<description><![CDATA[On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.]]></description>
+<pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://blog.cloudflare.com/internet-traffic-2026-us-election/</guid>
+<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
+<category>cloud_identity_infrastructure</category>
+</item>
+<item>
 <title>ARMORY CASTLE Exploits vSphere</title>
 <link>https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</link>
 <description><![CDATA[Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a blog post detailing recent activity in which the suspected PRC-nexus threat actor ARMORY CASTLE (formerly tracked as UNC5221) exploited CVE-2026-102764, a zero-day vulnerability in BeyondTrust Remote Support, which was patched in BT26-05 . We also described some of the threat actor’s post-exploitation operations. In this blog we describe additional post-compromise activity involving the exploitation of a vulnerability in VMware vCenter and the deployment of additional malware families. On Nov. 19, 2026, VMware disclosed CVE-2026-123890, which impacts VMware vCenter Server deployments. vSphere consists of both ESXi (the hypervisor) and vCenter Server. The vCenter server is a centralized platform deployed as a Photon Linux virtual appliance and is used to configure, control,<br/><br/><em>Tags: VMware · UNC5221 · CVE-2026-102764 · CVE-2026-123890 · zero_day</em>]]></description>
@@ -6004,15 +6052,6 @@
 <category>UNC5221</category>
 <category>CVE-2026-102764</category>
 <category>CVE-2026-123890</category>
-</item>
-<item>
-<title>Internet traffic and attacks during the 2026 U.S. midterm elections</title>
-<link>https://blog.cloudflare.com/internet-traffic-2026-us-election/</link>
-<description><![CDATA[On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.]]></description>
-<pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://blog.cloudflare.com/internet-traffic-2026-us-election/</guid>
-<source url="https://blog.cloudflare.com/tag/security/rss/">Cloudflare Security</source>
-<category>cloud_identity_infrastructure</category>
 </item>
 <item>
 <title>30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable</title>
@@ -7172,15 +7211,6 @@
 <category>cloud_identity_infrastructure</category>
 </item>
 <item>
-<title>MDR Pricing: Comparing Asset-Based and Ingestion-Based Costs</title>
-<link>https://www.rapid7.com/blog/post/dr-mdr-pricing-comparing-asset-ingestion-based-ingestion-costs</link>
-<description><![CDATA[When comparing MDR pricing, it helps to understand what the same annual budget would buy from each provider. Two proposals with similar prices may give analysts access to different evidence, retain it for different periods, or leave your team with different responsibilities. Those differences can affect what happens when you need to investigate a compromised account or trace an attacker’s low-and-slow activity across your environment. For security leaders weighing asset-based against ingestion-based pricing, a useful comparison starts with the systems you need to protect and the logs required to investigate threats. Giving providers the same requirements and budget helps expose the decisions behind each quote, including what you would need to exclude or pay more to include. Asset-based vs. ingestion-based MDR pricing Under asset-based pricing, the charge is tied to a defined population of assets. You need to establish how the provider counts workstations, servers, cloud resources, and ]]></description>
-<pubDate>Fri, 13 Nov 2026 16:37:29 +0000</pubDate>
-<guid isPermaLink="true">https://www.rapid7.com/blog/post/dr-mdr-pricing-comparing-asset-ingestion-based-ingestion-costs</guid>
-<source url="https://www.rapid7.com/blog/rss/">Rapid7</source>
-<category>offensive_vulnerability_research</category>
-</item>
-<item>
 <title>Inside the loop: Five AI attack frameworks that never ask permission</title>
 <link>https://www.elastic.co/security-labs/threat-command/agentic-offensive-frameworks-detection-artex</link>
 <description><![CDATA[Five agentic offensive frameworks act in bursts of two to 25 seconds, and none enforces authorization in code. What ARTEX, CyberStrikeAI, Cairn, PentAGI, and HexStrike leave in your telemetry, and the ES|QL hunt that catches them.]]></description>
@@ -7532,15 +7562,15 @@
 <category>CVE-2026-0331</category>
 </item>
 <item>
-<title>CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0325</link>
-<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0325</em>]]></description>
+<title>CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0330</link>
+<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0330</em>]]></description>
 <pubDate>Wed, 11 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0325</guid>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0330</guid>
 <source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
 <category>vendor_security_advisories</category>
 <category>Palo Alto Networks</category>
-<category>CVE-2026-0325</category>
+<category>CVE-2026-0330</category>
 </item>
 <item>
 <title>CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)</title>
@@ -7565,15 +7595,15 @@
 <category>CVE-2026-0326</category>
 </item>
 <item>
-<title>CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0330</link>
-<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0330</em>]]></description>
+<title>CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0327</link>
+<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0327</em>]]></description>
 <pubDate>Wed, 11 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0330</guid>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0327</guid>
 <source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
 <category>vendor_security_advisories</category>
 <category>Palo Alto Networks</category>
-<category>CVE-2026-0330</category>
+<category>CVE-2026-0327</category>
 </item>
 <item>
 <title>CVE-2026-0323 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)</title>
@@ -7584,17 +7614,6 @@
 <source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
 <category>vendor_security_advisories</category>
 <category>CVE-2026-0323</category>
-</item>
-<item>
-<title>CVE-2026-0327 PAN-OS: Privilege Escalation Vulnerability in GlobalProtect (Severity: LOW)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0327</link>
-<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0327</em>]]></description>
-<pubDate>Wed, 11 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0327</guid>
-<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
-<category>vendor_security_advisories</category>
-<category>Palo Alto Networks</category>
-<category>CVE-2026-0327</category>
 </item>
 <item>
 <title>CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)</title>
@@ -7608,6 +7627,15 @@
 <category>CVE-2026-0324</category>
 </item>
 <item>
+<title>PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)</title>
+<link>https://security.paloaltonetworks.com/PAN-SA-2026-0014</link>
+<description><![CDATA[]]></description>
+<pubDate>Wed, 11 Nov 2026 17:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/PAN-SA-2026-0014</guid>
+<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
+<category>vendor_security_advisories</category>
+</item>
+<item>
 <title>CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)</title>
 <link>https://security.paloaltonetworks.com/CVE-2026-0328</link>
 <description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0328</em>]]></description>
@@ -7619,13 +7647,15 @@
 <category>CVE-2026-0328</category>
 </item>
 <item>
-<title>PAN-SA-2026-0014 Chromium: Monthly Vulnerability Update (November 2026) (Severity: HIGH)</title>
-<link>https://security.paloaltonetworks.com/PAN-SA-2026-0014</link>
-<description><![CDATA[]]></description>
+<title>CVE-2026-0325 PAN-OS: GlobalProtect Authorization Bypass Vulnerability (Severity: LOW)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0325</link>
+<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0325</em>]]></description>
 <pubDate>Wed, 11 Nov 2026 17:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/PAN-SA-2026-0014</guid>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0325</guid>
 <source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
 <category>vendor_security_advisories</category>
+<category>Palo Alto Networks</category>
+<category>CVE-2026-0325</category>
 </item>
 <item>
 <title>AlphaGenome 2: Deciphering how cells read DNA to better understand disease</title>
@@ -9134,16 +9164,6 @@
 <guid isPermaLink="true">https://www.troyhunt.com/weekly-update-528/</guid>
 <source url="https://www.troyhunt.com/rss/">Troy Hunt</source>
 <category>practitioner_analysis</category>
-</item>
-<item>
-<title>Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer</title>
-<link>https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/</link>
-<description><![CDATA[The self-deleting VOLTA infostealer steals credentials, sessions, and cryptocurrency wallets. Then, it uses LLMs to profile victims and rank their most valuable assets.<br/><br/><em>Tags: credential_theft</em>]]></description>
-<pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/</guid>
-<source url="https://feeds.feedburner.com/feedburner/Talos">Cisco Talos</source>
-<category>threat_research_primary</category>
-<category>credential_theft</category>
 </item>
 <item>
 <title>“Black October” for AI Developer Platforms</title>
@@ -11452,17 +11472,6 @@
 <category>threat_research_primary</category>
 </item>
 <item>
-<title>CVE-2026-0322 PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface (Severity: HIGH)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0322</link>
-<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0322</em>]]></description>
-<pubDate>Thu, 15 Oct 2026 18:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0322</guid>
-<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
-<category>vendor_security_advisories</category>
-<category>Palo Alto Networks</category>
-<category>CVE-2026-0322</category>
-</item>
-<item>
 <title>CVE-2026-0320 PAN-OS: Authenticated Admin Command Injection Vulnerability (Severity: MEDIUM)</title>
 <link>https://security.paloaltonetworks.com/CVE-2026-0320</link>
 <description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0320</em>]]></description>
@@ -11472,6 +11481,17 @@
 <category>vendor_security_advisories</category>
 <category>Palo Alto Networks</category>
 <category>CVE-2026-0320</category>
+</item>
+<item>
+<title>CVE-2026-0322 PAN-OS: Authenticated Remote Code Execution (RCE) in the Management Interface (Severity: HIGH)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0322</link>
+<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0322</em>]]></description>
+<pubDate>Thu, 15 Oct 2026 18:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0322</guid>
+<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
+<category>vendor_security_advisories</category>
+<category>Palo Alto Networks</category>
+<category>CVE-2026-0322</category>
 </item>
 <item>
 <title>CVE-2026-0321 PAN-OS: Denial of Service (DoS) Vulnerabilities in Network Services (Severity: MEDIUM)</title>
@@ -11486,6 +11506,17 @@
 <category>ddos</category>
 </item>
 <item>
+<title>CVE-2026-0316 PAN-OS: Stored Cross-Site Scripting (XSS) Vulnerability (Severity: LOW)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0316</link>
+<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0316</em>]]></description>
+<pubDate>Thu, 15 Oct 2026 18:30:00 +0000</pubDate>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0316</guid>
+<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
+<category>vendor_security_advisories</category>
+<category>Palo Alto Networks</category>
+<category>CVE-2026-0316</category>
+</item>
+<item>
 <title>CVE-2026-0317 PAN-OS: Denial of Service Vulnerability (Severity: LOW)</title>
 <link>https://security.paloaltonetworks.com/CVE-2026-0317</link>
 <description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0317 · ddos</em>]]></description>
@@ -11496,17 +11527,6 @@
 <category>Palo Alto Networks</category>
 <category>CVE-2026-0317</category>
 <category>ddos</category>
-</item>
-<item>
-<title>CVE-2026-0316 PAN-OS: Stored Cross-Site Scripting (XSS) Vulnerability (Severity: LOW)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0316</link>
-<description><![CDATA[<br/><br/><em>Tags: Palo Alto Networks · CVE-2026-0316</em>]]></description>
-<pubDate>Thu, 15 Oct 2026 18:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0316</guid>
-<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
-<category>vendor_security_advisories</category>
-<category>Palo Alto Networks</category>
-<category>CVE-2026-0316</category>
 </item>
 <item>
 <title>Accelerating the search for antimicrobial peptides with Google Antigravity</title>
@@ -11690,16 +11710,6 @@
 <category>active_exploitation</category>
 </item>
 <item>
-<title>CVE-2026-0312 Checkov by Prisma Cloud: Path Traversal Vulnerabilities (Severity: MEDIUM)</title>
-<link>https://security.paloaltonetworks.com/CVE-2026-0312</link>
-<description><![CDATA[<br/><br/><em>Tags: CVE-2026-0312</em>]]></description>
-<pubDate>Wed, 14 Oct 2026 16:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0312</guid>
-<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
-<category>vendor_security_advisories</category>
-<category>CVE-2026-0312</category>
-</item>
-<item>
 <title>CVE-2026-0311 Checkov by Prisma Cloud: Server-Side Request Forgery Vulnerability (Severity: LOW)</title>
 <link>https://security.paloaltonetworks.com/CVE-2026-0311</link>
 <description><![CDATA[<br/><br/><em>Tags: CVE-2026-0311</em>]]></description>
@@ -11708,6 +11718,16 @@
 <source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
 <category>vendor_security_advisories</category>
 <category>CVE-2026-0311</category>
+</item>
+<item>
+<title>CVE-2026-0313 Cortex XSOAR: OS Command Injection Vulnerability (Severity: MEDIUM)</title>
+<link>https://security.paloaltonetworks.com/CVE-2026-0313</link>
+<description><![CDATA[<br/><br/><em>Tags: CVE-2026-0313</em>]]></description>
+<pubDate>Wed, 14 Oct 2026 16:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://security.paloaltonetworks.com/CVE-2026-0313</guid>
+<source url="https://security.paloaltonetworks.com/rss.xml">Palo Alto Networks Security Advisories</source>
+<category>vendor_security_advisories</category>
+<category>CVE-2026-0313</category>
 </item>
 <item>
 <title>Cisco Secure Email Gateway Arbitrary File Write Vulnerability</title>
@@ -11783,16 +11803,6 @@
 <guid isPermaLink="true">https://www.huntress.com/blog/texas-hb-3834-cyber-security-awareness-training-requirements</guid>
 <source url="https://www.huntress.com/blog/rss.xml">Huntress</source>
 <category>detection_response_operations</category>
-</item>
-<item>
-<title>U.K. Sanctions Cryptomus for RU Money Laundering</title>
-<link>https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/</link>
-<description><![CDATA[The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.<br/><br/><em>Tags: ransomware_extortion</em>]]></description>
-<pubDate>Wed, 14 Oct 2026 14:22:49 +0000</pubDate>
-<guid isPermaLink="true">https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/</guid>
-<source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-<category>practitioner_analysis</category>
-<category>ransomware_extortion</category>
 </item>
 <item>
 <title>Securing the Mission at Machine Speed: Wiz AI Agents Arrive in Wiz for Gov</title>
@@ -21536,7 +21546,7 @@
 <title>CrowdStrike Partners with CMU&apos;s CyLab to Advance the Science of Autonomous Cyber Defense</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21545,8 +21555,17 @@
 <title>CrowdStrike Advances Open Standards for AI Agent Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/</guid>
+<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
+<category>threat_research_primary</category>
+</item>
+<item>
+<title>December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities</title>
+<link>https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/</link>
+<description><![CDATA[]]></description>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
+<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
 </item>
@@ -21554,7 +21573,7 @@
 <title>LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21563,7 +21582,7 @@
 <title>CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21572,7 +21591,7 @@
 <title>Falcon Exposure Management Introduces Compensating Control Awareness</title>
 <link>https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21581,7 +21600,7 @@
 <title>Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today</title>
 <link>https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21590,7 +21609,7 @@
 <title>CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21599,7 +21618,7 @@
 <title>Beyond the Container: Securing Kubernetes from Audit Logs to Runtime</title>
 <link>https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
@@ -21608,17 +21627,8 @@
 <title>How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale</title>
 <link>https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</link>
 <description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 02:24:51 +0000</pubDate>
 <guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/</guid>
-<source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
-<category>threat_research_primary</category>
-</item>
-<item>
-<title>CrowdStrike Secures AI Agents and the AWS Workloads Behind Them</title>
-<link>https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</link>
-<description><![CDATA[]]></description>
-<pubDate>Tue, 08 Dec 2026 22:29:17 +0000</pubDate>
-<guid isPermaLink="true">https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/</guid>
 <source url="https://www.crowdstrike.com/blog/feed/">CrowdStrike</source>
 <category>threat_research_primary</category>
 </item>
