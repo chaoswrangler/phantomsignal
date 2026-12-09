@@ -566,7 +566,6 @@ b.nm{font:inherit !important;font-weight:650 !important;letter-spacing:inherit !
 
 /* when pinned, the on-page bar joins the header bar: one solid block, no page showing between or above */
 @media (min-width:861px){
-  .onpage::before{content:"";position:absolute;left:-1px;right:-1px;bottom:100%;height:60px;background:#02060F;pointer-events:none}
   #hbar{box-shadow:none}
 }
 #hbar .hb-data em{font-style:normal;color:var(--t3)}
