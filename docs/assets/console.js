@@ -172,7 +172,7 @@
   function developments() {
     const ids = byId();
     return winTop().slice(0, 5).map((id) => ids[id]).filter(Boolean).map((i) => {
-      const k = i.kev, rem = i.remediation || {}, prod = k ? `${k.vendor}${k.product && k.product !== k.vendor ? " " + k.product : ""}` : "";
+      const k = i.kev, rem = i.remediation || {}, prod = k ? ((k.product || "").toLowerCase().startsWith((k.vendor || "").toLowerCase()) ? k.product : `${k.vendor}${k.product ? " " + k.product : ""}`) : "";
       const exploited = !!k || urgent(i);
       let head = i.title;
       if (k && rem.state === "mitigation_only") head = `Apply and verify the mitigation for ${prod} (${k.cve})`;
@@ -196,15 +196,44 @@
     [i, ...(i.evidence || [])].forEach((x) => { const e = seen.get(x.source); if (e) e.n += 1; else seen.set(x.source, { x, n: 1 }); });
     return [...seen.values()].map(({ x, n }) => `<a href="${esc(safe(x.link))}" ${ext}>${esc(x.source)}</a>${n > 1 ? ` <span class="dim">(${n} articles)</span>` : ""}`).join(" · ");
   }
+  // Bold the names a reader scans for: companies, products, agencies, actors and CVE IDs.
+  // Terms come from the data itself (KEV entries, named actors, bench vendors, deal parties) plus a short fixed list.
+  let NAME_RE = null;
+  function nameRe() {
+    if (NAME_RE) return NAME_RE;
+    const T = new Set(["CISA", "KEV", "F5", "OWA", "IIS", "FBI", "NSA", "NCSC", "Microsoft", "Google", "AWS", "Amazon", "Apple", "Cisco", "Fortinet", "Palo Alto Networks",
+      "CrowdStrike", "SentinelOne", "Okta", "Cloudflare", "Zscaler", "Wiz", "Akamai", "Check Point", "Proofpoint", "Rapid7", "CyberArk", "Ivanti",
+      "Citrix", "VMware", "Broadcom", "Oracle", "SAP", "Atlassian", "GitHub", "OpenAI", "Anthropic", "Mandiant", "Splunk", "Exchange Server", "Microsoft Sentinel",
+      "Microsoft Defender", "Entra ID", "Azure", "Drupal", "WordPress", "Acronis", "Mitel", "Danfoss", "Ping Identity"]);
+    const add = (t) => { t = (t || "").trim(); if (t.length >= 3 && !/^(the|and|for|with|backup|server|series|manager|management)$/i.test(t)) T.add(t); };
+    (S.kev_recent || []).forEach((k) => {
+      add(k.vendor); add(`${k.vendor} ${k.product}`);
+      const p = (k.product || "").replace(/^Microsoft /, "");
+      if (/\s/.test(p) || /[A-Z].*[A-Z]/.test(p.slice(1))) add(p);
+      add(p.replace(/ \([A-Z]+\)$/, ""));
+    });
+    (S.items || []).forEach((i) => (i.actors || []).forEach(add));
+    if (M) {
+      (M.stories || []).forEach((x) => { add(x.acquirer); add(x.target); });
+      ((M.compete || {}).bench || []).forEach((b) => add(b.name));
+    }
+    const terms = [...T].sort((a, b) => b.length - a.length)
+      .map((t) => esc(t).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    NAME_RE = new RegExp(`(?<![\\w-])(${terms.join("|")}|CVE-\\d{4}-\\d{4,7})(?![\\w-])`, "g");
+    return NAME_RE;
+  }
+  const emph = (escaped) => String(escaped).replace(nameRe(), "<b class=\"nm\">$1</b>");
+  const esb = (t) => emph(esc(t));
+
   function devCards(devs) {
     return devs.length ? `<div class="devs">${devs.map((d, n) => `<article class="dev ${d.exploited ? "hot" : ""}">
       <div class="dn">${String(n + 1).padStart(2, "0")}</div><div>
       <h4><a href="${esc(safe(d.i.link))}" ${ext}>${esc(d.head)}</a></h4>
-      <dl><dt>What changed</dt><dd>${esc(d.changed)}</dd>
-      ${d.who ? `<dt>Who should act</dt><dd>${esc(d.who)}</dd>` : ""}
-      ${d.action ? `<dt>Action</dt><dd>${d.remLabel ? `<span class="tag ${d.exploited ? "hot" : "cy"}">${esc(d.remLabel)}</span> ` : ""}${esc(d.action)}</dd>` : ""}
-      ${d.exploit ? `<dt>Exploitation</dt><dd>${esc(d.exploit)}</dd>` : `<dt>Category</dt><dd>${esc(d.category)}</dd>`}
-      ${d.context.length ? `<dt>Context</dt><dd>${esc(d.context.join("; "))}</dd>` : ""}
+      <dl><dt>What changed</dt><dd>${esb(d.changed)}</dd>
+      ${d.who ? `<dt>Who should act</dt><dd>${esb(d.who)}</dd>` : ""}
+      ${d.action ? `<dt>Action</dt><dd>${d.remLabel ? `<span class="tag ${d.exploited ? "hot" : "cy"}">${esc(d.remLabel)}</span> ` : ""}${esb(d.action)}</dd>` : ""}
+      ${d.exploit ? `<dt>Exploitation</dt><dd>${esb(d.exploit)}</dd>` : `<dt>Category</dt><dd>${esc(d.category)}</dd>`}
+      ${d.context.length ? `<dt>Context</dt><dd>${esb(d.context.join("; "))}</dd>` : ""}
       <dt>Evidence</dt><dd class="evd">${evidenceLinks(d.i)}</dd></dl>
       </div></article>`).join("")}</div>` : `<div class="empty">No distinct developments in the last ${winLabel()}.</div>`;
   }
@@ -236,7 +265,7 @@
   function ctiBrief() { return developments().map((d) => ({ stat: d.i.kev ? "KEV" : d.exploited ? "Exploited" : "New", sl: d.remLabel || d.i.threat.label, h: d.head, b: `${d.changed}${d.who ? ` Who: ${d.who}.` : ""}`, sw: d.action || d.exploit || "", swl: d.action ? "ACTION" : "EXPLOITATION" })); }
   function briefRows(rows) {
     return `<div class="brief">${rows.map((r) => `<div class="brow"><div><div class="stat">${esc(r.stat)}</div><div class="sl">${esc(r.sl)}</div></div>
-      <div><h4>${esc(r.h)}</h4><p>${esc(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
+      <div><h4>${esc(r.h)}</h4><p>${esb(r.b)}</p>${r.sw ? `<div class="sw"><b>${esc(r.swl || "NOTE")}</b>${esc(r.sw)}</div>` : ""}</div></div>`).join("")}</div>`;
   }
   const briefText = (rows, title) => `${title}\n\n` + rows.map((r) => `• ${r.h} — ${r.stat} ${r.sl}. ${r.b}${r.sw ? ` ${(r.swl || "Note").charAt(0) + (r.swl || "Note").slice(1).toLowerCase()}: ${r.sw}` : ""}`).join("\n");
 
@@ -426,21 +455,58 @@
     KEV.filter((k) => remOf(k.cve) === "mitigation_only" && (k.due || "") >= cutDay).slice(0, 1).forEach((k) => watch.push({ when: "Open", text: `A vendor fix for ${short(k)} (${k.cve})` }));
     if (actors[0]) { const d = driftOf(actors[0]); watch.push({ when: "Ongoing", text: `${actors[0]}'s next victims${d && d.new_industries.length ? ", and whether it keeps moving into new sectors" : ""}` }); }
     if (bigDeal && bigDeal.target) watch.push({ when: "Next", text: `How ${bigDeal.target} customers and partners react to the ${bigDeal.acquirer} deal` });
-    return { bottom, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
+    // ---------------- The 30-second read: four lines, one idea each
+    const pitch = [];
+    if (kev.length) pitch.push({ label: "Exploitation", text: `${Nw(kev.length)} newly exploited ${kev.length === 1 ? "flaw" : "flaws"} on CISA's KEV list ${per.now}${delta}${surfaces[0] ? `, mostly hitting ${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}` : ""}.${mitK.length ? ` ${Nw(mitK.length)} ${mitK.length === 1 ? "has" : "have"} no patch yet (${names(mitK.slice(0, 2))}${mitK.length > 2 ? " and others" : ""}).` : ""}` });
+    else pitch.push({ label: "Exploitation", text: `No newly confirmed exploitation ${per.now}.${allOpen.length ? ` ${Nw(allOpen.length)} earlier KEV ${allOpen.length === 1 ? "deadline is" : "deadlines are"} still open, the next on ${fmtDay(allOpen[0].due)}.` : ""}` });
+    if (actors.length) {
+      const lead = actors.find((a) => { const d = driftOf(a); return d && (d.new_industries.length || d.new_products.length); }) || actors[0];
+      const d = driftOf(lead), pr = persistOf(lead);
+      const ind = d ? d.new_industries.map((k) => indLabel(k).toLowerCase().replace(/ & industrial$/, "")) : [];
+      const prod = d ? d.new_products : [];
+      const other = actors.filter((a) => a !== lead).map((a) => ({ a, d: driftOf(a) })).find((o) => o.d && o.d.new_products.length);
+      pitch.push({ label: "Threat actors", text: `${lead} is ${ind.length ? `branching into ${listJoin(ind.slice(0, 3))}` : prod.length ? `going after ${listJoin(prod.slice(0, 2))}` : "the most-reported actor"}${pr ? `, ${nw(pr.weeks_observed)} weeks running in the news` : ""}.${other ? ` ${other.a} is turning up against ${listJoin(other.d.new_products.slice(0, 2))} targets.` : ""}` });
+    }
+    if (shift && aiRounds) pitch.push({ label: "Market", text: `Money and competitors are both moving toward AI security${bigDeal && bigDeal.acquirer && bigDeal.target ? `; ${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}` : ""}.` });
+    else if (bigDeal && bigDeal.amount_musd >= 300) pitch.push({ label: "Market", text: `The biggest move: ${dealName(bigDeal)} for ${money(bigDeal.amount_musd)}.` });
+    if (nextUp.length || surfaces[0]) {
+      const h = surfaces[0] ? surfaces[0].sf.hunt.charAt(0).toLowerCase() + surfaces[0].sf.hunt.slice(1) : "";
+      pitch.push({ label: "Act now", text: `${nextUp.length ? `${upcoming.length ? "Patch or mitigate" : "Still due"} ${short(nextUp[0])} by ${fmtDay(nextUp[0].due)}${nextUp[1] ? ` and ${short(nextUp[1])} by ${fmtDay(nextUp[1].due)}` : ""}` : ""}${nextUp.length && h ? ", then " : ""}${h ? h : ""}.`.replace(/^./, (c) => c.toUpperCase()) });
+    }
+    return { pitch, bottom, reads: reads.slice(0, 6), imp: [{ who: "Security operations", items: ops.slice(0, 4) }, { who: "Risk and leadership", items: risk.slice(0, 3) }, { who: "Business and GTM", items: biz.slice(0, 3) }].filter((x) => x.items.length), watch: watch.slice(0, 4) };
   }
   const stripB = (t) => t.replace(/<\/?b>/g, "");
   const safeB = (t) => esc(t).replace(/&lt;(\/?)b&gt;/g, "<$1b>");
+  function pitchHtml(x) {
+    return `<div class="panel exec pitch"><ul class="pitchl">${x.pitch.map((p) => `<li><b>${esc(p.label)}</b><span>${esb(p.text)}</span></li>`).join("")}</ul></div>`;
+  }
   function execHtml(x) {
-    return `<div class="panel exec"><div class="ptitle"><span class="pill">Executive summary</span>Last ${esc(winLabel())}<small><button class="btn copy" id="copy-exec">Copy summary</button></small></div>
-      <ul class="exhead">${x.bottom.map((b) => `<li>${safeB(b)}</li>`).join("")}</ul>
+    return `<div class="panel exec">
       <h5>Key reads</h5>
-      <div class="reads">${x.reads.map((r) => `<div class="read" data-act="${esc(r.act)}" role="button" tabindex="0" aria-label="${esc(r.tag)}: open details"><span class="rtag">${esc(r.tag)}</span><b>${esc(r.claim)}</b><p>${esc(r.detail)}</p><i class="go-arrow" aria-hidden="true">→</i></div>`).join("")}</div>
+      <div class="reads">${x.reads.map((r) => `<div class="read" data-act="${esc(r.act)}" role="button" tabindex="0" aria-label="${esc(r.tag)}: open details"><span class="rtag">${esc(r.tag)}</span><b>${esc(r.claim)}</b><p>${esb(r.detail)}</p><i class="go-arrow" aria-hidden="true">→</i></div>`).join("")}</div>
       <div class="exbottom">
-        <div class="eximp">${x.imp.map((g) => `<div class="excol"><h5>${esc(g.who)}</h5><ul>${g.items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>`).join("")}</div>
-        ${x.watch.length ? `<div class="exwatch"><h5>Watch next</h5>${x.watch.map((w) => `<div class="wrow"><span class="when">${esc(w.when)}</span><span>${esc(w.text)}</span></div>`).join("")}</div>` : ""}
+        <div class="eximp">${x.imp.map((g) => `<div class="excol"><h5>${esc(g.who)}</h5><ul>${g.items.map((t) => `<li>${esb(t)}</li>`).join("")}</ul></div>`).join("")}</div>
+        ${x.watch.length ? `<div class="exwatch"><h5>Watch next</h5>${x.watch.map((w) => `<div class="wrow"><span class="when">${esc(w.when)}</span><span>${esb(w.text)}</span></div>`).join("")}</div>` : ""}
       </div></div>`;
   }
-  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nBOTTOM LINE\n${x.bottom.map((b) => `• ${stripB(b)}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
+  const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
+
+  // Brief sections: numbered header, one-line description, actions, then the content, with clear space between.
+  const BSECS = [["summary", "Executive summary"], ["analysis", "Analysis"], ["glance", "At a glance"], ["developments", "Key developments"], ["watch", "Ongoing watch"]];
+  function bsec(id, n, title, desc, actions, body) {
+    return `<section class="bsec" id="sec-${id}" aria-labelledby="h-${id}"><header class="bsh"><span class="bnum">${n}</span><div class="bst"><h2 id="h-${id}">${title}</h2><p>${desc}</p></div>${actions ? `<div class="bact">${actions}</div>` : ""}</header>${body}</section>`;
+  }
+  function onPage(secs) {
+    return `<nav class="onpage" aria-label="On this page"><span>On this page</span>${secs.map(([id, t], k) => `<button data-jump="sec-${id}"><i>${String(k + 1).padStart(2, "0")}</i>${t}</button>`).join("")}</nav>`;
+  }
+  function wireOnPage(root) {
+    const btns = $$("[data-jump]", root);
+    btns.forEach((b) => b.onclick = () => { const el = document.getElementById(b.dataset.jump); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 64, behavior: "smooth" }); });
+    const secs = btns.map((b) => document.getElementById(b.dataset.jump)).filter(Boolean);
+    const mark = () => { let cur = secs[0]; secs.forEach((el) => { if (el.getBoundingClientRect().top < 140) cur = el; }); btns.forEach((b) => b.classList.toggle("on", cur && b.dataset.jump === cur.id)); };
+    window.removeEventListener("scroll", window.__psMark || (() => {})); window.__psMark = mark;
+    window.addEventListener("scroll", mark, { passive: true }); mark();
+  }
 
   function viewBrief() {
     const items = winItems();
@@ -455,20 +521,27 @@
     $("#v-brief").innerHTML = head("01", "Brief", "Signal Brief",
       "Threat signal, not threat noise. Distinct developments from public sources, ranked, with the articles behind each one as evidence.",
       `<span>Window: last ${winLabel()}</span>${freshness()}`) + `
+      ${onPage(BSECS.filter(([id]) => id !== "watch" || watch.length))}
       <div class="wrap">
-        ${execHtml(ex)}
-        <div class="tiles" style="margin-bottom:26px">
+        ${bsec("summary", "01", "Executive summary", `The 30-second read on the threat landscape over the last ${esc(winLabel())}, and what to do about it.`,
+          `<button class="btn copy" id="copy-exec">Copy summary</button>`, pitchHtml(ex))}
+        ${bsec("analysis", "02", "Analysis", "The evidence behind the summary, what it means for each team, and what to watch next. Click a card for the detail.", "", execHtml(ex))}
+        ${bsec("glance", "03", "At a glance", "Counts for the window. Click any tile for the detail behind it.", "",
+          `<div class="tiles">
           ${tile("pulse", "Signals", items.length, `deduplicated · last ${winLabel()}`, "", "feed")}
           ${tile("alert", "Exploited", hot, `actively exploited or zero-day${kevN ? ` · ${kevN} on CISA KEV` : ""}`, hot ? "down" : "", "feed-hot")}
           ${tile("layers", "Themes", tcount, `with coverage in the last ${winLabel()}`, "", "themes")}
           ${tile("spark", "Newly seen CVEs", novel, "first seen by our feeds", "", "drawer-newcves")}
           ${mk ? tile("dollar", "Security M&A", money(mk.deal_value), `${plural(mk.deals, "deal")} disclosed · last ${winLabel()}`, "", "market-deals") : ""}
-        </div>
-        <div class="panel"><div class="ptitle"><span class="pill">${state.win === 1 ? "Last 24 hours" : state.win === 7 ? "Last 7 days" : "Last 30 days"}</span>Key developments<small><button class="btn copy" id="copy-brief">Copy talking points</button></small></div>${devCards(devs)}</div>
-        ${watch.length ? `<div class="panel"><div class="ptitle"><span class="pill">Ongoing watch</span>Longer-running activity</div>${briefRows(watch)}</div>` : ""}
+        </div>`)}
+        ${bsec("developments", "04", "Key developments", "Ranked by confirmed exploitation and source authority. One entry per event, with the articles behind it as evidence.",
+          `<button class="btn copy" id="copy-brief">Copy talking points</button>`, `<div class="panel">${devCards(devs)}</div>`)}
+        ${watch.length ? bsec("watch", "05", "Ongoing watch", "Longer-running activity: the biggest coverage clusters, CVEs new to our feeds, and actors that keep coming back.", "",
+          `<div class="panel">${briefRows(watch)}</div>`) : ""}
       </div>`;
     $("#copy-brief").onclick = () => copy(devScript(devs));
     $("#copy-exec").onclick = () => copy(execText(ex));
+    wireOnPage($("#v-brief"));
   }
   function freshness() {
     const ok = new Date(S.generated_at), built = new Date(S.built_at || S.generated_at);
@@ -513,7 +586,7 @@
       const live = g.items.some((x) => x.live);
       const first = g.items.map((x) => x.first_prioritized).sort()[0];
       const last = g.items.map((x) => x.last_prioritized).sort().pop();
-      const prod = g.kev ? `${g.kev.vendor || ""}${g.kev.product && g.kev.product !== g.kev.vendor ? " " + g.kev.product : ""}`.trim() : "";
+      const prod = g.kev ? ((g.kev.product || "").toLowerCase().startsWith((g.kev.vendor || "").toLowerCase()) ? g.kev.product : `${g.kev.vendor || ""}${g.kev.product ? " " + g.kev.product : ""}`.trim()) : "";
       let status, cls2;
       if (g.due != null && g.due < 0) { status = `${-g.due}d overdue`; cls2 = "over"; }
       else if (g.due != null && g.due <= 2) { status = g.due === 0 ? "Due today" : `Due in ${g.due}d`; cls2 = "soon"; }
@@ -820,7 +893,7 @@
     const a = m.answers;
     return `<div class="mv"><div class="mvh"><time>${esc(fmtTime(m.date, { month: "short", day: "numeric" }))}</time>${moveTags(m)}${m.amount ? `<span class="mono" style="color:var(--ink);font-size:12px">${esc(m.amount)}</span>` : ""}</div>
       <a href="${esc(safe(m.first_party_link || m.link))}" ${ext}>${esc(m.headline)}</a><span class="mono" style="color:var(--t3);font-size:12px"> · ${esc(m.first_party_source || m.source || "")}</span>
-      ${a ? `<dl class="qa">${QA.map(([k, l]) => `<div><dt>${l}</dt><dd class="${a[k] ? "" : "ns"}">${esc(a[k] || "Not stated in the source.")}</dd></div>`).join("")}</dl>` : ""}
+      ${a ? `<dl class="qa">${QA.map(([k, l]) => `<div><dt>${l}</dt><dd class="${a[k] ? "" : "ns"}">${a[k] ? esb(a[k]) : "Not stated in the source."}</dd></div>`).join("")}</dl>` : ""}
       ${(m.followups || []).length ? `<div class="fu">${m.followups.map((f) => `<a href="${esc(safe(f.link))}" ${ext}>${esc(f.label)}</a><time>${esc(fmtTime(f.date, { month: "short", day: "numeric" }))}</time>`).join("")}</div>` : ""}
       <p class="take"><b>${LENS_LABEL[lens].toUpperCase()}</b>${esc((m.lens || {})[lens] || (m.lens || {}).seller || "")}</p></div>`;
   }
@@ -1102,7 +1175,7 @@ td.n{text-align:right;white-space:nowrap}a{color:#2B4F9E;text-decoration:none}
 <div class="wrap">
 <header><div class="brand">PHANTOMSIGNAL</div><div class="sub">Snapshot of the last ${e(winLabel())} · captured ${e(now)} ET · data updated ${e(fmtTime(S.generated_at, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET · chaoswrangler.github.io/phantomsignal</div></header>
 <div class="kpis">${kpi(items.length, "CTI signals")}${kpi(items.filter(urgent).length, "exploited / zero-day")}${kpi(items.filter((i) => i.kev).length, "on CISA KEV")}${mk ? kpi(money(mk.deal_value), `M&A disclosed (${mk.deals})`) + kpi(money(mk.raised), `raised (${mk.rounds} rounds)`) + kpi(mk.earnings, "earnings stories") : ""}</div>
-${(() => { const x = execSummary(); return `<h2>Executive summary</h2><ul style="font-size:11.5pt;line-height:1.5">${x.bottom.map((b) => `<li>${e(b.replace(/<\/?b>/g, "")).replace(/^/, "")}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
+${(() => { const x = execSummary(); return `<h2>Executive summary</h2><p style="color:#5b6b85;margin:0 0 6px">The 30-second read</p><ul style="font-size:11.5pt;line-height:1.5">${x.pitch.map((p) => `<li><b>${e(p.label)}:</b> ${e(p.text)}</li>`).join("")}</ul><h3 style="font-size:10.5pt;margin:12px 0 4px">Key reads</h3><table style="width:100%;border-collapse:collapse">${x.reads.map((r, n) => `<tr style="background:${n % 2 ? "#f3f6fb" : "#fff"}"><td style="width:22%;padding:6px 8px;font-size:9pt;text-transform:uppercase;letter-spacing:.06em;color:#2B4F9E;vertical-align:top">${e(r.tag)}</td><td style="padding:6px 8px"><b>${e(r.claim)}.</b> ${e(r.detail)}</td></tr>`).join("")}</table>${x.imp.map((g) => `<h3 style="font-size:10.5pt;margin:12px 0 4px">${e(g.who)}</h3><ul>${g.items.map((t) => `<li>${e(t)}</li>`).join("")}</ul>`).join("")}${x.watch.length ? `<h3 style="font-size:10.5pt;margin:12px 0 4px">Watch next</h3><ul>${x.watch.map((w) => `<li><b>${e(w.when)}:</b> ${e(w.text)}</li>`).join("")}</ul>` : ""}`; })()}
 <h2>Key developments</h2>${developments().map((dv, n) => `<div class="row"><div><div class="s">${n + 1}</div><div class="sl">${e(dv.remLabel || dv.i.threat.label)}</div></div><div><h3>${e(dv.head)}</h3><p><b>What changed:</b> ${e(dv.changed)}</p>${dv.who ? `<p><b>Who should act:</b> ${e(dv.who)}</p>` : ""}${dv.action ? `<p><b>Action:</b> ${e(dv.action)}</p>` : ""}${dv.exploit ? `<p><b>Exploitation:</b> ${e(dv.exploit)}</p>` : `<p><b>Category:</b> ${e(dv.category)}</p>`}<div class="sw"><b>EVIDENCE</b>${[dv.i, ...(dv.i.evidence || [])].map((x) => `<a href="${e(safe(x.link))}">${e(x.source)}</a>`).join(" · ")}</div></div></div>`).join("") || "<p>No distinct developments in this window.</p>"}
 ${watchRows().length ? `<h2>Ongoing watch</h2>${watchRows().map((r) => `<div class="row"><div><div class="s">${e(r.stat)}</div><div class="sl">${e(r.sl)}</div></div><div><h3>${e(r.h)}</h3><p>${e(r.b)}</p>${r.sw ? `<div class="sw">${e(r.sw)}</div>` : ""}</div></div>`).join("")}` : ""}
 <h2>Top ${top.length} signals</h2><table><thead><tr><th>#</th><th>Signal</th><th>Source</th><th>Date</th></tr></thead><tbody>
@@ -1139,6 +1212,10 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
     const v = views[key] ? key : "brief";
     $$(".view").forEach((el) => el.classList.toggle("on", el.id === `v-${v}`));
     $$(".rail nav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#/${v}`));
+    const cur = $(`.rail nav a[href="#/${v}"]`), mv = $("#mb-view");
+    if (mv && cur) mv.innerHTML = `<i>${esc(cur.querySelector("span").textContent)}</i>${esc(cur.textContent.replace(cur.querySelector("span").textContent, "").trim())}`;
+    document.body.classList.remove("menu-open");
+    if (v !== "brief" && window.__psMark) { window.removeEventListener("scroll", window.__psMark); window.__psMark = null; }
     views[v]();
     window.scrollTo({ top: 0 });
   }
@@ -1152,6 +1229,33 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
     let saved = null; try { saved = +localStorage.getItem("ps-win"); } catch (e) { /* storage unavailable */ }
     state.win = (S.windows && S.windows[saved]) ? saved : (S.default_window || 7);
     frame(); palette();
+    // Phones: a compact bar with the current view and a Menu button; the view list opens as a vertical panel.
+    const mbar = document.createElement("div");
+    mbar.id = "mbar";
+    mbar.innerHTML = `<span class="mb-view" id="mb-view"></span><button type="button" id="mb-btn" aria-expanded="false" aria-controls="rail-nav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>`;
+    document.body.prepend(mbar);
+    const setMenu = (open) => { document.body.classList.toggle("menu-open", open); $("#mb-btn").setAttribute("aria-expanded", String(open)); };
+    $("#mb-btn").onclick = () => setMenu(!document.body.classList.contains("menu-open"));
+    $$(".rail nav a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+    // Search and Snapshot live in the header strip on desktop; on phones they sit at the bottom of the menu.
+    const tools = document.createElement("div");
+    tools.className = "mtools";
+    tools.innerHTML = `<button type="button" data-t="search">Search</button><button type="button" data-t="snap">Snapshot &amp; export</button>`;
+    $(".rail").appendChild(tools);
+    $$("button", tools).forEach((b) => b.onclick = (e) => {
+      e.stopPropagation(); setMenu(false);
+      if (b.dataset.t === "search") $("#open-pal").click();
+      else { $("#snap-menu").classList.add("on"); $("#snap-btn").setAttribute("aria-expanded", "true"); }
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
+    document.addEventListener("click", (e) => { if (document.body.classList.contains("menu-open") && !e.target.closest(".rail, #mbar")) setMenu(false); });
+    const top = document.createElement("button");
+    top.id = "totop"; top.type = "button"; top.setAttribute("aria-label", "Back to top of page");
+    top.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg><span>Top</span>`;
+    top.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    document.body.appendChild(top);
+    const showTop = () => top.classList.toggle("on", window.scrollY > 600);
+    window.addEventListener("scroll", showTop, { passive: true }); showTop();
     window.addEventListener("hashchange", route);
     route();
     try { spectre(); } catch (e) { /* decorative only */ }
