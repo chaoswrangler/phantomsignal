@@ -59,6 +59,11 @@ STORY_TYPES = {
         r"\bmerger\b", r"\bmerg(e|es|ing) with\b", r"\btakeover (bid|offer|deal)\b", r"\btake[- ]private\b", r"\bsnaps up\b",
         r"\bscoops up\b", r"\bagrees? to (acquire|buy)\b", r"\bdeal to (acquire|buy)\b",
     ]),
+    "market_stat": ("Market data", 2.0, [
+        r"\b(startups|start-ups|companies|firms|vendors|unicorns)\b.{0,40}\b(raise[sd]?|raising|drew|attract\w*|secured|pulled in)\b",
+        r"\b(raised|funding|investment|vc)\b.{0,50}\b(in 20\d\d|this year|year-to-date|so far this year|in q[1-4]|in (january|february|march|april|may|june|july|august|september|october|november|december))\b",
+        r"\bstartup funding\b", r"\bfunding (report|totals?|hits|reached|data)\b", r"\b(venture|vc) (investment|funding) in\b",
+    ]),
     "incident": ("Cyber incident (SEC)", 4.5, [
         r"\bmaterial cybersecurity incident\b", r"\bItem 1\.05\b",
         r"\b(discloses?|reports?|reveals?)\b.{0,40}\b(cyber ?attack|cybersecurity incident|ransomware attack|breach)\b.{0,30}\b(SEC|8-K|filing)\b",
@@ -103,7 +108,7 @@ STORY_TYPES = {
     "filing": ("SEC filing", 1.0, [r"^8-K\b"]),
 }
 # Priority when several types match: first wins.
-TYPE_PRIORITY = ["incident", "acquisition", "ipo", "earnings", "funding", "layoffs", "people", "stock", "product", "partnership", "filing"]
+TYPE_PRIORITY = ["incident", "acquisition", "ipo", "earnings", "market_stat", "funding", "layoffs", "people", "stock", "product", "partnership", "filing"]
 
 THEMES = {
     "ai": ("AI & agent security", [r"\bai agents?\b", r"\bagentic\b", r"\bllm\b", r"\bai security\b", r"\bprompt injection\b",
@@ -472,14 +477,14 @@ def classify(item, matchers):
         for m in MONEY_RE.finditer(seg):
             val = money_to_musd(m.group(1), m.group(2))
             after = seg[m.end(): m.end() + 14].lower()
-            before = seg[max(0, m.start() - 16): m.start()].lower()
-            if "valuation" in after or "valued at" in before or "valuation of" in before or "valuing" in before:
+            before = seg[max(0, m.start() - 32): m.start()].lower()
+            if "valuation" in after or re.search(r"valuation|valued|valuing|worth", before[-24:]):
                 valuation = valuation or val
             elif stype == "earnings" or re.search(r"\b(arr|revenue|rpo|sales|total funding|to date|series [a-h] in)\b", before + after):
                 continue
             elif amount is None:
                 amount = val
-    if stype not in ("acquisition", "funding", "ipo"):
+    if stype not in ("acquisition", "funding", "ipo", "market_stat"):
         amount = None  # money in other story types is context, not a deal value
 
     acquirer = target = None
@@ -570,6 +575,13 @@ def is_relevant(item, info):
     if any(re.search(n, t) for n in noise):
         return False
     secure_words = r"secur|cyber|identity|zero trust|threat|soc\b|firewall|siem|xdr|edr|fraud|privacy|encryption|ai agent|agentic"
+    if info["type"] in ("funding", "market_stat"):
+        if re.search(r"\bin (orders|contracts|revenue|sales|bookings)\b", t):
+            return False  # "secures $600M in orders" is not a funding round
+        if info["type"] == "market_stat" and not re.search(secure_words, t):
+            return False  # general startup-funding statistics
+        if info["type"] == "funding" and not (re.search(secure_words, t) or info["companies"]):
+            return False
     if not (info["companies"] or re.search(secure_words, t + " " + item.get("summary", "").lower())):
         return False
     return True
@@ -596,9 +608,33 @@ def story_key(info, item):
         return f"earn:{slug(info['primary'])}:{d.strftime('%Y')}-{(d.timetuple().tm_yday // 10):03d}"
     if info["type"] == "incident" and info["primary"]:
         return f"inc:{slug(info['primary'])}"
-    if info["type"] == "funding" and info["primary"]:
-        return f"fund:{slug(info['primary'])}:{fmt_musd(info['amount_musd']) or ''}"
+    if info["type"] == "funding":
+        subj = funding_subject(item["title"], info.get("primary"))
+        if subj:
+            d = parse_dt(item.get("published")) or NOW
+            return f"fund:{subj}:{d.strftime('%Y')}-{(d.timetuple().tm_yday // 21):02d}"
+    if info["type"] == "market_stat" and info.get("amount_musd"):
+        return f"stat:{round(info['amount_musd'])}"
     return None
+
+
+GENERIC_FIRST = {"israeli", "us", "u.s.", "uk", "european", "french", "german", "indian", "chinese", "cybersecurity", "cyber", "security",
+                 "ai", "startup", "start-up", "unicorn", "the", "a", "an", "new", "stealth"}
+
+
+def funding_subject(title, primary=None):
+    """One short, stable name for the company a funding story is about: its first distinctive word."""
+    name = primary
+    if not name:
+        # the capitalized name right before the money verb ("...startup Formal raises", "Method Security Funding:")
+        m = re.search(r"((?:[A-Z][\w.&-]*\s+){0,2}[A-Z][\w.&-]*)[’']?s?\s+(?i:raises|raised|secures|secured|lands|landed|closes|closed|bags|nabs|"
+                      r"gets|hits|reaches|funding|valuation|series [a-h]|seed round|emerges)\b", title)
+        if m:
+            name = m.group(1)
+    if not name:
+        return None
+    words = [w for w in re.findall(r"[a-z0-9]+", name.lower()) if w not in GENERIC_FIRST]
+    return words[0] if words else None
 
 
 def build_stories(items, matchers):
@@ -613,7 +649,12 @@ def build_stories(items, matchers):
         if target is None and not key:
             tk = tokens(it["title"])
             for s in stories:
-                if s["type"] == info["type"] and len(tk & s["_tok"]) / max(1, len(tk | s["_tok"])) >= 0.5:
+                if s["type"] != info["type"]:
+                    continue
+                j = len(tk & s["_tok"]) / max(1, len(tk | s["_tok"]))
+                same_fig = info.get("amount_musd") and s.get("amount_musd") and abs(info["amount_musd"] - s["amount_musd"]) <= 0.03 * s["amount_musd"]
+                shared = {w for w in tk & s["_tok"] if not w.startswith("$") and not re.match(r"^\d", w)}
+                if j >= 0.5 or (same_fig and (j >= 0.2 or shared)):
                     target = s
                     break
         if target is None:
@@ -668,6 +709,86 @@ def build_stories(items, matchers):
 # Ledger: keeps stories after the RSS feeds roll them off
 # ---------------------------------------------------------------------------
 
+def lower_label(t):
+    return " ".join(w if sum(c.isupper() for c in w) >= 2 else w.lower() for w in t.split())
+
+
+def consolidate(book):
+    """Merge stored stories that describe one event (earlier runs keyed them differently) and drop ones
+    today's rules reject. Keeps the earliest story, pools sources, and repairs amounts read from valuations."""
+    stat_re = [re.compile(p, re.I) for p in STORY_TYPES["market_stat"][2]]
+    secure_words = r"secur|cyber|identity|zero trust|threat|soc\b|firewall|siem|xdr|edr|fraud|privacy|encryption|ai agent|agentic"
+    for k, v in list(book.items()):
+        h = v.get("headline", "")
+        if v.get("type") == "funding" and any(r.search(h) for r in stat_re):
+            v["type"], v["type_label"] = "market_stat", STORY_TYPES["market_stat"][0]
+        if v.get("type") in ("funding", "market_stat"):
+            if re.search(r"\bin (orders|contracts|revenue|sales|bookings)\b", h, re.I) or \
+               (v["type"] == "market_stat" and not re.search(secure_words, h, re.I)) or \
+               (v["type"] == "funding" and not re.search(secure_words, h + " " + " ".join(v.get("themes") or []), re.I) and not v.get("companies")):
+                del book[k]
+    def ckey(v):
+        d = parse_dt(v.get("first_seen")) or NOW
+        if v.get("type") == "funding":
+            sj = funding_subject(v.get("headline", ""), v.get("primary"))
+            return f"fund:{sj}:{d.strftime('%Y')}-{(d.timetuple().tm_yday // 21):02d}" if sj else None
+        if v.get("type") == "market_stat" and v.get("amount_musd"):
+            return f"stat:{round(v['amount_musd'])}"
+        return v.get("key")
+    # stories with a clear key first, so key-less ones can then join them
+    groups, order = {}, sorted(book.values(), key=lambda v: (ckey(v) is None, v.get("first_seen") or ""))
+    for v in order:
+        k = ckey(v)
+        if not k:
+            tk = tokens(v.get("headline", ""))
+            for gk, g in list(groups.items()):
+              for b in g:
+                if b.get("type") != v.get("type") or abs(((parse_dt(b.get("first_seen")) or NOW) - (parse_dt(v.get("first_seen")) or NOW)).days) > 10:
+                    continue
+                bt = tokens(b.get("headline", ""))
+                j = len(tk & bt) / max(1, len(tk | bt))
+                same_fig = v.get("amount_musd") and b.get("amount_musd") and abs(v["amount_musd"] - b["amount_musd"]) <= 0.03 * b["amount_musd"]
+                near = abs(((parse_dt(b.get("first_seen")) or NOW) - (parse_dt(v.get("first_seen")) or NOW)).days) <= 3
+                shared = {w for w in tk & bt if not w.startswith("$") and not re.match(r"^\d", w)}
+                if j >= 0.5 or (same_fig and (j >= 0.2 or (near and shared))):
+                    k = gk
+                    break
+              if k:
+                  break
+        groups.setdefault(k or v["id"], []).append(v)
+    for g in groups.values():
+        if len(g) < 2:
+            continue
+        g.sort(key=lambda x: x.get("first_seen") or "")
+        base = g[0]
+        best = max(g, key=lambda x: (x.get("source_count") or 1, bool(funding_subject(x.get("headline", ""), x.get("primary")))))
+        best_headline, best_amount = best.get("headline"), best.get("amount_musd")
+        vals = [x.get("valuation_musd") for x in g if x.get("valuation_musd")]
+        amts = [x.get("amount_musd") for x in g if x.get("amount_musd") and not any(abs(x["amount_musd"] - vv) <= 0.02 * vv for vv in vals)]
+        links = set()
+        pooled = []
+        for x in sorted(g, key=lambda x: -(x.get("source_count") or 1)):
+            for src in x.get("sources", []):
+                if src.get("link") not in links:
+                    links.add(src.get("link")); pooled.append(src)
+        base["sources"] = sorted(pooled, key=lambda z: z.get("published") or "")[:10]
+        base["source_count"] = len({z.get("source") for z in base["sources"]})
+        if base.get("type") in ("funding", "market_stat"):
+            base["headline"] = best_headline or base.get("headline")
+            if amts:
+                base["amount_musd"] = Counter(amts).most_common(1)[0][0] if len(set(amts)) < len(amts) else best_amount if best_amount in amts else amts[0]
+            if vals and not base.get("valuation_musd"):
+                base["valuation_musd"] = vals[0]
+        for f in ("round", "primary", "valuation_musd", "move_pct", "growth_pct", "guidance", "vs_estimates", "acquirer", "target"):
+            if base.get(f) in (None, ""):
+                base[f] = next((x.get(f) for x in g if x.get(f) not in (None, "")), None)
+        base["companies"] = list(dict.fromkeys(sum((x.get("companies") or [] for x in g), [])))
+        base["themes"] = list(dict.fromkeys(sum((x.get("themes") or [] for x in g), [])))[:4]
+        for x in g[1:]:
+            book.pop(x["id"], None)
+    return book
+
+
 def merge_ledger(stories, state_path, keep_days):
     try:
         ledger = json.loads(state_path.read_text())
@@ -689,6 +810,7 @@ def merge_ledger(stories, state_path, keep_days):
     cutoff = NOW - timedelta(days=keep_days)
     for k in [k for k, v in book.items() if (parse_dt(v.get("first_seen")) or NOW) < cutoff]:
         del book[k]
+    consolidate(book)
     ledger["updated_at"] = NOW.isoformat()
     return ledger
 
@@ -758,7 +880,7 @@ def chyron(s):
 def on_screen(s, ctx):
     out = []
     if s.get("amount_musd"):
-        out.append({"label": "Deal value" if s["type"] == "acquisition" else "Raised", "value": fmt_musd(s["amount_musd"])})
+        out.append({"label": "Deal value" if s["type"] == "acquisition" else "Reported total" if s["type"] == "market_stat" else "Raised", "value": fmt_musd(s["amount_musd"])})
     if s.get("valuation_musd"):
         out.append({"label": "Valuation", "value": fmt_musd(s["valuation_musd"])})
     if s.get("round"):
@@ -798,7 +920,7 @@ def talking_points(s, ctx):
             pts.append(f"{s['primary']} raised {amt} at a {fmt_musd(s['valuation_musd'])} valuation.")
         same = ctx["funding_by_theme"].get(s["themes"][0] if s["themes"] else "", 0)
         if s["themes"] and same > 1:
-            pts.append(f"That makes {same} {THEMES[s['themes'][0]][0].lower()} rounds in the last {ctx['momentum_days']} days.")
+            pts.append(f"That makes {same} {lower_label(THEMES[s['themes'][0]][0])} rounds in the last {ctx['momentum_days']} days.")
     if t == "earnings":
         if s.get("growth_pct") is not None:
             pts.append(f"Revenue growth of {s['growth_pct']:g}% year over year.")

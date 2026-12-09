@@ -179,9 +179,9 @@
      the sourced action and evidence. Nothing is inferred beyond the sources: no exploitation evidence → say so. */
   const REM_LABEL = { patch_available: "Patch available", mitigation_only: "Mitigation only", vendor_managed: "Provider-managed",
     vendor_managed_or_mitigate: "Cloud service", unknown: "Fix status unknown" };
-  function developments() {
+  function developments(n = 5) {
     const ids = byId();
-    return winTop().slice(0, 5).map((id) => ids[id]).filter(Boolean).map((i) => {
+    return winTop().slice(0, n).map((id) => ids[id]).filter(Boolean).map((i) => {
       const k = i.kev, rem = i.remediation || {}, prod = k ? ((k.product || "").toLowerCase().startsWith((k.vendor || "").toLowerCase()) ? k.product : `${k.vendor}${k.product ? " " + k.product : ""}`) : "";
       const exploited = !!k || urgent(i);
       let head = i.title;
@@ -626,7 +626,7 @@
   const execText = (x) => `EXECUTIVE SUMMARY — PHANTOMSignal — last ${winLabel()} — ${fmtTime(S.generated_at, { month: "short", day: "numeric", year: "numeric" })}\n\nTHE 30-SECOND READ\n${x.pitch.map((p) => `• ${p.label}: ${p.text.replace(/⟦|⟧/g, "")}${(x.refs[p.rk] || []).length ? `\n  Sources: ${x.refs[p.rk].slice(0, 4).map((r) => `${r.source} ${r.link}`).join(" ; ")}` : ""}`).join("\n")}\n\nKEY READS\n${x.reads.map((r) => `• ${r.tag}: ${r.claim}. ${r.detail}`).join("\n")}\n\n${x.imp.map((g) => `${g.who.toUpperCase()}\n${g.items.map((t) => `• ${t}`).join("\n")}`).join("\n\n")}${x.watch.length ? `\n\nWATCH NEXT\n${x.watch.map((w) => `• ${w.when}: ${w.text}`).join("\n")}` : ""}\n`;
 
   // Brief sections: numbered header, one-line description, actions, then the content, with clear space between.
-  const BSECS = [["summary", "Executive summary"], ["analysis", "Analysis"], ["glance", "At a glance"], ["developments", "Key developments"], ["watch", "Ongoing watch"]];
+  const BSECS = [["summary", "Executive summary"], ["analysis", "Analysis"], ["glance", "At a glance"], ["priorities", "Priorities"], ["changes", "How priorities are changing"], ["watch", "Ongoing watch"]];
   function bsec(id, n, title, desc, actions, body) {
     return `<section class="bsec" id="sec-${id}" aria-labelledby="h-${id}"><header class="bsh"><span class="bnum">${n}</span><div class="bst"><h2 id="h-${id}">${title}</h2><p>${desc}</p></div>${actions ? `<div class="bact">${actions}</div>` : ""}</header>${body}</section>`;
   }
@@ -646,7 +646,7 @@
     const items = winItems();
     const hot = items.filter(urgent).length;
     const kevN = items.filter((i) => i.kev).length;
-    const devs = developments();
+    const devs = developments(10);
     const watch = watchRows();
     const mk = M ? mKpis() : null;
     const tcount = new Set(items.flatMap((i) => i.themes)).size;
@@ -668,9 +668,10 @@
           ${tile("spark", "Newly seen CVEs", novel, "first seen by our feeds", "", "drawer-newcves")}
           ${mk ? tile("dollar", "Security M&A", money(mk.deal_value), `${plural(mk.deals, "deal")} disclosed · last ${winLabel()}`, "", "market-deals") : ""}
         </div>`)}
-        ${bsec("developments", "04", "Key developments", "Ranked by confirmed exploitation and source authority. One entry per event, with the articles behind it as evidence.",
-          `<button class="btn copy" id="copy-brief">Copy talking points</button>`, `<div class="panel">${devCards(devs)}</div>`)}
-        ${watch.length ? bsec("watch", "05", "Ongoing watch", "Longer-running activity: the biggest coverage clusters, CVEs new to our feeds, and actors that keep coming back.", "",
+        ${bsec("priorities", "04", "Priorities", `The top ${devs.length || 10} developments to act on from the last ${esc(winLabel())}, ranked by confirmed exploitation and source authority. One entry per event, with the action to take and the articles behind it.`,
+          `<button class="btn copy" id="copy-brief">Copy talking points</button>`, devs.length ? `<div class="panel">${devCards(devs)}</div>` : `<div class="empty">No priority signals in the last ${esc(winLabel())}.</div>`)}
+        ${bsec("changes", "05", "How priorities are changing", "The running record across the last 30 days: categories rising or cooling, federal deadlines coming due, and what entered or left the list.", "", pictureHtml(false))}
+        ${watch.length ? bsec("watch", "06", "Ongoing watch", "Longer-running activity: the biggest coverage clusters, CVEs new to our feeds, and actors that keep coming back.", "",
           `<div class="panel">${briefRows(watch)}</div>`) : ""}
       </div>`;
     $("#copy-brief").onclick = () => copy(devScript(devs));
@@ -735,22 +736,8 @@
       return rank(a) - rank(b) || (a.g.due ?? 999) - (b.g.due ?? 999) || (b.last || "").localeCompare(a.last || "");
     });
   }
-  function viewPriority() {
-    const ids = byId();
-    const top = winTop().map((id) => ids[id]).filter(Boolean);
-    const open = stillOpen();
-    const n = (c) => open.filter((o) => o.cls2 === c).length;
-    const summary = open.length ? [
-      n("soon") ? `${n("soon")} due within 48 hours` : "", n("over") ? `${n("over")} past the federal deadline` : "",
-      n("later") ? `${n("later")} due later` : "", n("nofix") ? `${n("nofix")} exploited with no permanent fix confirmed` : "",
-    ].filter(Boolean).join(" · ") : "";
-    $("#v-priority").innerHTML = head("02", "Priority", "Top 10 Signals",
-      `Distinct developments from the last ${winLabel()}, ranked: breaches, active exploitation, malware, intrusions and credential theft. Each development appears once, led by its most authoritative source, with other coverage listed as evidence. Anything newly added to CISA's Known Exploited Vulnerabilities list goes to the top.`) +
-      `<div class="wrap"><div class="items">${top.map(itemCard).join("") || `<div class="empty">No priority signals in the last ${winLabel()}.</div>`}</div>
-      ${pictureHtml()}</div>`;
-  }
   /* How the priority picture is changing: patterns across 30 days of priorities, deadlines, and movement. */
-  function pictureHtml() {
+  function pictureHtml(withHead = true) {
     const log = S.priority_log || [];
     const now = Date.now(), D = 864e5;
     const inRange = (x, a, b) => { const t = new Date(x.first_prioritized).getTime(); return t >= now - a * D && t < now - b * D; };
@@ -796,8 +783,8 @@
     const dropped = log.filter((x) => !x.live && now - new Date(x.last_prioritized) <= 2 * D).sort((a, b) => (b.last_prioritized || "").localeCompare(a.last_prioritized || ""));
     const lasted = (x) => { const h = (new Date(x.last_prioritized) - new Date(x.first_prioritized)) / 36e5; return h < 1 ? "in 1 build" : h < 48 ? `on the list ${Math.round(h)} hours` : `on the list ${Math.round(h / 24)} days`; };
     const line = (x, meta) => `<li><a href="${esc(safe(x.link))}" ${ext}>${esc(x.title)}</a><span>${meta}</span></li>`;
-    return `<div class="head" style="margin:44px 0 12px"><div class="idx"><i>02.2</i>How the priority picture is changing</div>
-        <p style="margin-top:12px">Patterns across the last 30 days of priorities, federal deadlines coming due, and what entered or left the top 10.</p></div>
+    return `${withHead ? `<div class="head" style="margin:44px 0 12px"><div class="idx"><i>02.2</i>How the priority picture is changing</div>
+        <p style="margin-top:12px">Patterns across the last 30 days of priorities, federal deadlines coming due, and what entered or left the top 10.</p></div>` : ""}
       ${rows.length ? `<div class="panel"><div class="ptitle"><span class="pill">Shifts</span>Last 15 days vs the 15 before</div>${briefRows(rows)}</div>` : ""}
       ${dl.length ? `<div class="panel"><div class="ptitle"><span class="pill">Deadlines</span>CISA federal deadlines, ±7 days</div><div class="dlstrip">${dl.map((o) => `
         <a class="dl ${o.cls2}" href="${esc(safe(o.lead.link))}" ${ext}><b>${esc(o.status)}</b><span>${esc(o.g.kev.cve)}</span><em>${esc(o.prod || o.lead.title)}</em><i>${esc(REM_LABEL[o.g.rem] || "")}</i></a>`).join("")}</div></div>` : ""}
@@ -824,7 +811,7 @@
       ["Velocity", "accelerating coverage", (fs.velocity || []).slice(0, 8), (v) => `<li><b>${esc(v.value || v.label || v.pair || "")}</b><span>${esc(v.ratio || v.count || "")}</span></li>`],
       ["Leading edge", "seen first in primary research", (fs.leading_edge || []).slice(0, 8), (v) => `<li><b>${esc(v.value || v.label || "")}</b><span>${esc(v.first_source || "")}</span></li>`],
     ];
-    $("#v-themes").innerHTML = head("03", "Themes", "Detected Themes",
+    $("#v-themes").innerHTML = head("02", "Themes", "Detected Themes",
       "Stories from different sources clustered by shared CVEs, actors, products and techniques. Click a theme to see every article in it.") + `
       <div class="wrap"><div class="tcards">${S.themes.map((t) => {
         const f = t.features || {};
@@ -843,7 +830,7 @@
   function viewFeed() {
     const chipRow = (type, arr, labelOf) => arr.filter(([, , n]) => n).map(([k, label, n]) => `<button class="chip ${state[type] === k ? "on" : ""}" data-t="${type}" data-k="${esc(k)}">${esc(labelOf ? labelOf(label) : label)} <i>${n}</i></button>`).join("");
     const themeOpts = S.themes.map((t) => [t.key, t.label, t.articles]);
-    $("#v-feed").innerHTML = head("04", "Feed", "Signal Feed", `Every kept item from the last ${winLabel()}, newest first. Search, or narrow by threat category, industry, source cohort, theme or known exploitation.`) + `
+    $("#v-feed").innerHTML = head("03", "Feed", "Signal Feed", `Every kept item from the last ${winLabel()}, newest first. Search, or narrow by threat category, industry, source cohort, theme or known exploitation.`) + `
       <div class="wrap"><label class="search"><span class="sr">Search</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--t3)"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="q" type="search" placeholder="Search titles, summaries, CVEs, actors, sources" value="${esc(state.q)}"><kbd>Ctrl K</kbd></label>
       <div class="filters">
@@ -882,11 +869,11 @@
   /* ------------------------------------------------------------------ 05 market desk */
   function viewMarket() {
     const v = $("#v-market");
-    if (!M) { v.innerHTML = head("05", "Market", "Market Desk", "Market data has not been generated yet. It appears after the next pipeline run."); return; }
+    if (!M) { v.innerHTML = head("04", "Market", "Market Desk", "Market data has not been generated yet. It appears after the next pipeline run."); return; }
     const tabs = [["segment", "Segment"], ["brief", "Market brief"], ["deals", "Deal tape"], ["earnings", "Earnings & tape"], ["themes", "Theme momentum"], ["risk", "Headline risk"], ["method", "Method"]];
     const k = M.kpis, mk = mKpis();
     const d = (a, b) => `<em class="${cls(a - b)}">${sign(a - b)} vs prior week</em>`;
-    v.innerHTML = head("05", "Market", "Market Desk",
+    v.innerHTML = head("04", "Market", "Market Desk",
       "The security market as a broadcast console: deals, funding, earnings, launches and the stocks behind them, with a segment rundown ready to read on air.",
       `<span>Showing the last ${winLabel()}</span><span>Updated ${esc(fmtTime(M.generated_at, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))} ET</span><span>${mk.stories} stories</span>${M.kpis.window.stories < 40 ? `<span class="note">Early data: read directions, not exact sizes</span>` : ""}`) + `
       <div class="wrap"><div class="tiles" style="margin-bottom:24px">
@@ -1034,7 +1021,7 @@
   function viewCompete() {
     const v = $("#v-compete");
     const C = M && M.compete;
-    if (!C || !C.bench.length) { v.innerHTML = head("06", "Compete", "Compete Bench", "Competitor data appears after the next pipeline run."); return; }
+    if (!C || !C.bench.length) { v.innerHTML = head("05", "Compete", "Compete Bench", "Competitor data appears after the next pipeline run."); return; }
     const lens = state.lens || "seller", cg = state.cg || "all";
     const allMoves = C.moves.filter((m) => inWin(m.date));
     const moves = allMoves.filter((m) => inGroup(m, cg));
@@ -1049,7 +1036,7 @@
     const gBar = `<div class="chips" aria-label="Signal type">${CGROUPS.map(([k, l]) => { const n = allMoves.filter((m) => inGroup(m, k)).length; return `<button class="chip ${cg === k ? "on" : ""}" data-cg="${k}" ${n || k === "all" ? "" : "disabled"}>${l} <span class="n">${n}</span></button>`; }).join("")}</div>`;
     const mx = Math.max(1, ...C.matrix.rows.flatMap((r) => Object.values(r.cells)));
     const intake = C.intake || {};
-    v.innerHTML = head("06", "Compete", "Compete Bench",
+    v.innerHTML = head("05", "Compete", "Compete Bench",
       `${C.bench.length} competitors tracked through their own release notes, partner programs, marketplaces, filings and investor relations, plus news coverage. Each move answers what changed, who can sell or deliver it, how customers buy it, and what to check next. Switch the lens to read it as a seller, customer, marketer or partner.`,
       `<span>Showing the last ${winLabel()}</span><span>${plural(allMoves.length, "competitor move")}</span>${intake.first_party_sources ? `<span>${intake.first_party_sources} first-party sources</span>` : ""}`) + `
       <div class="wrap">
@@ -1109,7 +1096,7 @@
     const f = S.funnel;
     const by = {};
     S.source_status.forEach((s) => (by[s.cohort] = by[s.cohort] || []).push(s));
-    $("#v-sources").innerHTML = head("07", "Sources", "Sources & Health", `${S.sources.ok} of ${S.sources.total} sources returned data on the last run. Every source sits in a cohort, and every item can be traced back to where it came from.`) + `
+    $("#v-sources").innerHTML = head("06", "Sources", "Sources & Health", `${S.sources.ok} of ${S.sources.total} sources returned data on the last run. Every source sits in a cohort, and every item can be traced back to where it came from.`) + `
       <div class="wrap"><div class="panel"><div class="ptitle"><span class="pill">Funnel</span>From collected to kept</div><div class="funnel tiles">
         ${[["collected", "collected"], ["non_english", "not English"], ["out_of_window", "older than window"], ["not_cti", "not CTI-relevant"], ["duplicates", "duplicates"], ["rendered", "kept"]]
           .map(([k, l], i) => tile(["pulse", "filter", "clock", "filter", "layers", "check"][i], l, f[k])).join("")}</div></div>
@@ -1124,7 +1111,7 @@
 
   /* ------------------------------------------------------------------ 07 about */
   function viewAbout() {
-    $("#v-about").innerHTML = head("08", "About", "About PHANTOMSignal", "") + `<div class="wrap"><div class="panel"><div style="display:grid;gap:12px;max-width:820px;color:var(--t2)">
+    $("#v-about").innerHTML = head("07", "About", "About PHANTOMSignal", "") + `<div class="wrap"><div class="panel"><div style="display:grid;gap:12px;max-width:820px;color:var(--t2)">
       <p style="margin:0">PHANTOMSignal is an hourly cyber threat intelligence pipeline. It reads ${S.sources.total} English-language sources, keeps what is CTI-relevant from the last ${S.lookback_days} days, removes duplicates, tags each item by threat category and likely affected industry, and clusters related stories into themes.</p>
       <p style="margin:0">The Market Desk applies the same approach to the business of security: deals, funding, earnings and launches, shaped into a broadcast segment.</p>
       <p style="margin:0">Built by <a href="https://www.linkedin.com/in/raaewolfram/" ${ext}>Raae Wolfram</a>. A personal project; not affiliated with any employer.</p>
@@ -1139,7 +1126,7 @@
       const q = inp.value.trim().toLowerCase();
       const pool = winItems().map((i) => ({ t: i.title, s: `${i.source} · ${i.threat.label}`, href: safe(i.link), ext: true }))
         .concat(M ? M.stories.map((s) => ({ t: s.headline, s: `Market · ${s.type_label}`, href: safe((s.sources[0] || {}).link), ext: true })) : [])
-        .concat([["Brief", "#/brief"], ["Priority", "#/priority"], ["Themes", "#/themes"], ["Feed", "#/feed"], ["Market Desk", "#/market"], ["Compete Bench", "#/compete"], ["Sources", "#/sources"]].map(([t, h]) => ({ t, s: "View", href: h })));
+        .concat([["Brief", "#/brief"], ["Priorities (in Brief)", "#/priority"], ["Themes", "#/themes"], ["Feed", "#/feed"], ["Market Desk", "#/market"], ["Compete Bench", "#/compete"], ["Sources", "#/sources"]].map(([t, h]) => ({ t, s: "View", href: h })));
       res = (q ? pool.filter((x) => (x.t + " " + x.s).toLowerCase().includes(q)) : pool.filter((x) => x.s === "View")).slice(0, 12);
       sel = 0; draw();
     };
@@ -1340,10 +1327,11 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
   };
 
   /* ------------------------------------------------------------------ router */
-  const views = { brief: viewBrief, priority: viewPriority, themes: viewThemes, feed: viewFeed, market: viewMarket, compete: viewCompete, sources: viewSources, about: viewAbout };
+  const views = { brief: viewBrief, themes: viewThemes, feed: viewFeed, market: viewMarket, compete: viewCompete, sources: viewSources, about: viewAbout };
   function route() {
     const key = (location.hash.match(/^#\/(\w+)/) || [])[1] || "brief";
     const v = views[key] ? key : "brief";
+    const jump = key === "priority" ? "sec-priorities" : null; // the Priority tab now lives in the Brief
     $$(".view").forEach((el) => el.classList.toggle("on", el.id === `v-${v}`));
     $$(".rail nav a").forEach((a) => a.classList.toggle("on", a.getAttribute("href") === `#/${v}`));
     const cur = $(`.rail nav a[href="#/${v}"]`), mv = $("#mb-view");
@@ -1352,6 +1340,7 @@ ${C ? `<h2>Compete: market shifts</h2>${C.shifts.map((x) => `<div class="row"><d
     if (v !== "brief" && window.__psMark) { window.removeEventListener("scroll", window.__psMark); window.__psMark = null; }
     views[v]();
     window.scrollTo({ top: 0 });
+    if (jump) setTimeout(() => { const el = document.getElementById(jump); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - (innerWidth > 860 ? 140 : 70) }); }, 50);
   }
 
   async function load() {
