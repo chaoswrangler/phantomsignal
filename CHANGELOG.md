@@ -2,6 +2,9 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.10.3
+- Brief executive summary covers the whole threat landscape, one scannable line each and always in the same order: the picture, exploitation, breaches and incidents (named victims with scale), ransomware and extortion, malware (named families), phishing and fraud, supply chain, identity and cloud, AI security (attacks counted apart from product news), vulnerabilities, policy and enforcement, threat actors, sectors hit, market, act now. Lines without activity drop out. The old six-line cap, which pushed breaches and phishing off the summary, is gone. Roundups, guides and product announcements no longer lead a line, and generic words are no longer read as victim names.
+
 ## 2026.12.10.2
 - Feed: every row shows an excerpt under the headline (the article sentence that adds to the headline, else the summary's opening; up to three lines). Industry and Score columns give way to the headline below 1900px; source names no longer spill into the next column.
 

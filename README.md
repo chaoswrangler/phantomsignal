@@ -1,9 +1,9 @@
 # PHANTOMSignal
 
 ![Live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchaoswrangler.github.io%2Fphantomsignal%2Fversion.json&query=%24.version&label=live&color=0b3d91)
-![Build in this repo](https://img.shields.io/badge/build-v2026.12.10.2-1f6feb)
+![Build in this repo](https://img.shields.io/badge/build-v2026.12.10.3-1f6feb)
 
-**Version 2026.12.10.2**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
+**Version 2026.12.10.3**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
 
 A threat and market intelligence console built entirely from public sources. Every hour it reads about 175 security feeds and about 160 market and vendor sources, groups the coverage into distinct developments, enriches vulnerabilities with CISA and FIRST data, and publishes a single-page site on GitHub Pages.
 
@@ -18,7 +18,7 @@ The pipeline is deterministic: no language model writes or ranks anything. Every
 
 | View | What it answers |
 |---|---|
-| **01 Brief** | The 30-second read: a holistic summary across every signal for the chosen window (24 hours, 7 days or 30 days), the top priorities with actions, CISA deadlines coming due and recently passed, and how priorities are shifting. Every finding cites its sources. |
+| **01 Brief** | The 30-second read: one line per part of the threat landscape (exploitation, breaches, ransomware, malware, phishing, supply chain, identity and cloud, AI security, policy, actors, sectors, market) for the chosen window (24 hours, 7 days or 30 days), the top priorities with actions, CISA deadlines coming due and recently passed, and how priorities are shifting. Every finding cites its sources. |
 | **02 Themes** | The storylines behind the week: clusters of related coverage, how fast each is growing, and which sources carry it. |
 | **03 Feed** | Every development in a sortable table, each with a short excerpt. Coverage of the same event from several outlets is one row ("Also covered by"). Sort by time, threat, industry, exploitation, outlets or score; search forgives stylized names, so "Nemesis" finds NemesIIS. |
 | **04 Market** | The Market Desk. **Overview** is built like a broadcast prep sheet: breakout themes (storylines at least doubling week on week, with what's driving them), stock tape against cyber ETFs, the week's numbers against the week before (each figure opens the events behind it), league tables for acquirers, rounds, valuations and investors, and the pipeline of pending deals and IPOs. Further tabs: segment rundown, market brief, deal tape, earnings and tape, theme momentum, headline risk, and method. |

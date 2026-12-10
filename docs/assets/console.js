@@ -518,13 +518,22 @@
       ["malware", "Malware", /malware|\brat\b|[a-z]rat\b|stealer|botnet|loader|backdoor|trojan|wiper|spyware|rootkit|mirai|ransomware (strain|family|variant|gang|group)/i],
       ["phish", "Phishing & fraud", /phish|social engineering|\bscam|smish|vishing|\bbec\b|fraud|impersonat/i],
       ["vuln", "Vulnerabilities", /vulnerab|\bcve-\d|flaw|zero-day|\bpatch|security update|advisory/i],
-      ["policy", "Policy & enforcement", /\blaw\b|legislat|regulat|sanction|indict|arrest|charged|takedown|seiz|executive order|\bsec\b fine|court|sentenced/i],
+      ["policy", "Policy & enforcement", /\blaw\b|legislat|regulat|sanction|indict|arrest|charged|takedown|seiz|executive order|\bsec\b fine|court|sentenced|action plan|national (?:cyber )?strategy/i],
+      ["ransom", "Ransomware & extortion", /ransomware|extortion|leak site|double extortion/i],
+      ["identity", "Identity & cloud", /\b(oauth|sso|mfa|token theft|session hijack|account takeover|credential stuffing|entra|okta|identity provider|cloud (?:account|tenant)|iam\b|privilege escalation in (?:aws|azure|gcp))/i],
+      ["ai", "AI security", /\b(ai agent|agentic|llm|prompt injection|model context protocol|\bmcp\b|genai|ai model|ai-powered attack|deepfake|jailbreak)\b/i],
     ];
-    const GUIDE = /^(how|why|when|what|top|\d+|five|four|three|ten)\b|\bguide\b|best practices|lessons|explained|playbook|checklist|bulletin \d{4}|statistics|year in review|predictions/i;
+    // The classifier's threat label decides first, so every item lands in the part of the landscape it belongs to.
+    const BY_LABEL = { "Breach / Incident": "breach", "Ransomware / Extortion": "ransom", "Malware / Infrastructure": "malware", "Phishing / Social Engineering": "phish",
+      "Identity / Cloud Abuse": "identity", "AI Security": "ai", "Policy / Strategy": "policy", "Vulnerability / Exploitability": "vuln", "Active Exploitation": "vuln" };
+    const GUIDE = /^(how|why|when|what|top|\d+|five|four|three|ten)\b|\bguide\b|best practices|lessons|explained|playbook|checklist|bulletin \d{4}|statistics|year in review|predictions|week in review|weekly|roundup|round-up|recap|digest|newsletter|this week in|\b\d{1,2}(st|nd|rd|th) (january|february|march|april|may|june|july|august|september|october|november|december)\b|\bdefen[cs]e (during|against|for)|defending|protect(ing)? against|tips\b/i;
     const BOUNTY = /bounty|earns? \$|\$[\d,]+ (reward|payout)|pwn2own|award/i;
     const storyOf = (i) => {
       const t = `${i.title} ${(i.summary || "").slice(0, 200)}`;
       if (GUIDE.test(i.title)) return "guide";
+      if (/supply[- ]chain|malicious (packages?|npm|pypi|extensions?)|npm|pypi|github actions?/i.test(i.title) && STORY[0][2].test(i.title)) return "supply";
+      const byL = BY_LABEL[(i.threat || {}).label];
+      if (byL) return byL;
       const RES = ["threat_research_primary", "offensive_vulnerability_research", "software_supply_chain", "detection_response_operations", "vendor_research_secondary"].includes(i.cohort);
       const hit = STORY.find(([, , re]) => re.test(i.title));
       if (hit) return hit[0];
@@ -534,13 +543,13 @@
     };
     const groups = {}; items.forEach((i) => { const k = storyOf(i); (groups[k] = groups[k] || []).push(i); });
     Object.values(groups).forEach((g) => g.sort((a, b) => (b.score || 0) - (a.score || 0)));
-    const LABEL = { ...Object.fromEntries(STORY.map(([k, l]) => [k, l])), research: "Research", guide: "Guidance", other: "Other coverage" };
+    const LABEL = { ...Object.fromEntries(STORY.map(([k, l]) => [k, l])), breach: "Breaches & incidents", research: "Research", guide: "Guidance", other: "Other coverage" };
     const PHRASE = { breach: ["breach or data exposure", "breaches and data exposure"], supply: ["supply-chain compromise", "supply-chain compromises"], malware: ["malware report", "malware reports"],
       phish: ["phishing or fraud campaign", "phishing and fraud campaigns"], vuln: ["vulnerability disclosure", "vulnerability disclosures"], policy: ["policy or enforcement action", "policy and enforcement actions"],
       research: ["research piece", "research pieces"], guide: ["guidance piece", "guidance pieces"], other: ["other item", "other items"] };
     const ranked = Object.entries(groups).filter(([k]) => k !== "other" && k !== "guide").sort((a, b) => b[1].length - a[1].length);
-    const NOUN = { breach: "breaches and data exposure", supply: "supply-chain compromises", malware: "malware", phish: "phishing and fraud", vuln: "vulnerability disclosures",
-      policy: "policy and enforcement", research: "research", guide: "guidance", other: "other coverage" };
+    const NOUN = { breach: "breaches and incidents", supply: "supply-chain compromises", malware: "malware", phish: "phishing and fraud", vuln: "vulnerabilities",
+      policy: "policy and enforcement", ransom: "ransomware", identity: "identity and cloud abuse", ai: "AI security", research: "research", guide: "guidance", other: "other coverage" };
     const ph = (k, n) => `${NOUN[k]} (${n})`;
     const head = (i) => { let t = i.title.replace(/\s+[-|–]\s+[^-|–]{2,40}$/, "").trim(); return t.length > 110 ? t.slice(0, 107).replace(/\s+\S*$/, "") + "…" : t; };
     const urgentNonKev = items.filter((i) => urgent(i) && !i.kev && !GUIDE.test(i.title) && !BOUNTY.test(i.title));
@@ -562,25 +571,39 @@
     };
     const families = (g) => { const c = {}; g.forEach((i) => (i.title.match(/\b(?:[A-Z][a-z]+[A-Z][A-Za-z0-9]*|[A-Z][a-z]+(?:RAT|Stealer|Loader|Bot|Locker|Wiper)|Mirai|Emotet|Qakbot|Lumma|RedLine|Raccoon|AsyncRAT|Remcos|Cobalt Strike|Sliver)\b/g) || [])
         .filter((f) => !/^(GitHub|PowerShell|JavaScript|TypeScript|WordPress|YouTube|LinkedIn|OpenAI|ChatGPT|DeepSeek|iPhone|MacOS|SharePoint|OneDrive|FortiGate|PortSwigger|CrowdStrike|SentinelOne|HashiCorp|CloudSEK|ThreatLabz|LastPass|PayPal|TikTok|WhatsApp|FortiOS|NetScaler|VMware|BitLocker)$/i.test(f))
-        .filter((f) => f.length >= 5 && !/^(IoT|iOS|OAuth|DevOps|SecOps|MacBook|McAfee|AirDrop|AirTag|PlayStation|JetBrains|GitLab|DocuSign)$/i.test(f))
+        .filter((f) => f.length >= 5 && !/^(IoT|iOS|OAuth|DevOps|SecOps|MacBook|McAfee|AirDrop|AirTag|PlayStation|JetBrains|GitLab|DocuSign|QuickBooks|Salesforce|ServiceNow|DoorDash|SmartCyber|BleepingComputer|SecurityWeek|HackerOne|BugCrowd|CloudFlare|NordVPN|ProtonMail)$/i.test(f))
         .forEach((f) => c[f] = (c[f] || 0) + 1)); return Object.entries(c).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
     const lead = (i) => { const h = head(i), v = victimOf(i.title); return v && h.startsWith(v) ? mk(v) + h.slice(v.length) : h; };
     const topProducts = (g, n) => { const c = {}; g.forEach((i) => (i.products || []).filter((p) => !/openai|chatgpt|anthropic|claude|gemini|copilot/i.test(p)).forEach((p) => c[p] = (c[p] || 0) + 1));
       return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n).map((x) => x[0]); };
+    const scaleOf = (t) => { const m = t.match(/(\d[\d.,]*\s*(?:million|billion|thousand|[MBK]))\s+(people|users|customers|emails|records|patients|accounts|members|individuals|students)?/i); return m ? `${m[1].replace(/\s+/g, " ")}${m[2] ? " " + m[2].toLowerCase() : ""}` : null; };
+    const VSTOP = /\b(ransomware|attacks?|weekly|report|infostealers?|threat|intelligence|cyber\w*|one|new|data|week|hackers?|researchers?|malware|security|breach(es)?|incidents?|million|billion|users|customers)\b/i;
+    const victimsOf = (g, n) => { const out = []; g.filter((i) => !GUIDE.test(i.title)).forEach((i) => { const v = victimOf(i.title) || (i.title.match(/\b(?:at|on|hits?|by)\s+((?:[A-Z][\w&.'’-]*\s?){1,3})(?:\s+(?:data )?breach|\s+cyberattack|\s+attack)/) || [])[1];
+        const vv = v ? v.trim().replace(/[’']s$/, "") : null;
+        if (vv && /^[A-Z0-9]/.test(vv) && !VSTOP.test(vv) && !/\d{1,2}(st|nd|rd|th)\b|[–—]/.test(vv) && !out.some((o) => o.v === vv)) out.push({ v: vv, sc: scaleOf(i.title) }); }); return out.slice(0, n); };
+    /* Lead each line with an actual attack or incident, not a product announcement or a guide. */
+    const ATTACKY = /\b(attack|attacks|exploit\w*|abus\w+|hijack\w*|steal\w*|stole|breach\w*|compromis\w+|target\w*|campaign|leak\w*|poison\w*|jailbreak\w*|prompt injection|malicious|backdoor\w*|impersonat\w+|scam\w*|lure\w*)\b/i;
+    const PROMO = /\b(launch\w*|introduc\w+|unveil\w*|announc\w+|partners? with|pairs|integrat\w+|now available|general availability|webinar|award)\b/i;
+    const best = (g) => g.filter((i) => !GUIDE.test(i.title)).sort((a, b) => ((ATTACKY.test(b.title) && !PROMO.test(b.title)) - (ATTACKY.test(a.title) && !PROMO.test(a.title))) || (b.score || 0) - (a.score || 0))[0] || g[0];
+    const vlist = (vs) => listJoin(vs.map((x) => `${mk(x.v)}${x.sc ? ` (${x.sc})` : ""}`));
     const STORYTEXT = {
-      breach: (g) => { const v = [...new Set(g.map((i) => victimOf(i.title)).filter(Boolean))].slice(0, 3);
-        return v.length ? `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}, including ${listJoin(v.map(mk))}.` : `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}; the biggest: ${head(g[0])}.`; },
-      supply: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      breach: (g) => { const v = victimsOf(g, 4);
+        return v.length ? `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}: ${vlist(v)}${g.length > v.length ? `, and ${nw(g.length - v.length)} more` : ""}.` : `${Nw(g.length)} disclosed ${g.length === 1 ? "incident" : "incidents"}; the biggest: ${head(g[0])}.`; },
+      ransom: (g) => { const grp = [...new Set(g.flatMap((i) => i.actors || []))].slice(0, 3), v = victimsOf(g, 3);
+        return `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"}${grp.length ? `, naming ${listJoin(grp.map(mk))}` : ""}${v.length ? `; victims include ${vlist(v)}` : `; the biggest: ${head(best(g))}`}.`; },
+      identity: (g) => `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"} of account, token or cloud-tenant abuse; the biggest: ${lead(best(g))}.`,
+      ai: (g) => { const att = g.filter((i) => ATTACKY.test(i.title) && !PROMO.test(i.title)); return att.length ? `${Nw(att.length)} ${att.length === 1 ? "report" : "reports"} of attacks against or using AI${g.length > att.length ? ` (${nw(g.length - att.length)} more are product news)` : ""}; the biggest: ${lead(best(att))}.` : `${Nw(g.length)} ${g.length === 1 ? "item" : "items"}, all product and research news; no reported attacks this period.`; },
+      supply: (g) => `${lead(best(g))}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
       malware: (g) => { const f = families(g).slice(0, 3); return f.length ? `${Nw(g.length)} ${g.length === 1 ? "report" : "reports"}${f.length ? `, naming ${listJoin(f.map(mk))}` : ""}.` : `${head(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more ${g.length === 2 ? "report" : "reports"}` : ""}.`; },
-      phish: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      phish: (g) => `${Nw(g.length)} ${g.length === 1 ? "campaign" : "campaigns"}; the biggest: ${lead(best(g))}.`,
       vuln: (g) => { const p = topProducts(g, 3); return `${Nw(g.length)} ${g.length === 1 ? "disclosure" : "disclosures"}${p.length ? `, most around ${listJoin(p.map(mk))}` : `, led by ${head(g[0])}`}.`; },
-      policy: (g) => `${lead(g[0])}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
+      policy: (g) => `${lead(best(g))}${g.length > 1 ? `, plus ${nw(g.length - 1)} more` : ""}.`,
       research: (g) => `${head(g[0])} (${mk(g[0].source)})${g.length > 1 ? `, among ${nw(g.length)} research pieces` : ""}.`,
     };
-    const extras = [actors.length, !!((shift && aiRounds) || (bigDeal && bigDeal.amount_musd >= 300)), true].filter(Boolean).length;
-    const room = Math.max(1, 6 - pitch.length - extras);
-    ranked.filter(([k]) => STORYTEXT[k] && !(k === "vuln" && kev.length)).slice(0, room)
-      .forEach(([k, g]) => pitch.push({ label: LABEL[k], key: `story-${k}`, refs: g.slice(0, 10), text: STORYTEXT[k](g) }));
+    // Every part of the landscape that has activity, always in the same order so the summary scans the same way each day.
+    const ORDER = ["breach", "ransom", "malware", "phish", "supply", "identity", "ai", "vuln", "policy"];
+    ORDER.filter((k) => groups[k] && groups[k].length && STORYTEXT[k] && !(k === "vuln" && kev.length))
+      .forEach((k) => pitch.push({ label: LABEL[k], key: `story-${k}`, refs: groups[k].slice(0, 10), text: STORYTEXT[k](groups[k]) }));
     // 4 · Actors
     if (actors.length) {
       const lead = actors.find((a) => { const d = driftOf(a); return d && (d.new_industries.length || d.new_products.length); }) || actors[0];
@@ -590,6 +613,11 @@
       const other = actors.filter((a) => a !== lead).map((a) => ({ a, d: driftOf(a) })).find((o) => o.d && o.d.new_products.length);
       pitch.push({ label: "Threat actors", key: "actors", text: `${lead} is ${ind.length ? `branching into ${listJoin(ind.slice(0, 3))}` : prod.length ? `going after ${listJoin(prod.slice(0, 2))}` : "the most-reported actor"}${pr ? `, ${nw(pr.weeks_observed)} weeks running in the news` : ""}${other ? `; ${other.a} is turning up against ${listJoin(other.d.new_products.slice(0, 2))} targets` : ""}.` });
     }
+    // Sectors: who is on the receiving end (industry tags on this window's developments)
+    const secN = {}; items.forEach((i) => (i.industries || []).filter((x) => x.key !== "cross_industry").forEach((x) => (secN[x.label] = secN[x.label] || []).push(i)));
+    const secs = Object.entries(secN).sort((a, b) => b[1].length - a[1].length).slice(0, 4);
+    if (secs.length) pitch.push({ label: "Sectors hit", key: "sectors", refs: secs.flatMap(([, g]) => g.slice(0, 3)),
+      text: `${listJoin(secs.map(([l, g]) => `${mk(l)} (${g.length})`))}; ${nw(items.filter((i) => !(i.industries || []).some((x) => x.key !== "cross_industry")).length)} more cut across industries.` });
     // 5 · Market
     if (shift && aiRounds) pitch.push({ label: "Market", key: "market", text: `Money and competitors are both moving toward AI security${bigDeal && bigDeal.acquirer && bigDeal.target ? `; ${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}` : ""}.` });
     else if (bigDeal && bigDeal.amount_musd >= 300) pitch.push({ label: "Market", key: "market", text: `The biggest move: ${dealName(bigDeal)} for ${money(bigDeal.amount_musd)}.` });
