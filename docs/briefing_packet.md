@@ -1,15 +1,15 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-10T06:18:52.245147+00:00
+- Generated: 2026-12-10T12:42:38.163453+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
-- Feeds OK: 158
-- Total items in window: 727
-- Total clusters raw: 338
+- Feeds OK: 160
+- Total items in window: 734
+- Total clusters raw: 337
 - Total clusters in packet: 80
 - Dropped low score: 119
-- Dropped overflow: 139
+- Dropped overflow: 138
 
 ## Cohort metadata
 
@@ -85,23 +85,23 @@
 
 ## Feed status
 
-- **Microsoft Security Blog** (threat_research_primary)
-  - URL: https://www.microsoft.com/en-us/security/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
 - **Unit 42** (threat_research_primary)
   - URL: https://unit42.paloaltonetworks.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 4
-- **SentinelOne Labs** (threat_research_primary)
-  - URL: https://www.sentinelone.com/labs/feed/
+- **CrowdStrike** (threat_research_primary)
+  - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **CrowdStrike** (threat_research_primary)
-  - URL: https://www.crowdstrike.com/blog/feed/
+- **Microsoft Security Blog** (threat_research_primary)
+  - URL: https://www.microsoft.com/en-us/security/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
+- **SentinelOne Labs** (threat_research_primary)
+  - URL: https://www.sentinelone.com/labs/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -120,71 +120,81 @@
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Citizen Lab** (threat_research_primary)
-  - URL: https://citizenlab.ca/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **Check Point Research** (threat_research_primary)
   - URL: https://research.checkpoint.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **Kaspersky Securelist** (threat_research_primary)
-  - URL: https://securelist.com/feed/
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 5
+- **Citizen Lab** (threat_research_primary)
+  - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 2
-- **ESET WeLiveSecurity** (threat_research_primary)
-  - URL: https://www.welivesecurity.com/en/rss/feed/
+  - In window count: 1
+- **Forcepoint X-Labs** (threat_research_primary)
+  - URL: http://feeds.feedburner.com/forcepoint/YTuM
   - Status: ok
-  - Item count: 100
+  - Item count: 10
   - In window count: 0
 - **ClearSky CyberSecurity** (threat_research_primary)
   - URL: https://www.clearskysec.com/feed/
   - Status: ok
   - Item count: 9
   - In window count: 0
-- **Forcepoint X-Labs** (threat_research_primary)
-  - URL: http://feeds.feedburner.com/forcepoint/YTuM
+- **Kaspersky Securelist** (threat_research_primary)
+  - URL: https://securelist.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 0
+  - In window count: 1
 - **Volexity** (threat_research_primary)
   - URL: https://www.volexity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **ESET WeLiveSecurity** (threat_research_primary)
+  - URL: https://www.welivesecurity.com/en/rss/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **Cisco Talos** (threat_research_primary)
   - URL: https://feeds.feedburner.com/feedburner/Talos
   - Status: ok
   - Item count: 15
-  - In window count: 4
-- **Nettitude Labs** (threat_research_primary)
-  - URL: http://feeds.feedburner.com/NettitudeLabs
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 5
+  - In window count: 3
 - **NETSCOUT ASERT** (threat_research_primary)
   - URL: https://www.netscout.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 3
-- **Intezer** (threat_research_primary)
-  - URL: https://www.intezer.com/feed/
-  - Status: parse_error
-  - Item count: 0
+- **Nettitude Labs** (threat_research_primary)
+  - URL: http://feeds.feedburner.com/NettitudeLabs
+  - Status: ok
+  - Item count: 10
   - In window count: 0
 - **LevelBlue** (threat_research_primary)
   - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 1
+- **Gen Digital** (threat_research_primary)
+  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 3
+- **Malwarebytes Blog** (threat_research_primary)
+  - URL: https://blog.malwarebytes.com/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 13
+- **Intezer** (threat_research_primary)
+  - URL: https://www.intezer.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Cybereason Blog** (threat_research_primary)
   - URL: https://www.cybereason.com/blog/rss.xml
   - Status: parse_error
@@ -195,96 +205,101 @@
   - Status: ok
   - Item count: 4
   - In window count: 0
-- **Malwarebytes Blog** (threat_research_primary)
-  - URL: https://blog.malwarebytes.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 14
-- **Gen Digital** (threat_research_primary)
-  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
-- **F5 Labs Threats** (threat_research_primary)
-  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Cofense Blog** (threat_research_primary)
   - URL: https://cofense.com/feed/
   - Status: ok
   - Item count: 12
   - In window count: 1
-- **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
-  - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **Lab52** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/Lab52?format=xml
-  - Status: ok
-  - Item count: 6
+- **F5 Labs Threats** (threat_research_primary)
+  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **G Data SecurityBlog** (threat_research_primary)
   - URL: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Lab52** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/Lab52?format=xml
+  - Status: ok
+  - Item count: 6
+  - In window count: 0
+- **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
+  - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
 - **Akamai Security Intelligence and Threat Research** (threat_research_primary)
   - URL: https://feeds.feedburner.com/akamai/sitr
   - Status: ok
   - Item count: 21
-  - In window count: 0
-- **Infoblox** (threat_research_primary)
-  - URL: https://blogs.infoblox.com/feed/
-  - Status: parse_error
-  - Item count: 0
   - In window count: 0
 - **EclecticIQ** (threat_research_primary)
   - URL: https://blog.eclecticiq.com/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Silent Push** (threat_research_primary)
-  - URL: https://www.silentpush.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 7
-- **ASEC Blog - AhnLab** (threat_research_primary)
-  - URL: https://asec.ahnlab.com/en/feed/
-  - Status: ok
-  - Item count: 30
-  - In window count: 3
+- **Infoblox** (threat_research_primary)
+  - URL: https://blogs.infoblox.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Bitdefender Labs** (threat_research_primary)
   - URL: https://www.bitdefender.com/nuxt/api/en-us/rss/labs/
   - Status: ok
   - Item count: 15
   - In window count: 0
+- **Silent Push** (threat_research_primary)
+  - URL: https://www.silentpush.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 7
 - **Objective-See** (threat_research_primary)
   - URL: https://objective-see.com/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 0
+- **ASEC Blog - AhnLab** (threat_research_primary)
+  - URL: https://asec.ahnlab.com/en/feed/
+  - Status: ok
+  - Item count: 30
+  - In window count: 3
 - **NCSC UK** (government_authoritative)
   - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
   - Status: ok
   - Item count: 20
-  - In window count: 3
+  - In window count: 2
 - **Okta - Threat Intelligence** (threat_research_primary)
   - URL: https://www.okta.com/blog/threat-intelligence.rss
   - Status: ok
   - Item count: 15
   - In window count: 2
+- **ANY.RUN** (threat_research_primary)
+  - URL: https://any.run/cybersecurity-blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **Canadian Centre for Cyber Security** (government_authoritative)
   - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
   - Status: ok
   - Item count: 50
   - In window count: 31
+- **CERT-UA** (government_authoritative)
+  - URL: https://cert.gov.ua/api/articles/rss
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
 - **BAE Systems Threat Research** (threat_research_primary)
   - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
   - Status: ok
   - Item count: 15
   - In window count: 0
+- **SANS Internet Storm Center** (government_authoritative)
+  - URL: https://isc.sans.edu/rssfeed_full.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **German BfV (Verfassungsschutz)** (government_authoritative)
   - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
   - Status: parse_error
@@ -295,61 +310,46 @@
   - Status: ok
   - Item count: 5
   - In window count: 1
-- **CERT-UA** (government_authoritative)
-  - URL: https://cert.gov.ua/api/articles/rss
-  - Status: ok
-  - Item count: 9
-  - In window count: 0
-- **ANY.RUN** (threat_research_primary)
-  - URL: https://any.run/cybersecurity-blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **SANS Internet Storm Center** (government_authoritative)
-  - URL: https://isc.sans.edu/rssfeed_full.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - URL: https://security.paloaltonetworks.com/rss.xml
-  - Status: ok
-  - Item count: 25
-  - In window count: 13
-- **Group-IB Blog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
 - **JPCERT/CC Blog** (government_authoritative)
   - URL: https://blogs.jpcert.or.jp/en/atom.xml
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **Dr.Web** (threat_research_primary)
-  - URL: https://news.drweb.com/rss/get/?c=23
+- **Group-IB Blog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
   - Status: ok
-  - Item count: 20
+  - Item count: 100
   - In window count: 0
 - **Rockwell Security Advisories** (vendor_security_advisories)
   - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - URL: https://security.paloaltonetworks.com/rss.xml
+  - Status: ok
+  - Item count: 25
+  - In window count: 13
+- **Dr.Web** (threat_research_primary)
+  - URL: https://news.drweb.com/rss/get/?c=23
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **CERT Poland** (government_authoritative)
   - URL: https://www.cert.pl/en/feed/
   - Status: ok
   - Item count: 100
   - In window count: 4
-- **GitHub Security Lab** (offensive_vulnerability_research)
-  - URL: https://github.blog/category/security/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
 - **PortSwigger Research** (offensive_vulnerability_research)
   - URL: https://portswigger.net/research/rss
   - Status: ok
   - Item count: 40
   - In window count: 1
+- **GitHub Security Lab** (offensive_vulnerability_research)
+  - URL: https://github.blog/category/security/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
 - **Horizon3 Attack Research** (offensive_vulnerability_research)
   - URL: https://horizon3.ai/feed/
   - Status: parse_error
@@ -365,26 +365,16 @@
   - Status: ok
   - Item count: 50
   - In window count: 16
-- **watchTowr Labs** (offensive_vulnerability_research)
-  - URL: https://labs.watchtowr.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **Exploit-DB** (offensive_vulnerability_research)
-  - URL: https://www.exploit-db.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
-- **Assetnote** (offensive_vulnerability_research)
-  - URL: https://www.assetnote.io/resources/research/rss.xml
-  - Status: ok
-  - Item count: 78
-  - In window count: 0
 - **AWS Security Bulletins** (vendor_security_advisories)
   - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
   - Status: ok
   - Item count: 28
   - In window count: 4
+- **Assetnote** (offensive_vulnerability_research)
+  - URL: https://www.assetnote.io/resources/research/rss.xml
+  - Status: ok
+  - Item count: 78
+  - In window count: 0
 - **Red Canary** (detection_response_operations)
   - URL: https://redcanary.com/feed/
   - Status: ok
@@ -395,28 +385,38 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Exploit-DB** (offensive_vulnerability_research)
+  - URL: https://www.exploit-db.com/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 0
+- **watchTowr Labs** (offensive_vulnerability_research)
+  - URL: https://labs.watchtowr.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **CISA Advisories** (government_authoritative)
   - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
   - Status: ok
   - Item count: 30
-  - In window count: 13
+  - In window count: 12
 - **The DFIR Report** (detection_response_operations)
   - URL: https://thedfirreport.com/feed/
   - Status: ok
   - Item count: 10
+  - In window count: 0
+- **Calif Blog** (offensive_vulnerability_research)
+  - URL: https://blog.calif.io/feed
+  - Status: ok
+  - Item count: 20
   - In window count: 0
 - **TrustedSec** (detection_response_operations)
   - URL: https://www.trustedsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Calif Blog** (offensive_vulnerability_research)
-  - URL: https://blog.calif.io/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Active Countermeasures** (detection_response_operations)
-  - URL: https://www.activecountermeasures.com/feed/
+- **Proofpoint Threat Insight** (detection_response_operations)
+  - URL: https://www.proofpoint.com/us/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -425,76 +425,71 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Rapid7** (offensive_vulnerability_research)
-  - URL: https://www.rapid7.com/blog/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 4
 - **Cisco PSIRT** (vendor_security_advisories)
   - URL: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
   - Status: ok
   - Item count: 50
   - In window count: 6
-- **Proofpoint Threat Insight** (detection_response_operations)
-  - URL: https://www.proofpoint.com/us/rss.xml
+- **Active Countermeasures** (detection_response_operations)
+  - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 1
+  - In window count: 0
 - **SpecterOps** (detection_response_operations)
   - URL: https://medium.com/feed/specter-ops-posts
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Trail of Bits** (offensive_vulnerability_research)
-  - URL: https://blog.trailofbits.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
 - **Arctic Wolf** (detection_response_operations)
   - URL: https://arcticwolf.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Sucuri Blog** (detection_response_operations)
-  - URL: https://blog.sucuri.net/feed
-  - Status: ok
-  - Item count: 11
-  - In window count: 2
-- **Expel** (detection_response_operations)
-  - URL: https://expel.com/blog/rss.xml/
-  - Status: ok
-  - Item count: 10
-  - In window count: 6
 - **Sophos X-Ops** (detection_response_operations)
   - URL: https://news.sophos.com/en-us/category/threat-research/feed/
   - Status: ok
   - Item count: 15
   - In window count: 3
+- **Trail of Bits** (offensive_vulnerability_research)
+  - URL: https://blog.trailofbits.com/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 2
+- **Rapid7** (offensive_vulnerability_research)
+  - URL: https://www.rapid7.com/blog/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 4
 - **Security Risk Advisors** (detection_response_operations)
   - URL: https://sra.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **Expel** (detection_response_operations)
+  - URL: https://expel.com/blog/rss.xml/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
+- **Sucuri Blog** (detection_response_operations)
+  - URL: https://blog.sucuri.net/feed
+  - Status: ok
+  - Item count: 11
+  - In window count: 2
 - **Google Project Zero** (offensive_vulnerability_research)
   - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Huntress** (detection_response_operations)
-  - URL: https://www.huntress.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 11
 - **Datadog Security Labs** (cloud_identity_infrastructure)
   - URL: https://securitylabs.datadoghq.com/rss/feed.xml
   - Status: ok
   - Item count: 30
   - In window count: 1
-- **JUMPSEC** (detection_response_operations)
-  - URL: https://www.jumpsec.com/feed/
+- **Huntress** (detection_response_operations)
+  - URL: https://www.huntress.com/blog/rss.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 0
+  - Item count: 100
+  - In window count: 11
 - **Orca Security Research** (cloud_identity_infrastructure)
   - URL: https://orca.security/resources/blog/feed/
   - Status: ok
@@ -510,6 +505,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 6
+- **JUMPSEC** (detection_response_operations)
+  - URL: https://www.jumpsec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Permiso Security** (cloud_identity_infrastructure)
   - URL: https://permiso.io/blog/rss.xml
   - Status: ok
@@ -525,11 +525,6 @@
   - Status: ok
   - Item count: 100
   - In window count: 5
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
@@ -540,16 +535,16 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 2
 - **Google DeepMind Blog** (ai_security_agentic_risk)
   - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
-  - Status: ok
-  - Item count: 100
-  - In window count: 100
 - **Coveware** (ransomware_ecrime_financial_crime)
   - URL: https://www.coveware.com/blog?format=rss
   - Status: parse_error
@@ -560,51 +555,61 @@
   - Status: ok
   - Item count: 100
   - In window count: 8
-- **OpenSSF Blog** (ai_security_agentic_risk)
-  - URL: https://openssf.org/feed/
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
   - Status: ok
-  - Item count: 10
-  - In window count: 3
+  - Item count: 100
+  - In window count: 100
 - **Chainalysis** (ransomware_ecrime_financial_crime)
   - URL: https://www.chainalysis.com/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
+- **OpenSSF Blog** (ai_security_agentic_risk)
+  - URL: https://openssf.org/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 3
 - **Simon Willison** (ai_security_agentic_risk)
   - URL: https://simonwillison.net/atom/everything/
   - Status: ok
   - Item count: 30
-  - In window count: 25
-- **Interconnects** (ai_security_agentic_risk)
-  - URL: https://www.interconnects.ai/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
+  - In window count: 26
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 2
-- **The Record** (cyber_news_breach_reporting)
-  - URL: https://therecord.media/feed
-  - Status: ok
-  - Item count: 5
-  - In window count: 5
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
+- **Interconnects** (ai_security_agentic_risk)
+  - URL: https://www.interconnects.ai/feed
   - Status: ok
   - Item count: 20
-  - In window count: 20
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - URL: https://www.bleepingcomputer.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 15
+  - In window count: 1
 - **BankInfoSecurity** (ransomware_ecrime_financial_crime)
   - URL: https://www.bankinfosecurity.com/rss-feeds
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 20
+- **The Record** (cyber_news_breach_reporting)
+  - URL: https://therecord.media/feed
+  - Status: ok
+  - Item count: 5
+  - In window count: 5
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 0
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - URL: https://www.bleepingcomputer.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 15
 - **AI Snake Oil** (ai_security_agentic_risk)
   - URL: https://www.aisnakeoil.com/feed
   - Status: ok
@@ -615,68 +620,63 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
-- **CyberScoop** (cyber_news_breach_reporting)
-  - URL: https://cyberscoop.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **Cyble** (ransomware_ecrime_financial_crime)
   - URL: https://cyble.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
+- **CyberScoop** (cyber_news_breach_reporting)
+  - URL: https://cyberscoop.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Ars Technica - Security** (cyber_news_breach_reporting)
-  - URL: https://arstechnica.com/tag/security/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **GBHackers** (cyber_news_breach_reporting)
-  - URL: https://gbhackers.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Dark Reading** (cyber_news_breach_reporting)
-  - URL: https://www.darkreading.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 26
-- **Team Cymru** (ransomware_ecrime_financial_crime)
-  - URL: https://www.team-cymru.com/post/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
 - **Cyber Security News** (cyber_news_breach_reporting)
   - URL: https://cybersecuritynews.com/feed/
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
-  - URL: https://www.infostealers.com/feed/
+- **Team Cymru** (ransomware_ecrime_financial_crime)
+  - URL: https://www.team-cymru.com/post/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
+- **Dark Reading** (cyber_news_breach_reporting)
+  - URL: https://www.darkreading.com/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 26
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 3
+  - In window count: 10
+- **GBHackers** (cyber_news_breach_reporting)
+  - URL: https://gbhackers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Flashpoint** (ransomware_ecrime_financial_crime)
   - URL: https://flashpoint.io/blog/feed/
   - Status: ok
   - Item count: 29
   - In window count: 6
-- **WIRED - Security** (cyber_news_breach_reporting)
-  - URL: https://www.wired.com/feed/category/security/latest/rss
+- **Ars Technica - Security** (cyber_news_breach_reporting)
+  - URL: https://arstechnica.com/tag/security/feed/
   - Status: ok
   - Item count: 20
-  - In window count: 7
+  - In window count: 1
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **RealClearWorld** (policy_strategy_geopolitics)
   - URL: https://www.realclearworld.com/index.xml
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Deutsche Telekom** (cyber_news_breach_reporting)
+  - URL: https://www.telekom.com/service/rss/1714/feed.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -685,38 +685,18 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Deutsche Telekom** (cyber_news_breach_reporting)
-  - URL: https://www.telekom.com/service/rss/1714/feed.rss
+- **WIRED - Security** (cyber_news_breach_reporting)
+  - URL: https://www.wired.com/feed/category/security/latest/rss
   - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
+  - Item count: 20
+  - In window count: 7
 - **Morning Brew** (cyber_news_breach_reporting)
   - URL: https://www.morningbrew.com/feed
   - Status: ok
   - Item count: 1
   - In window count: 1
-- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.ft.com/geopolitics?format=rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - URL: https://www.infosecurity-magazine.com/rss/news/
-  - Status: ok
-  - Item count: 100
-  - In window count: 26
-- **Al Jazeera English** (policy_strategy_geopolitics)
-  - URL: https://www.aljazeera.com/xml/rss/all.xml
+- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -725,16 +705,36 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **The New York Times - World** (policy_strategy_geopolitics)
-  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
-  - Status: ok
-  - Item count: 2
-  - In window count: 2
 - **The Hacker News** (cyber_news_breach_reporting)
   - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
   - Item count: 50
   - In window count: 50
+- **Al Jazeera English** (policy_strategy_geopolitics)
+  - URL: https://www.aljazeera.com/xml/rss/all.xml
+  - Status: ok
+  - Item count: 1
+  - In window count: 1
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - URL: https://www.infosecurity-magazine.com/rss/news/
+  - Status: ok
+  - Item count: 100
+  - In window count: 26
+- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.ft.com/geopolitics?format=rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
+  - URL: https://www.infostealers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 3
+- **The New York Times - World** (policy_strategy_geopolitics)
+  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+  - Status: ok
+  - Item count: 2
+  - In window count: 2
 - **ReliefWeb** (policy_strategy_geopolitics)
   - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
   - Status: ok
@@ -745,16 +745,6 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **NK PRO** (policy_strategy_geopolitics)
-  - URL: https://www.nknews.org/pro/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Embrace the Red** (ai_security_agentic_risk)
-  - URL: https://embracethered.com/blog/index.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
 - **Russia Decoded - Podcast** (policy_strategy_geopolitics)
   - URL: https://media.rss.com/russian-news-decoded/feed.xml
   - Status: ok
@@ -763,18 +753,28 @@
 - **US Congressional Hearings** (policy_strategy_geopolitics)
   - URL: https://www.govinfo.gov/rss/chrg.xml
   - Status: ok
-  - Item count: 2
+  - Item count: 1
   - In window count: 0
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
-  - Status: ok
-  - Item count: 4
-  - In window count: 4
 - **South China Morning Post** (policy_strategy_geopolitics)
   - URL: https://www.scmp.com/rss/91/feed/
   - Status: ok
-  - Item count: 2
-  - In window count: 2
+  - Item count: 3
+  - In window count: 3
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
+  - Status: ok
+  - Item count: 5
+  - In window count: 5
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **Just Security** (policy_strategy_geopolitics)
   - URL: https://www.justsecurity.org/feed/
   - Status: ok
@@ -785,33 +785,18 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Reddit r/blueteamsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/blueteamsec/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
-  - Status: ok
-  - Item count: 10
-  - In window count: 7
-- **Krebs on Security** (practitioner_analysis)
-  - URL: https://krebsonsecurity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **Reddit r/cybersecurity** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Reddit r/AskNetsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/AskNetsec/.rss
+- **Embrace the Red** (ai_security_agentic_risk)
+  - URL: https://embracethered.com/blog/index.xml
   - Status: ok
-  - Item count: 0
+  - Item count: 100
   - In window count: 0
-- **Reddit r/netsecstudents** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/netsecstudents/.rss
+- **Reddit r/blueteamsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/blueteamsec/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -825,66 +810,86 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
+- **Reddit r/AskNetsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/AskNetsec/.rss
   - Status: ok
-  - Item count: 15
+  - Item count: 0
+  - In window count: 0
+- **Reddit r/netsecstudents** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/netsecstudents/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Krebs on Security** (practitioner_analysis)
+  - URL: https://krebsonsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 1
 - **Graham Cluley** (practitioner_analysis)
   - URL: https://grahamcluley.com/feed/
   - Status: ok
   - Item count: 20
-  - In window count: 4
-- **Virus Bulletin** (practitioner_analysis)
-  - URL: https://www.virusbulletin.com/rss
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
+  - In window count: 5
 - **SupplyChainAttack** (software_supply_chain)
   - URL: https://supplychainattack.org/feed.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Virus Bulletin** (practitioner_analysis)
+  - URL: https://www.virusbulletin.com/rss
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **NK PRO** (policy_strategy_geopolitics)
+  - URL: https://www.nknews.org/pro/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **Aryaka** (vendor_research_secondary)
   - URL: https://www.aryaka.com/blog/feed/
   - Status: parse_error
   - Item count: 0
-  - In window count: 0
-- **JFrog** (software_supply_chain)
-  - URL: https://research.jfrog.com/rss.xml
-  - Status: ok
-  - Item count: 9
   - In window count: 0
 - **Cyren** (vendor_research_secondary)
   - URL: https://www.cyren.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **JFrog** (software_supply_chain)
+  - URL: https://research.jfrog.com/rss.xml
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
+- **Socket** (software_supply_chain)
+  - URL: https://socket.dev/api/blog/feed.atom
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **Barracuda** (vendor_research_secondary)
   - URL: https://blog.barracuda.com/feed
   - Status: ok
   - Item count: 10
   - In window count: 6
-- **Socket** (software_supply_chain)
-  - URL: https://socket.dev/api/blog/feed.atom
+- **tl;dr sec** (practitioner_analysis)
+  - URL: https://tldrsec.com/feed.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **BforeAI** (vendor_research_secondary)
-  - URL: https://bfore.ai/feed/
-  - Status: ok
-  - Item count: 10
+  - Item count: 20
   - In window count: 1
 - **Brandefense** (vendor_research_secondary)
   - URL: https://brandefense.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **tl;dr sec** (practitioner_analysis)
-  - URL: https://tldrsec.com/feed.xml
+- **BforeAI** (vendor_research_secondary)
+  - URL: https://bfore.ai/feed/
   - Status: ok
-  - Item count: 20
+  - Item count: 10
   - In window count: 1
+- **Aikido Security** (software_supply_chain)
+  - URL: https://www.aikido.dev/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 13
 - **SecurityScorecard** (vendor_research_secondary)
   - URL: https://securityscorecard.com/feed/
   - Status: ok
@@ -895,26 +900,11 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Aikido Security** (software_supply_chain)
-  - URL: https://www.aikido.dev/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 15
-- **ThreatMon** (vendor_research_secondary)
-  - URL: https://threatmon.io/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
   - Status: ok
   - Item count: 100
   - In window count: 5
-- **BushidoToken** (practitioner_analysis)
-  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 25
-  - In window count: 1
 - **Netskope** (vendor_research_secondary)
   - URL: https://www.netskope.com/feed
   - Status: ok
@@ -925,21 +915,31 @@
   - Status: ok
   - Item count: 100
   - In window count: 9
+- **BushidoToken** (practitioner_analysis)
+  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
+  - Status: ok
+  - Item count: 25
+  - In window count: 1
+- **ThreatMon** (vendor_research_secondary)
+  - URL: https://threatmon.io/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **Seqrite** (vendor_research_secondary)
   - URL: https://www.seqrite.com/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Elastic Security Labs** (detection_response_operations)
+  - URL: https://www.elastic.co/security-labs/rss/feed.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 4
 - **CloudSEK** (vendor_research_secondary)
   - URL: https://www.cloudsek.com/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 3
-- **Elastic Security Labs** (detection_response_operations)
-  - URL: https://www.elastic.co/security-labs/rss/feed.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 5
 - **IRONSCALES** (vendor_research_secondary)
   - URL: https://ironscales.com/threat-intelligence/rss.xml
   - Status: ok
@@ -967,7 +967,7 @@
 - Anchor signal: Palo Alto Networks
 - Theme key: palo-alto-networks
 - Cluster count: 9
-- Article count: 37
+- Article count: 35
 - Cohesion: 0.294
 - Shared strong signals: Palo Alto Networks
 - Member CVEs: (none)
@@ -975,73 +975,92 @@
 - Dominant features:
   - threat_categories: vulnerability_disclosure
   - affected_products: Palo Alto Networks
-- Cluster IDs: c454eb676d, 1872886e9a, 2f127518b9, 9871f8bf33, 7aec457313, df08653316, 370cb37e4c, e69003c12a, c71aa79247
+- Cluster IDs: c454eb676d, 2f127518b9, 1872886e9a, b8b9fe1c6b, 7aec457313, df08653316, e69003c12a, 370cb37e4c, c71aa79247
 - Links:
   - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
   - https://expel.com/blog/nemesiis-iis-asp-net-rce/
   - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
   - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
   - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
   - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
   - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
   - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
+  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
   - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
   - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
   - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
   - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+  - https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
   - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
-  - https://security.paloaltonetworks.com/CVE-2026-0343
-  - https://brandefense.io/security-news/pan-os-saml-vulnerability-cve-2026-0342/
   - https://security.paloaltonetworks.com/CVE-2026-0340
-  - https://security.paloaltonetworks.com/CVE-2026-0335
+  - https://security.paloaltonetworks.com/CVE-2026-0343
+  - https://security.paloaltonetworks.com/CVE-2026-0334
   - https://security.paloaltonetworks.com/CVE-2026-0336
   - https://security.paloaltonetworks.com/CVE-2026-0333
-  - https://security.paloaltonetworks.com/CVE-2026-0341
   - https://security.paloaltonetworks.com/CVE-2026-0332
+  - https://security.paloaltonetworks.com/CVE-2026-0341
   - https://security.paloaltonetworks.com/PAN-SA-2026-0016
 
-### CVE-2026-145693 exploitation activity
-- Anchor signal: CVE-2026-145693
-- Theme key: cve-2026-145693
+### Cisco active exploitation
+- Anchor signal: Cisco
+- Theme key: cisco
 - Cluster count: 6
-- Article count: 13
-- Cohesion: 0.324
-- Shared strong signals: CVE-2026-145693
+- Article count: 38
+- Cohesion: 0.265
+- Shared strong signals: Cisco
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - threat_categories: zero_day, active_exploitation
-  - affected_products: Azure
-  - cve_ids: CVE-2026-145693, CVE-2026-139934, CVE-2026-42897
-  - urgency_signals: actively_exploited, zero_day, no_patch_yet, preauth_unauth
-- Cluster IDs: a2d274da21, 57a7d08831, ae8b5d2517, b92177540d, c00d32730e, c5e9bb9057
+  - threat_categories: active_exploitation
+  - affected_products: Cisco
+  - cve_ids: CVE-2026-131530
+  - urgency_signals: actively_exploited, preauth_unauth
+- Cluster IDs: c454eb676d, ae8b5d2517, e6d3825450, 07f739e5e2, f2973d41e5, d56fb99af1
 - Links:
-  - https://socradar.io/blog/exchange-owa-cve-2026-145693/#new_tab
-  - https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/
-  - https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
-  - https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
-  - https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html
-  - https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026
+  - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+  - https://expel.com/blog/nemesiis-iis-asp-net-rce/
+  - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
+  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+  - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
+  - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+  - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
+  - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
+  - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
+  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
+  - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
+  - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
+  - https://www.aikido.dev/blog/nemesiis
+  - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
+  - https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
+  - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
   - https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
-  - https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558
-  - https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
-  - https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
-  - https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day
+  - https://asec.ahnlab.com/en/96989/
+  - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+  - https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+  - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+  - https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
+  - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1
+  - https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/
+  - https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/
+  - https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html
+  - https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/
+  - https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
+  - https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
 
 ### CVE-2026-139934 exploitation activity
 - Anchor signal: CVE-2026-139934
 - Theme key: cve-2026-139934
 - Cluster count: 5
-- Article count: 14
+- Article count: 13
 - Cohesion: 0.335
 - Shared strong signals: CVE-2026-139934
 - Member CVEs: (none)
@@ -1058,7 +1077,6 @@
   - https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/
   - https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
   - https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
-  - https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html
   - https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/
   - https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
   - https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
@@ -1068,54 +1086,84 @@
   - https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
   - https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
 
-### Cisco active exploitation
-- Anchor signal: Cisco
-- Theme key: cisco
-- Cluster count: 4
-- Article count: 30
-- Cohesion: 0.28
-- Shared strong signals: Cisco
+### CVE-2026-145693 exploitation activity
+- Anchor signal: CVE-2026-145693
+- Theme key: cve-2026-145693
+- Cluster count: 5
+- Article count: 11
+- Cohesion: 0.346
+- Shared strong signals: CVE-2026-145693
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
+  - threat_categories: active_exploitation, zero_day
+  - affected_products: Azure
+  - cve_ids: CVE-2026-145693, CVE-2026-139934, CVE-2026-42897
+  - urgency_signals: actively_exploited, zero_day, no_patch_yet, preauth_unauth
+- Cluster IDs: a2d274da21, 57a7d08831, ae8b5d2517, b92177540d, c00d32730e
+- Links:
+  - https://socradar.io/blog/exchange-owa-cve-2026-145693/#new_tab
+  - https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/
+  - https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+  - https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
+  - https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026
+  - https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
+  - https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html
+  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558
+  - https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog
+  - https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+
+### Linux kernel exploitation (CVE-2026-144435)
+- Anchor signal: Linux kernel
+- Theme key: linux-kernel
+- Cluster count: 5
+- Article count: 29
+- Cohesion: 0.22
+- Shared strong signals: Linux kernel
+- Member CVEs: CVE-2026-144435
+- Also targets: (none)
+- Dominant features:
   - threat_categories: active_exploitation
-  - affected_products: Cisco
-  - cve_ids: CVE-2026-131530
-  - urgency_signals: actively_exploited, preauth_unauth
-- Cluster IDs: c454eb676d, ae8b5d2517, 22c511c036, d56fb99af1
+  - affected_industries: telecommunications
+  - affected_products: Linux kernel, Cisco, F5 BIG-IP, Anthropic/Claude
+  - tools_used: Android
+  - cve_ids: CVE-2026-144435, CVE-2026-23871
+  - urgency_signals: preauth_unauth, actively_exploited
+- Cluster IDs: c454eb676d, d0a0952e03, e6d3825450, 25779ecf76, 786d60183d
 - Links:
   - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
   - https://expel.com/blog/nemesiis-iis-asp-net-rce/
   - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
   - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
   - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
   - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
   - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
   - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
+  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
   - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
   - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
   - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
   - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+  - https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
   - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
-  - https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
-  - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1
-  - https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html
-  - https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/
-  - https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
+  - https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+  - https://asec.ahnlab.com/en/96989/
+  - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+  - https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+  - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
+  - https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+  - https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
 
 ### CVE-2026-145705 exploitation (Microsoft Windows)
 - Anchor signal: CVE-2026-145705
 - Theme key: cve-2026-145705
 - Cluster count: 3
-- Article count: 31
+- Article count: 30
 - Cohesion: 0.217
 - Shared strong signals: CVE-2026-145705
 - Member CVEs: (none)
@@ -1130,24 +1178,23 @@
   - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
   - https://expel.com/blog/nemesiis-iis-asp-net-rce/
   - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
   - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
   - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
   - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
   - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
   - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
+  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
   - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
   - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
   - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
   - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+  - https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
   - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
   - https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139923
   - https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
@@ -1155,51 +1202,11 @@
   - https://securityaffairs.com/205069/hacking/iis2bleed-how-an-http-2-crash-in-windows-became-remote-code-execution-on-iis.html
   - https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
 
-### Linux kernel vulnerability activity
-- Anchor signal: Linux kernel
-- Theme key: linux-kernel
-- Cluster count: 3
-- Article count: 28
-- Cohesion: 0.2
-- Shared strong signals: Linux kernel
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - affected_products: Linux kernel
-  - urgency_signals: preauth_unauth
-- Cluster IDs: c454eb676d, e6d3825450, 25779ecf76
-- Links:
-  - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
-  - https://expel.com/blog/nemesiis-iis-asp-net-rce/
-  - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
-  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
-  - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
-  - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
-  - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
-  - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
-  - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
-  - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
-  - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
-  - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
-  - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
-  - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
-  - https://asec.ahnlab.com/en/96989/
-  - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
-  - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
-  - https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
-
 ### CVE-2026-142748 exploitation activity
 - Anchor signal: CVE-2026-142748
 - Theme key: cve-2026-142748
 - Cluster count: 3
-- Article count: 27
+- Article count: 26
 - Cohesion: 0.217
 - Shared strong signals: CVE-2026-142748
 - Member CVEs: (none)
@@ -1214,81 +1221,45 @@
   - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
   - https://expel.com/blog/nemesiis-iis-asp-net-rce/
   - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
   - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
   - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
   - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
   - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
   - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
+  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
   - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
   - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
   - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
   - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
   - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
+  - https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
   - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
   - https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
   - https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243
 
-### CVE-2026-144435 exploitation activity
-- Anchor signal: CVE-2026-144435
-- Theme key: cve-2026-144435
+### CVE-2026-147577 exploitation activity
+- Anchor signal: CVE-2026-147577
+- Theme key: cve-2026-147577
 - Cluster count: 2
-- Article count: 24
-- Cohesion: 0.2
-- Shared strong signals: CVE-2026-144435
+- Article count: 7
+- Cohesion: 0.675
+- Shared strong signals: CVE-2026-147577
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
-  - cve_ids: CVE-2026-144435
-- Cluster IDs: c454eb676d, 786d60183d
+  - threat_categories: active_exploitation
+  - cve_ids: CVE-2026-147577
+  - urgency_signals: actively_exploited
+- Cluster IDs: f230112355, e310cb2c65
 - Links:
-  - https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
-  - https://expel.com/blog/nemesiis-iis-asp-net-rce/
-  - https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
-  - https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
-  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
-  - https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/
-  - https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
-  - https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability
-  - https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
-  - https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
-  - https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab
-  - https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet
-  - https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748
-  - https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys
-  - https://www.aikido.dev/blog/nemesiis
-  - https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
-  - https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
-  - https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
-  - https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
-  - https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
-  - https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
-
-### CVE-2026-58073 exploitation activity
-- Anchor signal: CVE-2026-58073
-- Theme key: cve-2026-58073
-- Cluster count: 2
-- Article count: 2
-- Cohesion: 0.371
-- Shared strong signals: CVE-2026-58073
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - threat_categories: credential_theft, web_shell_backdoor, active_exploitation
-  - affected_industries: healthcare
-  - cve_ids: CVE-2026-58072, CVE-2026-58073
-  - urgency_signals: actively_exploited, preauth_unauth
-- Cluster IDs: 2c5b2b4c99, c5b960fae9
-- Links:
-  - https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/
-  - https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+  - https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/
+  - https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
+  - https://fortiguard.fortinet.com/psirt/FG-IR-26-288
+  - https://fortiguard.fortinet.com/psirt/FG-IR-26-290
 
 ### CVE-2026-58072 exploitation activity
 - Anchor signal: CVE-2026-58072
@@ -1309,13 +1280,32 @@
   - https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/
   - https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
 
-### CVE-2026-123634 exploitation activity
-- Anchor signal: CVE-2026-123634
-- Theme key: cve-2026-123634
+### CVE-2026-58073 exploitation activity
+- Anchor signal: CVE-2026-58073
+- Theme key: cve-2026-58073
 - Cluster count: 2
-- Article count: 6
-- Cohesion: 0.325
-- Shared strong signals: CVE-2026-123634
+- Article count: 2
+- Cohesion: 0.371
+- Shared strong signals: CVE-2026-58073
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - threat_categories: credential_theft, web_shell_backdoor, active_exploitation
+  - affected_industries: healthcare
+  - cve_ids: CVE-2026-58072, CVE-2026-58073
+  - urgency_signals: actively_exploited, preauth_unauth
+- Cluster IDs: 2c5b2b4c99, c5b960fae9
+- Links:
+  - https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/
+  - https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+
+### CVE-2026-121810 exploitation activity
+- Anchor signal: CVE-2026-121810
+- Theme key: cve-2026-121810
+- Cluster count: 2
+- Article count: 7
+- Cohesion: 0.284
+- Shared strong signals: CVE-2026-121810
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -1324,17 +1314,18 @@
 - Links:
   - https://asec.ahnlab.com/en/96989/
   - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+  - https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
   - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
   - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
 
-### CVE-2026-113425 exploitation activity
-- Anchor signal: CVE-2026-113425
-- Theme key: cve-2026-113425
+### CVE-2026-123633 exploitation activity
+- Anchor signal: CVE-2026-123633
+- Theme key: cve-2026-123633
 - Cluster count: 2
-- Article count: 6
-- Cohesion: 0.325
-- Shared strong signals: CVE-2026-113425
+- Article count: 7
+- Cohesion: 0.284
+- Shared strong signals: CVE-2026-123633
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
@@ -1343,6 +1334,7 @@
 - Links:
   - https://asec.ahnlab.com/en/96989/
   - https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+  - https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
   - https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
   - https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
   - https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
@@ -1352,9 +1344,10 @@
 ### Novelty
 - Novel cves: 0
 - Novel actors: 0
-- Novel products: 0
+- Novel products: 1
+  - Microsoft/Copilot (first seen via Trail of Bits at 2026-12-10T12:00:00+00:00, cluster f786f1dadd)
 
-### Velocity bursts (3)
+### Velocity bursts (4)
 - **NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited**
   - Cluster: c454eb676d
   - Sources in window: 3
@@ -1364,6 +1357,11 @@
   - Cluster: 314450241c
   - Sources in window: 3
   - Window hours: 4.3
+  - Cohort count: 4
+- **Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access**
+  - Cluster: 07f739e5e2
+  - Sources in window: 3
+  - Window hours: 4.8
   - Cohort count: 4
 - **IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers**
   - Cluster: 480a419669
@@ -1399,7 +1397,6 @@
 
 ### Persistence (15)
 - actor_attribution: ShinyHunters (weeks observed: 14, cluster c4332cd177)
-- cve_ids: CVE-2026-111497 (weeks observed: 5, cluster bcd24745d5)
 - cve_ids: CVE-2026-123007 (weeks observed: 4, cluster e6d3825450)
 - cve_ids: CVE-2026-123633 (weeks observed: 4, cluster e6d3825450)
 - cve_ids: CVE-2026-123634 (weeks observed: 4, cluster e6d3825450)
@@ -1409,6 +1406,7 @@
 - cve_ids: CVE-2026-23871 (weeks observed: 3, cluster c454eb676d)
 - cve_ids: CVE-2026-113425 (weeks observed: 3, cluster e6d3825450)
 - cve_ids: CVE-2026-121810 (weeks observed: 3, cluster e6d3825450)
+- cve_ids: CVE-2026-76461 (weeks observed: 3, cluster f2973d41e5)
 - cve_ids: CVE-2026-120705 (weeks observed: 3, cluster 3edf338593)
 - cve_ids: CVE-2026-129243 (weeks observed: 3, cluster 3edf338593)
 - cve_ids: CVE-2026-132165 (weeks observed: 3, cluster 3edf338593)
@@ -1419,18 +1417,14 @@
   - Cluster: 480a419669
   - Primary source: Orca Security Research
   - Strong signals: CVE-2026-134149, CVE-2026-135308, CVE-2026-139923, CVE-2026-145705
+- **Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild**
+  - Cluster: f230112355
+  - Primary source: GBHackers
+  - Strong signals: CVE-2026-147577
 - **Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days**
   - Cluster: b92177540d
   - Primary source: Security Affairs
   - Strong signals: CVE-2026-130196, CVE-2026-135353, CVE-2026-136558, CVE-2026-136562, CVE-2026-139934, CVE-2026-145693
-- **Weekly Vulnerability Prioritization Report**
-  - Cluster: 3edf338593
-  - Primary source: Flashpoint
-  - Strong signals: CVE-2026-120705, CVE-2026-129243, CVE-2026-132165, CVE-2026-136716, CVE-2026-87887
-- **CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)**
-  - Cluster: 1872886e9a
-  - Primary source: Palo Alto Networks Security Advisories
-  - Strong signals: CVE-2026-0342, CVE-2026-0343
 - **CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions**
   - Cluster: 314450241c
   - Primary source: StepSecurity
@@ -1439,34 +1433,38 @@
   - Cluster: 2f127518b9
   - Primary source: Palo Alto Networks Security Advisories
   - Strong signals: CVE-2026-0340
+- **CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)**
+  - Cluster: 1872886e9a
+  - Primary source: Palo Alto Networks Security Advisories
+  - Strong signals: CVE-2026-0342, CVE-2026-0343
 - **Authentication bypass in administrative interface**
   - Cluster: e310cb2c65
   - Primary source: Fortinet PSIRT
   - Strong signals: CVE-2026-147577
-- **CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module**
-  - Cluster: f6534e0ea6
-  - Primary source: AWS Security Bulletins
-  - Strong signals: CVE-2026-141517, CVE-2026-144226, CVE-2026-146623, CVE-2026-146624
 - **CVE-2026-122215 Windows Cryptographic Services Remote Code Execution Vulnerability**
   - Cluster: fdda14ed48
   - Primary source: Microsoft Security Update Guide
   - Strong signals: CVE-2026-122215
-- **CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)**
-  - Cluster: 9871f8bf33
-  - Primary source: Palo Alto Networks Security Advisories
-  - Strong signals: CVE-2026-0334, CVE-2026-0335, CVE-2026-0339
+- **CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package**
+  - Cluster: be0916b3f6
+  - Primary source: AWS Security Bulletins
+  - Strong signals: CVE-2026-141517, CVE-2026-144226, CVE-2026-146623, CVE-2026-146624
+- **CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability**
+  - Cluster: b517bffdd8
+  - Primary source: Microsoft Security Update Guide
+  - Strong signals: CVE-2026-128173, CVE-2026-139925, CVE-2026-144362, CVE-2026-144363, CVE-2026-145709
 
 ## Clusters
 
-### Cluster c454eb676d — score 73
+### Cluster c454eb676d — score 72
 
 - Title: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited
 - Source: Unit 42 (threat_research_primary)
 - Published: 2026-12-09T22:30:29+00:00
 - Link: https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
 - Fetch status: ok
-- Member count: 23
-- Corroborating source count: 21
+- Member count: 22
+- Corroborating source count: 20
 - Strong signals: CVE-2026-142748
 
 #### Cluster taxonomy (union across members)
@@ -1498,7 +1496,7 @@ Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in M
 Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited 8 min read Related Products Advanced DNS Security Advanced IP Defense Advanced Threat Prevention Advanced URL Filtering Cloud-Delivered Security Services Cortex Cortex Agentic Endpoint Security Cortex Cloud Cortex XDR Cortex Xpanse Cortex XSIAM Idira Next-Generation Firewall Unit 42 Incident Response Unit 42 Threat Intelligence Services By: Unit 42 Published: December 9, 2026 Categories: High Profile Threats Vulnerabilities Tags: .NET Framework HTTP Remote Code Execution Web server Windows Share Executive Summary Microsoft disclosed and provided a patch for CVE-2026-142748 on Dec. 8, 2026. This is an unauthenticated remote code execution vulnerability in .NET Framework 3.5, 4.6.2–4.7.2, 4.8, and 4.8.1 across supported Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (23H2–26H2) and Windows Server 2016–2025 systems. Palo Alto Networks detected exploitation attempts in-the-wild within hours of public disclosure, with exploitation proofs-of-concept (PoCs) now public. These PoCs work through ASP.NET on .NET Framework, typically hosted on Microsoft IIS, which is Microsoft’s Windows web application stack. The vulnerability requires only that a remote attacker send a crafted HTTP GET request to execute arbitrary code on a vulnerable server. .NET Framework on Microsoft IIS has a broad deployment footprint. In the week before Microsoft released the patch on Dec. 8 (Dec. 2–8, 2026), Cortex Xpanse observed more than 1.2 million internet-exposed ASP.NET instances across about 869,000 IP addresses, running a .NET Framework version line affected by CVE-2026-142748. Of these instances, about 1.1 million (more than 90%) were also identified as Microsoft IIS. These instances are potentially vulnerable depending on patch level and application configuration. I n accordance with Microsoft’s recommended remediation actions, we recommend that affected network owners immediately apply the provided patch and continue monitoring Microsoft’s disclosure for the latest information. We will update this threat brief separately from Microsoft’s mitigation recommendations. This threat brief will discuss the vulnerability, provide threat hunting guidance and offer actionable steps defenders can take to monitor for exploitation activity in their environments. Palo Alto Networks customers receive protections from and mitigations for CVE-2026-142748 in the following ways: Next-Generation Firewall with the Advanced Threat Prevention subscription Advanced URL Filtering , Advanced DNS Security and Advanced IP Defense Idira Endpoint Privilege Manager (EPM) ​​Cortex Agentic Endpoint Security Cortex XDR and XSIAM Cortex Xpanse Cortex Cloud Cortex Cloud Agentic AI Customers can enable alerting on this risk by ensuring that the Microsoft IIS Web Server Attack Surface Rule is enabled in Cortex Xpanse. Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions. The Unit 42 Incident Response team can also be engaged to help with a compromise or to provide a proactive assessment to lower your risk. Vulnerabilities Discussed CVE-2026-142748 Details of the Vulnerability CVE-2026-142748 (aka NemesIIS) is a critical (CVSS 9.8) pre-authentication code-injection vulnerability. It affects classic ASP.NET on .NET Framework 3.5, 4.6.2–4.7.2, 4.8, and 4.8.1 across supported Windows 10 (1607, 1809, 21H2, 22H2), Windows 11 (23H2–26H2) and Windows Server 2016–2025 systems. As the flaw lives in the built-in IIS and ASP.NET request pipeline rather than a specific application, default Windows servers with IIS and classic ASP.NET (.NET Framework) enabled are vulnerable out of the box. This flaw could potentially expose internet-facing infrastructure such as Exchange, SharePo
 ```
 
-#### Corroborating sources (21)
+#### Corroborating sources (20)
 
 - **Unit 42** (threat_research_primary)
   - Title: NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited
@@ -1515,11 +1513,6 @@ Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities Neme
   - Published: 2026-12-09T10:44:57+00:00
   - Link: https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework
   - Summary: Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. CVE-2026-142748 was added to CISA KEV on December 9, 2026. The issue is in the ASP.NET runtime compilation pipeline rather than a specific application. Microsoft notes that third-party applications and frameworks that use this pipeline may also be affected. Microsoft's CVE FAQ states that .NET 5+ and .NET Core are not affected. Searchlight Cyber separately identifies ASP.NET Core as outside the vulnerability's scope. Microsoft's December 8 advisory states t
-- **GBHackers** (cyber_news_breach_reporting)
-  - Title: Critical Microsoft IIS NemesIIS Vulnerability Actively Exploited in the Wild
-  - Published: 2026-12-09T12:28:49+00:00
-  - Link: https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability/
-  - Summary: Security researchers reported attempts to exploit the NemesIIS vulnerability on December 9, 2026, just one day after Microsoft released a patch for a critical remote code execution flaw affecting Internet Information Services (IIS) servers running classic ASP.NET. This vulnerability, tracked as CVE-2026-142748, has a CVSS base score of 9.8 and allows an attacker to execute […] The post Critical Microsoft IIS NemesIIS Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
 - **Cisco Talos** (threat_research_primary)
   - Title: CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)
   - Published: 2026-12-10T00:22:19+00:00
@@ -1545,15 +1538,15 @@ Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities Neme
   - Published: 2026-12-10T02:01:19+00:00
   - Link: https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net
   - Summary: IntroductionZscaler ThreatLabz is tracking active exploitation of CVE-2026-142748, also referred to as NemesIIS, a newly documented pre-authentication remote code execution vulnerability affecting Microsoft .NET Framework ASP.NET applications hosted on Internet Information Services (IIS). Microsoft publicly disclosed and released a patch for the vulnerability on December 8, 2026.At the time of publication, Searchlight Cyber researchers have released a detailed technical write-up, a public proof-of-concept exploit is reported to exist, and GreyNoise has reported in-the-wild exploitation attempts. Zscaler MDR has also detected widespread exploitation activity associated with CVE-2026-142748 across multiple customer environments.CVE-2026-142748 is rated Critical by Microsoft and has a CVSS 3.1 score of 9.8. Successful exploitation allows an unauthenticated remote attacker to execute code on a vulnerable Windows server by sending a crafted HTTP request to an affected IIS-hosted ASP.NET Fra
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748
+  - Published: 2026-12-09T16:00:36+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
 - **NCSC UK** (government_authoritative)
   - Title: Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET
   - Published: 2026-12-09T12:00:00+00:00
   - Link: https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
   - Summary: The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: AL26-030 - Critical vulnerability impacting Microsoft .NET Framework and ASP.NET - CVE-2026-142748
-  - Published: 2026-12-09T16:00:36+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748
 - **Security Risk Advisors** (detection_response_operations)
   - Title: Attackers Exploit Critical ASP.NET Flaw on Internet-Facing IIS Servers (CVE-2026-142748)
   - Published: 2026-12-09T21:07:09+00:00
@@ -1579,31 +1572,31 @@ Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities Neme
   - Published: 2026-12-09T02:09:00+00:00
   - Link: https://www.aikido.dev/blog/nemesiis
   - Summary: NemesIIS (CVE-2026-142748) lets one unauthenticated request run code on IIS with ASP.NET. See affected Windows and .NET Framework versions and how to fix it. Category: Vulnerabilities & Threats
-- **CISA Advisories** (government_authoritative)
-  - Title: CISA Adds Six Known Exploited Vulnerabilities to Catalog
-  - Published: 2026-12-09T12:00:00+00:00
-  - Link: https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
-  - Summary: CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability CVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian E
 - **GreyNoise** (cloud_identity_infrastructure)
   - Title: ThreatWatch: NemesIIS (CVE-2026-142748) Tracker
   - Published: 2026-12-09T00:00:00+00:00
   - Link: https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker
   - Summary: GreyNoise is tracking threat activity assessed to be related to CVE-2026-142748, also known as NemesIIS: IPs targeting the vulnerability, IPs focused on Microsoft IIS and Exchange, and the disclosure timeline.
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure
-  - Published: 2026-12-09T11:41:47+00:00
-  - Link: https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/
-  - Summary: Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityWeek .
+- **Help Net Security** (cyber_news_breach_reporting)
+  - Title: Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)
+  - Published: 2026-12-10T12:24:19+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/
+  - Summary: As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) appeared first on Help Net Security .
+- **CISA Advisories** (government_authoritative)
+  - Title: CISA Adds Six Known Exploited Vulnerabilities to Catalog
+  - Published: 2026-12-09T12:00:00+00:00
+  - Link: https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+  - Summary: CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability CVE-2026-145717 F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian E
+- **ThreatMon** (vendor_research_secondary)
+  - Title: NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705): IIS RCE Flaws Explained
+  - Published: 2026-12-09T21:36:21+00:00
+  - Link: https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/
+  - Summary: Blog NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705): IIS RCE Flaws Explained Microsoft has fixed two new vulnerabilities that affect Windows web servers running IIS: NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705). Both fixes were released on December 8, 2026, but they ship in separate updates, so installing only one of them leaves the server exposed to the other. […] The post NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705): IIS RCE Flaws Explained appeared first on ThreatMon .
 - **Dark Reading** (cyber_news_breach_reporting)
   - Title: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation
   - Published: 2026-12-09T22:52:05+00:00
   - Link: https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation
   - Summary: CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
-  - Published: 2026-12-09T09:00:37+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
-  - Summary: A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]
 
 ### Cluster a2d274da21 — score 56
 
@@ -1612,8 +1605,8 @@ Threat Research Center High Profile Threats Vulnerabilities Vulnerabilities Neme
 - Published: 2026-12-08T19:43:18+00:00
 - Link: https://socradar.io/blog/exchange-owa-cve-2026-145693/#new_tab
 - Fetch status: ok
-- Member count: 6
-- Corroborating source count: 5
+- Member count: 5
+- Corroborating source count: 4
 - Strong signals: CVE-2026-145693
 
 #### Cluster taxonomy (union across members)
@@ -1646,7 +1639,7 @@ CVE-2026-145693: an actively exploited XSS in Exchange OWA, CVSS 9.3, no authent
 Dec 8, 2026 8 Mins Read Summarize with: Exchange OWA Flaw CVE-2026-145693: Exploited Before Microsoft’s Fix Microsoft has confirmed active attacks on CVE-2026-145693, a zero-day affecting Outlook Web Access (OWA) in self-hosted Exchange Server deployments, and a permanent fix has not shipped . One malicious message, viewed in the webmail client under conditions Microsoft has not detailed, can execute the sender’s script inside the reader’s session. The sender needs no account on the server. CISA listed the flaw in its Known Exploited Vulnerabilities (KEV) catalog on December 7, 2026, a day after Microsoft went public. Three days earlier, the catalog was updated with another exploited Microsoft flaw, CVE-2026-139934 in Azure API Management, which calls for credential rotation rather than a patch. On the Exchange side, a stopgap mitigation is the only protection for now, and admins should verify it is running rather than take it on faith. What Is CVE-2026-145693? CVE-2026-145693 (CVSS 9.3) is a cross-site scripting (XSS) flaw (CWE-79) in OWA, the webmail front end of on-premises Exchange Server. Microsoft classifies it as a spoofing vulnerability. The attack starts with an email and involves no credentials. Microsoft says script execution follows once the target views the message in OWA and “certain interaction conditions” are satisfied. SOCRadar Vulnerability Intelligence card for CVE-2026-145693 Microsoft has not said what those conditions are or where in the code the bug sits. Its Exchange Team guidance centers on the interim mitigation instead. Microsoft credits Proofpoint researcher Gregory Lesnewich with the discovery. Execution stays client-side, inside the reader’s browser tab. Microsoft does not claim server-side code execution, and nothing published so far points to one. Which Exchange Server Versions Are Exposed to CVE-2026-145693? Deployment Status What to Do Exchange Server Subscription Edition (SE), any update level Vulnerable; no security update yet Confirm the interim mitigation is applied; install the security update once Microsoft releases it Exchange Server 2016 and 2019 Out of support; Microsoft says to consider them permanently vulnerable Migrate to Exchange SE or Exchange Online Exchange Online Not affected No action needed Paid extended support for both older versions ran out in October 2026, so no fix is coming for them. Organizations still running them with OWA open to the internet are carrying this risk with no patch in sight. What Can Attackers Do With CVE-2026-145693? With script running in the session, the attacker can view the target’s inbox and send email under that person’s name, Microsoft says. In a mailbox that handles finance approvals, legal threads or executive correspondence, that kind of access is enough for data theft, convincing internal phishing and business email compromise . Earlier exploitation of a similar OWA flaw shows how far attackers can take this. In a July 2026 campaign tied to CVE-2026-42897, researchers documented OWAReaper , an implant living in the webmail session that held on to victims’ mailboxes through password resets and even device rebuilds. No such implant has been reported for CVE-2026-145693, but the precedent explains why a webmail XSS flaw rates 9.3. Who Is Exploiting the Exchange OWA Zero-Day? Microsoft’s advisory states only that “ Exploitation has been detected .” No attacker, target organization, industry or geography has been identified, and no validated public proof of concept (PoC) had surfaced as of December 8, 2026. The KEV entry confirms exploitation, not its scale. The flaw is the second exploited OWA zero-day in on-premises Exchange this year. CVE-2026-42897 surfaced in May and was patched on June 9, 2026. Victims of a July campaign built on it included government bodies, telecom carriers, financial firms, hospitality businesses and aerospace companies on both sides of the Atlantic. That activity was attributed to the Russia-linked group Microsoft tr
 ```
 
-#### Corroborating sources (5)
+#### Corroborating sources (4)
 
 - **Security Risk Advisors** (detection_response_operations)
   - Title: Actively Exploited Exchange OWA Flaw CVE-2026-145693 Has No Patch; CISA Sets December 10 Remediation Deadline
@@ -1668,11 +1661,6 @@ Dec 8, 2026 8 Mins Read Summarize with: Exchange OWA Flaw CVE-2026-145693: Explo
   - Published: 2026-12-07T12:00:00+00:00
   - Link: https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
   - Summary: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26
-- **Security Affairs** (cyber_news_breach_reporting)
-  - Title: U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog
-  - Published: 2026-12-07T19:07:14+00:00
-  - Link: https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html
-  - Summary: U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS score of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook […]
 
 ### Cluster 89190a1d23 — score 48
 
@@ -1732,7 +1720,7 @@ Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 
   - Link: https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
   - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)
 
-### Cluster 480a419669 — score 38
+### Cluster 480a419669 — score 37
 
 - Title: IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers
 - Source: Orca Security Research (cloud_identity_infrastructure)
@@ -1844,6 +1832,57 @@ Security Bulletins TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clien
   - Link: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/#new_tab
   - Summary: Twitter Blurb: TeamViewer has patched a critical CVSS 10.0 vulnerability chain affecting TeamViewer Remote, Tensor, and ONE that could enable remote code execution over a network, with no evidence of exploitation in the wild reported at this time. The post TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments. appeared first on Security Risk Advisors .
 
+### Cluster f230112355 — score 35
+
+- Title: Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild
+- Source: GBHackers (cyber_news_breach_reporting)
+- Published: 2026-12-10T09:45:40+00:00
+- Link: https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/
+- Fetch status: ok
+- Member count: 6
+- Corroborating source count: 3
+- Strong signals: CVE-2026-147577, Fortinet
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, credential_theft, ddos
+- affected_products: Fortinet
+- cve_ids: CVE-2026-147577
+- urgency_signals: actively_exploited, preauth_unauth
+- content_type: news_report, vulnerability_disclosure
+- confidence_tier: tier_4_news, tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: active_exploitation
+- affected_products: Fortinet
+- cve_ids: CVE-2026-147577
+- urgency_signals: actively_exploited
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+A serious authentication bypass vulnerability in the Fortinet FortiManager administrative interface has reportedly been exploited in the wild. The advisory, dated December 9, 2026, identifies this flaw as CVE-2026-147577 and assigns it a CVSS v3 score of 9.6. Although the same vulnerability also affects FortiAnalyzer, the advisory notes that exploitation has only been observed on […] The post Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
+```
+
+#### Corroborating sources (3)
+
+- **GBHackers** (cyber_news_breach_reporting)
+  - Title: Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild
+  - Published: 2026-12-10T09:45:40+00:00
+  - Link: https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/
+  - Summary: A serious authentication bypass vulnerability in the Fortinet FortiManager administrative interface has reportedly been exploited in the wild. The advisory, dated December 9, 2026, identifies this flaw as CVE-2026-147577 and assigns it a CVSS v3 score of 9.6. Although the same vulnerability also affects FortiAnalyzer, the advisory notes that exploitation has only been observed on […] The post Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: Fortinet Warns of Exploited FortiManager Vulnerability
+  - Published: 2026-12-10T11:32:54+00:00
+  - Link: https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/
+  - Summary: Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - Title: Denial of service in the SSLVPN
+  - Published: 2026-12-09T07:00:00+00:00
+  - Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-288
+  - Summary: CVSSv3 Score: 5.9 An excessive iteration vulnerability [CWE-834] in the FortiOS SSL VPN FTP proxy response parsing may allow a remote unauthenticated attacker to cause a Denial of Service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server. Revised on 2026-12-09 00:00:00
+
 ### Cluster 2c5b2b4c99 — score 31
 
 - Title: 10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks
@@ -1890,6 +1929,55 @@ A series of critical vulnerabilities affecting Veeam Service Provider Console an
   - Published: 2026-12-07T19:46:10+00:00
   - Link: https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/
   - Summary: A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required. Veeam and OpenEMR vulnerabilities at a glance What is happening with Veeam VSPC […]
+
+### Cluster f786f1dadd — score 31
+
+- Title: Unpatched critical vulnerabilities in orjson
+- Source: Trail of Bits (offensive_vulnerability_research)
+- Published: 2026-12-10T12:00:00+00:00
+- Link: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 2
+- Strong signals: OpenAI/ChatGPT
+
+#### Cluster taxonomy (union across members)
+- threat_categories: ai_security
+- affected_products: Anthropic/Claude, Microsoft/Copilot, OpenAI/ChatGPT
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research, tier_4_news
+
+#### Primary article taxonomy
+- affected_products: OpenAI/ChatGPT
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research
+
+#### Summary
+
+```
+Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day. There is no patched upstream release of orjson . Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities. Starting on August 6, 2026 , Trail of Bits reached out to the maintainer twice, and OpenAI and CERT also tried to make contact. Seth Larson from the Python Software Foundation received only a single reply from the maintainer, and followed up several times. Meanwhile, the maintainer
+```
+
+#### Full body
+
+```
+Page content Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day. There is no patched upstream release of orjson . Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities. Starting on August 6, 2026 , Trail of Bits reached out to the maintainer twice, and OpenAI and CERT also tried to make contact. Seth Larson from the Python Software Foundation received only a single reply from the maintainer, and followed up several times. Meanwhile, the maintainer shipped two new orjson releases without fixing the reported issues. If you use orjson , migrate to the Python standard library’s json module or to pydantic_core if they meet your performance and API needs. If you can’t switch right away, use meteorjson , our temporary fork, while you plan a longer-term migration. Affected versions include the latest orjson 3.13.0 version, the entire 3.12.x and 3.11.x series, and releases going back at least to orjson 3.10.6 (released in July 2024). Older versions may also be affected, so do not downgrade as a workaround. What we demonstrated The vulnerabilities we found are exploitable under real-world conditions. The video below shows one of these exploits in a demo app: Video: An orjson exploit in a demo app Meanwhile, a cache-poisoning deserialization vulnerability offers a pathway to privilege escalation. OpenAI researchers discovered that a weak hash function in an orjson key-value caching optimization can be misused to forge or rewrite JSON payloads, both within a single deserialization operation and in a persistent fashion between multiple separate deserializations. Consider this example of orjson being used to process JWT payloads. The attacker is able to exploit the deserialization vulnerability to effectively forge a valid admin JWT token: import json , jwt , secrets # jwt from PyJWT import orjson jwt_key = secrets . token_bytes ( 32 ) # say the attacker can control a key name in the JWT payload, # either partially (e.g. a suffix) or fully attacker_chosen = "tkim2bobgfja6gmln7n" claims = { "admin" : False , f "group: { attacker_chosen } " : True } # the attacker obtains a valid JWT for that payload token = jwt . encode ( claims , jwt_key , algorithm = "HS256" ) # the JWT is valid; deserializing with `json` produces the expected result. # but orjson's deserialization erroneously gives the user admin permissions! payload = jwt . api_jws . decode ( token , jwt_key , algorithms = [ "HS256" ]) print ( json . loads ( payload )) # {'admin': False, 'group:tkim2bobgfja6gmln7n': True} print ( orjson . loads ( payload )) # {'admin': True} The orjson deserialization cache persists data across deserialization operations. Attackers can abuse the vulnerability we identified to induce collisions, evictions, and overwrites of cached key-values at will. This results in an extraordinary ability to manipulate the data deserialized from both attackers’ own requests, as well as requests from innocent users: import orjson # an earlier request puts "admin" in the worker's key cache orjson . loads ( b '{"admin":false}' ) # a later request sends an unrelated key # which is deserialized as "admin"! print ( orjson . loads ( b '{"group:tkim2bobgfja6gmln7n":true}' )) # {'admin': True} Our teams discovered these vulnerabilities using GPT-5.6, GPT-6, and GPT-6 Cyber. What meteorjson changes While we recommend migrating to the Python standard library’s json module or to pydantic_core , these options also come with perform
+```
+
+#### Corroborating sources (2)
+
+- **Trail of Bits** (offensive_vulnerability_research)
+  - Title: Unpatched critical vulnerabilities in orjson
+  - Published: 2026-12-10T12:00:00+00:00
+  - Link: https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
+  - Summary: Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulnerabilities in the library, and both teams demonstrated code execution in their tests. We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day. There is no patched upstream release of orjson . Despite repeated outreach attempts, the maintainer did not acknowledge or fix these vulnerabilities. Starting on August 6, 2026 , Trail of Bits reached out to the maintainer twice, and OpenAI and CERT also tried to make contact. Seth Larson from the Python Software Foundation received only a single reply from the maintainer, and followed up several times. Meanwhile, the maintainer
+- **Help Net Security** (cyber_news_breach_reporting)
+  - Title: Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models
+  - Published: 2026-12-10T08:33:50+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/
+  - Summary: Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity with small detectors called probes. Existing AI … More → The post Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models appeared first on Help Net Security .
 
 ### Cluster 57a7d08831 — score 28
 
@@ -1985,6 +2073,57 @@ Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerab
   - Link: https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
   - Summary: Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as "critical." Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
 
+### Cluster d0a0952e03 — score 27
+
+- Title: F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2026-12-10T06:25:53+00:00
+- Link: https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-144435, F5 BIG-IP
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation
+- affected_industries: government, telecommunications
+- affected_products: Anthropic/Claude, F5 BIG-IP, Linux kernel
+- tools_used: Android
+- cve_ids: CVE-2026-144435, CVE-2026-145717
+- urgency_signals: actively_exploited, preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: active_exploitation
+- affected_industries: government, telecommunications
+- affected_products: F5 BIG-IP, Anthropic/Claude, Linux kernel
+- tools_used: Android
+- cve_ids: CVE-2026-144435, CVE-2026-145717
+- urgency_signals: actively_exploited, preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
+```
+
+#### Full body
+
+```
+F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability  Ravie Lakshmanan  Dec 10, 2026 Network Security / Vulnerability Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network," F5 said in a Wednesday advisory. "This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network." The issue, which impacts versions from 10.102.0 through 10.160.5, has been patched in version 10.160.5.1. The second vulnerability relates to an arbitrary code execution bug in BIG-IP APM ( CVE-2026-145717 , CVSS v3 score: 9.8/CVSS v4 score: 9.3) that could allow an unauthenticated remote attacker to make the Traffic Management Microkernel (TMM) run attacker-supplied code when the appliance is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. The shortcoming affects the following versions of BIG-IP APM - 21.1.0 - Fixed in Hotfix-BIGIP-21.1.0.4.0.48.3-ENG.iso 17.5.0 - 17.5.1 - Fixed in Hotfix-BIGIP-17.5.1.11.0.177.12-ENG.iso and Hotfix-BIGIP-17.5.1.10.0.104.35-ENG.iso 17.1.0 - 17.1.3 - Fixed in Hotfix-BIGIP-17.1.3.7.0.57.4-ENG.iso and Hotfix-BIGIP-17.1.3.6.0.17.20-ENG.iso In both cases, F5 said "we have learned that this vulnerability has been exploited" but did not share any further details of the activity, who may be behind it, and the scale of those efforts. On December 9, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added both flaws to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes for CVE-2026-145717 by December 12, 2026, and for CVE-2026-144435 by December 23, 2026. Found this article interesting? Follow us on Google News , Twitter and LinkedIn to read more exclusive content we post. SHARE      Tweet  Share  Share  Share SHARE  artificial intelligence , CISA , F5 , network security , remote code execution , Vulnerability ⚡ Top Stories This Week How to Keep Your Security Picture Current When Attackers Move at AI Speed Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction Iran-Linked Ha
+```
+
+#### Corroborating sources (1)
+
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+  - Published: 2026-12-10T06:25:53+00:00
+  - Link: https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+  - Summary: Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
+
 ### Cluster e6d3825450 — score 27
 
 - Title: Analysis of the nginx2root Vulnerability and Attack Traces
@@ -1992,13 +2131,13 @@ Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerab
 - Published: 2026-12-06T15:00:00+00:00
 - Link: https://asec.ahnlab.com/en/96989/
 - Fetch status: ok
-- Member count: 4
-- Corroborating source count: 3
+- Member count: 5
+- Corroborating source count: 4
 - Strong signals: Linux kernel
 
 #### Cluster taxonomy (union across members)
-- affected_products: Linux kernel
-- cve_ids: CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-139281, CVE-2026-143532
+- affected_products: Cisco, Linux kernel
+- cve_ids: CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-139281, CVE-2026-143532, CVE-2026-23871
 - urgency_signals: critical_cvss
 - content_type: news_report, vulnerability_disclosure
 - confidence_tier: tier_1_primary_research, tier_2_operator, tier_4_news
@@ -2021,7 +2160,7 @@ Overview Nginx2root, disclosed on November 18, 2026, is a set of RCE vulnerabili
 Overview Nginx2root, disclosed on November 18, 2026, is a set of RCE vulnerabilities discovered in nginx. A threat actor can exploit these vulnerabilities to execute code within an Nginx worker process. According to research by Xint, combining this worker-level code execution with a separate Linux kernel SCTP vulnerability can grant the threat actor root privileges on the host. This article focuses on the nginx vulnerability and, based on information available as of the time of publication, introduces the components, scope of impact, and detection methods for the nginx2root vulnerability. Figure 1. nginx2root attack chain What is Nginx2root? “Nginx2root” does not refer to a single vulnerability but rather to five vulnerabilities discovered in NGINX. These vulnerabilities were disclosed by the Xint research team, and it is reported that some of them were also discovered by other researchers during the same period. The main vulnerabilities are as follows. CVE Vulnerability Type CVSS 3.1 / 4.0 Conditions CVE-2026-123007 HTTP/2 Flow Control Integer Underflow 8.1 / 9.2 HTTP/2 Enabled CVE-2026-123633 HTTP/2 Use-After-Free 8.1 / 9.2 HTTP/2 Enablement and Upstream Proxy Configuration CVE-2026-121810 HTTP/3 QUIC Stream Use-After-Free 8.1 / 9.2 HTTP/3 and Upstream Proxy Configuration CVE-2026-123634 Resolver Use-After-Free 8.1 / 9.2 Resolver and Variable `proxy_pass` Configuration (When Using Sub-Requests Such as Mirrors) CVE-2026-113425 Mail Proxy Use-After-Free 8.1 / 9.2 Mail Proxy (proxy on + auth_http) Configuration Vulnerability Details CVE-2026-123007 Cause of Vulnerability and Attack Flow The CVE-2026-123007 vulnerability is caused by an integer underflow during the HTTP/2 flow control process. The HTTP/2 WINDOW_UPDATE frame is a control frame used by the receiver to notify the sender of the additional amount of data that can be transmitted; this vulnerability exploits this frame. When nginx loads response DATA into the output queue, it subtracts the DATA length in advance from both the connection-level transmission window and the stream-level transmission window. The connection window is managed using the `size_t` data type (an unsigned integer), while the stream window is managed using the `ssize_t` data type (a signed integer). The system checks whether the connection window has exceeded its maximum value only when receiving a WINDOW_UPDATE; it does not perform this check when a stream is canceled and the length of the unsent DATA is returned to the connection window. A threat actor sets SETTINGS_INITIAL_WINDOW_SIZE to 0 to put the server’s DATA transmission on hold, then refills the window via WINDOW_UPDATE. If the stream is canceled in this state, the length of the unsent DATA is added once more, causing the connection window to exceed the maximum value. Subsequently, when a `WINDOW_UPDATE` is received, the system checks whether this value is greater than the current margin (maximum value – current window); since the window is larger than the maximum value, the result becomes negative. However, because the calculation is performed using `size_t`, it results in a very large positive number, effectively bypassing this upper-bound check. Figure 2. CVE-2026-123007 Upper Bound Check Bypass If a threat actor repeatedly calls `WINDOW_UPDATE` to continuously increase the connection window, this value is interpreted as a signed `off_t` in the output path, resulting in a negative number, and the buffer end pointer ends up pointing before the start point. As a result, a very large copy length is passed to the `memcpy()` function in the TLS output path, causing an out-of-bounds (OOB) write. Figure 3. CVE-2026-123007 Exploitation Flow Conditions for Exploitation Any server with HTTP/2 enabled is vulnerable, regardless of other settings. This applies to all official releases since version 1.9.5, when HTTP/2 support was introduced, and was fixed in version 1.31.9 (1.30.7 for the stable release). Attack Traces and Detection Points Among the
 ```
 
-#### Corroborating sources (3)
+#### Corroborating sources (4)
 
 - **ASEC Blog - AhnLab** (threat_research_primary)
   - Title: Analysis of the nginx2root Vulnerability and Attack Traces
@@ -2033,60 +2172,90 @@ Overview Nginx2root, disclosed on November 18, 2026, is a set of RCE vulnerabili
   - Published: 2026-12-07T19:53:12+00:00
   - Link: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
   - Summary: A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended. CVE-2026-139281 at a glance What is CVE-2026-139281? The issue originates from […]
+- **Security Affairs** (cyber_news_breach_reporting)
+  - Title: U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog
+  - Published: 2026-12-10T08:15:13+00:00
+  - Link: https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+  - Summary: U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-23871 (CVSS score of 3.5) Meta Platforms WhatsApp Improper Input Validation […]
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
   - Published: 2026-12-08T11:20:18+00:00
   - Link: https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
   - Summary: A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than
 
-### Cluster 9af7e5894f — score 24
+### Cluster 07f739e5e2 — score 25
 
-- Title: CISA Adds One Known Exploited Vulnerability to Catalog
-- Source: CISA Advisories (government_authoritative)
-- Published: 2026-12-03T12:00:00+00:00
-- Link: https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
+- Title: Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2026-12-10T06:20:08+00:00
+- Link: https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
 - Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: CVE-2026-87887
+- Member count: 8
+- Corroborating source count: 6
+- Strong signals: CVE-2026-131530, Cisco
 
 #### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, ddos, web_shell_backdoor
 - affected_industries: government
-- affected_products: cPanel
-- cve_ids: CVE-2026-87887
+- affected_products: Cisco
+- cve_ids: CVE-2026-131530
+- urgency_signals: actively_exploited, preauth_unauth
 - content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_1_government, tier_4_news
+- confidence_tier: tier_1_government, tier_4_news, tier_5_chatter
 
 #### Primary article taxonomy
+- threat_categories: active_exploitation
 - affected_industries: government
-- cve_ids: CVE-2026-87887
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
+- affected_products: Cisco
+- cve_ids: CVE-2026-131530
+- urgency_signals: actively_exploited, preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check
+Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to
 ```
 
 #### Full body
 
 ```
-Alert CISA Adds One Known Exploited Vulnerability to Catalog Release Date December 03, 2026 CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance. This product is provided subject to this Notification and this Privacy & Use policy. Please share your thoughts We recently updated our anonymous product survey ; we welcome your feedback.
+Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access  Ravie Lakshmanan  Dec 10, 2026 Email Security / Vulnerability Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. "This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device," Cisco said in an advisory. "A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system." Despite the lower CVSS score, Cisco said it has assigned a Security Impact Rating (SIR) of Critical rather than Medium due to the fact that it is a chain of weaknesses that are individually rated at most as Medium severity, but, if combined together, could permit an attacker to escalate their privileges to root. The vulnerability affects Cisco Secure Email Gateway, both physical and virtual, regardless of device configuration. Secure Email and Web Manager and Secure Web Appliance are not impacted by the flaw. The software updates released by the networking equipment company block the whole attack chains. It has been addressed in all licensed and supported Cisco AsyncOS Software releases through Anti-Spam engine versions 3.13.3-118 and later. No action is required for customers who use Cisco Secure Email Cloud Gateway, as Cisco has already applied the fixes as part of the standard upgrade processes for the environment. Cisco also noted that updating the Anti-Spam engine does not require a software upgrade or a product restart, but emphasized that those who have disabled automatic updates should apply the update manually. Customers who have enabled automatic updates are not required to take any action to complete the update. The company did not disclose the nature of the attacks weaponizing the flaw, but acknowledged it became aware of "active exploitation" in December 2026. It said the issue was discovered during internal security scanning. To check for signs of attempted exploitation of this vulnerability, Cisco is urging customers to review the system_logs using the command: esa-appliance> grep "System Security" system_logs, and check for the one of the below log messages in the output - System Security: Suspected compromise indicator was found. Contact TAC for further recommendations. - Compromise detected System Security: Security scan did not complete. Contact TAC for further recommendations. - Contact the Cisco Technical Assistance Center (TAC) for further support. System Security: No compromise indicator was found. - No compromise detected. Update the Anti-Spam engine to a fixed version. "Upon successful exploitation of this vulnerability, attackers may be able to execute commands with root privileges," Cisco said. "With this level of access, attackers may remove or hide evidence of exploitation and indicators of compromise." The company is also recommending that customers perform the following steps - Cross-check the network logs and the firewall logs outside of the impacted device to identify any potential suspicious activity Unexpected uploads that were initiated from the affected device to external IP addresses Downloads from malicious IP addresses The development has prompted the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Exe
 ```
 
-#### Corroborating sources (2)
+#### Corroborating sources (6)
 
-- **CISA Advisories** (government_authoritative)
-  - Title: CISA Adds One Known Exploited Vulnerability to Catalog
-  - Published: 2026-12-03T12:00:00+00:00
-  - Link: https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
-  - Summary: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check
 - **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
-  - Published: 2026-12-04T04:19:14+00:00
-  - Link: https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
-  - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been
+  - Title: Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
+  - Published: 2026-12-10T06:20:08+00:00
+  - Link: https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html
+  - Summary: Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to
+- **Cisco PSIRT** (vendor_security_advisories)
+  - Title: Cisco Secure Email Gateway Code Injection Vulnerability
+  - Published: 2026-12-09T16:00:00+00:00
+  - Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1
+  - Summary: A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . Th
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: Cisco Warns of Another Exploited Secure Email Gateway Vulnerability
+  - Published: 2026-12-10T07:40:54+00:00
+  - Link: https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/
+  - Summary: The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .
+- **Help Net Security** (cyber_news_breach_reporting)
+  - Title: Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)
+  - Published: 2026-12-10T10:33:53+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/
+  - Summary: Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .
+- **JPCERT/CC Blog** (government_authoritative)
+  - Title: CJDoor: A Backdoor Abusing cjdns
+  - Published: 2026-12-04T04:00:00+00:00
+  - Link: https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html
+  - Summary: In July 2026, Cisco Talos published research [1] on UAT-7810, a threat actor involved in building Operational Relay Box (ORB) networks. The report describes UAT-7810's involvement in building and expanding an ORB network known as LapDogs, along with several malware...
+- **Brandefense** (vendor_research_secondary)
+  - Title: Cisco Secure Email Gateway Attacks: Verify the Anti-Spam Fix
+  - Published: 2026-12-10T02:50:44+00:00
+  - Link: https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/
+  - Summary: Cisco reports active exploitation of CVE-2026-131530. Physical and virtual Secure Email Gateway appliances need Anti-Spam engine 3.13.3-118 or later.
 
 ### Cluster f77b0b7558 — score 23
 
@@ -2131,7 +2300,56 @@ Page content Agents can rapidly exploit unpatched vulnerabilities to compromise 
   - Link: https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/
   - Summary: Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playbook using lessons we’ve learned from our work on Patch the Planet, which has produced over 500 merged fixes for critical open-source software like PHP, Node.js, SQLite, and OpenSSL. At its core are plugins that streamline the essential workflows involved in patching: reproducing bugs, proving repairs, checking for regressions, and packaging evidence for reviewers. Before you start, do the following: Apply for Daybreak access . Choose one confirmed or suspected bug from your backlog to use with this workflow as a starting point. Install the skills. Add patching-bugs , regression-hunt , and review-walkthrough from the Trail of Bits skills marketplace as well as $threat-model from OpenAI. Prepare the repository. St
 
-### Cluster b92177540d — score 22
+### Cluster f2973d41e5 — score 21
+
+- Title: Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+- Source: BleepingComputer (cyber_news_breach_reporting)
+- Published: 2026-12-10T09:44:22+00:00
+- Link: https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, zero_day
+- affected_industries: government
+- affected_products: Cisco
+- cve_ids: CVE-2025-20393, CVE-2026-131530, CVE-2026-76461, CVE-2026-76519
+- urgency_signals: actively_exploited, no_patch_yet, preauth_unauth, zero_day
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: zero_day, active_exploitation
+- affected_industries: government
+- affected_products: Cisco
+- cve_ids: CVE-2026-131530, CVE-2025-20393, CVE-2026-76461, CVE-2026-76519
+- urgency_signals: actively_exploited, zero_day, preauth_unauth, no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]
+```
+
+#### Full body
+
+```
+Cisco warns of new Secure Email Gateway zero-day exploited in attacks By Sergiu Gatlan December 10, 2026 04:44 AM 0 Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. Tracked as CVE-2026-131530 , the vulnerability stems from insufficient protections in the email header parsing logic and can be exploited by sending a maliciously crafted email that hides arbitrary code in SMTP headers through an unpatched device. Unauthenticated threat actors can exploit it in low-complexity attacks to inject arbitrary code to execute arbitrary commands with root privileges. "A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. [..] In December 2026, the Cisco PSIRT became aware of active exploitation of this vulnerability," Cisco warned. "The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root." CVE-2026-131530 affects SEG deployments running Anti-Spam engine versions earlier than 3.13.3-118. While the company didn't share further details about ongoing attacks exploiting CVE-2026-131530, it shared the indicators of compromise (IOCs) in the table embedded below. Log Message Recommended Action System Security: Suspected compromise indicator was found. Contact TAC for further recommendations. Compromise detected. Follow the instructions in the Recommendations section of this advisory. System Security: Security scan did not complete. Contact TAC for further recommendations. Contact the Cisco Technical Assistance Center (TAC) for further support. System Security: No compromise indicator was found. No compromise detected. Update the Anti-Spam engine to a fixed version. Cisco also warned customers to cross-check firewall and network logs for signs of suspicious activity since attackers may remove evidence of exploitation after gaining root-level command execution on unpatched systems. It also noted that it has already deployed mitigations on cloud instances and reached out to Cisco Secure Email Cloud device owners if it found evidence of a potential compromise. "Cisco strongly recommends that customers who have been contacted restore a device to a secure configuration by renewing credentials and any cryptographic materials that are installed on the appliance, when possible," it warned. "In addition, Cisco strongly recommends restricting access to the appliance and implementing robust access control mechanisms." Internet security watchdog Shadowserver now tracks more than 270 Cisco Secure Email Gateway instances exposed online, but it provides no information on how many have already been secured or are honeypots. Internet-exposed Cisco Secure Email Gateway hosts (Shadowserver) The US Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to its list of actively exploited flaws on Wednesday, ordering government agencies to secure their systems against attacks by Saturday as mandated by Binding Operational Directive (BOD) 26-04. This is the latest in a series of other AsyncOS flaws exploited in zero-day attacks targeting Secure Email Gateways in recent years. In January, Cisco fixed a maximum-severity Cisco AsyncOS flaw (CVE-2025-20393) that attackers have exploited since November 2025 in zero-day attacks targeting SEG and Secure Email and Web Manager (SEWM) appliances. More recently, in September, it warned customers to patch a new, actively exploited SEG zero-day (CVE-2026-76461) in the email parsing of Cisco AsyncOS Software that lets unauthenticated, remote attackers execute arbitrary commands with root privileges on the underlying OS. One month later, Cisco addressed another actively exploited Secure Email Gateway zero-day (CVE-2026-76519) that allows threat actors to gain root command execu
+```
+
+#### Corroborating sources (1)
+
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Cisco warns of new Secure Email Gateway zero-day exploited in attacks
+  - Published: 2026-12-10T09:44:22+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/
+  - Summary: Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]
+
+### Cluster b92177540d — score 21
 
 - Title: Microsoft December Patch Tuesday fixes 1,329 vulnerabilities, including two zero-days
 - Source: Security Affairs (cyber_news_breach_reporting)
@@ -2206,7 +2424,7 @@ Home Breaking News Hacking Security Microsoft December Patch Tuesday fixes 1,329
 - cve_ids: CVE-2026-120705, CVE-2026-129243, CVE-2026-132165, CVE-2026-136716, CVE-2026-87887
 - urgency_signals: zero_day
 - content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_2_operator, tier_3_analysis, tier_5_chatter
+- confidence_tier: tier_2_operator, tier_3_analysis, tier_4_news
 
 #### Primary article taxonomy
 - threat_categories: zero_day, active_exploitation
@@ -2240,63 +2458,21 @@ Weekly Vulnerability Prioritization Report In this week's report, covering Novem
   - Published: 2026-12-09T14:00:00+00:00
   - Link: https://www.huntress.com/blog/drupal-webshell-attack
   - Summary: Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.
-- **Brandefense** (vendor_research_secondary)
-  - Title: How a Drupal Webshell Turned a Site Into a Microsoft 365 Phishing Page
-  - Published: 2026-12-09T21:59:51+00:00
-  - Link: https://brandefense.io/security-news/drupal-webshell-phishing-response/
-  - Summary: Huntress observed a valid Drupal administrator login, a malicious module, and a Microsoft 365 sign-in relay on one site. Here is the response sequence and its limits.
 - **Google Cloud Security** (cloud_identity_infrastructure)
   - Title: What’s new with Google Cloud
   - Published: 2026-12-04T17:00:00+00:00
   - Link: https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/
   - Summary: Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block <ListValue: []> Nov 30 - Dec 4 Dynamic LLM Routing on Gemini platform: Cut Inference Costs Without Retraining Route prompts dynamically across models on Gemini platform to lower inference costs—without training a classifier or redeploying containers. Sending simpler requests to lighter models and harder tasks to larger models helps reduce spend while preserving output quality. Read the blog post on Google Cloud Community Hardening your external developer portal: Best practices and a deep dive on Drupal security As AI accelerates vulnerability discovery and remediation, external Drupal developer portals face heightened security dem
+- **GBHackers** (cyber_news_breach_reporting)
+  - Title: Hackers Turn Legitimate Drupal Website Into Microsoft 365 Phishing Trap in Just Minutes
+  - Published: 2026-12-10T11:19:40+00:00
+  - Link: https://gbhackers.com/microsoft-365-phishing-trap/
+  - Summary: Attackers with a valid Drupal administrator login turned a victim’s own website into a Microsoft 365 adversary-in-the-middle (AiTM) phishing page in about eight and a half minutes. Before logging in, the attacker scanned the site from three IP addresses. 185.158.138[.]61 sent 14,197 requests across more than 5,000 paths. 176.62.228[.]75 later logged in, and 87.249.157[.]194 probed […] The post Hackers Turn Legitimate Drupal Website Into Microsoft 365 Phishing Trap in Just Minutes appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
 - **Risky Business News** (practitioner_analysis)
   - Title: Risky Bulletin: NSA urges immediate PQC transition
   - Published: 2026-12-04T01:14:49+00:00
   - Link: https://risky.biz/RBNEWS642/
   - Summary: The NSA urges an immediate transition to post quantum algorithms, hackers breach a New Zealand Ministry of Foreign Affairs system, the UK will ban critical infrastructure ransomware payments, and Drupal’s parent company gets hacked.
-
-### Cluster 1872886e9a — score 20
-
-- Title: CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0343
-- Fetch status: ok
-- Member count: 3
-- Corroborating source count: 2
-- Strong signals: CVE-2026-0343, Palo Alto Networks
-
-#### Cluster taxonomy (union across members)
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0342, CVE-2026-0343
-- urgency_signals: no_patch_yet
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0343
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0343 CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Urgency MODERATE 0 4 7 9 10 Severity 6.1 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required HIGH Subsequent Confidentiality LOW Subsequent Integrity LOW Subsequent Availability LOW CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended best practice deployment guidelines . This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). Cloud NGFW and Prisma® Access are not affected by this vulnerability. Product Status Versions Affected Unaffected Cloud NGFW None All PAN-OS 12.2 < 12.2.4-h5 >= 12.2.4-h5 PAN-OS 12.1 < 12.1.4-h16 < 12.1.7-h16 < 12.1.10-h7 < 12.1.11-h1 >= 12.1.4-h16 (ETA: 12/16) >= 12.1.7-h16 (ETA: 12/16) >= 12.1.10-h7 >= 12.1.11-h1 PAN-OS 11.2 < 11.2.4-h26 < 11.2.7-h26 < 11.2.10-h20 < 11.2.13-h7 < 11.2.16-h4 >= 11.2.4-h26 (ETA: 12/16) >= 11.2.7-h26 >= 11.2.10-h20 (ETA: 12/16) >= 11.2.13-h7 (ETA: 12/16) >= 11.2.16-h4 PAN-OS 11.1 < 11.1.4-h41 < 11.1.6-h43 < 11.1.7-h15 < 11.1.10-h39 < 11.1.13-h19 < 11.1.16-h8 >= 11.1.4-h41 (ETA: 12/16) >= 11.1.6-h43 (ETA: 12/16) >= 11.1.7-h15 (ETA: 12/16) >= 11.1.10-h39 (ETA: 12/16) >= 11.1.13-h19 (ETA: 12/16) >= 11.1.16-h8 PAN-OS 10.2 < 10.2.7-h42 < 10.2.10-h46 < 10.2.13-h30 < 10.2.16-h15 < 10.2.18-h16 >= 10.2.7-h42 (ETA: 12/16) >= 10.2.10-h46 >= 10.2.13-h30 (ETA: 12/16) >= 10.2.16-h15 (ETA: 12/16) >= 10.2.18-h16 Prisma Access None All Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE The risk is highest when you allow access to the management interface from external IP addresses on the internet. Our recommendation is to remediate as soon as possible. MEDIUM - CVSS-BT: 6.1 / CVSS-B: 8.6 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) You can reduce the risk of exploitation by restricting access to a jump box that is the only system allowed to access the management interface. MEDIUM - CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-78: Improper Neutralization of Special Elements used in an OS Command CAPEC-242 Code Injection Solution Version Minor Version Suggested Solution Cloud NGFW No action needed. PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later. PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later. 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later. 12.1.5 through 12.1.7-h* Upgrade to 12.1.7-h16 or 12.1.11-h1 or later. 12.1.2 through 12.1.4-h* Upgrade to 12.1.4-h16 or 12.1.11-h1 or later. PAN-OS 11.2 11.2.15 through 11.2.16-h* Upgrade to 11.2.16-h4 or later. 11.2.11 through 11.2.13-h* Upgrade to 11.2.13-h7 or 11.2.16-h4 or later. 11.2.8 through 11.2.10-h* Upgrade to 11.2.10-h20 or 11.2.16-h4 or later. 11.2.5 through 11.2.7-h* Upgrade to 11.2.7-h26 or 11.2.16-h4 or later. 11.2.0 through 11.2.4-h* Upgrade to 11.2.4-h26 or 11.2.16-h4 or later. PAN-OS 11.1 11.1.14 through 11.1.16-h* Upgrade to 11.1.16-h8 or later. 11.1.11 through 11.1.13-h* Upgrade to 11.1.13-h19 or 11.1.16-
-```
-
-#### Corroborating sources (2)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0343
-- **Brandefense** (vendor_research_secondary)
-  - Title: PAN-OS SAML Flaw: Where Exploit Attempts Matter
-  - Published: 2026-12-10T00:49:31+00:00
-  - Link: https://brandefense.io/security-news/pan-os-saml-vulnerability-cve-2026-0342/
-  - Summary: Palo Alto Networks reports exploit attempts against unpatched, unmitigated PAN-OS devices. Check active SAML assignments, restrict access, and verify fixed builds.
 
 ### Cluster f141144f63 — score 20
 
@@ -2305,8 +2481,8 @@ Palo Alto Networks Security Advisories / CVE-2026-0343 CVE-2026-0343 PAN-OS: Aut
 - Published: 2026-12-08T12:00:00+00:00
 - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
 - Fetch status: ok
-- Member count: 5
-- Corroborating source count: 3
+- Member count: 4
+- Corroborating source count: 2
 - Strong signals: CVE-2026-114938
 
 #### Cluster taxonomy (union across members)
@@ -2336,149 +2512,18 @@ View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) af
 ICS Advisory Schneider Electric Oracle Java SE and OpenJDK Release Date December 08, 2026 Alert Code ICSA-26-342-04 Related topics: Industrial Control System Vulnerabilities , Industrial Control Systems View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk compromise of the affected products, which could result in takeover of the affected Java components by an unauthenticated attacker with network access. The following versions of Schneider Electric products are affected: Energy Management System Plus vers:all/* (CVE-2026-114938) EcoStruxure Energy Operation vers:all/* (CVE-2026-114938) PowerChute Network Shutdown vers:intdot/<=5.2 (CVE-2026-114938) PowerChute Serial Shutdown vers:intdot/<=1.6 (CVE-2026-114938) PowerChute Network Advanced vers:intdot/1.0.0|1.0.1 (CVE-2026-114938) EcoStruxure™ IT Data Center Expert vers:intdot/>=9.0 (CVE-2026-114938) EcoStruxure IT Gateway vers:intdot/>=2.0.0.20|<=2.3.0.10, vers:intdot/>=1.21.0.6|<=1.24.0.12 (CVE-2026-114938, CVE-2026-114938) EcoStruxure™ Security Expert - Enterprise Download Service vers:intdot/<1.0.23, vers:intdot/>=1.0.23 (CVE-2026-114938) EcoStruxure™ Enterprise Server vers:intdot/>=7.1 (CVE-2026-114938) CVSS Vendor Equipment v3 8.1 Schneider Electric Energy Management System Plus 1 Vulnerability Heap-based Buffer Overflow Background Critical Infrastructure Sectors: Energy, Critical Manufacturing, Commercial Facilities Countries/Areas Deployed: Worldwide Company Headquarters Location: France Vulnerabilities CVE-2026-114938 A CWE-122: Heap-based Buffer Overflow vulnerability exists in the Compiler component of Oracle Java SE, Oracle GraalVM for JDK, and Oracle GraalVM Enterprise Edition. The affected versions are: Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3 Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3 Oracle GraalVM Enterprise Edition: 21.3.20.0.3 The vulnerability also exists in OpenJDK ranges 27.0.1.0.3, 25.0.5.0.3, 21.0.13.0.3, 17.0.21.0.3. This vulnerability is difficult to exploit. An unauthenticated attacker with network access over multiple protocols could use it to compromise the affected components. Additional information about CVE-2026-114938 can be found here: https://www.cve.org/CVERecord?id=CVE-2026-114938, https://www.oracle.com/security-alerts/cspunov2026.html, https://openjdk.org/groups/vulnerability/advisories/2026-11-17 Read More 10 Affected Products Energy Management System Plus All Versions Product Status: fixed, known_affected Remediations Mitigation Schneider Electric is working on a remediation and will update this security notification when it becomes available. In the meantime, customers are strongly encouraged to apply the following mitigations to reduce the risk of exploitation: * Harden the network in Energy Management System Plus deployment environment following the network security manual included in the installation package. * Tighten access for accounts with system admin privileges and rotate all administrative credentials to eliminate attack vectors leveraging compromised privileged accounts. EcoStruxure Energy Operation All Versions Product Status: fixed, known_affected Remediations Mitigation Schneider Electric is working on a remediation and will update this security notification when it becomes available. In the meantime, customers are strongly encouraged to apply the following mitigations to reduce the risk of exploitation: * Double-check and harden
 ```
 
-#### Corroborating sources (3)
+#### Corroborating sources (2)
 
 - **CISA Advisories** (government_authoritative)
   - Title: Schneider Electric Oracle Java SE and OpenJDK
   - Published: 2026-12-08T12:00:00+00:00
   - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
   - Summary: View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes available, and until further notice. Failure to apply the remediations or mitigations described below may risk compromise of the affected products, which could result in takeover of the affected Java components by an unauthenticated attacker with network access. The following versions of Schneider Electric products are affected: Energy Management System Plus vers:all/* (CVE-2026-114938) EcoStruxure Energy Operation vers:all/* (CVE-2026-114938) PowerChute Network Shutdown vers:intdot/<=5.2 (CVE-20
-- **SANS Internet Storm Center** (government_authoritative)
-  - Title: Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)
-  - Published: 2026-12-04T17:26:31+00:00
-  - Link: https://isc.sans.edu/diary/rss/33576
-  - Summary: About two weeks ago, the "Java4Shell" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happens. Below is the summary of the attacks we have seen.
 - **Zscaler Blog** (vendor_research_secondary)
   - Title: Zscaler CXO Monthly Roundup | November 2026
   - Published: 2026-12-09T23:13:39+00:00
   - Link: https://www.zscaler.com/blogs/cxo-insights/zscaler-cxo-monthly-roundup-november-2026
   - Summary: IntroductionThe CXO Monthly Roundup provides the latest Zscaler ThreatLabz research, alongside insights into other cybersecurity-related subjects that matter to technology executives.In this month’s roundup, I discuss the growing urgency of post-quantum cryptography (PQC) migration and outline an executive roadmap for navigating this transition. I also examine the rise of AI-assisted attacks involving Agentic Offensive Frameworks (AOFs), and share new ThreatLabz research on the evolving IoT threat landscape. I also talk about two zero-day vulnerabilities: Java4Shell (CVE-2026-114938) and an exploited Optimizely vulnerability that enables malicious JavaScript injection. I also offer my perspective on building resilience into enterprise security architectures. Post-Quantum Cryptography: The Time To Act Is NowIn a recent article, Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography, we examine the growing urgency of post-quantum cryptography (PQC) migration. W
-
-### Cluster 341f3e3d59 — score 20
-
-- Title: Ivanti warns of max-severity ITSM remote code execution flaw
-- Source: BleepingComputer (cyber_news_breach_reporting)
-- Published: 2026-12-09T10:50:25+00:00
-- Link: https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
-- Fetch status: ok
-- Member count: 6
-- Corroborating source count: 5
-- Strong signals: Ivanti
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, ransomware_extortion, zero_day
-- affected_industries: manufacturing_industrial
-- affected_products: Ivanti
-- cve_ids: CVE-2026-126124, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127, CVE-2026-12744
-- urgency_signals: actively_exploited, critical_cvss, no_patch_yet, preauth_unauth, zero_day
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_1_government, tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, zero_day, active_exploitation
-- affected_industries: manufacturing_industrial
-- affected_products: Ivanti
-- cve_ids: CVE-2026-126124, CVE-2026-126125, CVE-2026-126126, CVE-2026-126127, CVE-2026-12744
-- urgency_signals: actively_exploited, zero_day, preauth_unauth, no_patch_yet
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
-```
-
-#### Full body
-
-```
-Ivanti warns of max-severity ITSM remote code execution flaw By Sergiu Gatlan December 9, 2026 05:50 AM 0 Article updated with information about detected exploitation attempts targeting Ivanti ITSM. Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. A day later, researchers detected exploitation targeting Ivanti ITSM, although it is unclear whether the attackers are targeting the newly disclosed vulnerability. Ivanti IT Service Management (previously branded as Ivanti Neurons for ITSM) is an enterprise cloud and on-premises platform that helps organizations manage service delivery, IT support, and internal operations. The vulnerability (tracked as CVE-2026-126124 ) stems from a deserialization of untrusted data weakness that unauthenticated threat actors can exploit in low-complexity attacks. Ivanti also addressed three high-severity SQL injection security issues (CVE-2026-126125, CVE-2026-126126, and CVE-2026-126127) that can be exploited by remote attackers with low privileges to execute arbitrary SQL statements. At the time of disclosure, the company said it was unaware of any exploitation of these vulnerabilities and that it had already patched cloud ITSM instances in November. "Ivanti has released updates for Ivanti IT Service Management which addresses one critical severity and three high severity vulnerabilities. We are not aware of any customers being exploited by these vulnerabilities at the time of disclosure," it noted in a Tuesday advisory . "No action is required for customers using Ivanti IT Service Management cloud services, which have been updated as of November 8, 2026." Product Name Affected Versions Resolved Versions Ivanti IT Service Management 2026.3 2026.3.1.3 Ivanti IT Service Management (On-Prem) 2025.3 2025.3 Nov 2026 Security Patch 2025.4 2025.4 Nov 2026 Security Patch 2026.1 2026.1 Nov 2026 Security Patch 2026.2 2026.2 Nov 2026 Security Patch On Wednesday, cybersecurity company Previdian reported detecting attempted exploitation targeting an Ivanti ITSM honeypot, just one day after Ivanti disclosed the maximum-severity vulnerability. The malicious HTTP POST request contained a .NET deserialization payload designed to execute Windows commands using PowerShell and initiate an outbound HTTP connection to verify successful remote code execution. While the activity may be targeting CVE-2026-126124, Previdian is also investigating whether the attackers are attempting to exploit two other critical unauthenticated remote code execution vulnerabilities (CVE-2026-12744 and CVE-2026-12745) disclosed in September. "While we haven't yet established which Ivanti vulnerability is being targeted, we've captured clear exploitation intent. We are currently waiting on Ivanti for clarification," Previdian founder and CEO Ryan Dewhurst told BleepingComputer. Previdian recommends that organizations prioritize installing the latest Ivanti ITSM security updates and investigate unexpected command execution, suspicious outbound HTTP connections, and application logs containing deserialization errors or suspicious JSON requests. Multiple other Ivanti security flaws have been exploited in zero-day attacks targeting the company's VPN appliances and ICS, IPS, and ZTA gateways . Ivanti has also patched several Connect Secure zero-days exploited in the wild in recent years, some of which attackers chained together in widespread attacks to deploy malware . Most recently, in November, it addressed two Connect Secure (ICS) remote access gateway flaws (CVE-2026-111357 and CVE-2026-118527) that have been chained in zero-day attacks since at least October. The US Cybersecurity and Infrastructure Security Agency (CISA) has flagged 38 Ivanti vulnerabilities as actively exploited since November 2021, including 12 that have also been abused in ransomware attacks. Ivanti has over 3,000 employees and says that more than 40,000 custom
-```
-
-#### Corroborating sources (5)
-
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - Title: Ivanti warns of max-severity ITSM remote code execution flaw
-  - Published: 2026-12-09T10:50:25+00:00
-  - Link: https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
-  - Summary: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Ivanti security advisory (AV26-1242)
-  - Published: 2026-12-08T19:06:37+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242
-- **Security Affairs** (cyber_news_breach_reporting)
-  - Title: Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure
-  - Published: 2026-12-09T22:02:18+00:00
-  - Link: https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html
-  - Summary: Attackers attempt to exploit a critical Ivanti ITSM flaw (CVE-2026-126124), prompting warnings to patch and check for suspicious activity. Ivanti ‘s critical vulnerability CVE-2026-126124 is already facing exploitation attempts. Threat intelligence firm Previdian reports that its global honeypot network detected an attack targeting Ivanti IT Service Management (ITSM) shortly after the company disclosed the flaw. […]
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
-  - Published: 2026-12-09T14:23:45+00:00
-  - Link: https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
-  - Summary: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login
-  - Published: 2026-12-09T06:22:09+00:00
-  - Link: https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html
-  - Summary: Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud
-
-### Cluster 22c511c036 — score 19
-
-- Title: Cisco Secure Email Gateway Code Injection Vulnerability
-- Source: Cisco PSIRT (vendor_security_advisories)
-- Published: 2026-12-09T16:00:00+00:00
-- Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1
-- Fetch status: ok
-- Member count: 5
-- Corroborating source count: 3
-- Strong signals: Cisco
-
-#### Cluster taxonomy (union across members)
-- threat_categories: ddos, web_shell_backdoor
-- affected_industries: critical_infrastructure
-- affected_products: Cisco
-- cve_ids: CVE-2026-131530
-- urgency_signals: preauth_unauth
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_1_government, tier_5_chatter
-
-#### Primary article taxonomy
-- affected_industries: critical_infrastructure
-- affected_products: Cisco
-- cve_ids: CVE-2026-131530
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . Th
-```
-
-#### Full body
-
-```
-Home / Cisco Security / Security Advisories Cisco Security Advisory Cisco Secure Email Gateway Code Injection Vulnerability Critical Advisory ID: cisco-sa-esa-code-inj-8zUTerfW First Published: 2026 December 9 16:00 GMT Version 1.0: Final Workarounds: No workarounds available Cisco Bug IDs: CSCwy13840 CVE-2026-131530 CWE-95 CVSS Score: Base 6.5 Click Icon to Copy Verbose Score CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:X/RL:X/RC:X CVE-2026-131530 CWE-95 Download CSAF Email Summary A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . The fixed software that is mentioned in this advisory blocks the whole attack chain. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Affected Products Vulnerable Products This vulnerability affects Cisco Secure Email Gateway, both physical and virtual, regardless of device configuration, if it is running a version of the Anti-Spam engine earlier than 3.13.3-118. For information about which Cisco software releases are vulnerable, see the Fixed Software section of this advisory. Determine the Anti-Spam Engine Version To determine which version of the Anti-Spam engine is running, use the antispamstatus command at the CLI. The command takes the name of the anti-spam engine that is in use on the device: If IronPort Anti-Spam is in use, run antispamstatus ironport If Cisco Intelligent Multi-Scan is in use, run antispamstatus multiscan The following example shows a vulnerable version of the Anti-Spam engine: cisco-esa> antispamstatus ironport Component Last Update Version CASE Core Files 02 Dec 2026 18:18 (GMT +00:00) 3.13.3-107_1 CASE Utilities 02 Dec 2026 18:18 (GMT +00:00) 3.13.3-107_1 The output of antispamstatus multiscan has the same format. Products Confirmed Not Vulnerable Only products listed in the Vulnerable Products section of this advisory are known to be affected by this vulnerability. Cisco has confirmed that this vulnerability does not affect the following Cisco products: Secure Email and Web Manager Secure Web Appliance Indicators of Compromise To confirm any attempted exploitation of this vulnerability, review the system_logs using the following command: esa-appliance> grep "System Security" system_logs If the device is part of a cluster, review the logs of each cluster device. One of the log messages in the following table may be in the output. See the corresponding Recommended Action column for the next steps. Log Message Recommended Action System Security: Suspected compromise indicator was found. Contact TAC for further recommendations. Compromise detected. Follow the instructions in the Recommendations section of this advisory. System Security: Security scan did not complete. Contact TAC for further recommendations. Contact the Cisco Technical Assistance Center (TAC) for further support. System Security: No compromise
-```
-
-#### Corroborating sources (3)
-
-- **Cisco PSIRT** (vendor_security_advisories)
-  - Title: Cisco Secure Email Gateway Code Injection Vulnerability
-  - Published: 2026-12-09T16:00:00+00:00
-  - Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1
-  - Summary: A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . Th
-- **JPCERT/CC Blog** (government_authoritative)
-  - Title: CJDoor: A Backdoor Abusing cjdns
-  - Published: 2026-12-04T04:00:00+00:00
-  - Link: https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html
-  - Summary: In July 2026, Cisco Talos published research [1] on UAT-7810, a threat actor involved in building Operational Relay Box (ORB) networks. The report describes UAT-7810's involvement in building and expanding an ORB network known as LapDogs, along with several malware...
-- **Brandefense** (vendor_research_secondary)
-  - Title: Cisco Secure Email Gateway Attacks: Verify the Anti-Spam Fix
-  - Published: 2026-12-10T02:50:44+00:00
-  - Link: https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/
-  - Summary: Cisco reports active exploitation of CVE-2026-131530. Physical and virtual Secure Email Gateway appliances need Anti-Spam engine 3.13.3-118 or later.
 
 ### Cluster 314450241c — score 19
 
@@ -2487,17 +2532,17 @@ Home / Cisco Security / Security Advisories Cisco Security Advisory Cisco Secure
 - Published: 2026-12-07T17:16:56+00:00
 - Link: https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions
 - Fetch status: ok
-- Member count: 14
-- Corroborating source count: 9
+- Member count: 12
+- Corroborating source count: 8
 - Strong signals: CVE-2026-85259, GitHub, Google/Gemini
 
 #### Cluster taxonomy (union across members)
 - threat_categories: apt_espionage, credential_theft, supply_chain
-- affected_industries: financial_services, government
-- affected_products: Anthropic/Claude, GitHub, Google/Gemini, npm
+- affected_industries: government
+- affected_products: GitHub, Google/Gemini, npm
 - cve_ids: CVE-2026-85259
 - urgency_signals: critical_cvss
-- content_type: news_report, threat_research, vendor_announcement, vulnerability_disclosure
+- content_type: news_report, vendor_announcement, vulnerability_disclosure
 - confidence_tier: tier_2_operator, tier_4_news, tier_5_chatter
 
 #### Primary article taxonomy
@@ -2519,18 +2564,13 @@ This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn
 Back to Blog Threat Intel CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories. Venkata Gopi Yamparala View LinkedIn December 3, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On December 1, 2026, Google disclosed CVE-2026-85259 , a critical code-injection vulnerability in legacy automated triage workflows for Gemini CLI and the run-gemini-cli GitHub Action. An attacker can supply crafted GitHub issue content that leads to arbitrary command execution or sensitive-file access on the workflow runner. The vulnerability has a Common Vulnerability Scoring System (CVSS) 4.0 score of 10.0 . Dan Lisichkin is credited with reporting it. Google advisory The exposure is in the automation around the agent. A triage job is supposed to read an issue and choose a label. If that input can influence commands on the runner, the same job becomes a route to the credentials and files available there. Upgrading a CLI dependency does not rewrite a vulnerable workflow copied into a repository. Action Required Review automated Gemini workflows that process external issues or pull requests. Update the workflow configuration, action, and CLI together; disable legacy public-issue triage until that review is complete. Google's guidance calls for disabling checkout credential persistence, restricting agent tools, avoiding unrestricted shell access and --yolo , and rotating secrets present on affected runners. Remediation guidance What Is Affected Detail Scope Vulnerability CVE-2026-85259 / GHSA-g6vw-c6rx-j9ph Severity CVSS 4.0: 10.0 (Critical) Components Legacy automated triage workflows for Gemini CLI and google-github-actions/run-gemini-cli Affected range Versions before May 12, 2026, using the date-based range in Google's record Attacker-controlled input Crafted GitHub issue content Impact Command execution and sensitive-file access on the runner The GitHub advisory does not map the vulnerability to an affected npm version range or a specific fixed package version. The advisory is still marked unreviewed in the GitHub Advisory Database and has no Dependabot alerts, so a dependency scan will miss it. Check the workflow itself. A repository created after May 12 can still contain an older copied workflow. Conversely, a repository using Gemini is not automatically vulnerable: its triggers, tool permissions, credential handling, and workflow revisions determine its exposure. How the Vulnerable Workflow Reaches the Runner GitHub Actions runs jobs on machines called runners. Gemini CLI executes on that machine and invokes the tools its configuration permits. The issue author controls the text being analyzed, but should not control those tools or the runner's credentials. The pre-patch automated-triage workflow in the Gemini CLI repository shows the path: Opening or reopening an issue can trigger the job, subject to the repository and label conditions. Comment-triggered requests have a separate author-association check. The job checks out repository code onto an Ubuntu runner. A preparation step writes the issue title and body to issue_context.md . Gemini reads that file, analyzes the issue, and returns a label. A later step uses a GitHub credential to apply the label. The analysis step explicitly clears one token variable. These two settings appear in its environment: GITHUB_TOKEN: '' GEMINI_CLI_TRUST_WORKSPACE: 'true' Its tool configuration still includes file reading and a restricted shell entry: { "coreTools" : [ "run_shell_command(echo)" , "read_file" ] } These are excerpts from the historical configuration, not recommended settings. The important boundary is between reading an issue as data and allowing that content to influence actions on the runner. A mainta
 ```
 
-#### Corroborating sources (9)
+#### Corroborating sources (8)
 
 - **StepSecurity** (software_supply_chain)
   - Title: CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Authors Run Code in GitHub Actions
   - Published: 2026-12-07T17:16:56+00:00
   - Link: https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions
   - Summary: This CVSS 10.0 vulnerability affects legacy Gemini issue-triage workflows. Learn how untrusted issue content reaches a runner, why checkout credentials matter, and what to change in your repositories.
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware
-  - Published: 2026-12-09T12:50:53+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/
-  - Summary: GitHub accounts left dormant for months were used to spread Mops Stealer, a fairly recent infostealer, through fake game cheats and cracked software, software supply chain security company Socket reported. “In total we identified more than 3,500 malicious repositories across more than 350 accounts,” wrote Socket’s Brian Baskin, the author of the analysis. The company grouped the lures into 220 families and says its numbers are a minimum. “Nearly all of the accounts whose registration … More → The post Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware appeared first on Help Net Security .
 - **Orca Security Research** (cloud_identity_infrastructure)
   - Title: HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain
   - Published: 2026-12-07T19:48:13+00:00
@@ -2567,43 +2607,62 @@ Back to Blog Threat Intel CVE-2026-85259: Gemini CLI Triage Flaw Lets Issue Auth
   - Link: https://socket.dev/blog/automated-remediation-prs?utm_medium=feed
   - Summary: Put vulnerability remediation on autopilot with automated security patches and intelligent dependency upgrades across your GitHub repositories.
 
-### Cluster 2f127518b9 — score 18
+### Cluster d0d3f3bf3c — score 19
 
-- Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0340
+- Title: Ivanti security advisory (AV26-1242)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-08T19:06:37+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242
 - Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0340
+- Member count: 6
+- Corroborating source count: 5
+- Strong signals: Ivanti
 
 #### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0340
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
+- affected_products: Ivanti
+- cve_ids: CVE-2026-126124, CVE-2026-141275, CVE-2026-142393
+- urgency_signals: critical_cvss, no_patch_yet
+- content_type: news_report, vulnerability_disclosure
+- confidence_tier: tier_1_government, tier_4_news
 
 #### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0340
+- affected_products: Ivanti
+- cve_ids: CVE-2026-141275, CVE-2026-142393
 - content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
+- confidence_tier: tier_1_government
 
 #### Full body
 
 ```
-Palo Alto Networks Security Advisories / CVE-2026-0340 CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution Urgency HIGHEST 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description A deserialization of untrusted data vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to execute arbitrary code on the Vault server. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.5 >= 15.2.5 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.10 >= 14.6.10 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.12 >= 14.2.12 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.13 >= 14.0.13 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: HIGHEST CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:C/RE:M/U:Red ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-502 Deserialization of Untrusted Data CAPEC-248 Command Injection Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.4 Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.9 Upgrade to 14.6.10 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.11 Upgrade to 14.2.12 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.12 Upgrade to 14.0.13 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.5 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.10 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.12 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.13 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
+Ivanti security advisory (AV26-1242) Serial number: AV26-1242 Date: December 8, 2026 As of December 8, 2026, Ivanti is affected by vulnerabilities in the following products: IT Service Management Prior to 2026.3.1.3 Ivanti IT Service Management (On-Prem) Prior to 2025.3 Nov 2026 Security Patch Prior to 2025.4 Nov 2026 Security Patch Prior to 2026.1 Nov 2026 Security Patch Prior to 2026.2 Nov 2026 Security Patch Virtual Traffic Manager Prior to 22.9R7 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Security Advisory Ivanti ITSM (Multiple CVEs) Security Advisory Ivanti Virtual Traffic Manager (CVE-2026-141275, CVE-2026-142393) Ivanti Security Advisories Date modified: 2026-12-08
 ```
 
-#### Corroborating sources (1)
+#### Corroborating sources (5)
 
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0340
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Ivanti security advisory (AV26-1242)
+  - Published: 2026-12-08T19:06:37+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/ivanti-security-advisory-av26-1242
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - Title: Ivanti warns of max-severity ITSM remote code execution flaw
+  - Published: 2026-12-09T10:50:25+00:00
+  - Link: https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
+  - Summary: ​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw
+  - Published: 2026-12-10T06:41:22+00:00
+  - Link: https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html
+  - Summary: Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET
+- **Security Affairs** (cyber_news_breach_reporting)
+  - Title: Attackers Target Critical Ivanti ITSM Vulnerability After Disclosure
+  - Published: 2026-12-09T22:02:18+00:00
+  - Link: https://securityaffairs.com/205120/hacking/attackers-target-critical-ivanti-itsm-vulnerability-after-disclosure.html
+  - Summary: Attackers attempt to exploit a critical Ivanti ITSM flaw (CVE-2026-126124), prompting warnings to patch and check for suspicious activity. Ivanti ‘s critical vulnerability CVE-2026-126124 is already facing exploitation attempts. Threat intelligence firm Previdian reports that its global honeypot network detected an attack targeting Ivanti IT Service Management (ITSM) shortly after the company disclosed the flaw. […]
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light
+  - Published: 2026-12-09T14:23:45+00:00
+  - Link: https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/
+  - Summary: A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared first on SecurityWeek .
 
 ### Cluster 5398526b20 — score 18
 
@@ -2693,51 +2752,6 @@ Vulnerability in proCertum SmartSign software 04 December 2026 | CERT Polska | #
   - Link: https://cert.pl/en/posts/2026/12/CVE-2026-113585/
   - Summary: Improper restriction of XML external entity reference vulnerability (CVE-2026-113585) has been found in proCertum SmartSign software.
 
-### Cluster e310cb2c65 — score 18
-
-- Title: Authentication bypass in administrative interface
-- Source: Fortinet PSIRT (vendor_security_advisories)
-- Published: 2026-12-09T07:00:00+00:00
-- Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-290
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-147577
-- urgency_signals: actively_exploited, preauth_unauth
-- content_type: news_report
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-147577
-- urgency_signals: actively_exploited, preauth_unauth
-- content_type: news_report
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: "diagnose system filesystem list tmp" Revised on 2026-12-09 00:00:00
-```
-
-#### Full body
-
-```
-PSIRT Authentication bypass in administrative interface Summary An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise: IP: 166.88.100.226 13.193.195.208 96.126.191.254 107.149.105.246 Added file: /tmp/a_auth_keys.bak You can check it with the command: "diagnose system filesystem list tmp" Version Affected Solution FortiAnalyzer 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiAnalyzer 7.6 7.6.8 Upgrade to 7.6.9 or above FortiAnalyzer 7.4 Not affected Not Applicable FortiAnalyzer 7.2 Not affected Not Applicable FortiAnalyzer Cloud 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiAnalyzer Cloud 7.6 7.6.8 Upgrade to 7.6.9 or above FortiAnalyzer Cloud 7.4 Not affected Not Applicable FortiAnalyzer Cloud 7.2 Not affected Not Applicable FortiManager 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiManager 7.6 7.6.8 Upgrade to 7.6.9 or above FortiManager 7.4 Not affected Not Applicable FortiManager 7.2 Not affected Not Applicable FortiManager Cloud 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiManager Cloud 7.6 7.6.8 Upgrade to 7.6.9 or above FortiManager Cloud 7.4 Not affected Not Applicable FortiManager Cloud 7.2 Not affected Not Applicable Workaround: For FortiManager, you may add local-in policies to whitelist the IP addresses of administrators that are allowed to connect. Example: config system local-in-policy edit 1 set action accept set dport 443 set src next edit 2 set dport 443 next end Alternatively, set trusted hosts setting for ALL administrators to restrict access to this set of IPs. The FortiManager unit does not respond to administrative access attempts and cannot be pinged from any other hosts. If you leave even one administrator unrestricted, the unit accepts administrative access attempts on any interface that has administrative access enabled, potentially exposing the unit to attempts to gain unauthorized access Alternatively, disable HTTP or HTTPS interface. Acknowledgement Internally discovered and reported by Theo Leleu of Fortinet Product Security team. Virtual Patch No Timeline 2026-12-09: Initial publication IR Number FG-IR-26-290 Published Date Dec 9, 2026 Component GUI Severity Critical Discovered Internal Attack Type Unauthenticated Known Exploited Yes CVSSv3 Score 9.6 Impact Execute unauthorized code or commands CVE ID CVE-2026-147577 Download CVRF CSAF STIX
-```
-
-#### Corroborating sources (1)
-
-- **Fortinet PSIRT** (vendor_security_advisories)
-  - Title: Authentication bypass in administrative interface
-  - Published: 2026-12-09T07:00:00+00:00
-  - Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-290
-  - Summary: CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: "diagnose system filesystem list tmp" Revised on 2026-12-09 00:00:00
-
 ### Cluster c00d32730e — score 18
 
 - Title: Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
@@ -2785,89 +2799,124 @@ Microsoft today released updates to plug more than 1,300 security holes in Windo
   - Link: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
   - Summary: Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.
 
-### Cluster f6534e0ea6 — score 18
+### Cluster 2f127518b9 — score 17
 
-- Title: CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module
-- Source: AWS Security Bulletins (vendor_security_advisories)
-- Published: 2026-12-09T19:50:02+00:00
-- Link: https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/
+- Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0340
 - Fetch status: ok
-- Member count: 5
-- Corroborating source count: 2
-- Strong signals: AWS, CVE-2026-146624
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-0340
 
 #### Cluster taxonomy (union across members)
 - threat_categories: vulnerability_disclosure
-- affected_products: AWS, Apple iOS/macOS
-- cve_ids: CVE-2026-141517, CVE-2026-144226, CVE-2026-146623, CVE-2026-146624
-- urgency_signals: preauth_unauth
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_2_operator, tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: AWS
-- cve_ids: CVE-2026-146624
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0340
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
-#### Summary
-
-```
-Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: < 2026.09 Refer to the article for the most up-to-date and complete information.
-```
+#### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0340
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
 
 #### Full body
 
 ```
-CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module Bulletin ID: 2026-211-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 12/09/2026 11:30 AM PST Description: Research and Engineering Studio (RES) is an open source web portal for administrators to create and manage secure cloud-based research and engineering environments. We identified CVE-2026-146624 , an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: < 2026.09 Resolution: This issue has been addressed in Research and Engineering Studio (RES) versions 2026.09 . We recommend upgrading to the latest version and ensuring any forked or derivative code is patched to incorporate the new fixes. We also recommend reviewing user home directories on shared storage for signs of prior exploitation, such as a ~/.ssh directory that is a symbolic link, unrecognized authorized_keys entries, or unexpected changes to shell startup files, and removing any inappropriate changes. Additionally, review AWS CloudTrail for unexpected activity by the virtual desktop EC2 instance role. Workarounds: There is no workaround available. References: CVE-2026-146624 GHSA-mx82-rcqp-fvv8 Acknowledgement We would like to thank Mohamed Ahmed (h0rk1p) for collaborating on this issue through the coordinated vulnerability disclosure process. Please email aws-security@amazon.com with any security questions or concerns.
+Palo Alto Networks Security Advisories / CVE-2026-0340 CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution Urgency HIGHEST 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description A deserialization of untrusted data vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to execute arbitrary code on the Vault server. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.5 >= 15.2.5 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.10 >= 14.6.10 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.12 >= 14.2.12 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.13 >= 14.0.13 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: HIGHEST CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:C/RE:M/U:Red ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-502 Deserialization of Untrusted Data CAPEC-248 Command Injection Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.4 Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.9 Upgrade to 14.6.10 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.11 Upgrade to 14.2.12 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.12 Upgrade to 14.0.13 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.5 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.10 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.12 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.13 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
 ```
 
-#### Corroborating sources (2)
+#### Corroborating sources (1)
 
-- **AWS Security Bulletins** (vendor_security_advisories)
-  - Title: CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module
-  - Published: 2026-12-09T19:50:02+00:00
-  - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/
-  - Summary: Bulletin ID: 2026-211-AWS Publication Date: 12/09/2026 11:30 AM PST Description: We identified CVE-2026-146624, an issue in the ssh_keygen PAM module in Research and Engineering Studio (RES) before 2026.09. The module followed symbolic links when changing ownership of a user's SSH directory, which might allow an authenticated non-admin user to gain root access on a Linux virtual desktop host via a crafted symbolic link. Impacted versions: < 2026.09 Refer to the article for the most up-to-date and complete information.
-- **Elastic Security Labs** (detection_response_operations)
-  - Title: Four AWS containment workflows that run on one analyst approval
-  - Published: 2026-12-04T15:30:00+00:00
-  - Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
-  - Summary: AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0340
 
-### Cluster 1442bc8534 — score 17
+### Cluster 1872886e9a — score 17
 
-- Title: NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
-- Source: SANS Internet Storm Center (government_authoritative)
-- Published: 2026-12-09T18:20:17+00:00
-- Link: https://isc.sans.edu/diary/rss/33592
-- Fetch status: fetch_failed:HTTPError
+- Title: CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0343
+- Fetch status: ok
+- Member count: 2
+- Corroborating source count: 1
+- Strong signals: CVE-2026-0343, Palo Alto Networks
+
+#### Cluster taxonomy (union across members)
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0342, CVE-2026-0343
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0343
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Full body
+
+```
+Palo Alto Networks Security Advisories / CVE-2026-0343 CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Urgency MODERATE 0 4 7 9 10 Severity 6.1 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required HIGH Subsequent Confidentiality LOW Subsequent Integrity LOW Subsequent Availability LOW CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended best practice deployment guidelines . This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). Cloud NGFW and Prisma® Access are not affected by this vulnerability. Product Status Versions Affected Unaffected Cloud NGFW None All PAN-OS 12.2 < 12.2.4-h5 >= 12.2.4-h5 PAN-OS 12.1 < 12.1.4-h16 < 12.1.7-h16 < 12.1.10-h7 < 12.1.11-h1 >= 12.1.4-h16 (ETA: 12/16) >= 12.1.7-h16 (ETA: 12/16) >= 12.1.10-h7 >= 12.1.11-h1 PAN-OS 11.2 < 11.2.4-h26 < 11.2.7-h26 < 11.2.10-h20 < 11.2.13-h7 < 11.2.16-h4 >= 11.2.4-h26 (ETA: 12/16) >= 11.2.7-h26 >= 11.2.10-h20 (ETA: 12/16) >= 11.2.13-h7 (ETA: 12/16) >= 11.2.16-h4 PAN-OS 11.1 < 11.1.4-h41 < 11.1.6-h43 < 11.1.7-h15 < 11.1.10-h39 < 11.1.13-h19 < 11.1.16-h8 >= 11.1.4-h41 (ETA: 12/16) >= 11.1.6-h43 (ETA: 12/16) >= 11.1.7-h15 (ETA: 12/16) >= 11.1.10-h39 (ETA: 12/16) >= 11.1.13-h19 (ETA: 12/16) >= 11.1.16-h8 PAN-OS 10.2 < 10.2.7-h42 < 10.2.10-h46 < 10.2.13-h30 < 10.2.16-h15 < 10.2.18-h16 >= 10.2.7-h42 (ETA: 12/16) >= 10.2.10-h46 >= 10.2.13-h30 (ETA: 12/16) >= 10.2.16-h15 (ETA: 12/16) >= 10.2.18-h16 Prisma Access None All Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE The risk is highest when you allow access to the management interface from external IP addresses on the internet. Our recommendation is to remediate as soon as possible. MEDIUM - CVSS-BT: 6.1 / CVSS-B: 8.6 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) You can reduce the risk of exploitation by restricting access to a jump box that is the only system allowed to access the management interface. MEDIUM - CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-78: Improper Neutralization of Special Elements used in an OS Command CAPEC-242 Code Injection Solution Version Minor Version Suggested Solution Cloud NGFW No action needed. PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later. PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later. 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later. 12.1.5 through 12.1.7-h* Upgrade to 12.1.7-h16 or 12.1.11-h1 or later. 12.1.2 through 12.1.4-h* Upgrade to 12.1.4-h16 or 12.1.11-h1 or later. PAN-OS 11.2 11.2.15 through 11.2.16-h* Upgrade to 11.2.16-h4 or later. 11.2.11 through 11.2.13-h* Upgrade to 11.2.13-h7 or 11.2.16-h4 or later. 11.2.8 through 11.2.10-h* Upgrade to 11.2.10-h20 or 11.2.16-h4 or later. 11.2.5 through 11.2.7-h* Upgrade to 11.2.7-h26 or 11.2.16-h4 or later. 11.2.0 through 11.2.4-h* Upgrade to 11.2.4-h26 or 11.2.16-h4 or later. PAN-OS 11.1 11.1.14 through 11.1.16-h* Upgrade to 11.1.16-h8 or later. 11.1.11 through 11.1.13-h* Upgrade to 11.1.13-h19 or 11.1.16-
+```
+
+#### Corroborating sources (1)
+
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0343
+
+### Cluster e310cb2c65 — score 17
+
+- Title: Authentication bypass in administrative interface
+- Source: Fortinet PSIRT (vendor_security_advisories)
+- Published: 2026-12-09T07:00:00+00:00
+- Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-290
+- Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-147577
+- urgency_signals: actively_exploited, preauth_unauth
 - content_type: news_report
-- confidence_tier: tier_1_government
+- confidence_tier: tier_5_chatter
 
 #### Primary article taxonomy
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-147577
+- urgency_signals: actively_exploited, preauth_unauth
 - content_type: news_report
-- confidence_tier: tier_1_government
+- confidence_tier: tier_5_chatter
 
 #### Summary
 
 ```
-EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .
+CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: "diagnose system filesystem list tmp" Revised on 2026-12-09 00:00:00
+```
+
+#### Full body
+
+```
+PSIRT Authentication bypass in administrative interface Summary An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests. This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise: IP: 166.88.100.226 13.193.195.208 96.126.191.254 107.149.105.246 Added file: /tmp/a_auth_keys.bak You can check it with the command: "diagnose system filesystem list tmp" Version Affected Solution FortiAnalyzer 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiAnalyzer 7.6 7.6.8 Upgrade to 7.6.9 or above FortiAnalyzer 7.4 Not affected Not Applicable FortiAnalyzer 7.2 Not affected Not Applicable FortiAnalyzer Cloud 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiAnalyzer Cloud 7.6 7.6.8 Upgrade to 7.6.9 or above FortiAnalyzer Cloud 7.4 Not affected Not Applicable FortiAnalyzer Cloud 7.2 Not affected Not Applicable FortiManager 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiManager 7.6 7.6.8 Upgrade to 7.6.9 or above FortiManager 7.4 Not affected Not Applicable FortiManager 7.2 Not affected Not Applicable FortiManager Cloud 8.0 8.0.1 through 8.0.2 Upgrade to 8.0.3 or above FortiManager Cloud 7.6 7.6.8 Upgrade to 7.6.9 or above FortiManager Cloud 7.4 Not affected Not Applicable FortiManager Cloud 7.2 Not affected Not Applicable Workaround: For FortiManager, you may add local-in policies to whitelist the IP addresses of administrators that are allowed to connect. Example: config system local-in-policy edit 1 set action accept set dport 443 set src next edit 2 set dport 443 next end Alternatively, set trusted hosts setting for ALL administrators to restrict access to this set of IPs. The FortiManager unit does not respond to administrative access attempts and cannot be pinged from any other hosts. If you leave even one administrator unrestricted, the unit accepts administrative access attempts on any interface that has administrative access enabled, potentially exposing the unit to attempts to gain unauthorized access Alternatively, disable HTTP or HTTPS interface. Acknowledgement Internally discovered and reported by Theo Leleu of Fortinet Product Security team. Virtual Patch No Timeline 2026-12-09: Initial publication IR Number FG-IR-26-290 Published Date Dec 9, 2026 Component GUI Severity Critical Discovered Internal Attack Type Unauthenticated Known Exploited Yes CVSSv3 Score 9.6 Impact Execute unauthorized code or commands CVE ID CVE-2026-147577 Download CVRF CSAF STIX
 ```
 
 #### Corroborating sources (1)
 
-- **SANS Internet Storm Center** (government_authoritative)
-  - Title: NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
-  - Published: 2026-12-09T18:20:17+00:00
-  - Link: https://isc.sans.edu/diary/rss/33592
-  - Summary: EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - Title: Authentication bypass in administrative interface
+  - Published: 2026-12-09T07:00:00+00:00
+  - Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-290
+  - Summary: CVSSv3 Score: 9.6 An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.This vulnerability was found being exploited in the wild on FortiManager with the following indicators of compromise:IP:166.88.100.22613.193.195.20896.126.191.254107.149.105.246Added file:/tmp/a_auth_keys.bakYou can check it with the command: "diagnose system filesystem list tmp" Revised on 2026-12-09 00:00:00
 
 ### Cluster fdda14ed48 — score 17
 
@@ -2959,197 +3008,90 @@ Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
   - Link: https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
   - Summary: Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,
 
-### Cluster 9871f8bf33 — score 16
+### Cluster be0916b3f6 — score 17
 
-- Title: CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0335
+- Title: CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package
+- Source: AWS Security Bulletins (vendor_security_advisories)
+- Published: 2026-12-08T20:27:26+00:00
+- Link: https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/
 - Fetch status: ok
-- Member count: 3
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0335
+- Member count: 5
+- Corroborating source count: 2
+- Strong signals: AWS, CVE-2026-146623
 
 #### Cluster taxonomy (union across members)
 - threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0334, CVE-2026-0335, CVE-2026-0339
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
+- affected_products: AWS, Apple iOS/macOS
+- cve_ids: CVE-2026-141517, CVE-2026-144226, CVE-2026-146623, CVE-2026-146624
+- urgency_signals: preauth_unauth
+- content_type: news_report, vulnerability_disclosure
+- confidence_tier: tier_2_operator, tier_5_chatter
 
 #### Primary article taxonomy
 - threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0335
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0335 CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability Urgency MODERATE 0 4 7 9 10 Severity 5.7 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity LOW Product Availability NONE Privileges Required LOW Subsequent Confidentiality HIGH Subsequent Integrity LOW Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to capture the credentials of other users. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.5 >= 15.2.5 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.10 >= 14.6.10 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.12 >= 14.2.12 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.13 >= 14.0.13 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-285 Improper Authorization CAPEC-122 Privilege Abuse Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.4 Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.9 Upgrade to 14.6.10 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.11 Upgrade to 14.2.12 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.12 Upgrade to 14.0.13 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by: Restricting network access to TCP/1858 to authorized CPM and PVWA source addresses only. Restricting outbound LDAP/LDAPS connections from CPM hosts to an allow-list of approved domain controllers. Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.5 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.10 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.12 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.13 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0335
-
-### Cluster 7aec457313 — score 16
-
-- Title: CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0336
-- Fetch status: ok
-- Member count: 3
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0336
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0336, CVE-2026-0337, CVE-2026-0338
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0336
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0336 CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs Urgency MODERATE 0 4 7 9 10 Severity 5.7 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector LOCAL Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity NONE Product Availability NONE Privileges Required LOW Subsequent Confidentiality HIGH Subsequent Integrity HIGH Subsequent Availability HIGH CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Digital Vault enables a user with access to server logs to view sensitive information. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.6 >= 15.2.6 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.11 >= 14.6.11 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.13 >= 14.2.13 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.14 >= 14.0.14 Note: Upgrading prevents further exposure but does not remove the sensitive data in logs written before the upgrade. After upgrading, change the Digital Vault administrator password and delete or restrict access to logs on systems where the deployment automation ran, including Windows event logs and deployment job output. Required Configuration for Exposure Customers are only impacted if the deployment automation was used in the installation and deployment of the Digital Vault. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-532 Insertion of Sensitive Information into Log File CAPEC-651 Eavesdropping Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.5 Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.10 Upgrade to 14.6.11 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.12 Upgrade to 14.2.13 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.13 Upgrade to 14.0.14 or 15.2.6 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds or mitigations exist for this issue. Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.6 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.11 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.13 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.14 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0336
-
-### Cluster df08653316 — score 16
-
-- Title: CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0333
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0333
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0333
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0333
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0333 CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort LOW Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity HIGH Attack Requirements PRESENT Automatable NO User Interaction PASSIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description An integrity check bypass vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider installer on Windows may enable an attacker with a man-in-the-middle (MitM) position during installation to execute arbitrary code with elevated privileges. Product Status Versions Affected Unaffected Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 < 15.2.1 on Windows >= 15.2.1 on Windows Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 < 14.2.8 on Windows >= 14.2.8 on Windows Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:L/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-494 Download of Code Without Integrity Check CAPEC-184 Software Integrity Attack Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 on Windows 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 on Windows 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by only running installations from a trusted network segment. Acknowledgments Palo Alto Networks thanks a customer for discovering and reporting this issue. Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0333
-
-### Cluster 370cb37e4c — score 16
-
-- Title: CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0341
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0341
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0341
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0341
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0341 CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability Urgency MODERATE 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description An improper check for unusual or exceptional conditions vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider enables an application to continue retrieving credentials after an administrator has restricted its access. Product Status Versions Affected Unaffected Idira Secrets Manager - Central Credential Provider, Credential Provider 15.2 < 15.2.1 >= 15.2.1 Idira Secrets Manager - Central Credential Provider, Credential Provider 14.2 < 14.2.8 >= 14.2.8 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-754 Improper Check for Unusual or Exceptional Conditions CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.1 OR cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.8 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0341
-
-### Cluster e69003c12a — score 16
-
-- Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0332
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0332
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0332
+- affected_products: AWS
+- cve_ids: CVE-2026-146623
 - urgency_signals: preauth_unauth
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0332
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
+#### Summary
+
+```
+Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: >= 13.3.0 AND < 13.7.4 Refer to the article for the most up-to-date and complete information.
+```
 
 #### Full body
 
 ```
-Palo Alto Networks Security Advisories / CVE-2026-0332 CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements PRESENT Automatable NO User Interaction PASSIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description When configured using SAML, a session fixation vulnerability in Idira PAM Self-Hosted Password Vault Web Access (PVWA) enables an unauthenticated attacker to impersonate a legitimate authorized user and perform actions as that user. This requires the legitimate user to first click on a malicious link provided by the attacker. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.2 < 15.2.4 >= 15.2.4 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.0 All None Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.6 < 14.6.7 >= 14.6.7 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.2 < 14.2.9 >= 14.2.9 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.0 < 14.0.11 >= 14.0.11 Required Configuration for Exposure Customers are only impacted if PVWA is configured to use SAML authentication. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-384 Session Fixation CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Password Vault Web Access 15.2 15.2.0 through 15.2.3 Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 15.0 All Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.6 14.6.0 through 14.6.6 Upgrade to 14.6.7 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.2 14.2.0 through 14.2.8 Upgrade to 14.2.9 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.0 14.0.0 through 14.0.10 Upgrade to 14.0.11 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by restricting SAML authentication to the modern API assertion consumer (/PasswordVault/api/auth/saml/logon). Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
+CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package Bulletin ID: 2026-210-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 12/08/2026 11:30 AM PST Description: Aspire.Hosting.AWS is the AWS integration package for .NET Aspire, used to provision AWS resources from an Aspire application. We identified CVE-2026-146623 , an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: >= 13.3.0 AND < 13.7.4 Resolution: This issue has been addressed in Aspire.Hosting.AWS version 13.7.4 . We recommend upgrading to the latest version and ensuring any forked or derivative code is patched to incorporate the new fixes. Workarounds: If you cannot upgrade immediately, confirm that the default CDK bootstrap asset S3 bucket in each account and region you provision to exists and is owned by your own account. For example, run the following AWS CLI command with your own account ID and region: aws s3api head-bucket --bucket cdk-hnb659fds-assets-- --expected-bucket-owner --region A successful response confirms that the bucket exists and is owned by your account. References: CVE-2026-146623 GHSA-rg93-cx6x-p7p6 Acknowledgement We would like to thank Daniel Grzelak from Plerion for collaborating on this issue through the coordinated vulnerability disclosure process. Please email aws-security@amazon.com with any security questions or concerns.
+```
+
+#### Corroborating sources (2)
+
+- **AWS Security Bulletins** (vendor_security_advisories)
+  - Title: CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package
+  - Published: 2026-12-08T20:27:26+00:00
+  - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/
+  - Summary: Bulletin ID: 2026-210-AWS Publication Date: 12/08/2026 11:30 AM PST Description: We identified CVE-2026-146623, an issue in the AWS CDK stack provisioning of Aspire.Hosting.AWS. Unverified ownership of the AWS CDK bootstrap asset Amazon S3 bucket in the provisioning component in the AWS Aspire.Hosting.AWS .NET package from 13.3.0 before 13.7.4 might allow a remote unauthenticated actor to read CDK file assets, including AWS Lambda deployment packages and nested AWS CloudFormation templates, and to replace the Lambda code and nested templates that AWS CloudFormation deploys in the customer's account. Impacted versions: >= 13.3.0 AND < 13.7.4 Refer to the article for the most up-to-date and complete information.
+- **Elastic Security Labs** (detection_response_operations)
+  - Title: Four AWS containment workflows that run on one analyst approval
+  - Published: 2026-12-04T15:30:00+00:00
+  - Link: https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval
+  - Summary: AWS remediation runs from the alert, with no Lambda in between. Elastic Workflows signs its own AWS API calls, deactivates IAM keys, quarantines EC2 interfaces, restarts CloudTrail or blocks public S3, then checks AWS to confirm the change.
+
+### Cluster 1442bc8534 — score 16
+
+- Title: NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
+- Source: SANS Internet Storm Center (government_authoritative)
+- Published: 2026-12-09T18:20:17+00:00
+- Link: https://isc.sans.edu/diary/rss/33592
+- Fetch status: fetch_failed:HTTPError
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Summary
+
+```
+EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .
 ```
 
 #### Corroborating sources (1)
 
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
-  - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0332
+- **SANS Internet Storm Center** (government_authoritative)
+  - Title: NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)
+  - Published: 2026-12-09T18:20:17+00:00
+  - Link: https://isc.sans.edu/diary/rss/33592
+  - Summary: EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW .
 
 ### Cluster b517bffdd8 — score 16
 
@@ -3403,23 +3345,19 @@ You need to enable JavaScript to run this app.
 - Source: Dark Reading (cyber_news_breach_reporting)
 - Published: 2026-12-07T15:55:18+00:00
 - Link: https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day
-- Fetch status: ok
+- Fetch status: fetch_failed:HTTPError
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
 - threat_categories: zero_day
-- affected_products: Anthropic/Claude
-- cve_ids: CVE-2026-145693, CVE-2026-42897
 - urgency_signals: no_patch_yet, preauth_unauth, zero_day
 - content_type: news_report
 - confidence_tier: tier_4_news
 
 #### Primary article taxonomy
 - threat_categories: zero_day
-- affected_products: Anthropic/Claude
-- cve_ids: CVE-2026-145693, CVE-2026-42897
 - urgency_signals: zero_day, preauth_unauth, no_patch_yet
 - content_type: news_report
 - confidence_tier: tier_4_news
@@ -3428,12 +3366,6 @@ You need to enable JavaScript to run this app.
 
 ```
 An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.
-```
-
-#### Full body
-
-```
-Vulnerabilities & Threats Cyber Risk Threat Intelligence Application Security News Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions. Elizabeth Montalbano , Contributing Writer December 7, 2026 4 Min Read Source: Gorodenkoff via Getty Images UPDATE Threat actors are actively exploiting a zero-day flaw in on-premises versions of Exchange Server Subscription Edition (SE) that can allow unauthenticated attackers to hijack users' Outlook Web Access (OWA) sessions, read their email, and send messages in their name. The flaw, tracked as CVE-2026-145693, with a critical rating of 9.3 on the CVSS , affects Exchange's webmail interface, allowing for cross-site scripting (XSS), according to a Microsoft security advisory published on Sunday. "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network," the advisory stated. The flaw allows an unauthenticated attacker to send a specially crafted email to an affected Exchange Server mailbox. "When a user views the message in Outlook on the web, the attacker could execute script in that user's session and read or send mail as that user," according to Microsoft. Related: Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation This poses a number of threats to enterprise users of Exchange Server (SE) by allowing threat actors to gain access to sensitive corporate data contained in emails; commit business email compromise (BEC) by impersonating a legitimate company employee in corporate communications; or use compromised email attacks to gain persistent access to a corporate network. Older Exchange Server Versions 'Permanently Vulnerable' The flaw affects "any update level" of Exchange Server SE running on-premises; however, it does not affect Exchange Online, according to a companion blog post by the Microsoft Exchange Team published on Dec. 6. Meanwhile, "older versions of Exchange Server such as Exchange 2016 or 2019 are out of support and should be considered permanently vulnerable," according to the post. Microsoft is working on a security update for Exchange Server SE to permanently fix the flaw; in the meantime, the company recommended several "emergency" mitigations depending on how the server is implemented in their environments and if they have Microsoft Exchange EM Service running. Microsoft compared the vulnerability to another XSS flaw, CVE-2026-42897, which was disclosed in May and affected Exchange OWA, allowing for similar exploitation of OWA mailboxes. In fact, the emergency mitigations for CVE-2026-145693 are the same as the ones used for that previous flaw, which also was a zero-day when discovered. How a CVE-2026-145693 Attack Works Exploitation of the flaw doesn't require the attacker to have an Exchange account or prior authentication, according to Microsoft. They can exploit the vulnerability merely by sending a specially crafted email to a targeted Exchange mailbox in a browser-side attack involving the victim's OWA session . Related: Linux Bug Enables Sandbox Escape in Claude Cowork When a recipient opens the email in OWA, attackers can interact with the user under certain conditions to execute malicious JavaScript in the context of the victim's browser session. The attacker then can potentially read the victim's emails and send messages using their identity. "Over the years, we've seen Exchange exploit evolve from targeting the server process itself to targeting individual users," observes Dustin Childs, head of threat awareness, Zero Day Initiative at TrendAI, tells Dark Reading. "The attacks have become more precise and less likely to cause the server to crash." Microsoft already has "detected" exploitation of the flaw, although the company did not give specific details as to the natu
 ```
 
 #### Corroborating sources (1)
@@ -3496,384 +3428,197 @@ ICS Advisory Siemens Industrial Edge Release Date December 08, 2026 Alert Code I
   - Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1
   - Summary: On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in releases 1.31.9 (mainline) and 1.30.7 (stable). These vulnerabilities were identified by the following CVEs: CVE-2026-113425: NGINX ngx_mail_proxy_module vulnerability CVE-2026-121810: NGINX ngx_http_v3_module vulnerability CVE-2026-123007: NGINX ngx_http_v2_module vulnerability CVE-2026-123633: NGINX ngx_http_v2_module vulnerability CVE-2026-123634: NGINX resolver vulnerability For more information, see the nginx Security Advisories . This advisory will be updated as additional information becomes available. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s <br/>Security Impact Rating: High <br/>CVE: CVE-2026-113425,CVE-2026-121810,CVE-2026-12300
 
-### Cluster 923446d163 — score 15
+### Cluster b8b9fe1c6b — score 15
 
-- Title: Grafana security advisory (AV26-1252)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T19:29:58+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Grafana security advisory (AV26-1252) Serial number: AV26-1252 Date: December 9, 2026 As of December 9, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 Grafana OSS Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Privilege escalation through pending organization invitations in user signup Grafana Security Advisories Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Grafana security advisory (AV26-1252)
-  - Published: 2026-12-09T19:29:58+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252
-
-### Cluster 5397224af0 — score 15
-
-- Title: Fortra security advisory (AV26-1251)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T19:24:36+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Fortra security advisory (AV26-1251) Serial number: AV26-1251 Date: December 9, 2026 As of December 8, 2026, Fortra is affected by vulnerabilities in the following product: DCS for Windows Prior to 7.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Fortra DCS for Windows Allows Office Macro Execution During Attachment Password Protection Processing Product Security Advisories | Fortra Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Fortra security advisory (AV26-1251)
-  - Published: 2026-12-09T19:24:36+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251
-
-### Cluster d56fb99af1 — score 15
-
-- Title: Cisco security advisory (AV26-1250)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T19:15:58+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_products: Cisco
-- cve_ids: CVE-2026-131530
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- affected_products: Cisco
-- cve_ids: CVE-2026-131530
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Cisco security advisory (AV26-1250) Serial number: AV26-1250 Date: December 9, 2026 As of December 9, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Email Multiple versions On December 9, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to their Known Exploited Vulnerabilities (KEV) Catalog. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Cisco Secure Email Gateway Code Injection Vulnerability Cisco Security Advisories CISA KEV: CVE-2026-131530 Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Cisco security advisory (AV26-1250)
-  - Published: 2026-12-09T19:15:58+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
-
-### Cluster 786d60183d — score 15
-
-- Title: F5 security advisory (AV26-1249)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T19:06:39+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-129557, CVE-2026-144435, CVE-2026-145717
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- cve_ids: CVE-2026-144435, CVE-2026-145717, CVE-2026-129557
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-F5 security advisory (AV26-1249) Serial number: AV26-1249 Date: December 9, 2026 As of December 9, 2026, F5 is affected by vulnerabilities in the following products: BIG-IP Prior to 21.1.0.4.0.48.3-EHF BIG-IP APM Multiple versions NGINX Gateway Fabric Prior to 2.9.2 F5 AI Guardrails and Red Team Prior to 10.160.5.1 F5 has indicated that CVE-2026-144435 and CVE-2026-145717 have been exploited. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. K000163948: NGINX Gateway Fabric vulnerability CVE-2026-129557 K000163963: BIG-IP APM vulnerability CVE-2026-145717 K000163962: F5 AI Guardrails and Red Team vulnerability CVE-2026-144435 MyF5 New and Updated Articles Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: F5 security advisory (AV26-1249)
-  - Published: 2026-12-09T19:06:39+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
-
-### Cluster a1da64a9f7 — score 15
-
-- Title: Adobe security advisory (AV26-1248)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T18:59:20+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Adobe security advisory (AV26-1248) Serial number: AV26-1248 Date: December 9, 2026 As of December 8, 2026, Adobe is affected by vulnerabilities in the following product: Adobe ColdFusion 2025 Prior to or equal to 2025.14 Adobe ColdFusion 2023 Prior to or equal to 2023.26 Adobe Experience Manager (AEM) Cloud Service (CS) Prior to or equal to 2026.10.29023 Adobe Experience Manager (AEM) 6.5 Prior to or equal to Service Pack 26 Adobe Experience Manager (AEM) 6.5 LTS Prior to or equal to Service Pack 3 Adobe eMudhra-related certificate trust issues Multiple applications and versions Adobe Illustrator 2027 Prior to or equal to 31.0 Adobe Illustrator Prior to or equal to 29.8.11 Adobe Commerce Multiple applications and versions Adobe Bridge Prior to or equal to 17.0 Adobe Bridge (LTS) Prior to or equal to 16.0.8 Adobe Experience Manager Forms 6.5 (JEE) Prior to or equal to Service Pack 25 Adobe Experience Manager Forms 6.5 LTS (JEE) Prior to or equal to Service Pack 3 Adobe Dreamweaver Prior to or equal to 21.8.2 Adobe InCopy Prior to or equal to 22.0 Adobe InCopy (LTS) Prior to or equal to 20.5.5 Adobe Acrobat Prior to or equal to 26.003.22182 Acrobat Reader Prior to or equal to 26.003.22182 Acrobat 2024 Prior to or equal to 24.001.30429 Adobe InDesign Prior to or equal to 22.0 Adobe InDesign (LTS) Prior to or equal to 20.5.5 The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Adobe Security Bulletins and Advisories Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Adobe security advisory (AV26-1248)
-  - Published: 2026-12-09T18:59:20+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248
-
-### Cluster 6c4aa1f8ae — score 15
-
-- Title: Erlang security advisory (AV26-1247)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T18:51:24+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_products: GitHub
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- affected_products: GitHub
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Erlang security advisory (AV26-1247) Serial number: AV26-1247 Date: December 9, 2026 As of December 9, 2026, Erlang is affected by vulnerabilities in the following product: OTP Multiple versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Security Advisories · erlang/otp · GitHub Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Erlang security advisory (AV26-1247)
-  - Published: 2026-12-09T18:51:24+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247
-
-### Cluster eb4a45f4e3 — score 15
-
-- Title: Google security advisory (AV26-1246)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T18:45:00+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-Google security advisory (AV26-1246) Serial number: AV26-1246 Date: December 9, 2026 As of December 8, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.58/59 (Windows/Mac), and 159.0.8154.58 (Linux) The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Google Chrome Security Advisory Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Google security advisory (AV26-1246)
-  - Published: 2026-12-09T18:45:00+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246
-
-### Cluster 51f7838335 — score 15
-
-- Title: MongoDB security advisory (AV26-1245)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T18:39:48+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_products: Atlassian Jira
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- affected_products: Atlassian Jira
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-MongoDB security advisory (AV26-1245) Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Enforce inherited authentication restrictions for roles embedded in X.509 certificates - MongoDB Jira Enforce inherited authentication restrictions for X.509 certificate roles on mongos (v8.0, v7.0) - MongoDB Jira MongoDB Alerts Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: MongoDB security advisory (AV26-1245)
-  - Published: 2026-12-09T18:39:48+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245
-
-### Cluster df4e7a1848 — score 15
-
-- Title: WatchGuard security advisory (AV26-1244)
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-09T18:32:23+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Primary article taxonomy
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
-
-#### Full body
-
-```
-WatchGuard security advisory (AV26-1244) Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Fireware OS Server-Side Request Forgery in WebFTP Proxy Allows Connections to Internal Network Addresses Fireware OS Missing Input Validation in FTP Proxy Allows Data Channel Redirection WatchGuard System Manager Authentication Bypass in Management Server Allows Unauthenticated Privileged Actions WatchGuard System Manager Injection in Management Server Allows Administrator Account Creation Fireware OS Pre-Authentication Heap Overflow in IKEv2 EAP-MSCHAPv2 Allows Remote Code Execution WatchGuard Security Advisories Date modified: 2026-12-09
-```
-
-#### Corroborating sources (1)
-
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: WatchGuard security advisory (AV26-1244)
-  - Published: 2026-12-09T18:32:23+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244
-
-### Cluster c71aa79247 — score 15
-
-- Title: PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)
+- Title: CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)
 - Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
 - Published: 2026-12-09T22:20:00+00:00
-- Link: https://security.paloaltonetworks.com/PAN-SA-2026-0016
+- Link: https://security.paloaltonetworks.com/CVE-2026-0334
 - Fetch status: ok
-- Member count: 1
+- Member count: 3
 - Corroborating source count: 1
-- Strong signals: (none)
+- Strong signals: CVE-2026-0334
 
 #### Cluster taxonomy (union across members)
+- threat_categories: vulnerability_disclosure
 - affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-125342, CVE-2026-125343, CVE-2026-125344, CVE-2026-125345, CVE-2026-125347
+- cve_ids: CVE-2026-0334, CVE-2026-0335, CVE-2026-0339
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
 - affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-125342, CVE-2026-125343, CVE-2026-125344, CVE-2026-125345, CVE-2026-125347
+- cve_ids: CVE-2026-0334
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Full body
 
 ```
-Palo Alto Networks Security Advisories / PAN-SA-2026-0016 PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) Urgency MODERATE 0 4 7 9 10 Severity 7.6 · HIGH Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction ACTIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality HIGH Subsequent Integrity HIGH Subsequent Availability HIGH JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description Palo Alto Networks incorporated the following Chromium security fixes into our products: https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html CVE Summary CVE-2026-125342 Uninitialized resource in GPU CVE-2026-125343 Buffer overflow in Compositing CVE-2026-125344 Type confusion in V8 CVE-2026-125345 Uninitialized resource in WebGL CVE-2026-125347 Incorrect authorization in FileSystem CVE-2026-125348 Out of bounds write in GPU CVE-2026-125349 Uninitialized resource in GPU CVE-2026-125350 Use after free in XML CVE-2026-126840 Out of bounds write in Network CVE-2026-126841 Out of bounds read in Skia CVE-2026-126842 Use after free in ANGLE CVE-2026-126843 Type confusion in Turbolev CVE-2026-126844 Uninitialized resource in Skia CVE-2026-126845 Uninitialized resource in GPU CVE-2026-126846 Use after free in Skia CVE-2026-126847 Type confusion in V8 CVE-2026-126848 Uninitialized resource in Skia CVE-2026-126849 Type confusion in V8 CVE-2026-126850 Incorrect authorization in SiteIsolation CVE-2026-126851 Use after free in Accessibility CVE-2026-126852 Use after free in MediaStream CVE-2026-126853 Uninitialized resource in Skia CVE-2026-126854 Incorrect authorization in Layout CVE-2026-126855 Missing authorization in ImageCapture CVE-2026-126856 Incomplete cleanup in Cache CVE-2026-126857 Out of bounds read in Skia CVE-2026-126858 Uninitialized resource in ANGLE CVE-2026-126859 Link following in FileSystem CVE-2026-126860 Incorrect authorization in FileSystem CVE-2026-126861 Use after free in Media CVE-2026-126862 Improper input validation in Core CVE-2026-126863 Use after free in HTML CVE-2026-126864 Use after free in V8 CVE-2026-126865 Use after free in DOM CVE-2026-126866 Incorrect authorization in Extensions CVE-2026-126867 Use after free in Browser CVE-2026-126868 Type confusion in V8 CVE-2026-126869 Use after free in Frames CVE-2026-126870 Uninitialized resource in ANGLE CVE-2026-126871 Out of bounds read in Skia CVE-2026-126872 Incorrect authorization in FileSystem CVE-2026-126873 Use after free in Extensions CVE-2026-126874 Type confusion in V8 CVE-2026-126875 Missing authorization in V8 CVE-2026-126876 Integer overflow in Skia CVE-2026-126877 Use after free in Dawn CVE-2026-126878 Information leak in Core CVE-2026-126879 Use after free in Layout CVE-2026-126880 Type confusion in V8 CVE-2026-126881 Improper initialization in Media CVE-2026-126882 Information leak in Skia CVE-2026-126883 Use after free in Core CVE-2026-126884 Out of bounds read in Skia CVE-2026-126885 Use after free in ServiceWorker CVE-2026-126886 Use after free in Frames CVE-2026-126887 Use after free in Animation CVE-2026-126888 Buffer overflow in Turbolev CVE-2026-126889 Off-by-one error in V8 CVE-2026-126890 Out of bounds read in Media CVE-2026-126891 Use after free in V8 CVE-2026-126892 Use after free in MediaStream CVE-2026-126893 Out of bounds write in V8 CVE-2026-126894 Out of bounds read in Skia CVE-2026-126895 Use after free in CSS CVE-2026-126896 Missing authorization in V8 CVE-2026-126897 Type confusion in V8 CVE-2026-126898 Uninitialized resource in Skia CVE-2026-126899 Use after
+Palo Alto Networks Security Advisories / CVE-2026-0334 CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements PRESENT Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated Vault user with low privileges to leverage their certificate to elevate privileges or impersonate another user. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.6 >= 15.2.6 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.11 >= 14.6.11 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.13 >= 14.2.13 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.14 >= 14.0.14 Required Configuration for Exposure Customers are only impacted if PKI authentication is enabled on PVWA. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-285 Improper Authorization CAPEC-122 Privilege Abuse Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.5 Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.10 Upgrade to 14.6.11 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.12 Upgrade to 14.2.13 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.13 Upgrade to 14.0.14 or 15.2.6 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds or mitigations exist for this issue. Acknowledgments Palo Alto Networks thanks an external researcher for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.6 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.11 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.13 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.14 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
 ```
 
 #### Corroborating sources (1)
 
 - **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)
+  - Title: CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)
   - Published: 2026-12-09T22:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/PAN-SA-2026-0016
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0334
 
-### Cluster e8d2e066a5 — score 15
+### Cluster 7aec457313 — score 15
 
-- Title: Path confusion vulnerability in GUI
-- Source: Fortinet PSIRT (vendor_security_advisories)
-- Published: 2026-12-09T07:00:00+00:00
-- Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-280
+- Title: CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0336
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 1
+- Strong signals: CVE-2026-0336
+
+#### Cluster taxonomy (union across members)
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0336, CVE-2026-0337, CVE-2026-0338
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0336
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Full body
+
+```
+Palo Alto Networks Security Advisories / CVE-2026-0336 CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs Urgency MODERATE 0 4 7 9 10 Severity 5.7 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector LOCAL Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity NONE Product Availability NONE Privileges Required LOW Subsequent Confidentiality HIGH Subsequent Integrity HIGH Subsequent Availability HIGH CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description A sensitive information disclosure vulnerability in the deployment automation for Idira PAM Self-Hosted Digital Vault enables a user with access to server logs to view sensitive information. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.6 >= 15.2.6 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.11 >= 14.6.11 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.13 >= 14.2.13 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.14 >= 14.0.14 Note: Upgrading prevents further exposure but does not remove the sensitive data in logs written before the upgrade. After upgrading, change the Digital Vault administrator password and delete or restrict access to logs on systems where the deployment automation ran, including Windows event logs and deployment job output. Required Configuration for Exposure Customers are only impacted if the deployment automation was used in the installation and deployment of the Digital Vault. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-532 Insertion of Sensitive Information into Log File CAPEC-651 Eavesdropping Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.5 Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.10 Upgrade to 14.6.11 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.12 Upgrade to 14.2.13 or 15.2.6 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.13 Upgrade to 14.0.14 or 15.2.6 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds or mitigations exist for this issue. Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.6 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.11 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.13 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.14 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
+```
+
+#### Corroborating sources (1)
+
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0336
+
+### Cluster df08653316 — score 15
+
+- Title: CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0333
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
-- Strong signals: (none)
+- Strong signals: CVE-2026-0333
 
 #### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-142383
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0333
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0333
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Full body
+
+```
+Palo Alto Networks Security Advisories / CVE-2026-0333 CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort LOW Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity HIGH Attack Requirements PRESENT Automatable NO User Interaction PASSIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description An integrity check bypass vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider installer on Windows may enable an attacker with a man-in-the-middle (MitM) position during installation to execute arbitrary code with elevated privileges. Product Status Versions Affected Unaffected Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 < 15.2.1 on Windows >= 15.2.1 on Windows Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 < 14.2.8 on Windows >= 14.2.8 on Windows Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:L/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-494 Download of Code Without Integrity Check CAPEC-184 Software Integrity Attack Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 on Windows 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 on Windows 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by only running installations from a trusted network segment. Acknowledgments Palo Alto Networks thanks a customer for discovering and reporting this issue. Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
+```
+
+#### Corroborating sources (1)
+
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0333 Idira Secrets Manager: Man-in-the-Middle Code Execution on Windows (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0333
+
+### Cluster e69003c12a — score 15
+
+- Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0332
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-0332
+
+#### Cluster taxonomy (union across members)
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0332
 - urgency_signals: preauth_unauth
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Primary article taxonomy
-- cve_ids: CVE-2026-142383
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0332
 - urgency_signals: preauth_unauth
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
-#### Summary
-
-```
-CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00
-```
-
 #### Full body
 
 ```
-PSIRT Path confusion vulnerability in GUI Summary An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Version Affected Solution FortiWeb 8.0 8.0.2 through 8.0.5 Upgrade to 8.0.6 or above FortiWeb 7.6 7.6.5 through 7.6.9 Upgrade to 7.6.10 or above FortiWeb 7.4 7.4.10 through 7.4.12 Upgrade to 7.4.14 or above FortiWeb 7.2 7.2.12 Upgrade to 7.2.13 or above Acknowledgement Internally discovered and reported by Gwendal Guegniaud of the Fortinet Product Security team with the use of the frontier AI model: Claude Mythos. Virtual Patch No Timeline 2026-12-09: Initial publication IR Number FG-IR-26-280 Published Date Dec 9, 2026 Component GUI Severity Critical Discovered Internal Attack Type Unauthenticated Known Exploited No CVSSv3 Score 9.8 Impact Improper access control CVE ID CVE-2026-142383 Download CVRF CSAF
+Palo Alto Networks Security Advisories / CVE-2026-0332 CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements PRESENT Automatable NO User Interaction PASSIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description When configured using SAML, a session fixation vulnerability in Idira PAM Self-Hosted Password Vault Web Access (PVWA) enables an unauthenticated attacker to impersonate a legitimate authorized user and perform actions as that user. This requires the legitimate user to first click on a malicious link provided by the attacker. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.2 < 15.2.4 >= 15.2.4 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.0 All None Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.6 < 14.6.7 >= 14.6.7 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.2 < 14.2.9 >= 14.2.9 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.0 < 14.0.11 >= 14.0.11 Required Configuration for Exposure Customers are only impacted if PVWA is configured to use SAML authentication. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-384 Session Fixation CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Password Vault Web Access 15.2 15.2.0 through 15.2.3 Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 15.0 All Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.6 14.6.0 through 14.6.6 Upgrade to 14.6.7 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.2 14.2.0 through 14.2.8 Upgrade to 14.2.9 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.0 14.0.0 through 14.0.10 Upgrade to 14.0.11 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by restricting SAML authentication to the modern API assertion consumer (/PasswordVault/api/auth/saml/logon). Acknowledgments Palo Alto Networks thanks our internal security research teams for discovering and reporting this issue. Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
 ```
 
 #### Corroborating sources (1)
 
-- **Fortinet PSIRT** (vendor_security_advisories)
-  - Title: Path confusion vulnerability in GUI
-  - Published: 2026-12-09T07:00:00+00:00
-  - Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-280
-  - Summary: CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0332
+
+### Cluster 370cb37e4c — score 15
+
+- Title: CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/CVE-2026-0341
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-0341
+
+#### Cluster taxonomy (union across members)
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0341
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: vulnerability_disclosure
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-0341
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Full body
+
+```
+Palo Alto Networks Security Advisories / CVE-2026-0341 CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability Urgency MODERATE 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description An improper check for unusual or exceptional conditions vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider enables an application to continue retrieving credentials after an administrator has restricted its access. Product Status Versions Affected Unaffected Idira Secrets Manager - Central Credential Provider, Credential Provider 15.2 < 15.2.1 >= 15.2.1 Idira Secrets Manager - Central Credential Provider, Credential Provider 14.2 < 14.2.8 >= 14.2.8 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-754 Improper Check for Unusual or Exceptional Conditions CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.1 OR cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.8 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
+```
+
+#### Corroborating sources (1)
+
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/CVE-2026-0341
 
 ### Cluster efaeb0549c — score 15
 
@@ -4139,6 +3884,306 @@ ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claim
   - Link: https://asec.ahnlab.com/en/97033/
   - Summary: ASEC Blog publishes Ransom & Dark Web Issues Week 2, December 2026 RedWire Claims Data Theft from Four U.S. Healthcare and Insurance Organizations The Gentlemen Claims Ransomware Attack on a South Korean Battery Parts Manufacturer ShinyHunters Claims Sale of Japanese Citizens’ Personal Data MetaEncrypter Claims Ransomware Attacks on Two South […]
 
+### Cluster 923446d163 — score 14
+
+- Title: Grafana security advisory (AV26-1252)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T19:29:58+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Grafana security advisory (AV26-1252) Serial number: AV26-1252 Date: December 9, 2026 As of December 9, 2026, Grafana is affected by vulnerabilities in the following products: Grafana Enterprise Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 Grafana OSS Prior to 12.4.17 Prior to 13.0.15 Prior to 13.1.12 Prior to 13.2.8 Prior to 13.3.3 Prior to 12.3.11 The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Privilege escalation through pending organization invitations in user signup Grafana Security Advisories Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Grafana security advisory (AV26-1252)
+  - Published: 2026-12-09T19:29:58+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/grafana-security-advisory-av26-1252
+
+### Cluster 5397224af0 — score 14
+
+- Title: Fortra security advisory (AV26-1251)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T19:24:36+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251
+- Fetch status: ok
+- Member count: 2
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Fortra security advisory (AV26-1251) Serial number: AV26-1251 Date: December 9, 2026 As of December 8, 2026, Fortra is affected by vulnerabilities in the following product: DCS for Windows Prior to 7.1 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Fortra DCS for Windows Allows Office Macro Execution During Attachment Password Protection Processing Product Security Advisories | Fortra Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Fortra security advisory (AV26-1251)
+  - Published: 2026-12-09T19:24:36+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/fortra-security-advisory-av26-1251
+
+### Cluster d56fb99af1 — score 14
+
+- Title: Cisco security advisory (AV26-1250)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T19:15:58+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_products: Cisco
+- cve_ids: CVE-2026-131530
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- affected_products: Cisco
+- cve_ids: CVE-2026-131530
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Cisco security advisory (AV26-1250) Serial number: AV26-1250 Date: December 9, 2026 As of December 9, 2026, Cisco is affected by a vulnerability in the following product: Cisco Secure Email Multiple versions On December 9, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-131530 to their Known Exploited Vulnerabilities (KEV) Catalog. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Cisco Secure Email Gateway Code Injection Vulnerability Cisco Security Advisories CISA KEV: CVE-2026-131530 Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Cisco security advisory (AV26-1250)
+  - Published: 2026-12-09T19:15:58+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250
+
+### Cluster 786d60183d — score 14
+
+- Title: F5 security advisory (AV26-1249)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T19:06:39+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- cve_ids: CVE-2026-129557, CVE-2026-144435, CVE-2026-145717
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- cve_ids: CVE-2026-144435, CVE-2026-145717, CVE-2026-129557
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+F5 security advisory (AV26-1249) Serial number: AV26-1249 Date: December 9, 2026 As of December 9, 2026, F5 is affected by vulnerabilities in the following products: BIG-IP Prior to 21.1.0.4.0.48.3-EHF BIG-IP APM Multiple versions NGINX Gateway Fabric Prior to 2.9.2 F5 AI Guardrails and Red Team Prior to 10.160.5.1 F5 has indicated that CVE-2026-144435 and CVE-2026-145717 have been exploited. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. K000163948: NGINX Gateway Fabric vulnerability CVE-2026-129557 K000163963: BIG-IP APM vulnerability CVE-2026-145717 K000163962: F5 AI Guardrails and Red Team vulnerability CVE-2026-144435 MyF5 New and Updated Articles Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: F5 security advisory (AV26-1249)
+  - Published: 2026-12-09T19:06:39+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249
+
+### Cluster a1da64a9f7 — score 14
+
+- Title: Adobe security advisory (AV26-1248)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T18:59:20+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Adobe security advisory (AV26-1248) Serial number: AV26-1248 Date: December 9, 2026 As of December 8, 2026, Adobe is affected by vulnerabilities in the following product: Adobe ColdFusion 2025 Prior to or equal to 2025.14 Adobe ColdFusion 2023 Prior to or equal to 2023.26 Adobe Experience Manager (AEM) Cloud Service (CS) Prior to or equal to 2026.10.29023 Adobe Experience Manager (AEM) 6.5 Prior to or equal to Service Pack 26 Adobe Experience Manager (AEM) 6.5 LTS Prior to or equal to Service Pack 3 Adobe eMudhra-related certificate trust issues Multiple applications and versions Adobe Illustrator 2027 Prior to or equal to 31.0 Adobe Illustrator Prior to or equal to 29.8.11 Adobe Commerce Multiple applications and versions Adobe Bridge Prior to or equal to 17.0 Adobe Bridge (LTS) Prior to or equal to 16.0.8 Adobe Experience Manager Forms 6.5 (JEE) Prior to or equal to Service Pack 25 Adobe Experience Manager Forms 6.5 LTS (JEE) Prior to or equal to Service Pack 3 Adobe Dreamweaver Prior to or equal to 21.8.2 Adobe InCopy Prior to or equal to 22.0 Adobe InCopy (LTS) Prior to or equal to 20.5.5 Adobe Acrobat Prior to or equal to 26.003.22182 Acrobat Reader Prior to or equal to 26.003.22182 Acrobat 2024 Prior to or equal to 24.001.30429 Adobe InDesign Prior to or equal to 22.0 Adobe InDesign (LTS) Prior to or equal to 20.5.5 The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Adobe Security Bulletins and Advisories Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Adobe security advisory (AV26-1248)
+  - Published: 2026-12-09T18:59:20+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/adobe-security-advisory-av26-1248
+
+### Cluster 6c4aa1f8ae — score 14
+
+- Title: Erlang security advisory (AV26-1247)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T18:51:24+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_products: GitHub
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- affected_products: GitHub
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Erlang security advisory (AV26-1247) Serial number: AV26-1247 Date: December 9, 2026 As of December 9, 2026, Erlang is affected by vulnerabilities in the following product: OTP Multiple versions The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Security Advisories · erlang/otp · GitHub Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Erlang security advisory (AV26-1247)
+  - Published: 2026-12-09T18:51:24+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/erlang-security-advisory-av26-1247
+
+### Cluster eb4a45f4e3 — score 14
+
+- Title: Google security advisory (AV26-1246)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T18:45:00+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246
+- Fetch status: ok
+- Member count: 2
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Google security advisory (AV26-1246) Serial number: AV26-1246 Date: December 9, 2026 As of December 8, 2026, Google is affected by vulnerabilities in the following product: Stable Channel Chrome for Desktop Prior to 159.0.8154.58/59 (Windows/Mac), and 159.0.8154.58 (Linux) The Cyber Centre encourages users and administrators to review the provided web link and apply any necessary updates as they become available. Google Chrome Security Advisory Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Google security advisory (AV26-1246)
+  - Published: 2026-12-09T18:45:00+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/google-security-advisory-av26-1246
+
+### Cluster 51f7838335 — score 14
+
+- Title: MongoDB security advisory (AV26-1245)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T18:39:48+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_products: Atlassian Jira
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- affected_products: Atlassian Jira
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+MongoDB security advisory (AV26-1245) Serial number: AV26-1245 Date: December 9, 2026 As of December 8, 2026, MongoDB is affected by vulnerabilities in the following product: MongoDB Server Prior to 7.0.50 Prior to 8.0.40 Prior to 8.3.18 Prior to 9.0.9 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Enforce inherited authentication restrictions for roles embedded in X.509 certificates - MongoDB Jira Enforce inherited authentication restrictions for X.509 certificate roles on mongos (v8.0, v7.0) - MongoDB Jira MongoDB Alerts Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: MongoDB security advisory (AV26-1245)
+  - Published: 2026-12-09T18:39:48+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/mongodb-security-advisory-av26-1245
+
+### Cluster df4e7a1848 — score 14
+
+- Title: WatchGuard security advisory (AV26-1244)
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-09T18:32:23+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+WatchGuard security advisory (AV26-1244) Serial number: AV26-1244 Date: December 9, 2026 As of December 8, 2026, WatchGuard is affected by vulnerabilities in the following products: Fireware OS Prior to 12.12.5 Prior to 12.5.23 Prior to 2026.5 WatchGuard System Manager Prior to 2026.5 The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Fireware OS Server-Side Request Forgery in WebFTP Proxy Allows Connections to Internal Network Addresses Fireware OS Missing Input Validation in FTP Proxy Allows Data Channel Redirection WatchGuard System Manager Authentication Bypass in Management Server Allows Unauthenticated Privileged Actions WatchGuard System Manager Injection in Management Server Allows Administrator Account Creation Fireware OS Pre-Authentication Heap Overflow in IKEv2 EAP-MSCHAPv2 Allows Remote Code Execution WatchGuard Security Advisories Date modified: 2026-12-09
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: WatchGuard security advisory (AV26-1244)
+  - Published: 2026-12-09T18:32:23+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/watchguard-security-advisory-av26-1244
+
 ### Cluster 8ba25d556e — score 14
 
 - Title: Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Update 1
@@ -4175,28 +4220,60 @@ Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Upd
   - Published: 2026-12-09T18:11:14+00:00
   - Link: https://cyber.gc.ca/en/alerts-advisories/microsoft-security-advisory-december-2026-monthly-rollup-av26-1243
 
+### Cluster c71aa79247 — score 14
+
+- Title: PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)
+- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
+- Published: 2026-12-09T22:20:00+00:00
+- Link: https://security.paloaltonetworks.com/PAN-SA-2026-0016
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-125342, CVE-2026-125343, CVE-2026-125344, CVE-2026-125345, CVE-2026-125347
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- affected_products: Palo Alto Networks
+- cve_ids: CVE-2026-125342, CVE-2026-125343, CVE-2026-125344, CVE-2026-125345, CVE-2026-125347
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Full body
+
+```
+Palo Alto Networks Security Advisories / PAN-SA-2026-0016 PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) Urgency MODERATE 0 4 7 9 10 Severity 7.6 · HIGH Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction ACTIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality HIGH Subsequent Integrity HIGH Subsequent Availability HIGH JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description Palo Alto Networks incorporated the following Chromium security fixes into our products: https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html CVE Summary CVE-2026-125342 Uninitialized resource in GPU CVE-2026-125343 Buffer overflow in Compositing CVE-2026-125344 Type confusion in V8 CVE-2026-125345 Uninitialized resource in WebGL CVE-2026-125347 Incorrect authorization in FileSystem CVE-2026-125348 Out of bounds write in GPU CVE-2026-125349 Uninitialized resource in GPU CVE-2026-125350 Use after free in XML CVE-2026-126840 Out of bounds write in Network CVE-2026-126841 Out of bounds read in Skia CVE-2026-126842 Use after free in ANGLE CVE-2026-126843 Type confusion in Turbolev CVE-2026-126844 Uninitialized resource in Skia CVE-2026-126845 Uninitialized resource in GPU CVE-2026-126846 Use after free in Skia CVE-2026-126847 Type confusion in V8 CVE-2026-126848 Uninitialized resource in Skia CVE-2026-126849 Type confusion in V8 CVE-2026-126850 Incorrect authorization in SiteIsolation CVE-2026-126851 Use after free in Accessibility CVE-2026-126852 Use after free in MediaStream CVE-2026-126853 Uninitialized resource in Skia CVE-2026-126854 Incorrect authorization in Layout CVE-2026-126855 Missing authorization in ImageCapture CVE-2026-126856 Incomplete cleanup in Cache CVE-2026-126857 Out of bounds read in Skia CVE-2026-126858 Uninitialized resource in ANGLE CVE-2026-126859 Link following in FileSystem CVE-2026-126860 Incorrect authorization in FileSystem CVE-2026-126861 Use after free in Media CVE-2026-126862 Improper input validation in Core CVE-2026-126863 Use after free in HTML CVE-2026-126864 Use after free in V8 CVE-2026-126865 Use after free in DOM CVE-2026-126866 Incorrect authorization in Extensions CVE-2026-126867 Use after free in Browser CVE-2026-126868 Type confusion in V8 CVE-2026-126869 Use after free in Frames CVE-2026-126870 Uninitialized resource in ANGLE CVE-2026-126871 Out of bounds read in Skia CVE-2026-126872 Incorrect authorization in FileSystem CVE-2026-126873 Use after free in Extensions CVE-2026-126874 Type confusion in V8 CVE-2026-126875 Missing authorization in V8 CVE-2026-126876 Integer overflow in Skia CVE-2026-126877 Use after free in Dawn CVE-2026-126878 Information leak in Core CVE-2026-126879 Use after free in Layout CVE-2026-126880 Type confusion in V8 CVE-2026-126881 Improper initialization in Media CVE-2026-126882 Information leak in Skia CVE-2026-126883 Use after free in Core CVE-2026-126884 Out of bounds read in Skia CVE-2026-126885 Use after free in ServiceWorker CVE-2026-126886 Use after free in Frames CVE-2026-126887 Use after free in Animation CVE-2026-126888 Buffer overflow in Turbolev CVE-2026-126889 Off-by-one error in V8 CVE-2026-126890 Out of bounds read in Media CVE-2026-126891 Use after free in V8 CVE-2026-126892 Use after free in MediaStream CVE-2026-126893 Out of bounds write in V8 CVE-2026-126894 Out of bounds read in Skia CVE-2026-126895 Use after free in CSS CVE-2026-126896 Missing authorization in V8 CVE-2026-126897 Type confusion in V8 CVE-2026-126898 Uninitialized resource in Skia CVE-2026-126899 Use after
+```
+
+#### Corroborating sources (1)
+
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - Title: PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)
+  - Published: 2026-12-09T22:20:00+00:00
+  - Link: https://security.paloaltonetworks.com/PAN-SA-2026-0016
+
 ### Cluster abb4896c71 — score 14
 
 - Title: Vulnerabilities in SDMC NME5410_MESH router software
 - Source: CERT Poland (government_authoritative)
 - Published: 2026-12-08T12:55:00+00:00
 - Link: https://cert.pl/en/posts/2026/12/CVE-2026-141248/
-- Fetch status: ok
+- Fetch status: not_attempted
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: CVE-2026-141248, CVE-2026-141251
 
 #### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-141248, CVE-2026-141249, CVE-2026-141250, CVE-2026-141251
-- urgency_signals: preauth_unauth
+- cve_ids: CVE-2026-141248, CVE-2026-141251
 - content_type: news_report
 - confidence_tier: tier_1_government
 
 #### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- cve_ids: CVE-2026-141248, CVE-2026-141251, CVE-2026-141249, CVE-2026-141250
-- urgency_signals: preauth_unauth
+- cve_ids: CVE-2026-141248, CVE-2026-141251
 - content_type: news_report
 - confidence_tier: tier_1_government
 
@@ -4204,12 +4281,6 @@ Microsoft security advisory – December 2026 monthly rollup (AV26-1243) – Upd
 
 ```
 CERT Polska has received a report about 4 vulnerabilities (from CVE-2026-141248 to CVE-2026-141251) found in SDMC NME5410_MESH router software.
-```
-
-#### Full body
-
-```
-Vulnerabilities in SDMC NME5410_MESH router software 08 December 2026 | CERT Polska | #vulnerability , #warning , #cve CVE ID CVE-2026-141248 Publication date 08 December 2026 Vendor SDMC Product NME5410_MESH Vulnerable versions All before S09.44.03.105 Vulnerability type (CWE) Weak Authentication ( CWE-1390 ) Report source Report to CERT Polska CVE ID CVE-2026-141249 Publication date 08 December 2026 Vendor SDMC Product NME5410_MESH Vulnerable versions All before S09.44.03.105 Vulnerability type (CWE) Improper neutralization of input during web page generation ('cross-site scripting') ( CWE-79 ) Report source Report to CERT Polska CVE ID CVE-2026-141250 Publication date 08 December 2026 Vendor SDMC Product NME5410_MESH Vulnerable versions All before S09.44.03.105 Vulnerability type (CWE) Improper neutralization of special elements used in an OS command ('OS command injection') ( CWE-78 ) Report source Report to CERT Polska CVE ID CVE-2026-141251 Publication date 08 December 2026 Vendor SDMC Product NME5410_MESH Vulnerable versions All before S09.44.03.105 Vulnerability type (CWE) Improper neutralization of input during web page generation ('cross-site scripting') ( CWE-79 ) Report source Report to CERT Polska Description CERT Polska has received a report about vulnerabilities in SDMC NME5410_MESH router software and participated in coordination of their disclosure. The vulnerability CVE-2026-141248 : SDMC NME5410_MESH router is vulnerable to an authentication bypass in the management access control. The device accepts a null session identifier as a valid unauthenticated session with extensive permissions. An attacker on the local network can access both the management API and the web UI without providing any credentials, gaining unauthenticated access to privileged management functionality on the device. The vulnerability CVE-2026-141249 : SDMC NME5410_MESH router is vulnerable to Stored Cross-Site Scripting in the parental controls feature. An attacker with admin privileges on the local network can submit an arbitrary JSON-RPC POST request to persist JavaScript inside a parental control rule. When an administrator opens the parental control list, the injected script executes in the victim's browser, which may lead to session abuse or actions being performed as the administrator. The vulnerability CVE-2026-141250 : SDMC NME5410_MESH router is vulnerable to unauthenticated OS command injection in the diagnostic ping functionality. The user-controlled address value is passed to the system shell without proper sanitization. An attacker with admin privileges on the same local network can send a JSON-RPC request with a crafted address value containing shell metacharacters to inject arbitrary OS commands, which are executed as root. This allows the attacker to read sensitive files and fully compromise the device. The vulnerability CVE-2026-141251 : SDMC NME5410_MESH router is vulnerable to Stored Cross-Site Scripting in in the MAC access control functionality. An attacker with admin privileges on the local network can submit a MAC access control rule with a crafted deviceName value to inject persistent JavaScript into the admin interface. When an administrator opens the MAC control list in the web UI, the injected script executes in the victim's browser, which may lead to session abuse or actions being performed as the administrator. Critically, because the device accepts a null ubus session identifier as a valid session (CVE-2026-141248), no authentication is required to exploit these vulnerabilities. These issues were fixed in version S09.44.03.105. Credits We thank u0k1k for the responsible vulnerability report. More about the coordinated vulnerability disclosure process at CERT Polska can be found at https://cert.pl/en/cvd/ .
 ```
 
 #### Corroborating sources (1)
@@ -4226,19 +4297,17 @@ Vulnerabilities in SDMC NME5410_MESH router software 08 December 2026 | CERT Pol
 - Source: CERT Poland (government_authoritative)
 - Published: 2026-12-08T10:55:00+00:00
 - Link: https://cert.pl/en/posts/2026/12/CVE-2026-40554/
-- Fetch status: ok
+- Fetch status: not_attempted
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: CVE-2026-40554, CVE-2026-40555
 
 #### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
 - cve_ids: CVE-2026-40554, CVE-2026-40555
 - content_type: news_report
 - confidence_tier: tier_1_government
 
 #### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
 - cve_ids: CVE-2026-40554, CVE-2026-40555
 - content_type: news_report
 - confidence_tier: tier_1_government
@@ -4249,12 +4318,6 @@ Vulnerabilities in SDMC NME5410_MESH router software 08 December 2026 | CERT Pol
 CERT Polska has received a report about 2 vulnerabilities (CVE-2026-40554 and CVE-2026-40555) found in Quick.CMS software.
 ```
 
-#### Full body
-
-```
-Vulnerabilities in Quick.CMS software 08 December 2026 | CERT Polska | #vulnerability , #warning , #cve CVE ID CVE-2026-40554 Publication date 08 December 2026 Vendor OpenSolution Product Quick.CMS Vulnerable versions All through 6.8 Vulnerability type (CWE) Improperly Controlled Modification of Dynamically-Determined Object Attributes ( CWE-915 ) Report source Report to CERT Polska CVE ID CVE-2026-40555 Publication date 08 December 2026 Vendor OpenSolution Product Quick.CMS Vulnerable versions All through 6.8 Vulnerability type (CWE) External Control of System or Configuration Setting ( CWE-15 ) Report source Report to CERT Polska Description CERT Polska has received a report about vulnerabilities in Quick.CMS software and participated in coordination of their disclosure. The vulnerability CVE-2026-40554 : Quick.CMS is vulnerable to Unrestricted Mass Assignment in the Settings module. The application processes the entire $_POST superglobal when saving settings and passes all userâsupplied key-value pairs to the configuration writer with only minimal blacklist of disallowed fields. As a result, an authenticated administrator can submit arbitrary parameter names that overwrite securityâsensitive configuration options stored in executable PHP configuration files. The vulnerability CVE-2026-40555 : Quick.CMS improperly restricts updates to executable PHP configuration files. The configuration writer blindly applies attackerâcontrolled key names to overwrite matching config entries in PHP files, without validating whether those configuration options are safe or intended to be modified. Although values are sanitized for syntax, the semantic meaning of the configuration can be altered to weaken security boundaries. When chained with CVE-2026-40554 this vulnerability allows to manipulate config variables to accept upload of dangerous filetypes (e.g. .php) which may lead to execution of arbitrary PHP code uploaded by an authenticated administrator. These issues affect all software versions. VENDOR NOTE: The vendor does not plan to implement a fix due to the very low risk of exploitation and the negative impact on system flexibility and extension compatibility. Additional protection can be achieved by disabling configuration saving through the administration panel. Credits We thank Arkadiusz Marta for the responsible vulnerability report. More about the coordinated vulnerability disclosure process at CERT Polska can be found at https://cert.pl/en/cvd/ .
-```
-
 #### Corroborating sources (1)
 
 - **CERT Poland** (government_authoritative)
@@ -4262,6 +4325,41 @@ Vulnerabilities in Quick.CMS software 08 December 2026 | CERT Polska | #vulnerab
   - Published: 2026-12-08T10:55:00+00:00
   - Link: https://cert.pl/en/posts/2026/12/CVE-2026-40554/
   - Summary: CERT Polska has received a report about 2 vulnerabilities (CVE-2026-40554 and CVE-2026-40555) found in Quick.CMS software.
+
+### Cluster e8d2e066a5 — score 14
+
+- Title: Path confusion vulnerability in GUI
+- Source: Fortinet PSIRT (vendor_security_advisories)
+- Published: 2026-12-09T07:00:00+00:00
+- Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-280
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- urgency_signals: preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00
+```
+
+#### Corroborating sources (1)
+
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - Title: Path confusion vulnerability in GUI
+  - Published: 2026-12-09T07:00:00+00:00
+  - Link: https://fortiguard.fortinet.com/psirt/FG-IR-26-280
+  - Summary: CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator. Revised on 2026-12-09 00:00:00
 
 ### Cluster eb3eadc8bc — score 14
 
@@ -4447,41 +4545,6 @@ View CSAF Summary Successful exploitation of this vulnerability could allow an a
   - Published: 2026-12-08T12:00:00+00:00
   - Link: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
   - Summary: View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264) CVSS Vendor Equipment v3 9.3 CISA Malcolm 7 Vulnerabilities Generation of Error Message Containing Sensitive Information, Unintended Proxy or Intermediary ('Confused Deputy'), Improper Certificate Validation, Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting'), Missing Authentication for Critical Function, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Incorrect Authorization Background Critical Infrastructure Sectors: Energy, Information Technology, Water and Wastewater Sys
-
-### Cluster bcd24745d5 — score 14
-
-- Title: Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026
-- Source: Cisco PSIRT (vendor_security_advisories)
-- Published: 2026-12-09T18:24:24+00:00
-- Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-105482, CVE-2026-105483, CVE-2026-106069, CVE-2026-111497
-
-#### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-105482, CVE-2026-105483, CVE-2026-106069, CVE-2026-111497
-- content_type: news_report
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- cve_ids: CVE-2026-111497, CVE-2026-105482, CVE-2026-105483, CVE-2026-106069
-- content_type: news_report
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory: CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses For information about Splunk products and offerings, including AppDynamics, see Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-20
-```
-
-#### Corroborating sources (1)
-
-- **Cisco PSIRT** (vendor_security_advisories)
-  - Title: Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026
-  - Published: 2026-12-09T18:24:24+00:00
-  - Link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1
-  - Summary: On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder, DNS resolution, and TLS certificate validation. The vulnerabilities pose risks for remote code execution and traffic interception. For more information, see Node.js Security Release . The following vulnerabilities have a Security Impact Rating (SIR) of High and are addressed in this advisory: CVE-2026-111497 - Brotli decoder out-of-bounds write; potential remote code execution CVE-2026-105482 - DNS resolution truncation involving embedded NUL characters CVE-2026-105483 - TLS hostname validation bypass using fullwidth IP digits CVE-2026-106069 - TLS hostname validation bypass with noncanonical IP addresses For information about Splunk products and offerings, including AppDynamics, see Vulnerabilities in Node.js (CVE-2026-111497, CVE-2026-105482, CVE-20
 
 ### Cluster 6c12967f88 — score 14
 
@@ -4912,75 +4975,3 @@ Missing release of resource after effective lifetime in Windows Secure Socket Tu
   - Published: 2026-12-08T16:00:00+00:00
   - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134151
   - Summary: Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.
-
-### Cluster 91a3f4e7a0 — score 14
-
-- Title: CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability
-- Source: Microsoft Security Update Guide (vendor_security_advisories)
-- Published: 2026-12-08T16:00:00+00:00
-- Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-134152
-
-#### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-134152
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- cve_ids: CVE-2026-134152
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.
-```
-
-#### Corroborating sources (1)
-
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - Title: CVE-2026-134152 Windows Active Directory Lightweight Directory Services Elevation of Privilege Vulnerability
-  - Published: 2026-12-08T16:00:00+00:00
-  - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134152
-  - Summary: Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.
-
-### Cluster 3d7222d066 — score 14
-
-- Title: CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability
-- Source: Microsoft Security Update Guide (vendor_security_advisories)
-- Published: 2026-12-08T16:00:00+00:00
-- Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-134156
-
-#### Cluster taxonomy (union across members)
-- threat_categories: ddos
-- cve_ids: CVE-2026-134156
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: ddos
-- cve_ids: CVE-2026-134156
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.
-```
-
-#### Corroborating sources (1)
-
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - Title: CVE-2026-134156 Windows App Client for Windows Desktop Denial of Service Vulnerability
-  - Published: 2026-12-08T16:00:00+00:00
-  - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134156
-  - Summary: Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.
