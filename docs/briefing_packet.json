@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T12:42:38.163453+00:00",
+  "generated_at": "2026-12-10T13:48:57.548127+00:00",
   "lookback_hours": 168,
   "lookback_human": "7 days",
   "total_feeds": 175,
   "feeds_ok": 160,
-  "total_items_in_window": 734,
-  "total_clusters_raw": 337,
+  "total_items_in_window": 830,
+  "total_clusters_raw": 394,
   "total_clusters_in_packet": 80,
-  "dropped_low_score": 119,
-  "dropped_overflow": 138,
+  "dropped_low_score": 167,
+  "dropped_overflow": 147,
   "cohort_metadata": {
     "threat_research_primary": {
       "description": "Primary vendor and research-team intelligence with strong technical depth.",
@@ -82,15 +82,6 @@
     }
   },
   "feed_status": {
-    "Unit 42": {
-      "url": "https://unit42.paloaltonetworks.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 4,
-      "newest": "2026-12-09T22:30:29+00:00",
-      "undated": 0
-    },
     "CrowdStrike": {
       "url": "https://www.crowdstrike.com/blog/feed/",
       "cohort": "threat_research_primary",
@@ -107,6 +98,15 @@
       "item_count": 10,
       "in_window_count": 2,
       "newest": "2026-12-08T19:31:32+00:00",
+      "undated": 0
+    },
+    "Unit 42": {
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 4,
+      "newest": "2026-12-09T22:30:29+00:00",
       "undated": 0
     },
     "SentinelOne Labs": {
@@ -127,15 +127,6 @@
       "newest": null,
       "undated": 0
     },
-    "Trend Micro Research": {
-      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 25,
-      "in_window_count": 0,
-      "newest": "2026-07-29T13:00:00+00:00",
-      "undated": 0
-    },
     "Microsoft Threat Intelligence": {
       "url": "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/",
       "cohort": "threat_research_primary",
@@ -154,13 +145,13 @@
       "newest": "2026-12-09T14:00:31+00:00",
       "undated": 0
     },
-    "Recorded Future": {
-      "url": "https://www.recordedfuture.com/feed",
+    "Trend Micro Research": {
+      "url": "https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 50,
-      "in_window_count": 5,
-      "newest": "2026-12-09T00:00:00+00:00",
+      "item_count": 25,
+      "in_window_count": 0,
+      "newest": "2026-07-29T13:00:00+00:00",
       "undated": 0
     },
     "Citizen Lab": {
@@ -172,24 +163,6 @@
       "newest": "2026-12-09T16:09:42+00:00",
       "undated": 0
     },
-    "Forcepoint X-Labs": {
-      "url": "http://feeds.feedburner.com/forcepoint/YTuM",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2024-08-20T12:58:46+00:00",
-      "undated": 0
-    },
-    "ClearSky CyberSecurity": {
-      "url": "https://www.clearskysec.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 9,
-      "in_window_count": 0,
-      "newest": "2026-10-20T16:50:47+00:00",
-      "undated": 0
-    },
     "Kaspersky Securelist": {
       "url": "https://securelist.com/feed/",
       "cohort": "threat_research_primary",
@@ -197,6 +170,15 @@
       "item_count": 10,
       "in_window_count": 1,
       "newest": "2026-12-08T07:05:39+00:00",
+      "undated": 0
+    },
+    "Forcepoint X-Labs": {
+      "url": "http://feeds.feedburner.com/forcepoint/YTuM",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2024-08-20T12:58:46+00:00",
       "undated": 0
     },
     "Volexity": {
@@ -208,13 +190,13 @@
       "newest": "2026-10-16T18:27:25+00:00",
       "undated": 0
     },
-    "ESET WeLiveSecurity": {
-      "url": "https://www.welivesecurity.com/en/rss/feed/",
+    "ClearSky CyberSecurity": {
+      "url": "https://www.clearskysec.com/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 100,
+      "item_count": 9,
       "in_window_count": 0,
-      "newest": "2026-11-19T08:00:00+00:00",
+      "newest": "2026-10-20T16:50:47+00:00",
       "undated": 0
     },
     "Cisco Talos": {
@@ -226,15 +208,6 @@
       "newest": "2026-12-10T00:22:19+00:00",
       "undated": 0
     },
-    "NETSCOUT ASERT": {
-      "url": "https://www.netscout.com/rss.xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 3,
-      "newest": "2026-12-08T14:00:00+00:00",
-      "undated": 0
-    },
     "Nettitude Labs": {
       "url": "http://feeds.feedburner.com/NettitudeLabs",
       "cohort": "threat_research_primary",
@@ -244,31 +217,22 @@
       "newest": "2024-09-18T13:29:21+00:00",
       "undated": 0
     },
-    "LevelBlue": {
-      "url": "https://www.levelblue.com/blogs/levelblue-blog/rss.xml",
+    "ESET WeLiveSecurity": {
+      "url": "https://www.welivesecurity.com/en/rss/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1,
-      "newest": "2026-12-07T21:36:27+00:00",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": "2026-11-19T08:00:00+00:00",
       "undated": 0
     },
-    "Gen Digital": {
-      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
+    "Recorded Future": {
+      "url": "https://www.recordedfuture.com/feed",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T19:46:27+00:00",
-      "undated": 0
-    },
-    "Malwarebytes Blog": {
-      "url": "https://blog.malwarebytes.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 13,
-      "newest": "2026-12-09T16:33:04+00:00",
+      "item_count": 50,
+      "in_window_count": 5,
+      "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
     "Intezer": {
@@ -278,6 +242,24 @@
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
+      "undated": 0
+    },
+    "NETSCOUT ASERT": {
+      "url": "https://www.netscout.com/rss.xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 3,
+      "newest": "2026-12-08T14:00:00+00:00",
+      "undated": 0
+    },
+    "Gen Digital": {
+      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T19:46:27+00:00",
       "undated": 0
     },
     "Cybereason Blog": {
@@ -298,6 +280,15 @@
       "newest": "2020-06-27T01:49:57+00:00",
       "undated": 0
     },
+    "Malwarebytes Blog": {
+      "url": "https://blog.malwarebytes.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 13,
+      "newest": "2026-12-10T13:00:54+00:00",
+      "undated": 0
+    },
     "Cofense Blog": {
       "url": "https://cofense.com/feed/",
       "cohort": "threat_research_primary",
@@ -305,6 +296,15 @@
       "item_count": 12,
       "in_window_count": 1,
       "newest": "2026-12-04T06:00:00+00:00",
+      "undated": 0
+    },
+    "LevelBlue": {
+      "url": "https://www.levelblue.com/blogs/levelblue-blog/rss.xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1,
+      "newest": "2026-12-07T21:36:27+00:00",
       "undated": 0
     },
     "F5 Labs Threats": {
@@ -325,15 +325,6 @@
       "newest": "2026-02-16T10:23:00+00:00",
       "undated": 0
     },
-    "Lab52": {
-      "url": "https://feeds.feedburner.com/Lab52?format=xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 6,
-      "in_window_count": 0,
-      "newest": "2026-10-05T15:03:58+00:00",
-      "undated": 0
-    },
     "Symantec Threat Intelligence (Broadcom)": {
       "url": "https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221",
       "cohort": "threat_research_primary",
@@ -341,6 +332,15 @@
       "item_count": 10,
       "in_window_count": 2,
       "newest": "2026-12-09T17:36:57+00:00",
+      "undated": 0
+    },
+    "Lab52": {
+      "url": "https://feeds.feedburner.com/Lab52?format=xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 6,
+      "in_window_count": 0,
+      "newest": "2026-10-05T15:03:58+00:00",
       "undated": 0
     },
     "Akamai Security Intelligence and Threat Research": {
@@ -379,15 +379,6 @@
       "newest": "2026-11-26T08:55:20+00:00",
       "undated": 0
     },
-    "Silent Push": {
-      "url": "https://www.silentpush.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 7,
-      "newest": "2026-12-08T16:08:24+00:00",
-      "undated": 0
-    },
     "Objective-See": {
       "url": "https://objective-see.com/rss.xml",
       "cohort": "threat_research_primary",
@@ -397,15 +388,6 @@
       "newest": "2026-10-18T00:00:00+00:00",
       "undated": 44
     },
-    "ASEC Blog - AhnLab": {
-      "url": "https://asec.ahnlab.com/en/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 3,
-      "newest": "2026-12-08T15:00:00+00:00",
-      "undated": 0
-    },
     "NCSC UK": {
       "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
       "cohort": "government_authoritative",
@@ -413,6 +395,24 @@
       "item_count": 20,
       "in_window_count": 2,
       "newest": "2026-12-09T12:00:00+00:00",
+      "undated": 0
+    },
+    "Silent Push": {
+      "url": "https://www.silentpush.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 7,
+      "newest": "2026-12-08T16:08:24+00:00",
+      "undated": 0
+    },
+    "ASEC Blog - AhnLab": {
+      "url": "https://asec.ahnlab.com/en/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 3,
+      "newest": "2026-12-08T15:00:00+00:00",
       "undated": 0
     },
     "Okta - Threat Intelligence": {
@@ -424,15 +424,6 @@
       "newest": "2026-12-07T16:00:00+00:00",
       "undated": 0
     },
-    "ANY.RUN": {
-      "url": "https://any.run/cybersecurity-blog/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 4,
-      "newest": "2026-12-10T09:31:25+00:00",
-      "undated": 0
-    },
     "Canadian Centre for Cyber Security": {
       "url": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
       "cohort": "government_authoritative",
@@ -440,6 +431,15 @@
       "item_count": 50,
       "in_window_count": 31,
       "newest": "2026-12-09T19:29:58+00:00",
+      "undated": 0
+    },
+    "ANY.RUN": {
+      "url": "https://any.run/cybersecurity-blog/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 4,
+      "newest": "2026-12-10T09:31:25+00:00",
       "undated": 0
     },
     "CERT-UA": {
@@ -451,6 +451,15 @@
       "newest": "2026-09-30T06:41:30+00:00",
       "undated": 0
     },
+    "FBI IC3 Industry Alerts": {
+      "url": "https://www.ic3.gov/rssIndustry.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 5,
+      "in_window_count": 1,
+      "newest": "2026-12-08T21:00:00+00:00",
+      "undated": 0
+    },
     "BAE Systems Threat Research": {
       "url": "http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss",
       "cohort": "threat_research_primary",
@@ -458,15 +467,6 @@
       "item_count": 15,
       "in_window_count": 0,
       "newest": "2017-10-16T21:32:00+00:00",
-      "undated": 0
-    },
-    "SANS Internet Storm Center": {
-      "url": "https://isc.sans.edu/rssfeed_full.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-10T10:35:11+00:00",
       "undated": 0
     },
     "German BfV (Verfassungsschutz)": {
@@ -478,13 +478,13 @@
       "newest": null,
       "undated": 0
     },
-    "FBI IC3 Industry Alerts": {
-      "url": "https://www.ic3.gov/rssIndustry.xml",
+    "SANS Internet Storm Center": {
+      "url": "https://isc.sans.edu/rssfeed_full.xml",
       "cohort": "government_authoritative",
       "status": "ok",
-      "item_count": 5,
-      "in_window_count": 1,
-      "newest": "2026-12-08T21:00:00+00:00",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-10T10:35:11+00:00",
       "undated": 0
     },
     "JPCERT/CC Blog": {
@@ -495,15 +495,6 @@
       "in_window_count": 3,
       "newest": "2026-12-10T02:00:00+00:00",
       "undated": 0
-    },
-    "Group-IB Blog": {
-      "url": "https://feeds.feedburner.com/group-ib/gZDC?format=xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 100
     },
     "Rockwell Security Advisories": {
       "url": "https://www.rockwellautomation.com/bin/rss/security-advisories.xml",
@@ -521,6 +512,24 @@
       "item_count": 25,
       "in_window_count": 13,
       "newest": "2026-12-09T22:20:00+00:00",
+      "undated": 0
+    },
+    "Group-IB Blog": {
+      "url": "https://feeds.feedburner.com/group-ib/gZDC?format=xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 100
+    },
+    "McAfee Securing Tomorrow": {
+      "url": "https://www.mcafee.com/blogs/feed",
+      "cohort": "threat_research_primary",
+      "status": "fetch_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Dr.Web": {
@@ -541,15 +550,6 @@
       "newest": "2026-12-08T13:55:00+00:00",
       "undated": 0
     },
-    "PortSwigger Research": {
-      "url": "https://portswigger.net/research/rss",
-      "cohort": "offensive_vulnerability_research",
-      "status": "ok",
-      "item_count": 40,
-      "in_window_count": 1,
-      "newest": "2026-12-08T14:28:00+00:00",
-      "undated": 0
-    },
     "GitHub Security Lab": {
       "url": "https://github.blog/category/security/feed/",
       "cohort": "offensive_vulnerability_research",
@@ -559,19 +559,19 @@
       "newest": "2026-12-10T01:36:41+00:00",
       "undated": 0
     },
+    "PortSwigger Research": {
+      "url": "https://portswigger.net/research/rss",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 40,
+      "in_window_count": 1,
+      "newest": "2026-12-08T14:28:00+00:00",
+      "undated": 0
+    },
     "Horizon3 Attack Research": {
       "url": "https://horizon3.ai/feed/",
       "cohort": "offensive_vulnerability_research",
       "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "McAfee Securing Tomorrow": {
-      "url": "https://www.mcafee.com/blogs/feed",
-      "cohort": "threat_research_primary",
-      "status": "fetch_error",
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
@@ -586,15 +586,6 @@
       "newest": "2026-12-09T07:00:00+00:00",
       "undated": 0
     },
-    "AWS Security Bulletins": {
-      "url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
-      "cohort": "vendor_security_advisories",
-      "status": "ok",
-      "item_count": 28,
-      "in_window_count": 4,
-      "newest": "2026-12-09T19:50:02+00:00",
-      "undated": 0
-    },
     "Assetnote": {
       "url": "https://www.assetnote.io/resources/research/rss.xml",
       "cohort": "offensive_vulnerability_research",
@@ -604,22 +595,22 @@
       "newest": "2025-03-24T08:22:08+00:00",
       "undated": 0
     },
-    "Red Canary": {
-      "url": "https://redcanary.com/feed/",
-      "cohort": "detection_response_operations",
+    "AWS Security Bulletins": {
+      "url": "https://aws.amazon.com/security/security-bulletins/rss/feed/",
+      "cohort": "vendor_security_advisories",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-08-20T20:09:55+00:00",
+      "item_count": 28,
+      "in_window_count": 4,
+      "newest": "2026-12-09T19:50:02+00:00",
       "undated": 0
     },
-    "Google Cloud Threat Intelligence": {
-      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
-      "cohort": "threat_research_primary",
+    "watchTowr Labs": {
+      "url": "https://labs.watchtowr.com/rss/",
+      "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 20,
+      "item_count": 15,
       "in_window_count": 0,
-      "newest": "2026-11-19T14:00:00+00:00",
+      "newest": "2026-11-05T21:19:58+00:00",
       "undated": 0
     },
     "Exploit-DB": {
@@ -631,13 +622,22 @@
       "newest": "2026-11-11T00:00:00+00:00",
       "undated": 0
     },
-    "watchTowr Labs": {
-      "url": "https://labs.watchtowr.com/rss/",
-      "cohort": "offensive_vulnerability_research",
+    "Google Cloud Threat Intelligence": {
+      "url": "https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/",
+      "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 15,
+      "item_count": 20,
       "in_window_count": 0,
-      "newest": "2026-11-05T21:19:58+00:00",
+      "newest": "2026-11-19T14:00:00+00:00",
+      "undated": 0
+    },
+    "Red Canary": {
+      "url": "https://redcanary.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-08-20T20:09:55+00:00",
       "undated": 0
     },
     "CISA Advisories": {
@@ -667,6 +667,15 @@
       "newest": "2026-10-16T13:48:15+00:00",
       "undated": 0
     },
+    "Black Hills Information Security": {
+      "url": "https://www.blackhillsinfosec.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-11-18T21:57:58+00:00",
+      "undated": 0
+    },
     "TrustedSec": {
       "url": "https://www.trustedsec.com/feed/",
       "cohort": "detection_response_operations",
@@ -685,24 +694,6 @@
       "newest": "2026-12-03T11:13:24+00:00",
       "undated": 0
     },
-    "Black Hills Information Security": {
-      "url": "https://www.blackhillsinfosec.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-11-18T21:57:58+00:00",
-      "undated": 0
-    },
-    "Cisco PSIRT": {
-      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
-      "cohort": "vendor_security_advisories",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 6,
-      "newest": "2026-12-09T18:24:24+00:00",
-      "undated": 0
-    },
     "Active Countermeasures": {
       "url": "https://www.activecountermeasures.com/feed/",
       "cohort": "detection_response_operations",
@@ -710,24 +701,6 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-02-05T17:25:59+00:00",
-      "undated": 0
-    },
-    "SpecterOps": {
-      "url": "https://medium.com/feed/specter-ops-posts",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2025-06-09T17:02:18+00:00",
-      "undated": 0
-    },
-    "Arctic Wolf": {
-      "url": "https://arcticwolf.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-09T23:29:40+00:00",
       "undated": 0
     },
     "Sophos X-Ops": {
@@ -739,13 +712,22 @@
       "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
-    "Trail of Bits": {
-      "url": "https://blog.trailofbits.com/feed/",
-      "cohort": "offensive_vulnerability_research",
+    "Cisco PSIRT": {
+      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+      "cohort": "vendor_security_advisories",
       "status": "ok",
-      "item_count": 20,
-      "in_window_count": 2,
-      "newest": "2026-12-10T12:00:00+00:00",
+      "item_count": 50,
+      "in_window_count": 5,
+      "newest": "2026-12-09T18:24:24+00:00",
+      "undated": 0
+    },
+    "SpecterOps": {
+      "url": "https://medium.com/feed/specter-ops-posts",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2025-06-09T17:02:18+00:00",
       "undated": 0
     },
     "Rapid7": {
@@ -757,13 +739,22 @@
       "newest": "2026-12-09T10:44:57+00:00",
       "undated": 0
     },
-    "Security Risk Advisors": {
-      "url": "https://sra.io/feed/",
+    "Sucuri Blog": {
+      "url": "https://blog.sucuri.net/feed",
       "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-09T21:07:09+00:00",
+      "item_count": 11,
+      "in_window_count": 2,
+      "newest": "2026-12-07T19:56:48+00:00",
+      "undated": 0
+    },
+    "Trail of Bits": {
+      "url": "https://blog.trailofbits.com/feed/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 2,
+      "newest": "2026-12-10T12:00:00+00:00",
       "undated": 0
     },
     "Expel": {
@@ -775,13 +766,22 @@
       "newest": "2026-12-09T19:46:27+00:00",
       "undated": 0
     },
-    "Sucuri Blog": {
-      "url": "https://blog.sucuri.net/feed",
+    "Security Risk Advisors": {
+      "url": "https://sra.io/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
-      "item_count": 11,
-      "in_window_count": 2,
-      "newest": "2026-12-07T19:56:48+00:00",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-09T21:07:09+00:00",
+      "undated": 0
+    },
+    "Arctic Wolf": {
+      "url": "https://arcticwolf.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-09T23:29:40+00:00",
       "undated": 0
     },
     "Google Project Zero": {
@@ -820,24 +820,6 @@
       "newest": "2026-12-09T12:17:48+00:00",
       "undated": 0
     },
-    "Sysdig": {
-      "url": "https://sysdig.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 5,
-      "newest": "2026-12-08T00:00:00+00:00",
-      "undated": 0
-    },
-    "AWS Security Blog": {
-      "url": "https://aws.amazon.com/blogs/security/feed/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 6,
-      "newest": "2026-12-08T21:36:32+00:00",
-      "undated": 0
-    },
     "JUMPSEC": {
       "url": "https://www.jumpsec.com/feed/",
       "cohort": "detection_response_operations",
@@ -847,6 +829,15 @@
       "newest": "2026-11-03T09:38:41+00:00",
       "undated": 0
     },
+    "Sysdig": {
+      "url": "https://sysdig.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 5,
+      "newest": "2026-12-08T00:00:00+00:00",
+      "undated": 0
+    },
     "Permiso Security": {
       "url": "https://permiso.io/blog/rss.xml",
       "cohort": "cloud_identity_infrastructure",
@@ -854,6 +845,15 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-07-09T12:27:17+00:00",
+      "undated": 0
+    },
+    "AWS Security Blog": {
+      "url": "https://aws.amazon.com/blogs/security/feed/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 6,
+      "newest": "2026-12-08T21:36:32+00:00",
       "undated": 0
     },
     "Pulsedive": {
@@ -874,6 +874,15 @@
       "newest": "2026-12-09T00:00:00+00:00",
       "undated": 0
     },
+    "Cloudflare Security": {
+      "url": "https://blog.cloudflare.com/tag/security/rss/",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 2,
+      "newest": "2026-12-10T10:00:00+00:00",
+      "undated": 0
+    },
     "Protect AI": {
       "url": "https://protectai.com/blog/rss.xml",
       "cohort": "ai_security_agentic_risk",
@@ -892,15 +901,6 @@
       "newest": "2026-11-20T01:58:29+00:00",
       "undated": 0
     },
-    "Cloudflare Security": {
-      "url": "https://blog.cloudflare.com/tag/security/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 2,
-      "newest": "2026-12-10T10:00:00+00:00",
-      "undated": 0
-    },
     "Google DeepMind Blog": {
       "url": "https://deepmind.google/blog/rss.xml",
       "cohort": "ai_security_agentic_risk",
@@ -908,6 +908,15 @@
       "item_count": 100,
       "in_window_count": 1,
       "newest": "2026-12-08T14:20:38+00:00",
+      "undated": 0
+    },
+    "OpenSSF Blog": {
+      "url": "https://openssf.org/feed/",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T21:59:15+00:00",
       "undated": 0
     },
     "Coveware": {
@@ -919,15 +928,6 @@
       "newest": null,
       "undated": 0
     },
-    "Wiz Research": {
-      "url": "https://www.wiz.io/feed/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 8,
-      "newest": "2026-12-09T14:42:29+00:00",
-      "undated": 0
-    },
     "Microsoft Security Update Guide": {
       "url": "https://api.msrc.microsoft.com/update-guide/rss",
       "cohort": "vendor_security_advisories",
@@ -935,6 +935,15 @@
       "item_count": 100,
       "in_window_count": 100,
       "newest": "2026-12-09T16:00:00+00:00",
+      "undated": 0
+    },
+    "Wiz Research": {
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 8,
+      "newest": "2026-12-09T14:42:29+00:00",
       "undated": 0
     },
     "Chainalysis": {
@@ -946,13 +955,13 @@
       "newest": "2026-12-09T19:44:11+00:00",
       "undated": 0
     },
-    "OpenSSF Blog": {
-      "url": "https://openssf.org/feed/",
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
       "cohort": "ai_security_agentic_risk",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T21:59:15+00:00",
+      "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-07T22:01:39+00:00",
       "undated": 0
     },
     "Simon Willison": {
@@ -971,15 +980,6 @@
       "item_count": 100,
       "in_window_count": 2,
       "newest": "2026-12-09T00:00:00+00:00",
-      "undated": 0
-    },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-07T22:01:39+00:00",
       "undated": 0
     },
     "BankInfoSecurity": {
@@ -1006,16 +1006,7 @@
       "status": "ok",
       "item_count": 5,
       "in_window_count": 5,
-      "newest": "2026-12-10T00:00:00+00:00",
-      "undated": 0
-    },
-    "Intel 471": {
-      "url": "https://intel471.com/blog/feed",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 0,
-      "newest": "2026-11-18T18:15:00+00:00",
+      "newest": "2026-12-10T13:30:00+00:00",
       "undated": 0
     },
     "BleepingComputer": {
@@ -1025,6 +1016,15 @@
       "item_count": 15,
       "in_window_count": 15,
       "newest": "2026-12-10T12:15:11+00:00",
+      "undated": 0
+    },
+    "Intel 471": {
+      "url": "https://intel471.com/blog/feed",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 0,
+      "newest": "2026-11-18T18:15:00+00:00",
       "undated": 0
     },
     "AI Snake Oil": {
@@ -1042,16 +1042,7 @@
       "status": "ok",
       "item_count": 10,
       "in_window_count": 10,
-      "newest": "2026-12-10T12:29:25+00:00",
-      "undated": 0
-    },
-    "Cyble": {
-      "url": "https://cyble.com/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T09:03:38+00:00",
+      "newest": "2026-12-10T13:25:16+00:00",
       "undated": 0
     },
     "CyberScoop": {
@@ -1063,13 +1054,13 @@
       "newest": "2026-12-09T22:19:22+00:00",
       "undated": 0
     },
-    "Cyber Security News": {
-      "url": "https://cybersecuritynews.com/feed/",
+    "Help Net Security": {
+      "url": "https://www.helpnetsecurity.com/feed/",
       "cohort": "cyber_news_breach_reporting",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-10T13:39:08+00:00",
       "undated": 0
     },
     "Team Cymru": {
@@ -1077,44 +1068,26 @@
       "cohort": "ransomware_ecrime_financial_crime",
       "status": "ok",
       "item_count": 100,
-      "in_window_count": 1,
+      "in_window_count": 100,
       "newest": "2026-12-09T12:30:01+00:00",
       "undated": 0
     },
-    "Dark Reading": {
-      "url": "https://www.darkreading.com/rss.xml",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 26,
-      "newest": "2026-12-10T11:20:00+00:00",
-      "undated": 0
-    },
-    "Help Net Security": {
-      "url": "https://www.helpnetsecurity.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-10T12:24:19+00:00",
-      "undated": 0
-    },
-    "GBHackers": {
-      "url": "https://gbhackers.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-10T11:19:40+00:00",
-      "undated": 0
-    },
-    "Flashpoint": {
-      "url": "https://flashpoint.io/blog/feed/",
+    "Cyble": {
+      "url": "https://cyble.com/feed/",
       "cohort": "ransomware_ecrime_financial_crime",
       "status": "ok",
-      "item_count": 29,
-      "in_window_count": 6,
-      "newest": "2026-12-09T17:35:00+00:00",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T09:03:38+00:00",
+      "undated": 0
+    },
+    "Cyber Security News": {
+      "url": "https://cybersecuritynews.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Ars Technica - Security": {
@@ -1126,6 +1099,33 @@
       "newest": "2026-12-04T20:09:20+00:00",
       "undated": 0
     },
+    "Flashpoint": {
+      "url": "https://flashpoint.io/blog/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 29,
+      "in_window_count": 6,
+      "newest": "2026-12-09T17:35:00+00:00",
+      "undated": 0
+    },
+    "GBHackers": {
+      "url": "https://gbhackers.com/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-10T13:04:06+00:00",
+      "undated": 0
+    },
+    "Dark Reading": {
+      "url": "https://www.darkreading.com/rss.xml",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 26,
+      "newest": "2026-12-10T11:20:00+00:00",
+      "undated": 0
+    },
     "Crisis Group": {
       "url": "https://www.crisisgroup.org/rss",
       "cohort": "policy_strategy_geopolitics",
@@ -1135,18 +1135,27 @@
       "newest": null,
       "undated": 0
     },
+    "WIRED - Security": {
+      "url": "https://www.wired.com/feed/category/security/latest/rss",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 7,
+      "newest": "2026-12-10T08:00:00+00:00",
+      "undated": 0
+    },
+    "Infostealers by Hudson Rock": {
+      "url": "https://www.infostealers.com/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-09T06:19:49+00:00",
+      "undated": 0
+    },
     "RealClearWorld": {
       "url": "https://www.realclearworld.com/index.xml",
       "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Deutsche Telekom": {
-      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
-      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1160,24 +1169,6 @@
       "item_count": 10,
       "in_window_count": 10,
       "newest": "2026-12-10T09:45:29+00:00",
-      "undated": 0
-    },
-    "WIRED - Security": {
-      "url": "https://www.wired.com/feed/category/security/latest/rss",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 7,
-      "newest": "2026-12-10T08:00:00+00:00",
-      "undated": 0
-    },
-    "Morning Brew": {
-      "url": "https://www.morningbrew.com/feed",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 1,
-      "in_window_count": 1,
-      "newest": "2026-12-04T06:01:00+00:00",
       "undated": 0
     },
     "Foreign Affairs - Geopolitics": {
@@ -1198,31 +1189,40 @@
       "newest": null,
       "undated": 0
     },
-    "The Hacker News": {
-      "url": "https://feeds.feedburner.com/TheHackersNews",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 50,
-      "newest": "2026-12-10T11:19:29+00:00",
-      "undated": 0
-    },
     "Al Jazeera English": {
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 1,
-      "in_window_count": 1,
-      "newest": "2026-12-10T06:50:32+00:00",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
-    "Infosecurity Magazine": {
-      "url": "https://www.infosecurity-magazine.com/rss/news/",
+    "Morning Brew": {
+      "url": "https://www.morningbrew.com/feed",
       "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 26,
-      "newest": "2026-12-10T12:30:00+00:00",
+      "item_count": 1,
+      "in_window_count": 1,
+      "newest": "2026-12-04T06:01:00+00:00",
+      "undated": 0
+    },
+    "Geopolitical Futures": {
+      "url": "https://geopoliticalfutures.com/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Deutsche Telekom": {
+      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Financial Times - Geopolitics": {
@@ -1234,13 +1234,22 @@
       "newest": null,
       "undated": 0
     },
-    "Infostealers by Hudson Rock": {
-      "url": "https://www.infostealers.com/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "The Hacker News": {
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-09T06:19:49+00:00",
+      "item_count": 50,
+      "in_window_count": 50,
+      "newest": "2026-12-10T11:19:29+00:00",
+      "undated": 0
+    },
+    "Infosecurity Magazine": {
+      "url": "https://www.infosecurity-magazine.com/rss/news/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 27,
+      "newest": "2026-12-10T12:45:00+00:00",
       "undated": 0
     },
     "The New York Times - World": {
@@ -1250,24 +1259,6 @@
       "item_count": 2,
       "in_window_count": 2,
       "newest": "2026-12-10T05:45:50+00:00",
-      "undated": 0
-    },
-    "ReliefWeb": {
-      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Geopolitical Futures": {
-      "url": "https://geopoliticalfutures.com/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
       "undated": 0
     },
     "Russia Decoded - Podcast": {
@@ -1297,58 +1288,22 @@
       "newest": "2026-12-10T11:05:55+00:00",
       "undated": 0
     },
+    "ReliefWeb": {
+      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
     "The Guardian - World": {
       "url": "https://www.theguardian.com/world/rss",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 5,
-      "in_window_count": 5,
-      "newest": "2026-12-10T12:09:53+00:00",
-      "undated": 0
-    },
-    "Troy Hunt": {
-      "url": "https://www.troyhunt.com/rss/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 1,
-      "newest": "2026-12-08T07:33:31+00:00",
-      "undated": 0
-    },
-    "Schneier on Security": {
-      "url": "https://www.schneier.com/feed/atom/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 6,
-      "newest": "2026-12-10T12:03:43+00:00",
-      "undated": 0
-    },
-    "Just Security": {
-      "url": "https://www.justsecurity.org/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-09T17:35:20+00:00",
-      "undated": 0
-    },
-    "Reddit r/netsec": {
-      "url": "https://www.reddit.com/r/netsec/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Reddit r/cybersecurity": {
-      "url": "https://www.reddit.com/r/cybersecurity/.rss",
-      "cohort": "reddit_practitioner_osint",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "item_count": 3,
+      "in_window_count": 3,
+      "newest": "2026-12-10T12:58:01+00:00",
       "undated": 0
     },
     "Embrace the Red": {
@@ -1360,6 +1315,51 @@
       "newest": "2026-10-13T22:00:40+00:00",
       "undated": 0
     },
+    "Reddit r/netsec": {
+      "url": "https://www.reddit.com/r/netsec/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Krebs on Security": {
+      "url": "https://krebsonsecurity.com/feed/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1,
+      "newest": "2026-12-09T00:42:14+00:00",
+      "undated": 0
+    },
+    "Reddit r/cybersecurity": {
+      "url": "https://www.reddit.com/r/cybersecurity/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Troy Hunt": {
+      "url": "https://www.troyhunt.com/rss/",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 1,
+      "newest": "2026-12-08T07:33:31+00:00",
+      "undated": 0
+    },
+    "NK PRO": {
+      "url": "https://www.nknews.org/pro/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 4,
+      "newest": "2026-12-10T06:45:45+00:00",
+      "undated": 0
+    },
     "Reddit r/blueteamsec": {
       "url": "https://www.reddit.com/r/blueteamsec/.rss",
       "cohort": "reddit_practitioner_osint",
@@ -1369,8 +1369,8 @@
       "newest": null,
       "undated": 0
     },
-    "Reddit r/msp": {
-      "url": "https://www.reddit.com/r/msp/.rss",
+    "Reddit r/sysadmin": {
+      "url": "https://www.reddit.com/r/sysadmin/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1378,8 +1378,8 @@
       "newest": null,
       "undated": 0
     },
-    "Reddit r/sysadmin": {
-      "url": "https://www.reddit.com/r/sysadmin/.rss",
+    "Reddit r/msp": {
+      "url": "https://www.reddit.com/r/msp/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1405,22 +1405,22 @@
       "newest": null,
       "undated": 0
     },
-    "Krebs on Security": {
-      "url": "https://krebsonsecurity.com/feed/",
+    "Just Security": {
+      "url": "https://www.justsecurity.org/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-10T13:11:57+00:00",
+      "undated": 0
+    },
+    "Schneier on Security": {
+      "url": "https://www.schneier.com/feed/atom/",
       "cohort": "practitioner_analysis",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 1,
-      "newest": "2026-12-09T00:42:14+00:00",
-      "undated": 0
-    },
-    "Graham Cluley": {
-      "url": "https://grahamcluley.com/feed/",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 5,
-      "newest": "2026-12-10T11:01:57+00:00",
+      "in_window_count": 6,
+      "newest": "2026-12-10T12:03:43+00:00",
       "undated": 0
     },
     "SupplyChainAttack": {
@@ -1441,13 +1441,13 @@
       "newest": "2026-09-16T10:22:00+00:00",
       "undated": 0
     },
-    "NK PRO": {
-      "url": "https://www.nknews.org/pro/feed/",
-      "cohort": "policy_strategy_geopolitics",
+    "Graham Cluley": {
+      "url": "https://grahamcluley.com/feed/",
+      "cohort": "practitioner_analysis",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 4,
-      "newest": "2026-12-10T06:45:45+00:00",
+      "item_count": 20,
+      "in_window_count": 5,
+      "newest": "2026-12-10T11:01:57+00:00",
       "undated": 0
     },
     "Aryaka": {
@@ -1459,15 +1459,6 @@
       "newest": null,
       "undated": 0
     },
-    "Cyren": {
-      "url": "https://www.cyren.com/feed/",
-      "cohort": "vendor_research_secondary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-04T04:15:01+00:00",
-      "undated": 0
-    },
     "JFrog": {
       "url": "https://research.jfrog.com/rss.xml",
       "cohort": "software_supply_chain",
@@ -1477,13 +1468,13 @@
       "newest": "2026-12-01T00:00:00+00:00",
       "undated": 0
     },
-    "Socket": {
-      "url": "https://socket.dev/api/blog/feed.atom",
-      "cohort": "software_supply_chain",
+    "Cyren": {
+      "url": "https://www.cyren.com/feed/",
+      "cohort": "vendor_research_secondary",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 6,
-      "newest": "2026-12-10T05:27:31+00:00",
+      "in_window_count": 10,
+      "newest": "2026-12-04T04:15:01+00:00",
       "undated": 0
     },
     "Barracuda": {
@@ -1495,22 +1486,13 @@
       "newest": "2026-12-09T17:38:04+00:00",
       "undated": 0
     },
-    "tl;dr sec": {
-      "url": "https://tldrsec.com/feed.xml",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-03T15:30:00+00:00",
-      "undated": 0
-    },
-    "Brandefense": {
-      "url": "https://brandefense.io/feed/",
-      "cohort": "vendor_research_secondary",
+    "Socket": {
+      "url": "https://socket.dev/api/blog/feed.atom",
+      "cohort": "software_supply_chain",
       "status": "ok",
       "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2026-12-10T12:37:46+00:00",
+      "in_window_count": 6,
+      "newest": "2026-12-10T05:27:31+00:00",
       "undated": 0
     },
     "BforeAI": {
@@ -1522,13 +1504,22 @@
       "newest": "2026-12-07T18:27:12+00:00",
       "undated": 0
     },
-    "Aikido Security": {
-      "url": "https://www.aikido.dev/blog/rss.xml",
-      "cohort": "software_supply_chain",
+    "Brandefense": {
+      "url": "https://brandefense.io/feed/",
+      "cohort": "vendor_research_secondary",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 13,
-      "newest": "2026-12-10T00:01:00+00:00",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2026-12-10T12:37:46+00:00",
+      "undated": 0
+    },
+    "tl;dr sec": {
+      "url": "https://tldrsec.com/feed.xml",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-03T15:30:00+00:00",
       "undated": 0
     },
     "SecurityScorecard": {
@@ -1549,6 +1540,15 @@
       "newest": null,
       "undated": 0
     },
+    "Aikido Security": {
+      "url": "https://www.aikido.dev/blog/rss.xml",
+      "cohort": "software_supply_chain",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 13,
+      "newest": "2026-12-10T00:01:00+00:00",
+      "undated": 0
+    },
     "Risky Business News": {
       "url": "https://risky.biz/feeds/risky-business-news/",
       "cohort": "practitioner_analysis",
@@ -1567,15 +1567,6 @@
       "newest": "2026-12-09T13:30:15+00:00",
       "undated": 0
     },
-    "StepSecurity": {
-      "url": "https://www.stepsecurity.io/blog/rss.xml",
-      "cohort": "software_supply_chain",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 9,
-      "newest": "2026-12-10T09:12:48+00:00",
-      "undated": 0
-    },
     "BushidoToken": {
       "url": "https://blog.bushidotoken.net/feeds/posts/default?alt=rss",
       "cohort": "practitioner_analysis",
@@ -1585,13 +1576,13 @@
       "newest": "2026-12-09T10:00:00+00:00",
       "undated": 0
     },
-    "ThreatMon": {
-      "url": "https://threatmon.io/feed/",
-      "cohort": "vendor_research_secondary",
+    "StepSecurity": {
+      "url": "https://www.stepsecurity.io/blog/rss.xml",
+      "cohort": "software_supply_chain",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 6,
-      "newest": "2026-12-09T21:36:21+00:00",
+      "item_count": 100,
+      "in_window_count": 9,
+      "newest": "2026-12-10T09:12:48+00:00",
       "undated": 0
     },
     "Seqrite": {
@@ -1603,6 +1594,15 @@
       "newest": "2026-11-30T07:37:58+00:00",
       "undated": 0
     },
+    "ThreatMon": {
+      "url": "https://threatmon.io/feed/",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 6,
+      "newest": "2026-12-09T21:36:21+00:00",
+      "undated": 0
+    },
     "Elastic Security Labs": {
       "url": "https://www.elastic.co/security-labs/rss/feed.xml",
       "cohort": "detection_response_operations",
@@ -1612,15 +1612,6 @@
       "newest": "2026-12-09T20:08:01+00:00",
       "undated": 0
     },
-    "CloudSEK": {
-      "url": "https://www.cloudsek.com/blog/rss.xml",
-      "cohort": "vendor_research_secondary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 3,
-      "newest": "2026-12-10T00:00:00+00:00",
-      "undated": 0
-    },
     "IRONSCALES": {
       "url": "https://ironscales.com/threat-intelligence/rss.xml",
       "cohort": "vendor_research_secondary",
@@ -1628,6 +1619,15 @@
       "item_count": 50,
       "in_window_count": 3,
       "newest": "2026-12-09T11:00:00+00:00",
+      "undated": 0
+    },
+    "CloudSEK": {
+      "url": "https://www.cloudsek.com/blog/rss.xml",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 3,
+      "newest": "2026-12-10T00:00:00+00:00",
       "undated": 0
     },
     "Zscaler Blog": {
@@ -2994,122 +2994,10 @@
       ]
     },
     {
-      "cluster_id": "023e568f97",
-      "priority_score": 36,
-      "member_count": 1,
-      "corroborating_source_count": 1,
-      "strong_signals": [],
-      "taxonomy": {
-        "threat_categories": [
-          "active_exploitation"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-125690"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [
-          "actively_exploited",
-          "critical_cvss"
-        ],
-        "content_type": [
-          "vulnerability_disclosure"
-        ],
-        "confidence_tier": [
-          "tier_2_operator"
-        ]
-      },
-      "primary": {
-        "source": "Security Risk Advisors",
-        "cohort": "detection_response_operations",
-        "title": "TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments.",
-        "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/#new_tab",
-        "published": "2026-12-08T19:42:23+00:00",
-        "summary": "Twitter Blurb: TeamViewer has patched a critical CVSS 10.0 vulnerability chain affecting TeamViewer Remote, Tensor, and ONE that could enable remote code execution over a network, with no evidence of exploitation in the wild reported at this time. The post TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments. appeared first on Security Risk Advisors .",
-        "full_body": "Security Bulletins TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients 1. Summary A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. There is no indication that it has been exploited. Fixed versions are available for all supported platforms. We strongly urge all users to update immediately. 2. Vulnerability details CVE-ID CVE-2026-125690 Description A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed. Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately. To reduce the risk of exploitation, we are withholding technical details for now. We will publish them in an update to this bulletin once our users have had the opportunity to update. At the time of publication, there is no indication that the vulnerability chain has been exploited. To the best of our knowledge, it was not publicly known or disclosed before this bulletin. As an additional precaution, TeamViewer has implemented a server-side protection measure. Devices running an affected version will only accept connections from partners that have successfully connected to them before. New connections to these devices will only be possible once they have been updated. This measure does not replace the security update. CVSS3.1 Score Base Score 10.0 (Critical) CVSS3.1 Vector String CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 3. Fixed versions Desktop Clients Platforms Fixed version Info TeamViewer Full Client Windows, Linux, macOS 15.84.7 Download available TeamViewer Host Windows, Linux, macOS 15.84.7 Download available TeamViewer Quick Support Windows, Linux, macOS 15.84.7 Download available TeamViewer Portable Windows 15.84.7 Download available TeamViewer Windows ARM Client Windows ARM 15.84.7 Download available Mobile Clients Platforms Fixed version Info TeamViewer Quick Support Android 15.84.325 Update available in Google Play Store TeamViewer Quick Support iOS 15.84.419 Update available in Apple App Store TeamViewer Host Android 15.84.326 Update available in Google Play Store TeamViewer Assist AR (Pilot) Android 15.84.322 Update available in Google Play Store TeamViewer Assist AR (Pilot) iOS 15.84.425 Update available in Apple App Store TeamViewer Assist AR Smartglasses Android 15.84.317 Download available Android TeamViewerSDK Android 15.84.316 Update via Maven-Feed Legacy Clients Platforms Fixed version Info TeamViewer Full Client v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Host v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Quick Support v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Portable v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Full Client v14.7 Windows 14.7.48883 In-product update only TeamViewer Full Client v14.7 Linux 14.7.48883 In-product update only TeamViewer Full Client v14.7 macOS 14.7.48883 In-product update only TeamViewer Quick Support v14.7 Windows 14.7.48883 Download available TeamViewer Quick Support v14.7 Linux 14.7.48883 Download available TeamViewer Quick Support v14.7 macOS 14.7.48883 Download available TeamViewer Host v14.7 Windows 14.7.48883 Download available TeamViewer Host v14.7 Linux 14.7.48883 Download available TeamViewer Host v14.7 macOS 14.7.48883 Download available TeamViewer Full Client v13.2 Windows 13.2.36233 In-product update only TeamViewer Full Client v13.2 Linux 13.2.154025 In-product update only TeamViewer Full Client v13.2 macOS 13.2.154024 In-product update only TeamViewer Quick Support v13.2 Windows 13.2.36233 Download available TeamViewer Quick Support v13.2 Linux 13.2.154025 Download available TeamViewer Quick Support v13.2 macOS 13.2.154024 Download available TeamViewer Host v13.2 Windows 13.2.36233 Download available TeamViewer Host v13.2 Linux 13.2.154025 Download available TeamViewer Hos",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [
-            "active_exploitation"
-          ],
-          "actor_attribution": [],
-          "affected_industries": [],
-          "affected_products": [],
-          "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-125690"
-          ],
-          "attack_techniques": [],
-          "urgency_signals": [
-            "actively_exploited",
-            "critical_cvss"
-          ],
-          "content_type": "vulnerability_disclosure",
-          "confidence_tier": "tier_2_operator",
-          "role_map": {
-            "Apple iOS/macOS": "mention"
-          },
-          "weak_tags": {
-            "products": [
-              [
-                "Apple iOS/macOS",
-                "mention",
-                0.28
-              ]
-            ]
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "Security Risk Advisors",
-          "cohort": "detection_response_operations",
-          "title": "TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments.",
-          "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/#new_tab",
-          "published": "2026-12-08T19:42:23+00:00",
-          "summary": "Twitter Blurb: TeamViewer has patched a critical CVSS 10.0 vulnerability chain affecting TeamViewer Remote, Tensor, and ONE that could enable remote code execution over a network, with no evidence of exploitation in the wild reported at this time. The post TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments. appeared first on Security Risk Advisors .",
-          "taxonomy": {
-            "threat_categories": [
-              "active_exploitation"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-125690"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [
-              "actively_exploited",
-              "critical_cvss"
-            ],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_2_operator",
-            "role_map": {
-              "Apple iOS/macOS": "mention"
-            },
-            "weak_tags": {
-              "products": [
-                [
-                  "Apple iOS/macOS",
-                  "mention",
-                  0.28
-                ]
-              ]
-            }
-          }
-        }
-      ]
-    },
-    {
       "cluster_id": "f230112355",
-      "priority_score": 35,
-      "member_count": 6,
-      "corroborating_source_count": 3,
+      "priority_score": 37,
+      "member_count": 7,
+      "corroborating_source_count": 4,
       "strong_signals": [
         "CVE-2026-147577",
         "Fortinet"
@@ -3139,6 +3027,7 @@
           "vulnerability_disclosure"
         ],
         "confidence_tier": [
+          "tier_2_operator",
           "tier_4_news",
           "tier_5_chatter"
         ]
@@ -3151,7 +3040,7 @@
         "published": "2026-12-10T09:45:40+00:00",
         "summary": "A serious authentication bypass vulnerability in the Fortinet FortiManager administrative interface has reportedly been exploited in the wild. The advisory, dated December 9, 2026, identifies this flaw as CVE-2026-147577 and assigns it a CVSS v3 score of 9.6. Although the same vulnerability also affects FortiAnalyzer, the advisory notes that exploitation has only been observed on […] The post Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
         "full_body": "",
-        "fetch_status": "ok",
+        "fetch_status": "fetch_failed:HTTPError",
         "taxonomy": {
           "threat_categories": [
             "active_exploitation"
@@ -3270,6 +3159,477 @@
             "confidence_tier": "tier_5_chatter",
             "role_map": {
               "Fortinet": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Team Cymru",
+          "cohort": "ransomware_ecrime_financial_crime",
+          "title": "How AI-driven Threat Detection is Reshaping Threat Intelligence",
+          "link": "https://www.team-cymru.com/post/ai-driven-threat-detection-is-reshaping-cybersecurity",
+          "published": "2026-12-03T19:55:12+00:00",
+          "summary": "Hear Fortinet’s Aamir Lakhani explain the role of AI in cybersecurity and how AI-driven threat detection is reshaping modern threat intelligence.",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Fortinet"
+            ],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "news_report",
+            "confidence_tier": "tier_2_operator",
+            "role_map": {
+              "Fortinet": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cluster_id": "023e568f97",
+      "priority_score": 36,
+      "member_count": 1,
+      "corroborating_source_count": 1,
+      "strong_signals": [],
+      "taxonomy": {
+        "threat_categories": [
+          "active_exploitation"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-125690"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [
+          "actively_exploited",
+          "critical_cvss"
+        ],
+        "content_type": [
+          "vulnerability_disclosure"
+        ],
+        "confidence_tier": [
+          "tier_2_operator"
+        ]
+      },
+      "primary": {
+        "source": "Security Risk Advisors",
+        "cohort": "detection_response_operations",
+        "title": "TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments.",
+        "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/#new_tab",
+        "published": "2026-12-08T19:42:23+00:00",
+        "summary": "Twitter Blurb: TeamViewer has patched a critical CVSS 10.0 vulnerability chain affecting TeamViewer Remote, Tensor, and ONE that could enable remote code execution over a network, with no evidence of exploitation in the wild reported at this time. The post TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments. appeared first on Security Risk Advisors .",
+        "full_body": "Security Bulletins TV-2026-1017 Critical Vulnerability Chain in TeamViewer Clients 1. Summary A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. There is no indication that it has been exploited. Fixed versions are available for all supported platforms. We strongly urge all users to update immediately. 2. Vulnerability details CVE-ID CVE-2026-125690 Description A critical vulnerability chain in TeamViewer clients, reported through our bug bounty program, has been fixed. Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately. To reduce the risk of exploitation, we are withholding technical details for now. We will publish them in an update to this bulletin once our users have had the opportunity to update. At the time of publication, there is no indication that the vulnerability chain has been exploited. To the best of our knowledge, it was not publicly known or disclosed before this bulletin. As an additional precaution, TeamViewer has implemented a server-side protection measure. Devices running an affected version will only accept connections from partners that have successfully connected to them before. New connections to these devices will only be possible once they have been updated. This measure does not replace the security update. CVSS3.1 Score Base Score 10.0 (Critical) CVSS3.1 Vector String CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H 3. Fixed versions Desktop Clients Platforms Fixed version Info TeamViewer Full Client Windows, Linux, macOS 15.84.7 Download available TeamViewer Host Windows, Linux, macOS 15.84.7 Download available TeamViewer Quick Support Windows, Linux, macOS 15.84.7 Download available TeamViewer Portable Windows 15.84.7 Download available TeamViewer Windows ARM Client Windows ARM 15.84.7 Download available Mobile Clients Platforms Fixed version Info TeamViewer Quick Support Android 15.84.325 Update available in Google Play Store TeamViewer Quick Support iOS 15.84.419 Update available in Apple App Store TeamViewer Host Android 15.84.326 Update available in Google Play Store TeamViewer Assist AR (Pilot) Android 15.84.322 Update available in Google Play Store TeamViewer Assist AR (Pilot) iOS 15.84.425 Update available in Apple App Store TeamViewer Assist AR Smartglasses Android 15.84.317 Download available Android TeamViewerSDK Android 15.84.316 Update via Maven-Feed Legacy Clients Platforms Fixed version Info TeamViewer Full Client v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Host v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Quick Support v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Portable v15.64 (Windows 7 & 8) Windows 15.64.12 Download available TeamViewer Full Client v14.7 Windows 14.7.48883 In-product update only TeamViewer Full Client v14.7 Linux 14.7.48883 In-product update only TeamViewer Full Client v14.7 macOS 14.7.48883 In-product update only TeamViewer Quick Support v14.7 Windows 14.7.48883 Download available TeamViewer Quick Support v14.7 Linux 14.7.48883 Download available TeamViewer Quick Support v14.7 macOS 14.7.48883 Download available TeamViewer Host v14.7 Windows 14.7.48883 Download available TeamViewer Host v14.7 Linux 14.7.48883 Download available TeamViewer Host v14.7 macOS 14.7.48883 Download available TeamViewer Full Client v13.2 Windows 13.2.36233 In-product update only TeamViewer Full Client v13.2 Linux 13.2.154025 In-product update only TeamViewer Full Client v13.2 macOS 13.2.154024 In-product update only TeamViewer Quick Support v13.2 Windows 13.2.36233 Download available TeamViewer Quick Support v13.2 Linux 13.2.154025 Download available TeamViewer Quick Support v13.2 macOS 13.2.154024 Download available TeamViewer Host v13.2 Windows 13.2.36233 Download available TeamViewer Host v13.2 Linux 13.2.154025 Download available TeamViewer Hos",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [
+            "active_exploitation"
+          ],
+          "actor_attribution": [],
+          "affected_industries": [],
+          "affected_products": [],
+          "tools_used": [],
+          "cve_ids": [
+            "CVE-2026-125690"
+          ],
+          "attack_techniques": [],
+          "urgency_signals": [
+            "actively_exploited",
+            "critical_cvss"
+          ],
+          "content_type": "vulnerability_disclosure",
+          "confidence_tier": "tier_2_operator",
+          "role_map": {
+            "Apple iOS/macOS": "mention"
+          },
+          "weak_tags": {
+            "products": [
+              [
+                "Apple iOS/macOS",
+                "mention",
+                0.28
+              ]
+            ]
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "Security Risk Advisors",
+          "cohort": "detection_response_operations",
+          "title": "TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments.",
+          "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/#new_tab",
+          "published": "2026-12-08T19:42:23+00:00",
+          "summary": "Twitter Blurb: TeamViewer has patched a critical CVSS 10.0 vulnerability chain affecting TeamViewer Remote, Tensor, and ONE that could enable remote code execution over a network, with no evidence of exploitation in the wild reported at this time. The post TeamViewer has patched a critical CVSS 10.0 vulnerability chain that could allow remote code execution over a network on affected TeamViewer deployments. appeared first on Security Risk Advisors .",
+          "taxonomy": {
+            "threat_categories": [
+              "active_exploitation"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-125690"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "actively_exploited",
+              "critical_cvss"
+            ],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_2_operator",
+            "role_map": {
+              "Apple iOS/macOS": "mention"
+            },
+            "weak_tags": {
+              "products": [
+                [
+                  "Apple iOS/macOS",
+                  "mention",
+                  0.28
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cluster_id": "ece1594d41",
+      "priority_score": 36,
+      "member_count": 10,
+      "corroborating_source_count": 8,
+      "strong_signals": [
+        "CVE-2026-131530",
+        "Cisco"
+      ],
+      "taxonomy": {
+        "threat_categories": [
+          "active_exploitation",
+          "ddos",
+          "web_shell_backdoor"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "Cisco",
+          "Linux kernel"
+        ],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-131530",
+          "CVE-2026-23871"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [
+          "actively_exploited",
+          "preauth_unauth"
+        ],
+        "content_type": [
+          "news_report",
+          "vulnerability_disclosure"
+        ],
+        "confidence_tier": [
+          "tier_1_government",
+          "tier_4_news",
+          "tier_5_chatter"
+        ]
+      },
+      "primary": {
+        "source": "GBHackers",
+        "cohort": "cyber_news_breach_reporting",
+        "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild",
+        "link": "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+        "published": "2026-12-10T13:04:06+00:00",
+        "summary": "Cisco has confirmed active exploitation of CVE-2026-131530, a code injection vulnerability in the Cisco Secure Email Gateway’s Anti-Spam engine. This flaw allows an unauthenticated remote attacker to execute commands with root privileges on an affected appliance. Cisco disclosed the vulnerability on December 9, 2026, after its Product Security Incident Response Team became aware of the […] The post Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+        "full_body": "",
+        "fetch_status": "fetch_failed:HTTPError",
+        "taxonomy": {
+          "threat_categories": [
+            "active_exploitation"
+          ],
+          "actor_attribution": [],
+          "affected_industries": [],
+          "affected_products": [
+            "Cisco"
+          ],
+          "tools_used": [],
+          "cve_ids": [
+            "CVE-2026-131530"
+          ],
+          "attack_techniques": [],
+          "urgency_signals": [
+            "actively_exploited",
+            "preauth_unauth"
+          ],
+          "content_type": "vulnerability_disclosure",
+          "confidence_tier": "tier_4_news",
+          "role_map": {
+            "Cisco": "target"
+          },
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "GBHackers",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild",
+          "link": "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+          "published": "2026-12-10T13:04:06+00:00",
+          "summary": "Cisco has confirmed active exploitation of CVE-2026-131530, a code injection vulnerability in the Cisco Secure Email Gateway’s Anti-Spam engine. This flaw allows an unauthenticated remote attacker to execute commands with root privileges on an affected appliance. Cisco disclosed the vulnerability on December 9, 2026, after its Product Security Incident Response Team became aware of the […] The post Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+          "taxonomy": {
+            "threat_categories": [
+              "active_exploitation"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-131530"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "actively_exploited",
+              "preauth_unauth"
+            ],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_4_news",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "The Hacker News",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+          "published": "2026-12-10T06:20:08+00:00",
+          "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+          "taxonomy": {
+            "threat_categories": [
+              "active_exploitation"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-131530"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "actively_exploited",
+              "preauth_unauth"
+            ],
+            "content_type": "news_report",
+            "confidence_tier": "tier_4_news",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Cisco PSIRT",
+          "cohort": "vendor_security_advisories",
+          "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+          "published": "2026-12-09T16:00:00+00:00",
+          "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . Th",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "preauth_unauth"
+            ],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_5_chatter",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "SecurityWeek",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+          "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+          "published": "2026-12-10T07:40:54+00:00",
+          "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-131530"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "preauth_unauth"
+            ],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_4_news",
+            "role_map": {},
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Help Net Security",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+          "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+          "published": "2026-12-10T10:33:53+00:00",
+          "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-131530"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_4_news",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "JPCERT/CC Blog",
+          "cohort": "government_authoritative",
+          "title": "CJDoor: A Backdoor Abusing cjdns",
+          "link": "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html",
+          "published": "2026-12-04T04:00:00+00:00",
+          "summary": "In July 2026, Cisco Talos published research [1] on UAT-7810, a threat actor involved in building Operational Relay Box (ORB) networks. The report describes UAT-7810's involvement in building and expanding an ORB network known as LapDogs, along with several malware...",
+          "taxonomy": {
+            "threat_categories": [
+              "web_shell_backdoor"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "news_report",
+            "confidence_tier": "tier_1_government",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Brandefense",
+          "cohort": "vendor_research_secondary",
+          "title": "Cisco Secure Email Gateway Attacks: Verify the Anti-Spam Fix",
+          "link": "https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/",
+          "published": "2026-12-10T02:50:44+00:00",
+          "summary": "Cisco reports active exploitation of CVE-2026-131530. Physical and virtual Secure Email Gateway appliances need Anti-Spam engine 3.13.3-118 or later.",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-131530"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "news_report",
+            "confidence_tier": "tier_5_chatter",
+            "role_map": {
+              "Cisco": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Security Affairs",
+          "cohort": "cyber_news_breach_reporting",
+          "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+          "link": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+          "published": "2026-12-10T08:15:13+00:00",
+          "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-23871 (CVSS score of 3.5) Meta Platforms WhatsApp Improper Input Validation […]",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Cisco",
+              "Linux kernel"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-23871"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "news_report",
+            "confidence_tier": "tier_4_news",
+            "role_map": {
+              "Cisco": "target",
+              "Linux kernel": "target"
             },
             "weak_tags": {
               "products": []
@@ -3915,8 +4275,8 @@
     {
       "cluster_id": "e6d3825450",
       "priority_score": 27,
-      "member_count": 5,
-      "corroborating_source_count": 4,
+      "member_count": 4,
+      "corroborating_source_count": 3,
       "strong_signals": [
         "Linux kernel"
       ],
@@ -3925,7 +4285,6 @@
         "actor_attribution": [],
         "affected_industries": [],
         "affected_products": [
-          "Cisco",
           "Linux kernel"
         ],
         "tools_used": [],
@@ -3936,8 +4295,7 @@
           "CVE-2026-123633",
           "CVE-2026-123634",
           "CVE-2026-139281",
-          "CVE-2026-143532",
-          "CVE-2026-23871"
+          "CVE-2026-143532"
         ],
         "attack_techniques": [],
         "urgency_signals": [
@@ -4057,38 +4415,6 @@
           }
         },
         {
-          "source": "Security Affairs",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
-          "link": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-          "published": "2026-12-10T08:15:13+00:00",
-          "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-23871 (CVSS score of 3.5) Meta Platforms WhatsApp Improper Input Validation […]",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Cisco",
-              "Linux kernel"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-23871"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "news_report",
-            "confidence_tier": "tier_4_news",
-            "role_map": {
-              "Cisco": "target",
-              "Linux kernel": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
           "source": "The Hacker News",
           "cohort": "cyber_news_breach_reporting",
           "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
@@ -4112,274 +4438,6 @@
             "confidence_tier": "tier_4_news",
             "role_map": {
               "Linux kernel": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
-      "cluster_id": "07f739e5e2",
-      "priority_score": 25,
-      "member_count": 8,
-      "corroborating_source_count": 6,
-      "strong_signals": [
-        "CVE-2026-131530",
-        "Cisco"
-      ],
-      "taxonomy": {
-        "threat_categories": [
-          "active_exploitation",
-          "ddos",
-          "web_shell_backdoor"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [
-          "government"
-        ],
-        "affected_products": [
-          "Cisco"
-        ],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-131530"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [
-          "actively_exploited",
-          "preauth_unauth"
-        ],
-        "content_type": [
-          "news_report",
-          "vulnerability_disclosure"
-        ],
-        "confidence_tier": [
-          "tier_1_government",
-          "tier_4_news",
-          "tier_5_chatter"
-        ]
-      },
-      "primary": {
-        "source": "The Hacker News",
-        "cohort": "cyber_news_breach_reporting",
-        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-        "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-        "published": "2026-12-10T06:20:08+00:00",
-        "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-        "full_body": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access  Ravie Lakshmanan  Dec 10, 2026 Email Security / Vulnerability Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. \"This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device,\" Cisco said in an advisory. \"A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\" Despite the lower CVSS score, Cisco said it has assigned a Security Impact Rating (SIR) of Critical rather than Medium due to the fact that it is a chain of weaknesses that are individually rated at most as Medium severity, but, if combined together, could permit an attacker to escalate their privileges to root. The vulnerability affects Cisco Secure Email Gateway, both physical and virtual, regardless of device configuration. Secure Email and Web Manager and Secure Web Appliance are not impacted by the flaw. The software updates released by the networking equipment company block the whole attack chains. It has been addressed in all licensed and supported Cisco AsyncOS Software releases through Anti-Spam engine versions 3.13.3-118 and later. No action is required for customers who use Cisco Secure Email Cloud Gateway, as Cisco has already applied the fixes as part of the standard upgrade processes for the environment. Cisco also noted that updating the Anti-Spam engine does not require a software upgrade or a product restart, but emphasized that those who have disabled automatic updates should apply the update manually. Customers who have enabled automatic updates are not required to take any action to complete the update. The company did not disclose the nature of the attacks weaponizing the flaw, but acknowledged it became aware of \"active exploitation\" in December 2026. It said the issue was discovered during internal security scanning. To check for signs of attempted exploitation of this vulnerability, Cisco is urging customers to review the system_logs using the command: esa-appliance> grep \"System Security\" system_logs, and check for the one of the below log messages in the output - System Security: Suspected compromise indicator was found. Contact TAC for further recommendations. - Compromise detected System Security: Security scan did not complete. Contact TAC for further recommendations. - Contact the Cisco Technical Assistance Center (TAC) for further support. System Security: No compromise indicator was found. - No compromise detected. Update the Anti-Spam engine to a fixed version. \"Upon successful exploitation of this vulnerability, attackers may be able to execute commands with root privileges,\" Cisco said. \"With this level of access, attackers may remove or hide evidence of exploitation and indicators of compromise.\" The company is also recommending that customers perform the following steps - Cross-check the network logs and the firewall logs outside of the impacted device to identify any potential suspicious activity Unexpected uploads that were initiated from the affected device to external IP addresses Downloads from malicious IP addresses The development has prompted the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring Federal Civilian Exe",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [
-            "active_exploitation"
-          ],
-          "actor_attribution": [],
-          "affected_industries": [
-            "government"
-          ],
-          "affected_products": [
-            "Cisco"
-          ],
-          "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-131530"
-          ],
-          "attack_techniques": [],
-          "urgency_signals": [
-            "actively_exploited",
-            "preauth_unauth"
-          ],
-          "content_type": "news_report",
-          "confidence_tier": "tier_4_news",
-          "role_map": {
-            "Cisco": "target"
-          },
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "The Hacker News",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-          "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-          "published": "2026-12-10T06:20:08+00:00",
-          "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
-          "taxonomy": {
-            "threat_categories": [
-              "active_exploitation"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [
-              "government"
-            ],
-            "affected_products": [
-              "Cisco"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-131530"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [
-              "actively_exploited",
-              "preauth_unauth"
-            ],
-            "content_type": "news_report",
-            "confidence_tier": "tier_4_news",
-            "role_map": {
-              "Cisco": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
-          "source": "Cisco PSIRT",
-          "cohort": "vendor_security_advisories",
-          "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
-          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
-          "published": "2026-12-09T16:00:00+00:00",
-          "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system. Note: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined, could result in an attacker elevating privileges to root . Th",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Cisco"
-            ],
-            "tools_used": [],
-            "cve_ids": [],
-            "attack_techniques": [],
-            "urgency_signals": [
-              "preauth_unauth"
-            ],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Cisco": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
-          "source": "SecurityWeek",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-          "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-          "published": "2026-12-10T07:40:54+00:00",
-          "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-131530"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [
-              "preauth_unauth"
-            ],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_4_news",
-            "role_map": {},
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
-          "source": "Help Net Security",
-          "cohort": "cyber_news_breach_reporting",
-          "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-          "link": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-          "published": "2026-12-10T10:33:53+00:00",
-          "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Cisco"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-131530"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_4_news",
-            "role_map": {
-              "Cisco": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
-          "source": "JPCERT/CC Blog",
-          "cohort": "government_authoritative",
-          "title": "CJDoor: A Backdoor Abusing cjdns",
-          "link": "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html",
-          "published": "2026-12-04T04:00:00+00:00",
-          "summary": "In July 2026, Cisco Talos published research [1] on UAT-7810, a threat actor involved in building Operational Relay Box (ORB) networks. The report describes UAT-7810's involvement in building and expanding an ORB network known as LapDogs, along with several malware...",
-          "taxonomy": {
-            "threat_categories": [
-              "web_shell_backdoor"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Cisco"
-            ],
-            "tools_used": [],
-            "cve_ids": [],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "news_report",
-            "confidence_tier": "tier_1_government",
-            "role_map": {
-              "Cisco": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        },
-        {
-          "source": "Brandefense",
-          "cohort": "vendor_research_secondary",
-          "title": "Cisco Secure Email Gateway Attacks: Verify the Anti-Spam Fix",
-          "link": "https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/",
-          "published": "2026-12-10T02:50:44+00:00",
-          "summary": "Cisco reports active exploitation of CVE-2026-131530. Physical and virtual Secure Email Gateway appliances need Anti-Spam engine 3.13.3-118 or later.",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Cisco"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-131530"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "news_report",
-            "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Cisco": "target"
             },
             "weak_tags": {
               "products": []
@@ -6075,6 +6133,101 @@
       ]
     },
     {
+      "cluster_id": "1872886e9a",
+      "priority_score": 17,
+      "member_count": 2,
+      "corroborating_source_count": 1,
+      "strong_signals": [
+        "CVE-2026-0343",
+        "Palo Alto Networks"
+      ],
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "Palo Alto Networks"
+        ],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-0342",
+          "CVE-2026-0343"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": [
+          "vulnerability_disclosure"
+        ],
+        "confidence_tier": [
+          "tier_5_chatter"
+        ]
+      },
+      "primary": {
+        "source": "Palo Alto Networks Security Advisories",
+        "cohort": "vendor_security_advisories",
+        "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+        "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
+        "published": "2026-12-09T22:20:00+00:00",
+        "summary": "",
+        "full_body": "Palo Alto Networks Security Advisories / CVE-2026-0343 CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Urgency MODERATE 0 4 7 9 10 Severity 6.1 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required HIGH Subsequent Confidentiality LOW Subsequent Integrity LOW Subsequent Availability LOW CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended best practice deployment guidelines . This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). Cloud NGFW and Prisma® Access are not affected by this vulnerability. Product Status Versions Affected Unaffected Cloud NGFW None All PAN-OS 12.2 < 12.2.4-h5 >= 12.2.4-h5 PAN-OS 12.1 < 12.1.4-h16 < 12.1.7-h16 < 12.1.10-h7 < 12.1.11-h1 >= 12.1.4-h16 (ETA: 12/16) >= 12.1.7-h16 (ETA: 12/16) >= 12.1.10-h7 >= 12.1.11-h1 PAN-OS 11.2 < 11.2.4-h26 < 11.2.7-h26 < 11.2.10-h20 < 11.2.13-h7 < 11.2.16-h4 >= 11.2.4-h26 (ETA: 12/16) >= 11.2.7-h26 >= 11.2.10-h20 (ETA: 12/16) >= 11.2.13-h7 (ETA: 12/16) >= 11.2.16-h4 PAN-OS 11.1 < 11.1.4-h41 < 11.1.6-h43 < 11.1.7-h15 < 11.1.10-h39 < 11.1.13-h19 < 11.1.16-h8 >= 11.1.4-h41 (ETA: 12/16) >= 11.1.6-h43 (ETA: 12/16) >= 11.1.7-h15 (ETA: 12/16) >= 11.1.10-h39 (ETA: 12/16) >= 11.1.13-h19 (ETA: 12/16) >= 11.1.16-h8 PAN-OS 10.2 < 10.2.7-h42 < 10.2.10-h46 < 10.2.13-h30 < 10.2.16-h15 < 10.2.18-h16 >= 10.2.7-h42 (ETA: 12/16) >= 10.2.10-h46 >= 10.2.13-h30 (ETA: 12/16) >= 10.2.16-h15 (ETA: 12/16) >= 10.2.18-h16 Prisma Access None All Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE The risk is highest when you allow access to the management interface from external IP addresses on the internet. Our recommendation is to remediate as soon as possible. MEDIUM - CVSS-BT: 6.1 / CVSS-B: 8.6 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) You can reduce the risk of exploitation by restricting access to a jump box that is the only system allowed to access the management interface. MEDIUM - CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-78: Improper Neutralization of Special Elements used in an OS Command CAPEC-242 Code Injection Solution Version Minor Version Suggested Solution Cloud NGFW No action needed. PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later. PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later. 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later. 12.1.5 through 12.1.7-h* Upgrade to 12.1.7-h16 or 12.1.11-h1 or later. 12.1.2 through 12.1.4-h* Upgrade to 12.1.4-h16 or 12.1.11-h1 or later. PAN-OS 11.2 11.2.15 through 11.2.16-h* Upgrade to 11.2.16-h4 or later. 11.2.11 through 11.2.13-h* Upgrade to 11.2.13-h7 or 11.2.16-h4 or later. 11.2.8 through 11.2.10-h* Upgrade to 11.2.10-h20 or 11.2.16-h4 or later. 11.2.5 through 11.2.7-h* Upgrade to 11.2.7-h26 or 11.2.16-h4 or later. 11.2.0 through 11.2.4-h* Upgrade to 11.2.4-h26 or 11.2.16-h4 or later. PAN-OS 11.1 11.1.14 through 11.1.16-h* Upgrade to 11.1.16-h8 or later. 11.1.11 through 11.1.13-h* Upgrade to 11.1.13-h19 or 11.1.16-",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [],
+          "actor_attribution": [],
+          "affected_industries": [],
+          "affected_products": [
+            "Palo Alto Networks"
+          ],
+          "tools_used": [],
+          "cve_ids": [
+            "CVE-2026-0343"
+          ],
+          "attack_techniques": [],
+          "urgency_signals": [],
+          "content_type": "vulnerability_disclosure",
+          "confidence_tier": "tier_5_chatter",
+          "role_map": {
+            "Palo Alto Networks": "target"
+          },
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "Palo Alto Networks Security Advisories",
+          "cohort": "vendor_security_advisories",
+          "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+          "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
+          "published": "2026-12-09T22:20:00+00:00",
+          "summary": "",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Palo Alto Networks"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-0343"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_5_chatter",
+            "role_map": {
+              "Palo Alto Networks": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
       "cluster_id": "2f127518b9",
       "priority_score": 17,
       "member_count": 1,
@@ -6158,101 +6311,6 @@
             "tools_used": [],
             "cve_ids": [
               "CVE-2026-0340"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Palo Alto Networks": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
-      "cluster_id": "1872886e9a",
-      "priority_score": 17,
-      "member_count": 2,
-      "corroborating_source_count": 1,
-      "strong_signals": [
-        "CVE-2026-0343",
-        "Palo Alto Networks"
-      ],
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "Palo Alto Networks"
-        ],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-0342",
-          "CVE-2026-0343"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": [
-          "vulnerability_disclosure"
-        ],
-        "confidence_tier": [
-          "tier_5_chatter"
-        ]
-      },
-      "primary": {
-        "source": "Palo Alto Networks Security Advisories",
-        "cohort": "vendor_security_advisories",
-        "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-        "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-        "published": "2026-12-09T22:20:00+00:00",
-        "summary": "",
-        "full_body": "Palo Alto Networks Security Advisories / CVE-2026-0343 CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) Urgency MODERATE 0 4 7 9 10 Severity 6.1 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required HIGH Subsequent Confidentiality LOW Subsequent Integrity LOW Subsequent Availability LOW CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges. The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended best practice deployment guidelines . This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). Cloud NGFW and Prisma® Access are not affected by this vulnerability. Product Status Versions Affected Unaffected Cloud NGFW None All PAN-OS 12.2 < 12.2.4-h5 >= 12.2.4-h5 PAN-OS 12.1 < 12.1.4-h16 < 12.1.7-h16 < 12.1.10-h7 < 12.1.11-h1 >= 12.1.4-h16 (ETA: 12/16) >= 12.1.7-h16 (ETA: 12/16) >= 12.1.10-h7 >= 12.1.11-h1 PAN-OS 11.2 < 11.2.4-h26 < 11.2.7-h26 < 11.2.10-h20 < 11.2.13-h7 < 11.2.16-h4 >= 11.2.4-h26 (ETA: 12/16) >= 11.2.7-h26 >= 11.2.10-h20 (ETA: 12/16) >= 11.2.13-h7 (ETA: 12/16) >= 11.2.16-h4 PAN-OS 11.1 < 11.1.4-h41 < 11.1.6-h43 < 11.1.7-h15 < 11.1.10-h39 < 11.1.13-h19 < 11.1.16-h8 >= 11.1.4-h41 (ETA: 12/16) >= 11.1.6-h43 (ETA: 12/16) >= 11.1.7-h15 (ETA: 12/16) >= 11.1.10-h39 (ETA: 12/16) >= 11.1.13-h19 (ETA: 12/16) >= 11.1.16-h8 PAN-OS 10.2 < 10.2.7-h42 < 10.2.10-h46 < 10.2.13-h30 < 10.2.16-h15 < 10.2.18-h16 >= 10.2.7-h42 (ETA: 12/16) >= 10.2.10-h46 >= 10.2.13-h30 (ETA: 12/16) >= 10.2.16-h15 (ETA: 12/16) >= 10.2.18-h16 Prisma Access None All Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE The risk is highest when you allow access to the management interface from external IP addresses on the internet. Our recommendation is to remediate as soon as possible. MEDIUM - CVSS-BT: 6.1 / CVSS-B: 8.6 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) You can reduce the risk of exploitation by restricting access to a jump box that is the only system allowed to access the management interface. MEDIUM - CVSS-BT: 5.7 / CVSS-B: 8.4 ( CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-78: Improper Neutralization of Special Elements used in an OS Command CAPEC-242 Code Injection Solution Version Minor Version Suggested Solution Cloud NGFW No action needed. PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later. PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later. 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later. 12.1.5 through 12.1.7-h* Upgrade to 12.1.7-h16 or 12.1.11-h1 or later. 12.1.2 through 12.1.4-h* Upgrade to 12.1.4-h16 or 12.1.11-h1 or later. PAN-OS 11.2 11.2.15 through 11.2.16-h* Upgrade to 11.2.16-h4 or later. 11.2.11 through 11.2.13-h* Upgrade to 11.2.13-h7 or 11.2.16-h4 or later. 11.2.8 through 11.2.10-h* Upgrade to 11.2.10-h20 or 11.2.16-h4 or later. 11.2.5 through 11.2.7-h* Upgrade to 11.2.7-h26 or 11.2.16-h4 or later. 11.2.0 through 11.2.4-h* Upgrade to 11.2.4-h26 or 11.2.16-h4 or later. PAN-OS 11.1 11.1.14 through 11.1.16-h* Upgrade to 11.1.16-h8 or later. 11.1.11 through 11.1.13-h* Upgrade to 11.1.13-h19 or 11.1.16-",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [],
-          "actor_attribution": [],
-          "affected_industries": [],
-          "affected_products": [
-            "Palo Alto Networks"
-          ],
-          "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-0343"
-          ],
-          "attack_techniques": [],
-          "urgency_signals": [],
-          "content_type": "vulnerability_disclosure",
-          "confidence_tier": "tier_5_chatter",
-          "role_map": {
-            "Palo Alto Networks": "target"
-          },
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "Palo Alto Networks Security Advisories",
-          "cohort": "vendor_security_advisories",
-          "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-          "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-          "published": "2026-12-09T22:20:00+00:00",
-          "summary": "",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Palo Alto Networks"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-0343"
             ],
             "attack_techniques": [],
             "urgency_signals": [],
@@ -7578,6 +7636,138 @@
       ]
     },
     {
+      "cluster_id": "73aaefb3ea",
+      "priority_score": 16,
+      "member_count": 2,
+      "corroborating_source_count": 2,
+      "strong_signals": [
+        "CVE-2026-135333",
+        "Microsoft SharePoint"
+      ],
+      "taxonomy": {
+        "threat_categories": [
+          "zero_day"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "Microsoft SharePoint"
+        ],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-135333"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [
+          "zero_day"
+        ],
+        "content_type": [
+          "news_report",
+          "vulnerability_disclosure"
+        ],
+        "confidence_tier": [
+          "tier_2_operator",
+          "tier_5_chatter"
+        ]
+      },
+      "primary": {
+        "source": "Microsoft Security Update Guide",
+        "cohort": "vendor_security_advisories",
+        "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
+        "published": "2026-12-08T16:00:00+00:00",
+        "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+        "full_body": "You need to enable JavaScript to run this app.",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [],
+          "actor_attribution": [],
+          "affected_industries": [],
+          "affected_products": [
+            "Microsoft SharePoint"
+          ],
+          "tools_used": [],
+          "cve_ids": [
+            "CVE-2026-135333"
+          ],
+          "attack_techniques": [],
+          "urgency_signals": [],
+          "content_type": "vulnerability_disclosure",
+          "confidence_tier": "tier_5_chatter",
+          "role_map": {
+            "Microsoft SharePoint": "target"
+          },
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "Microsoft Security Update Guide",
+          "cohort": "vendor_security_advisories",
+          "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
+          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
+          "published": "2026-12-08T16:00:00+00:00",
+          "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+          "taxonomy": {
+            "threat_categories": [],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Microsoft SharePoint"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-135333"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_5_chatter",
+            "role_map": {
+              "Microsoft SharePoint": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        },
+        {
+          "source": "Team Cymru",
+          "cohort": "ransomware_ecrime_financial_crime",
+          "title": "ToolShell, SharePoint, and the Death of the Patch Window",
+          "link": "https://www.team-cymru.com/post/toolshell-sharepoint-and-the-death-of-the-patch-window",
+          "published": "2026-12-03T19:55:12+00:00",
+          "summary": "This blog explores this week's zero-day exploit targeting Microsoft SharePoint, now referred to as ToolShell, caught organizations off guard.",
+          "taxonomy": {
+            "threat_categories": [
+              "zero_day"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Microsoft SharePoint"
+            ],
+            "tools_used": [],
+            "cve_ids": [],
+            "attack_techniques": [],
+            "urgency_signals": [
+              "zero_day"
+            ],
+            "content_type": "news_report",
+            "confidence_tier": "tier_2_operator",
+            "role_map": {
+              "Microsoft SharePoint": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
       "cluster_id": "b8b9fe1c6b",
       "priority_score": 15,
       "member_count": 3,
@@ -7879,6 +8069,105 @@
       ]
     },
     {
+      "cluster_id": "370cb37e4c",
+      "priority_score": 15,
+      "member_count": 1,
+      "corroborating_source_count": 1,
+      "strong_signals": [
+        "CVE-2026-0341"
+      ],
+      "taxonomy": {
+        "threat_categories": [
+          "vulnerability_disclosure"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "Palo Alto Networks"
+        ],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-0341"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": [
+          "vulnerability_disclosure"
+        ],
+        "confidence_tier": [
+          "tier_5_chatter"
+        ]
+      },
+      "primary": {
+        "source": "Palo Alto Networks Security Advisories",
+        "cohort": "vendor_security_advisories",
+        "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+        "link": "https://security.paloaltonetworks.com/CVE-2026-0341",
+        "published": "2026-12-09T22:20:00+00:00",
+        "summary": "",
+        "full_body": "Palo Alto Networks Security Advisories / CVE-2026-0341 CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability Urgency MODERATE 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description An improper check for unusual or exceptional conditions vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider enables an application to continue retrieving credentials after an administrator has restricted its access. Product Status Versions Affected Unaffected Idira Secrets Manager - Central Credential Provider, Credential Provider 15.2 < 15.2.1 >= 15.2.1 Idira Secrets Manager - Central Credential Provider, Credential Provider 14.2 < 14.2.8 >= 14.2.8 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-754 Improper Check for Unusual or Exceptional Conditions CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.1 OR cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.8 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.",
+        "fetch_status": "ok",
+        "taxonomy": {
+          "threat_categories": [
+            "vulnerability_disclosure"
+          ],
+          "actor_attribution": [],
+          "affected_industries": [],
+          "affected_products": [
+            "Palo Alto Networks"
+          ],
+          "tools_used": [],
+          "cve_ids": [
+            "CVE-2026-0341"
+          ],
+          "attack_techniques": [],
+          "urgency_signals": [],
+          "content_type": "vulnerability_disclosure",
+          "confidence_tier": "tier_5_chatter",
+          "role_map": {
+            "Palo Alto Networks": "target"
+          },
+          "weak_tags": {
+            "products": []
+          }
+        }
+      },
+      "corroborating_sources": [
+        {
+          "source": "Palo Alto Networks Security Advisories",
+          "cohort": "vendor_security_advisories",
+          "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
+          "link": "https://security.paloaltonetworks.com/CVE-2026-0341",
+          "published": "2026-12-09T22:20:00+00:00",
+          "summary": "",
+          "taxonomy": {
+            "threat_categories": [
+              "vulnerability_disclosure"
+            ],
+            "actor_attribution": [],
+            "affected_industries": [],
+            "affected_products": [
+              "Palo Alto Networks"
+            ],
+            "tools_used": [],
+            "cve_ids": [
+              "CVE-2026-0341"
+            ],
+            "attack_techniques": [],
+            "urgency_signals": [],
+            "content_type": "vulnerability_disclosure",
+            "confidence_tier": "tier_5_chatter",
+            "role_map": {
+              "Palo Alto Networks": "target"
+            },
+            "weak_tags": {
+              "products": []
+            }
+          }
+        }
+      ]
+    },
+    {
       "cluster_id": "e69003c12a",
       "priority_score": 15,
       "member_count": 1,
@@ -7984,160 +8273,71 @@
       ]
     },
     {
-      "cluster_id": "370cb37e4c",
+      "cluster_id": "b14e569a31",
       "priority_score": 15,
       "member_count": 1,
       "corroborating_source_count": 1,
       "strong_signals": [
-        "CVE-2026-0341"
+        "CVE-2022-26143"
       ],
       "taxonomy": {
         "threat_categories": [
-          "vulnerability_disclosure"
+          "active_exploitation",
+          "ddos"
         ],
         "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "Palo Alto Networks"
+        "affected_industries": [
+          "financial_services",
+          "telecommunications"
         ],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-0341"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": [
-          "vulnerability_disclosure"
-        ],
-        "confidence_tier": [
-          "tier_5_chatter"
-        ]
-      },
-      "primary": {
-        "source": "Palo Alto Networks Security Advisories",
-        "cohort": "vendor_security_advisories",
-        "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-        "link": "https://security.paloaltonetworks.com/CVE-2026-0341",
-        "published": "2026-12-09T22:20:00+00:00",
-        "summary": "",
-        "full_body": "Palo Alto Networks Security Advisories / CVE-2026-0341 CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability Urgency MODERATE 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered internally Description An improper check for unusual or exceptional conditions vulnerability in the Idira Secrets Manager Credential Provider and Central Credential Provider enables an application to continue retrieving credentials after an administrator has restricted its access. Product Status Versions Affected Unaffected Idira Secrets Manager - Central Credential Provider, Credential Provider 15.2 < 15.2.1 >= 15.2.1 Idira Secrets Manager - Central Credential Provider, Credential Provider 14.2 < 14.2.8 >= 14.2.8 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-754 Improper Check for Unusual or Exceptional Conditions CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira Secrets Manager - Credential Provider, Central Credential Provider 15.2 15.2.0 Upgrade to 15.2.1 or later. Idira Secrets Manager - Credential Provider, Central Credential Provider 14.2 14.2.0 through 14.2.7 Upgrade to 14.2.8 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks our internal teams for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.1 OR cpe:2.3:a:palo_alto_networks:idira_secrets_manager:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.8 Timeline 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.",
-        "fetch_status": "ok",
-        "taxonomy": {
-          "threat_categories": [
-            "vulnerability_disclosure"
-          ],
-          "actor_attribution": [],
-          "affected_industries": [],
-          "affected_products": [
-            "Palo Alto Networks"
-          ],
-          "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-0341"
-          ],
-          "attack_techniques": [],
-          "urgency_signals": [],
-          "content_type": "vulnerability_disclosure",
-          "confidence_tier": "tier_5_chatter",
-          "role_map": {
-            "Palo Alto Networks": "target"
-          },
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "Palo Alto Networks Security Advisories",
-          "cohort": "vendor_security_advisories",
-          "title": "CVE-2026-0341 Idira Secrets Manager: Improper Check for Unusual or Exceptional Conditions Vulnerability (Severity: MEDIUM)",
-          "link": "https://security.paloaltonetworks.com/CVE-2026-0341",
-          "published": "2026-12-09T22:20:00+00:00",
-          "summary": "",
-          "taxonomy": {
-            "threat_categories": [
-              "vulnerability_disclosure"
-            ],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Palo Alto Networks"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-0341"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Palo Alto Networks": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
-      "cluster_id": "efaeb0549c",
-      "priority_score": 15,
-      "member_count": 1,
-      "corroborating_source_count": 1,
-      "strong_signals": [
-        "CVE-2026-20362"
-      ],
-      "taxonomy": {
-        "threat_categories": [
-          "vulnerability_disclosure"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [],
         "affected_products": [],
         "tools_used": [],
         "cve_ids": [
-          "CVE-2026-20362"
+          "CVE-2022-26143"
         ],
         "attack_techniques": [],
         "urgency_signals": [
+          "actively_exploited",
           "preauth_unauth"
         ],
         "content_type": [
           "vulnerability_disclosure"
         ],
         "confidence_tier": [
-          "tier_5_chatter"
+          "tier_2_operator"
         ]
       },
       "primary": {
-        "source": "Cisco PSIRT",
-        "cohort": "vendor_security_advisories",
-        "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
-        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
-        "published": "2026-12-03T13:30:20+00:00",
-        "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS <br/>Security Impact Rating: High <br/>CVE: CVE-2026-20362",
-        "full_body": "Home / Cisco Security / Security Advisories Cisco Security Advisory Cisco Finesse Server-Side Request Forgery Vulnerability High Advisory ID: cisco-sa-finesse-ssrf-mmSuyugS First Published: 2026 October 7 16:00 GMT Last Updated: 2026 December 3 13:30 GMT Version 1.2: Final Workarounds: No workarounds available Cisco Bug IDs: CSCwv36526 CVE-2026-20362 CWE-918 CVSS Score: Base 7.2 Click Icon to Copy Verbose Score CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N/E:X/RL:X/RC:X CVE-2026-20362 CWE-918 Download CSAF Email Summary A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS Affected Products Vulnerable Products This vulnerability affects Cisco Finesse, regardless of device configuration. The following Cisco products that may be bundled with Cisco Finesse are also affected by this vulnerability: Packaged Contact Center Enterprise (Packaged CCE) Unified Contact Center Enterprise (Unified CCE) Unified Contact Center Express (Unified CCX) For information about which Cisco software releases are vulnerable, see the Fixed Software section of this advisory. Products Confirmed Not Vulnerable Only products listed in the Vulnerable Products section of this advisory are known to be affected by this vulnerability. Cisco has confirmed that this vulnerability does not affect Cisco Unified Intelligence Center. Workarounds There are no workarounds that address this vulnerability. Fixed Software Cisco considers any workarounds and mitigations (if applicable) to be temporary solutions until an upgrade to a fixed software release is available. To remediate this vulnerability and avoid future exposure as described in this advisory, Cisco strongly recommends that customers upgrade to the fixed software indicated in this advisory. Fixed Releases In the following tables, the left column lists Cisco software releases. The right column indicates whether a release is affected by the vulnerability that is described in this advisory and the first release that includes the fix for this vulnerability. Customers are advised to upgrade to an appropriate fixed software release as indicated in this section. Cisco Finesse Release First Fixed Release 12.5 and earlier Migrate to a fixed release. 12.6 12.6(2) ES09 15.0 15.0(1) SU2 ES1 Cisco Unified CCX Release First Fixed Release 12.5 and earlier Migrate to a fixed release. 15.0 15.0(1) SU1 Customers who are using Cisco Packaged CCE or Unified CCE must upgrade the Cisco Finesse component to address this vulnerability. The Cisco Product Security Incident Response Team (PSIRT) validates only the affected and fixed release information that is documented in this advisory. Exploitation and Public Announcements The Cisco PSIRT is aware that a public announcement is available for the vulnerability that is described in this advisory. The Cisco PSIRT is not aware of any malicious use of the vulnerability that is described in this advisory. Source Cisco would like to thank Noah King and Brandon Peterson of Horizon3 for reporting this vulnerability. Cisco Security Vulnerability Policy To learn about Cisco security vulnerability disclosure policies and publications, see the Security Vulnerability Policy . This document also contains instructions for obtaining fixed software and re",
+        "source": "Team Cymru",
+        "cohort": "ransomware_ecrime_financial_crime",
+        "title": "Record breaking DDoS Potential Discovered: CVE-2022-26143",
+        "link": "https://www.team-cymru.com/post/record-breaking-ddos-potential-discovered-cve-2022-26143",
+        "published": "2026-12-03T19:55:12+00:00",
+        "summary": "Discover how the CVE-2022-26143 vulnerability could lead to record-breaking DDoS attacks, and what it means for the cybersecurity landscape.",
+        "full_body": "10 min read March 8, 2022 Record breaking DDoS Potential Discovered: CVE-2022-26143 How cross-industry collaboration discovered a devastating DDoS method CVE-2022-26143: TP240PhoneHome Reflection/Amplification DDoS Attack Vector Executive summary A new reflection/amplification distributed denial-of-service (DDoS) vector with a record-breaking potential amplification ratio of 4,294,967,296:1 has been abused by attackers in the wild to launch multiple high-impact DDoS attacks. Security researchers, network operators, and security vendors observed these attacks and formed a task force to investigate the new DDoS vector and provide mitigation guidance. Approximately 2,600 Mitel MiCollab and MiVoice Business Express collaboration systems acting as PBX-to-internet gateways were incorrectly deployed with an abusable system test facility exposed to the public internet. Attackers were actively leveraging these systems to launch reflection/amplification DDoS attacks of more than 53 million packets per second (Mpps). With optimal attack tuning, the potential traffic yield for this DDoS vector is significantly higher. Attacks have been observed on broadband access ISPs, financial institutions, logistics companies, gaming companies, and organizations in other vertical markets. The attacks can be mitigated using standard DDoS-defense techniques. Mitel has released patched software that disables the abusable test facility, and is actively engaged in remediation efforts with their customers. Research and mitigation task force contributors include Akamai SIRT, Cloudflare, Lumen Black Lotus Labs, Mitel, NETSCOUT Arbor ASERT, TELUS, Team Cymru, and The Shadowserver Foundation. Introduction Beginning in mid-February 2022, security researchers, network operators, and security vendors observed a spike in DDoS attacks sourced from UDP port 10074 targeting broadband access ISPs, financial institutions, logistics companies, and organizations in other vertical markets. Upon further investigation, it was determined that the devices abused to launch these attacks are MiCollab and MiVoice Business Express collaboration systems produced by which incorporate TP-240 VoIP-processing interface cards and supporting software; their primary function is to provide internet-based site-to-site voice connectivity for PBX systems. Approximately 2600 of these systems have been incorrectly provisioned so that an unauthenticated system test facility has been inadvertently exposed to the public internet, allowing attackers to leverage these PBX VoIP gateways as DDoS reflectors/amplifiers. Mitel is aware that these systems are being abused to facilitate high-pps DDoS attacks, and have been actively working with customers to remediate abusable devices with patched software that disables public access to the system test facility. In this blog, we will further explore the observed activity, explain how the driver has been abused, and share recommended mitigation steps. This research was created cooperatively among a team of researchers from Akamai SIRT, Cloudflare, Lumen Black Lotus Labs, NETSCOUT Arbor ASERT , TELUS, Team Cymru, and The Shadowserver Foundation. DDoS attacks in the wild While spikes of network traffic associated with the vulnerable service were observed on January 8 and February 7, 2022, we believe the first actual attacks leveraging the exploit began on February 18. Observed attacks were primarily predicated on pps, or throughput, and appeared to be UDP reflection/amplification attacks sourced from UDP/10074 that were mainly directed toward destination ports UDP/80 and UDP/443. The single largest observed attack of this type preceding this one was approximately 53 Mpps and 23 Gbps. The average packet size for that attack was approximately 60 bytes, with an attack duration of approximately 5 minutes. The amplified attack packets are not fragmented. This particular attack vector differs from most UDP reflection/amplification attack methodologies in that the ex",
         "fetch_status": "ok",
         "taxonomy": {
           "threat_categories": [
-            "vulnerability_disclosure"
+            "ddos",
+            "active_exploitation"
           ],
           "actor_attribution": [],
-          "affected_industries": [],
+          "affected_industries": [
+            "financial_services",
+            "telecommunications"
+          ],
           "affected_products": [],
           "tools_used": [],
           "cve_ids": [
-            "CVE-2026-20362"
+            "CVE-2022-26143"
           ],
           "attack_techniques": [],
           "urgency_signals": [
+            "actively_exploited",
             "preauth_unauth"
           ],
           "content_type": "vulnerability_disclosure",
-          "confidence_tier": "tier_5_chatter",
+          "confidence_tier": "tier_2_operator",
           "role_map": {},
           "weak_tags": {
             "products": []
@@ -8146,29 +8346,34 @@
       },
       "corroborating_sources": [
         {
-          "source": "Cisco PSIRT",
-          "cohort": "vendor_security_advisories",
-          "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
-          "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
-          "published": "2026-12-03T13:30:20+00:00",
-          "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper input validation for specific HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to an affected device. A successful exploit could allow the attacker to obtain limited sensitive information for services that are associated with the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS <br/>Security Impact Rating: High <br/>CVE: CVE-2026-20362",
+          "source": "Team Cymru",
+          "cohort": "ransomware_ecrime_financial_crime",
+          "title": "Record breaking DDoS Potential Discovered: CVE-2022-26143",
+          "link": "https://www.team-cymru.com/post/record-breaking-ddos-potential-discovered-cve-2022-26143",
+          "published": "2026-12-03T19:55:12+00:00",
+          "summary": "Discover how the CVE-2022-26143 vulnerability could lead to record-breaking DDoS attacks, and what it means for the cybersecurity landscape.",
           "taxonomy": {
             "threat_categories": [
-              "vulnerability_disclosure"
+              "ddos",
+              "active_exploitation"
             ],
             "actor_attribution": [],
-            "affected_industries": [],
+            "affected_industries": [
+              "financial_services",
+              "telecommunications"
+            ],
             "affected_products": [],
             "tools_used": [],
             "cve_ids": [
-              "CVE-2026-20362"
+              "CVE-2022-26143"
             ],
             "attack_techniques": [],
             "urgency_signals": [
+              "actively_exploited",
               "preauth_unauth"
             ],
             "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_5_chatter",
+            "confidence_tier": "tier_2_operator",
             "role_map": {},
             "weak_tags": {
               "products": []
@@ -8346,7 +8551,7 @@
         "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos",
         "published": "2026-12-07T12:36:16+00:00",
         "summary": "The Redwire extortion group emailed directly, while Liberty Mutual investigates a vendor that handled insurance claim photos in its app.",
-        "full_body": "Data breaches , News Hackers claim they leaked Liberty Mutual customers’ home photos by Pieter Arntz | December 7, 2026 In this article Redwire emailed some Liberty Mutual customers claiming it leaked their insurance records and home photos You may be affected if you submitted claim photos through Liberty Mutual’s app If you get one of these emails, don’t reply, click links, or download files Extortion group Redwire is emailing Liberty Mutual customers directly, claiming it leaked their home insurance records and photos of their homes. Liberty Mutual confirmed it’s investigating a security incident involving a third-party vendor. It hasn’t confirmed what was taken or how many people are affected. Last week, we reported that the group sent similar emails to patients of mental health provider LifeStance. Liberty Mutual told BleepingComputer that the vendor handles photo uploads for homeowners’ insurance claims in its mobile app. The company says the incident is limited to customers who used that service to submit photos. Photos sent by text or email were unaffected. There was no operational impact on its systems, and it has suspended access to the vendor’s service in the app. Redwire claims the stolen records contain names, home addresses, property details and conditions, and claim information. They group also claims it stole photos of home interiors, exteriors, and roofs taken during the home-scan process. Liberty Mutual Insurance Company is a US-based diversified global insurer. It offers a wide range of insurance products around the world. Redwire is a relatively new group. It has named four organizations on its leak site, including Liberty Mutual and LifeStance. Screenshot taken at the time of writing “Today we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos, interiors, exteriors, roofs, and property documentation.” An earlier listing gave Liberty Mutual 48 hours to contact the group. Redwire claims it had already contacted the insurer privately and received no response. Redwire claims companies that pay will receive deletion logs containing SHA-256 hashes and timestamps, a vulnerability report detailing how the hackers gained access, and, if needed, a copy of the stolen data. The emails seen by BleepingComputer direct customers to the leak site without demanding payment. Emailing customers directly appears to be another way to put pressure on the insurer. How to stay safe We suggest checking Liberty Mutual’s website for updates and being skeptical of messages that appear to come from the company. Look for unfamiliar sender addresses or strange links, and be especially wary of urgent requests for money or personal information. A few other things to keep in mind: Treat any email about this breach carefully. Don’t reply, click links, or download files. Go directly to Liberty Mutual’s official website or app for updates. Watch for targeted phishing. If the data was leaked as Redwire claims, scammers could use details about your home or insurance claim to make their messages more convincing. Consider setting up identity and credit monitoring. Identity monitoring can alert you if it finds your personal information online. Credit monitoring can alert you to changes on your credit report, such as a new account you don’t recognize. Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance. SHARE THIS ARTICLE About the author Pieter Arntz Malware Intelligence Researcher Was a Microsoft MVP in consumer security for 12 years running. Can speak four languages. Smells of rich mahogany and leather-bound books. LATEST ARTICLES Bugs Chrome update fixes six critical vulnerabilities December 9, 2026 Google’s December 8 Chrome update ",
+        "full_body": "Data breaches , News Hackers claim they leaked Liberty Mutual customers’ home photos by Pieter Arntz | December 7, 2026 In this article Redwire emailed some Liberty Mutual customers claiming it leaked their insurance records and home photos You may be affected if you submitted claim photos through Liberty Mutual’s app If you get one of these emails, don’t reply, click links, or download files Extortion group Redwire is emailing Liberty Mutual customers directly, claiming it leaked their home insurance records and photos of their homes. Liberty Mutual confirmed it’s investigating a security incident involving a third-party vendor. It hasn’t confirmed what was taken or how many people are affected. Last week, we reported that the group sent similar emails to patients of mental health provider LifeStance. Liberty Mutual told BleepingComputer that the vendor handles photo uploads for homeowners’ insurance claims in its mobile app. The company says the incident is limited to customers who used that service to submit photos. Photos sent by text or email were unaffected. There was no operational impact on its systems, and it has suspended access to the vendor’s service in the app. Redwire claims the stolen records contain names, home addresses, property details and conditions, and claim information. They group also claims it stole photos of home interiors, exteriors, and roofs taken during the home-scan process. Liberty Mutual Insurance Company is a US-based diversified global insurer. It offers a wide range of insurance products around the world. Redwire is a relatively new group. It has named four organizations on its leak site, including Liberty Mutual and LifeStance. Screenshot taken at the time of writing “Today we are leaking the following data (47 GB compressed): 165,014 insurance project records with customer names, home addresses, property details, conditions, and claim information 257,063 customer home photos, interiors, exteriors, roofs, and property documentation.” An earlier listing gave Liberty Mutual 48 hours to contact the group. Redwire claims it had already contacted the insurer privately and received no response. Redwire claims companies that pay will receive deletion logs containing SHA-256 hashes and timestamps, a vulnerability report detailing how the hackers gained access, and, if needed, a copy of the stolen data. The emails seen by BleepingComputer direct customers to the leak site without demanding payment. Emailing customers directly appears to be another way to put pressure on the insurer. How to stay safe We suggest checking Liberty Mutual’s website for updates and being skeptical of messages that appear to come from the company. Look for unfamiliar sender addresses or strange links, and be especially wary of urgent requests for money or personal information. A few other things to keep in mind: Treat any email about this breach carefully. Don’t reply, click links, or download files. Go directly to Liberty Mutual’s official website or app for updates. Watch for targeted phishing. If the data was leaked as Redwire claims, scammers could use details about your home or insurance claim to make their messages more convincing. Consider setting up identity and credit monitoring. Identity monitoring can alert you if it finds your personal information online. Credit monitoring can alert you to changes on your credit report, such as a new account you don’t recognize. Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance. SHARE THIS ARTICLE About the author Pieter Arntz Malware Intelligence Researcher Was a Microsoft MVP in consumer security for 12 years running. Can speak four languages. Smells of rich mahogany and leather-bound books. LATEST ARTICLES News New Mac malware hides your browser from you while hackers use it December 10, 2026 Disguised as a Tr",
         "fetch_status": "ok",
         "taxonomy": {
           "threat_categories": [
@@ -9515,17 +9720,9 @@
         "threat_categories": [],
         "actor_attribution": [],
         "affected_industries": [],
-        "affected_products": [
-          "Palo Alto Networks"
-        ],
+        "affected_products": [],
         "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-125342",
-          "CVE-2026-125343",
-          "CVE-2026-125344",
-          "CVE-2026-125345",
-          "CVE-2026-125347"
-        ],
+        "cve_ids": [],
         "attack_techniques": [],
         "urgency_signals": [],
         "content_type": [
@@ -9542,30 +9739,20 @@
         "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
         "published": "2026-12-09T22:20:00+00:00",
         "summary": "",
-        "full_body": "Palo Alto Networks Security Advisories / PAN-SA-2026-0016 PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) Urgency MODERATE 0 4 7 9 10 Severity 7.6 · HIGH Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction ACTIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality HIGH Subsequent Integrity HIGH Subsequent Availability HIGH JSON CSAF Published 2026-12-09 Updated 2026-12-09 Discovered externally Description Palo Alto Networks incorporated the following Chromium security fixes into our products: https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01699533288.html https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html CVE Summary CVE-2026-125342 Uninitialized resource in GPU CVE-2026-125343 Buffer overflow in Compositing CVE-2026-125344 Type confusion in V8 CVE-2026-125345 Uninitialized resource in WebGL CVE-2026-125347 Incorrect authorization in FileSystem CVE-2026-125348 Out of bounds write in GPU CVE-2026-125349 Uninitialized resource in GPU CVE-2026-125350 Use after free in XML CVE-2026-126840 Out of bounds write in Network CVE-2026-126841 Out of bounds read in Skia CVE-2026-126842 Use after free in ANGLE CVE-2026-126843 Type confusion in Turbolev CVE-2026-126844 Uninitialized resource in Skia CVE-2026-126845 Uninitialized resource in GPU CVE-2026-126846 Use after free in Skia CVE-2026-126847 Type confusion in V8 CVE-2026-126848 Uninitialized resource in Skia CVE-2026-126849 Type confusion in V8 CVE-2026-126850 Incorrect authorization in SiteIsolation CVE-2026-126851 Use after free in Accessibility CVE-2026-126852 Use after free in MediaStream CVE-2026-126853 Uninitialized resource in Skia CVE-2026-126854 Incorrect authorization in Layout CVE-2026-126855 Missing authorization in ImageCapture CVE-2026-126856 Incomplete cleanup in Cache CVE-2026-126857 Out of bounds read in Skia CVE-2026-126858 Uninitialized resource in ANGLE CVE-2026-126859 Link following in FileSystem CVE-2026-126860 Incorrect authorization in FileSystem CVE-2026-126861 Use after free in Media CVE-2026-126862 Improper input validation in Core CVE-2026-126863 Use after free in HTML CVE-2026-126864 Use after free in V8 CVE-2026-126865 Use after free in DOM CVE-2026-126866 Incorrect authorization in Extensions CVE-2026-126867 Use after free in Browser CVE-2026-126868 Type confusion in V8 CVE-2026-126869 Use after free in Frames CVE-2026-126870 Uninitialized resource in ANGLE CVE-2026-126871 Out of bounds read in Skia CVE-2026-126872 Incorrect authorization in FileSystem CVE-2026-126873 Use after free in Extensions CVE-2026-126874 Type confusion in V8 CVE-2026-126875 Missing authorization in V8 CVE-2026-126876 Integer overflow in Skia CVE-2026-126877 Use after free in Dawn CVE-2026-126878 Information leak in Core CVE-2026-126879 Use after free in Layout CVE-2026-126880 Type confusion in V8 CVE-2026-126881 Improper initialization in Media CVE-2026-126882 Information leak in Skia CVE-2026-126883 Use after free in Core CVE-2026-126884 Out of bounds read in Skia CVE-2026-126885 Use after free in ServiceWorker CVE-2026-126886 Use after free in Frames CVE-2026-126887 Use after free in Animation CVE-2026-126888 Buffer overflow in Turbolev CVE-2026-126889 Off-by-one error in V8 CVE-2026-126890 Out of bounds read in Media CVE-2026-126891 Use after free in V8 CVE-2026-126892 Use after free in MediaStream CVE-2026-126893 Out of bounds write in V8 CVE-2026-126894 Out of bounds read in Skia CVE-2026-126895 Use after free in CSS CVE-2026-126896 Missing authorization in V8 CVE-2026-126897 Type confusion in V8 CVE-2026-126898 Uninitialized resource in Skia CVE-2026-126899 Use after ",
-        "fetch_status": "ok",
+        "full_body": "",
+        "fetch_status": "not_attempted",
         "taxonomy": {
           "threat_categories": [],
           "actor_attribution": [],
           "affected_industries": [],
-          "affected_products": [
-            "Palo Alto Networks"
-          ],
+          "affected_products": [],
           "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-125342",
-            "CVE-2026-125343",
-            "CVE-2026-125344",
-            "CVE-2026-125345",
-            "CVE-2026-125347"
-          ],
+          "cve_ids": [],
           "attack_techniques": [],
           "urgency_signals": [],
           "content_type": "vulnerability_disclosure",
           "confidence_tier": "tier_5_chatter",
-          "role_map": {
-            "Palo Alto Networks": "target"
-          },
+          "role_map": {},
           "weak_tags": {
             "products": []
           }
@@ -9583,24 +9770,14 @@
             "threat_categories": [],
             "actor_attribution": [],
             "affected_industries": [],
-            "affected_products": [
-              "Palo Alto Networks"
-            ],
+            "affected_products": [],
             "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-125342",
-              "CVE-2026-125343",
-              "CVE-2026-125344",
-              "CVE-2026-125345",
-              "CVE-2026-125347"
-            ],
+            "cve_ids": [],
             "attack_techniques": [],
             "urgency_signals": [],
             "content_type": "vulnerability_disclosure",
             "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Palo Alto Networks": "target"
-            },
+            "role_map": {},
             "weak_tags": {
               "products": []
             }
@@ -10894,100 +11071,6 @@
       ]
     },
     {
-      "cluster_id": "73aaefb3ea",
-      "priority_score": 14,
-      "member_count": 1,
-      "corroborating_source_count": 1,
-      "strong_signals": [
-        "CVE-2026-135333",
-        "Microsoft SharePoint"
-      ],
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "Microsoft SharePoint"
-        ],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-135333"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": [
-          "vulnerability_disclosure"
-        ],
-        "confidence_tier": [
-          "tier_5_chatter"
-        ]
-      },
-      "primary": {
-        "source": "Microsoft Security Update Guide",
-        "cohort": "vendor_security_advisories",
-        "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
-        "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
-        "published": "2026-12-08T16:00:00+00:00",
-        "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-        "full_body": "",
-        "fetch_status": "not_attempted",
-        "taxonomy": {
-          "threat_categories": [],
-          "actor_attribution": [],
-          "affected_industries": [],
-          "affected_products": [
-            "Microsoft SharePoint"
-          ],
-          "tools_used": [],
-          "cve_ids": [
-            "CVE-2026-135333"
-          ],
-          "attack_techniques": [],
-          "urgency_signals": [],
-          "content_type": "vulnerability_disclosure",
-          "confidence_tier": "tier_5_chatter",
-          "role_map": {
-            "Microsoft SharePoint": "target"
-          },
-          "weak_tags": {
-            "products": []
-          }
-        }
-      },
-      "corroborating_sources": [
-        {
-          "source": "Microsoft Security Update Guide",
-          "cohort": "vendor_security_advisories",
-          "title": "CVE-2026-135333 Microsoft Office SharePoint Elevation of Privilege Vulnerability",
-          "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135333",
-          "published": "2026-12-08T16:00:00+00:00",
-          "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-          "taxonomy": {
-            "threat_categories": [],
-            "actor_attribution": [],
-            "affected_industries": [],
-            "affected_products": [
-              "Microsoft SharePoint"
-            ],
-            "tools_used": [],
-            "cve_ids": [
-              "CVE-2026-135333"
-            ],
-            "attack_techniques": [],
-            "urgency_signals": [],
-            "content_type": "vulnerability_disclosure",
-            "confidence_tier": "tier_5_chatter",
-            "role_map": {
-              "Microsoft SharePoint": "target"
-            },
-            "weak_tags": {
-              "products": []
-            }
-          }
-        }
-      ]
-    },
-    {
       "cluster_id": "1a386af9e0",
       "priority_score": 14,
       "member_count": 1,
@@ -11425,9 +11508,9 @@
           "Palo Alto Networks"
         ]
       },
-      "cluster_count": 9,
-      "article_count": 35,
-      "cohesion": 0.294,
+      "cluster_count": 8,
+      "article_count": 34,
+      "cohesion": 0.298,
       "shared_strong_signals": [
         "Palo Alto Networks"
       ],
@@ -11435,14 +11518,13 @@
       "also_targets": [],
       "cluster_ids": [
         "c454eb676d",
-        "2f127518b9",
         "1872886e9a",
+        "2f127518b9",
         "b8b9fe1c6b",
         "7aec457313",
         "df08653316",
-        "e69003c12a",
         "370cb37e4c",
-        "c71aa79247"
+        "e69003c12a"
       ],
       "links": [
         "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
@@ -11465,85 +11547,13 @@
         "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
         "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/",
         "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-        "https://security.paloaltonetworks.com/CVE-2026-0340",
         "https://security.paloaltonetworks.com/CVE-2026-0343",
+        "https://security.paloaltonetworks.com/CVE-2026-0340",
         "https://security.paloaltonetworks.com/CVE-2026-0334",
         "https://security.paloaltonetworks.com/CVE-2026-0336",
         "https://security.paloaltonetworks.com/CVE-2026-0333",
-        "https://security.paloaltonetworks.com/CVE-2026-0332",
         "https://security.paloaltonetworks.com/CVE-2026-0341",
-        "https://security.paloaltonetworks.com/PAN-SA-2026-0016"
-      ]
-    },
-    {
-      "label": "Cisco active exploitation",
-      "anchor_signal": "Cisco",
-      "theme_key": "cisco",
-      "dominant_features": {
-        "threat_categories": [
-          "active_exploitation"
-        ],
-        "affected_products": [
-          "Cisco"
-        ],
-        "cve_ids": [
-          "CVE-2026-131530"
-        ],
-        "urgency_signals": [
-          "actively_exploited",
-          "preauth_unauth"
-        ]
-      },
-      "cluster_count": 6,
-      "article_count": 38,
-      "cohesion": 0.265,
-      "shared_strong_signals": [
-        "Cisco"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "c454eb676d",
-        "ae8b5d2517",
-        "e6d3825450",
-        "07f739e5e2",
-        "f2973d41e5",
-        "d56fb99af1"
-      ],
-      "links": [
-        "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-        "https://expel.com/blog/nemesiis-iis-asp-net-rce/",
-        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
-        "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-        "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
-        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-        "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
-        "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
-        "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-        "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab",
-        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-        "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
-        "https://www.aikido.dev/blog/nemesiis",
-        "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
-        "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-        "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-        "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/",
-        "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-        "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-        "https://asec.ahnlab.com/en/96989/",
-        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
-        "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-        "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-        "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html",
-        "https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/",
-        "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-        "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250"
+        "https://security.paloaltonetworks.com/CVE-2026-0332"
       ]
     },
     {
@@ -11605,6 +11615,161 @@
       ]
     },
     {
+      "label": "Linux kernel exploitation (CVE-2026-144435)",
+      "anchor_signal": "Linux kernel",
+      "theme_key": "linux-kernel",
+      "dominant_features": {
+        "threat_categories": [
+          "active_exploitation"
+        ],
+        "affected_industries": [
+          "telecommunications"
+        ],
+        "affected_products": [
+          "Linux kernel",
+          "Cisco",
+          "F5 BIG-IP",
+          "Anthropic/Claude"
+        ],
+        "tools_used": [
+          "Android"
+        ],
+        "cve_ids": [
+          "CVE-2026-131530",
+          "CVE-2026-144435",
+          "CVE-2026-23871"
+        ],
+        "urgency_signals": [
+          "preauth_unauth",
+          "actively_exploited"
+        ]
+      },
+      "cluster_count": 6,
+      "article_count": 38,
+      "cohesion": 0.246,
+      "shared_strong_signals": [
+        "Linux kernel"
+      ],
+      "member_cves": [
+        "CVE-2026-144435"
+      ],
+      "also_targets": [],
+      "cluster_ids": [
+        "c454eb676d",
+        "ece1594d41",
+        "d0a0952e03",
+        "e6d3825450",
+        "25779ecf76",
+        "786d60183d"
+      ],
+      "links": [
+        "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "https://expel.com/blog/nemesiis-iis-asp-net-rce/",
+        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+        "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+        "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
+        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+        "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
+        "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+        "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab",
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+        "https://www.aikido.dev/blog/nemesiis",
+        "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
+        "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/",
+        "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+        "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+        "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+        "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+        "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+        "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html",
+        "https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/",
+        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "https://asec.ahnlab.com/en/96989/",
+        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+        "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249"
+      ]
+    },
+    {
+      "label": "Cisco active exploitation",
+      "anchor_signal": "Cisco",
+      "theme_key": "cisco",
+      "dominant_features": {
+        "threat_categories": [
+          "active_exploitation"
+        ],
+        "affected_products": [
+          "Cisco",
+          "Linux kernel"
+        ],
+        "cve_ids": [
+          "CVE-2026-131530",
+          "CVE-2026-23871"
+        ],
+        "urgency_signals": [
+          "actively_exploited",
+          "preauth_unauth"
+        ]
+      },
+      "cluster_count": 5,
+      "article_count": 35,
+      "cohesion": 0.276,
+      "shared_strong_signals": [
+        "Cisco"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "c454eb676d",
+        "ece1594d41",
+        "ae8b5d2517",
+        "f2973d41e5",
+        "d56fb99af1"
+      ],
+      "links": [
+        "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+        "https://expel.com/blog/nemesiis-iis-asp-net-rce/",
+        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+        "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+        "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
+        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
+        "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
+        "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
+        "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab",
+        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+        "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+        "https://www.aikido.dev/blog/nemesiis",
+        "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
+        "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+        "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+        "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/",
+        "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+        "https://gbhackers.com/critical-cisco-secure-email-gateway-vulnerability/",
+        "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+        "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+        "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+        "https://blogs.jpcert.or.jp/en/2026/12/cjdoor.html",
+        "https://brandefense.io/blog/cisco-secure-email-gateway-exploitation/",
+        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+        "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+        "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+        "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1250"
+      ]
+    },
+    {
       "label": "CVE-2026-145693 exploitation activity",
       "anchor_signal": "CVE-2026-145693",
       "theme_key": "cve-2026-145693",
@@ -11654,82 +11819,6 @@
         "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136558",
         "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
         "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
-      ]
-    },
-    {
-      "label": "Linux kernel exploitation (CVE-2026-144435)",
-      "anchor_signal": "Linux kernel",
-      "theme_key": "linux-kernel",
-      "dominant_features": {
-        "threat_categories": [
-          "active_exploitation"
-        ],
-        "affected_industries": [
-          "telecommunications"
-        ],
-        "affected_products": [
-          "Linux kernel",
-          "Cisco",
-          "F5 BIG-IP",
-          "Anthropic/Claude"
-        ],
-        "tools_used": [
-          "Android"
-        ],
-        "cve_ids": [
-          "CVE-2026-144435",
-          "CVE-2026-23871"
-        ],
-        "urgency_signals": [
-          "preauth_unauth",
-          "actively_exploited"
-        ]
-      },
-      "cluster_count": 5,
-      "article_count": 29,
-      "cohesion": 0.22,
-      "shared_strong_signals": [
-        "Linux kernel"
-      ],
-      "member_cves": [
-        "CVE-2026-144435"
-      ],
-      "also_targets": [],
-      "cluster_ids": [
-        "c454eb676d",
-        "d0a0952e03",
-        "e6d3825450",
-        "25779ecf76",
-        "786d60183d"
-      ],
-      "links": [
-        "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-        "https://expel.com/blog/nemesiis-iis-asp-net-rce/",
-        "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
-        "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-        "https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/",
-        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-        "https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability",
-        "https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net",
-        "https://cyber.gc.ca/en/alerts-advisories/al26-030-critical-vulnerability-impacting-microsoft-net-framework-aspnet-cve-2026-142748",
-        "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748#new_tab",
-        "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
-        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-        "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
-        "https://www.aikido.dev/blog/nemesiis",
-        "https://www.greynoise.io/blog/threatwatch-nemesiis-cve-2026-142748-tracker",
-        "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-        "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-        "https://threatmon.io/nemesiis-cve-2026-142748-iis2bleed-cve-2026-145705/",
-        "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-        "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-        "https://asec.ahnlab.com/en/96989/",
-        "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-        "https://cyber.gc.ca/en/alerts-advisories/f5-security-advisory-av26-1249"
       ]
     },
     {
@@ -11869,7 +11958,7 @@
         ]
       },
       "cluster_count": 2,
-      "article_count": 7,
+      "article_count": 8,
       "cohesion": 0.675,
       "shared_strong_signals": [
         "CVE-2026-147577"
@@ -11884,46 +11973,8 @@
         "https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/",
         "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
         "https://fortiguard.fortinet.com/psirt/FG-IR-26-288",
+        "https://www.team-cymru.com/post/ai-driven-threat-detection-is-reshaping-cybersecurity",
         "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
-      ]
-    },
-    {
-      "label": "CVE-2026-58072 exploitation activity",
-      "anchor_signal": "CVE-2026-58072",
-      "theme_key": "cve-2026-58072",
-      "dominant_features": {
-        "threat_categories": [
-          "credential_theft",
-          "web_shell_backdoor",
-          "active_exploitation"
-        ],
-        "affected_industries": [
-          "healthcare"
-        ],
-        "cve_ids": [
-          "CVE-2026-58072",
-          "CVE-2026-58073"
-        ],
-        "urgency_signals": [
-          "actively_exploited",
-          "preauth_unauth"
-        ]
-      },
-      "cluster_count": 2,
-      "article_count": 2,
-      "cohesion": 0.371,
-      "shared_strong_signals": [
-        "CVE-2026-58072"
-      ],
-      "member_cves": [],
-      "also_targets": [],
-      "cluster_ids": [
-        "2c5b2b4c99",
-        "c5b960fae9"
-      ],
-      "links": [
-        "https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/",
-        "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
       ]
     },
     {
@@ -11966,9 +12017,48 @@
       ]
     },
     {
-      "label": "CVE-2026-121810 exploitation activity",
-      "anchor_signal": "CVE-2026-121810",
-      "theme_key": "cve-2026-121810",
+      "label": "CVE-2026-58072 exploitation activity",
+      "anchor_signal": "CVE-2026-58072",
+      "theme_key": "cve-2026-58072",
+      "dominant_features": {
+        "threat_categories": [
+          "credential_theft",
+          "web_shell_backdoor",
+          "active_exploitation"
+        ],
+        "affected_industries": [
+          "healthcare"
+        ],
+        "cve_ids": [
+          "CVE-2026-58072",
+          "CVE-2026-58073"
+        ],
+        "urgency_signals": [
+          "actively_exploited",
+          "preauth_unauth"
+        ]
+      },
+      "cluster_count": 2,
+      "article_count": 2,
+      "cohesion": 0.371,
+      "shared_strong_signals": [
+        "CVE-2026-58072"
+      ],
+      "member_cves": [],
+      "also_targets": [],
+      "cluster_ids": [
+        "2c5b2b4c99",
+        "c5b960fae9"
+      ],
+      "links": [
+        "https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/",
+        "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      ]
+    },
+    {
+      "label": "CVE-2026-123007 exploitation activity",
+      "anchor_signal": "CVE-2026-123007",
+      "theme_key": "cve-2026-123007",
       "dominant_features": {
         "cve_ids": [
           "CVE-2026-113425",
@@ -11979,10 +12069,10 @@
         ]
       },
       "cluster_count": 2,
-      "article_count": 7,
-      "cohesion": 0.284,
+      "article_count": 6,
+      "cohesion": 0.325,
       "shared_strong_signals": [
-        "CVE-2026-121810"
+        "CVE-2026-123007"
       ],
       "member_cves": [],
       "also_targets": [],
@@ -11993,7 +12083,6 @@
       "links": [
         "https://asec.ahnlab.com/en/96989/",
         "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
         "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
         "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
         "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
@@ -12013,8 +12102,8 @@
         ]
       },
       "cluster_count": 2,
-      "article_count": 7,
-      "cohesion": 0.284,
+      "article_count": 6,
+      "cohesion": 0.325,
       "shared_strong_signals": [
         "CVE-2026-123633"
       ],
@@ -12027,7 +12116,6 @@
       "links": [
         "https://asec.ahnlab.com/en/96989/",
         "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
         "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
         "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
         "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1"
@@ -12038,14 +12126,7 @@
     "novelty": {
       "cves": [],
       "actors": [],
-      "products": [
-        {
-          "value": "Microsoft/Copilot",
-          "cluster_id": "f786f1dadd",
-          "first_source": "Trail of Bits",
-          "first_published": "2026-12-10T12:00:00+00:00"
-        }
-      ]
+      "products": []
     },
     "velocity": [
       {
@@ -12063,8 +12144,8 @@
         "cohort_count": 4
       },
       {
-        "cluster_id": "07f739e5e2",
-        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "cluster_id": "ece1594d41",
+        "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild",
         "sources_in_window": 3,
         "window_hours": 4.8,
         "cohort_count": 4
@@ -12184,6 +12265,12 @@
       },
       {
         "axis": "cve_ids",
+        "value": "CVE-2026-23871",
+        "cluster_id": "c454eb676d",
+        "weeks_observed": 4
+      },
+      {
+        "axis": "cve_ids",
         "value": "CVE-2026-123007",
         "cluster_id": "e6d3825450",
         "weeks_observed": 4
@@ -12202,6 +12289,12 @@
       },
       {
         "axis": "cve_ids",
+        "value": "CVE-2026-76461",
+        "cluster_id": "f2973d41e5",
+        "weeks_observed": 4
+      },
+      {
+        "axis": "cve_ids",
         "value": "CVE-2026-114938",
         "cluster_id": "f141144f63",
         "weeks_observed": 4
@@ -12211,18 +12304,6 @@
         "value": "CVE-2026-119618",
         "cluster_id": "25779ecf76",
         "weeks_observed": 4
-      },
-      {
-        "axis": "cve_ids",
-        "value": "CVE-2026-20362",
-        "cluster_id": "efaeb0549c",
-        "weeks_observed": 4
-      },
-      {
-        "axis": "cve_ids",
-        "value": "CVE-2026-23871",
-        "cluster_id": "c454eb676d",
-        "weeks_observed": 3
       },
       {
         "axis": "cve_ids",
@@ -12238,7 +12319,7 @@
       },
       {
         "axis": "cve_ids",
-        "value": "CVE-2026-76461",
+        "value": "CVE-2026-76519",
         "cluster_id": "f2973d41e5",
         "weeks_observed": 3
       },
@@ -12309,20 +12390,20 @@
         ]
       },
       {
-        "cluster_id": "2f127518b9",
-        "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
-        "primary_source": "Palo Alto Networks Security Advisories",
-        "strong_signals": [
-          "CVE-2026-0340"
-        ]
-      },
-      {
         "cluster_id": "1872886e9a",
         "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
         "primary_source": "Palo Alto Networks Security Advisories",
         "strong_signals": [
           "CVE-2026-0342",
           "CVE-2026-0343"
+        ]
+      },
+      {
+        "cluster_id": "2f127518b9",
+        "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+        "primary_source": "Palo Alto Networks Security Advisories",
+        "strong_signals": [
+          "CVE-2026-0340"
         ]
       },
       {
