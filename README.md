@@ -1,9 +1,9 @@
 # PHANTOMSignal
 
 ![Live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchaoswrangler.github.io%2Fphantomsignal%2Fversion.json&query=%24.version&label=live&color=0b3d91)
-![Build in this repo](https://img.shields.io/badge/build-v2026.12.10.3-1f6feb)
+![Build in this repo](https://img.shields.io/badge/build-v2026.12.10.4-1f6feb)
 
-**Version 2026.12.10.3**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
+**Version 2026.12.10.4**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
 
 A threat and market intelligence console built entirely from public sources. Every hour it reads about 175 security feeds and about 160 market and vendor sources, groups the coverage into distinct developments, enriches vulnerabilities with CISA and FIRST data, and publishes a single-page site on GitHub Pages.
 

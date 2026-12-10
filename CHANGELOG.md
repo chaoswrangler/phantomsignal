@@ -2,6 +2,9 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.10.4
+- Executive summary, "The picture": a plain-English blurb instead of a tally. How heavy the period was for confirmed exploitation and where it landed, which breaches and ransomware drove the news, which sectors took the most hits, then the counts as a closing "By the numbers" line. Victim extraction also picks up "X halts / investigates / suspends…" headlines and ignores dates and "dark web" phrases.
+
 ## 2026.12.10.3
 - Brief executive summary covers the whole threat landscape, one scannable line each and always in the same order: the picture, exploitation, breaches and incidents (named victims with scale), ransomware and extortion, malware (named families), phishing and fraud, supply chain, identity and cloud, AI security (attacks counted apart from product news), vulnerabilities, policy and enforcement, threat actors, sectors hit, market, act now. Lines without activity drop out. The old six-line cap, which pushed breaches and phishing off the summary, is gone. Roundups, guides and product announcements no longer lead a line, and generic words are no longer read as victim names.
 

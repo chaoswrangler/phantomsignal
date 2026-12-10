@@ -563,7 +563,7 @@
     // 3 · Storylines, biggest first
     const mk = (n) => `⟦${n}⟧`;
     const victimOf = (t) => {
-      let m = t.match(/^(?:the\s+)?(.{3,50}?)\s+(?:says|discloses?|confirms?|reports?|suffers?|hit by|hits?|warns|notif\w*|restricts|data breach|breach\b)/i)
+      let m = t.match(/^(?:the\s+)?(.{3,50}?)\s+(?:says|discloses?|confirms?|reports?|suffers?|hit by|hits?|warns|notif\w*|restricts|halts|suspends|shuts|investigates|takes .{0,20}offline|data breach|breach\b)/i)
         || t.match(/(?:attack|breach|incident|outage) (?:on|at) ((?:[A-Z][\w&.'-]*\s*){1,4})/);
       if (!m) return null;
       const v = m[1].replace(/[’']s$/, "").trim();
@@ -577,7 +577,7 @@
     const topProducts = (g, n) => { const c = {}; g.forEach((i) => (i.products || []).filter((p) => !/openai|chatgpt|anthropic|claude|gemini|copilot/i.test(p)).forEach((p) => c[p] = (c[p] || 0) + 1));
       return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n).map((x) => x[0]); };
     const scaleOf = (t) => { const m = t.match(/(\d[\d.,]*\s*(?:million|billion|thousand|[MBK]))\s+(people|users|customers|emails|records|patients|accounts|members|individuals|students)?/i); return m ? `${m[1].replace(/\s+/g, " ")}${m[2] ? " " + m[2].toLowerCase() : ""}` : null; };
-    const VSTOP = /\b(ransomware|attacks?|weekly|report|infostealers?|threat|intelligence|cyber\w*|one|new|data|week|hackers?|researchers?|malware|security|breach(es)?|incidents?|million|billion|users|customers)\b/i;
+    const VSTOP = /\b(ransomware|attacks?|weekly|monthly|report|infostealers?|threat|intelligence|cyber\w*|one|new|data|week|hackers?|researchers?|malware|security|breach(es)?|incidents?|million|billion|users|customers|dark web|(19|20)\d\d|january|february|march|april|may|june|july|august|september|october|november|december)\b/i;
     const victimsOf = (g, n) => { const out = []; g.filter((i) => !GUIDE.test(i.title)).forEach((i) => { const v = victimOf(i.title) || (i.title.match(/\b(?:at|on|hits?|by)\s+((?:[A-Z][\w&.'’-]*\s?){1,3})(?:\s+(?:data )?breach|\s+cyberattack|\s+attack)/) || [])[1];
         const vv = v ? v.trim().replace(/[’']s$/, "") : null;
         if (vv && /^[A-Z0-9]/.test(vv) && !VSTOP.test(vv) && !/\d{1,2}(st|nd|rd|th)\b|[–—]/.test(vv) && !out.some((o) => o.v === vv)) out.push({ v: vv, sc: scaleOf(i.title) }); }); return out.slice(0, n); };
@@ -618,6 +618,27 @@
     const secs = Object.entries(secN).sort((a, b) => b[1].length - a[1].length).slice(0, 4);
     if (secs.length) pitch.push({ label: "Sectors hit", key: "sectors", refs: secs.flatMap(([, g]) => g.slice(0, 3)),
       text: `${listJoin(secs.map(([l, g]) => `${mk(l)} (${g.length})`))}; ${nw(items.filter((i) => !(i.industries || []).some((x) => x.key !== "cross_industry")).length)} more cut across industries.` });
+    // The picture, rewritten as a plain-English blurb now that every storyline is known.
+    {
+      const pic = pitch.find((x) => x.key === "picture");
+      const weeks = Math.max(1, span / 7), perWk = kev.length / weeks;
+      const pace = prevKev != null && per.prev ? (kev.length >= prevKev * 1.5 && kev.length >= prevKev + 2 ? "busier than the period before" : kev.length * 1.5 <= prevKev ? "quieter than the period before" : "about as busy as the period before")
+        : perWk >= 6 ? "a heavy stretch" : perWk >= 3 ? "a steady stretch" : perWk > 0 ? "a fairly light stretch" : "a quiet stretch";
+      const subj = W === 1 ? "The last 24 hours" : W === 7 ? "This past week" : `The past ${spanLabel}`;
+      const s1 = kev.length
+        ? `${subj} ${W === 1 ? "were" : "was"} ${pace} for confirmed exploitation: CISA flagged ${nw(kev.length)} actively exploited ${kev.length === 1 ? "flaw" : "flaws"}${surfaces[0] ? `, mostly in ${listJoin(surfaces.slice(0, 2).map((x) => x.sf.label))}` : ""}${mitK.length ? `, and ${mitK.length === 1 ? "one still has" : `${nw(mitK.length)} still have`} no patch` : ""}.`
+        : `${subj} brought no new confirmed exploitation from CISA${allOpen.length ? `, though ${nw(allOpen.length)} earlier ${allOpen.length === 1 ? "deadline is" : "deadlines are"} still open` : ""}.`;
+      const bits = [];
+      const bv = groups.breach ? victimsOf(groups.breach, 2) : [];
+      if (groups.breach && groups.breach.length) bits.push(bv.length ? `${bv.length === 1 && groups.breach.length === 1 ? "a breach at" : "breaches at"} ${vlist(bv)}` : groups.breach.length === 1 ? "a disclosed breach" : `${nw(groups.breach.length)} disclosed breaches`);
+      if (groups.ransom && groups.ransom.length) { const grp = [...new Set(groups.ransom.flatMap((i) => i.actors || []))].slice(0, 2); bits.push(grp.length ? `ransomware from ${listJoin(grp.map(mk))}` : groups.ransom.length === 1 ? "a ransomware report" : `${nw(groups.ransom.length)} ransomware reports`); }
+      if (groups.supply && groups.supply.length) bits.push("supply-chain compromises");
+      if (groups.phish && groups.phish.length >= 3) bits.push("phishing campaigns");
+      const s2 = bits.length ? `${kev.length ? "Beyond patching, the news was driven by" : "The news was driven by"} ${listJoin(bits.slice(0, 3))}.` : "";
+      const s3 = secs.length ? `${mk(secs[0][0])} took the most hits${secs[1] ? `, followed by ${mk(secs[1][0])}` : ""}.` : "";
+      const s4 = `By the numbers: ${N} ${N === 1 ? "development" : "developments"} from ${NA} ${NA === 1 ? "article" : "articles"}; ${kev.length ? `${kev.length} new KEV ${kev.length === 1 ? "entry" : "entries"}${delta}` : "no new KEV entries"}.`;
+      if (pic) pic.text = [s1, s2, s3, s4].filter(Boolean).join(" ");
+    }
     // 5 · Market
     if (shift && aiRounds) pitch.push({ label: "Market", key: "market", text: `Money and competitors are both moving toward AI security${bigDeal && bigDeal.acquirer && bigDeal.target ? `; ${bigDeal.acquirer} is buying ${bigDeal.target}${bigDeal.amount_musd ? ` for ${money(bigDeal.amount_musd)}` : ""}` : ""}.` });
     else if (bigDeal && bigDeal.amount_musd >= 300) pitch.push({ label: "Market", key: "market", text: `The biggest move: ${dealName(bigDeal)} for ${money(bigDeal.amount_musd)}.` });
