@@ -214,6 +214,14 @@
     }
     return null;
   }
+  /* One- or two-line excerpt for the feed: the sentence that adds to the headline, else the summary's opening. */
+  function excerpt(i) {
+    const ks = keySentence(i);
+    if (ks) return ks.length > 240 ? ks.slice(0, 237).replace(/\s+\S*$/, "") + "…" : ks;
+    const sm = String(i.summary || "").replace(/\s+/g, " ").replace(/(The post|The article) .{0,200}appeared first on.*$/i, "").trim();
+    if (!sm || sm.toLowerCase().startsWith(String(i.title || "").toLowerCase().slice(0, 40))) return null;
+    return sm.length > 240 ? sm.slice(0, 237).replace(/\s+\S*$/, "") + "…" : sm;
+  }
   function developments(n = 5) {
     const ids = byId();
     return winTop().slice(0, n).map((id) => ids[id]).filter(Boolean).map((i) => {
@@ -950,7 +958,7 @@
         ${th("when", "When")}${th("title", "Development")}${th("source", "Source")}${th("threat", "Threat")}${th("industry", "Industry")}<th>CVE</th>${th("exploit", "Exploitation")}${th("outlets", "Outlets", 1)}${th("score", "Score", 1)}
       </tr></thead><tbody>${sorted.slice(0, state.limit).map(({ lead: i, others }) => `<tr>
         <td class="f-when"><time datetime="${esc(i.published)}">${esc(fmtTime(i.published, { month: "short", day: "numeric" }))}<span class="sub">${esc(fmtTime(i.published, { hour: "numeric", minute: "2-digit" }))}</span></time></td>
-        <td class="f-dev"><a href="${esc(safe(i.link))}" ${ext}>${emph ? emph(esc(i.title)) : esc(i.title)}</a>
+        <td class="f-dev"><a href="${esc(safe(i.link))}" ${ext}>${emph ? emph(esc(i.title)) : esc(i.title)}</a>${(() => { const x = excerpt(i); return x ? `<p class="f-ex-t">${esb(x)}</p>` : ""; })()}
           ${others.length ? `<div class="also"><b>Also covered by</b>${others.filter((o, k, arr) => o.source !== i.source && arr.findIndex((z) => z.source === o.source) === k).map((o) => `<a href="${esc(safe(o.link))}" ${ext} title="${esc(o.title)}">${esc(o.source)}</a>`).join("")}</div>` : ""}</td>
         <td class="f-src">${esc(i.source)}</td><td>${esc(i.threat.label)}</td><td>${inds(i)}</td><td>${cveCell(i)}</td><td>${exploitCell(i)}</td>
         <td class="n">${new Set([i.source, ...others.map((o) => o.source)]).size}</td><td class="n">${i.score || "—"}</td></tr>`).join("")}</tbody></table></div>

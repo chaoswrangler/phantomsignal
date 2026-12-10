@@ -612,7 +612,7 @@ table.h2h td.lead{color:var(--cy);font-weight:700}
 .ftable-wrap{overflow:visible}
 table.ftable{table-layout:fixed;width:100%}
 table.ftable th{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.1em}
-table.ftable th:nth-child(1){width:84px}table.ftable th:nth-child(3){width:112px}table.ftable th:nth-child(4){width:118px}table.ftable th:nth-child(5){width:118px}
+table.ftable th:nth-child(1){width:84px}table.ftable th:nth-child(3){width:138px}table.ftable th:nth-child(4){width:118px}table.ftable th:nth-child(5){width:118px}
 table.ftable th:nth-child(6){width:146px}table.ftable th:nth-child(7){width:150px}table.ftable th:nth-child(8){width:100px}table.ftable th:nth-child(9){width:78px}
 table.ftable th.sortable{cursor:pointer;user-select:none}table.ftable th.sortable.on{color:var(--cy)}
 table.ftable td{font-size:13px;overflow-wrap:anywhere}
@@ -624,7 +624,7 @@ table.ftable td.f-src{color:var(--t3)}
 table.ftable .cve{font-size:12px;color:var(--cy)}
 table.ftable .tag{white-space:nowrap}
 table.ftable tbody tr:hover{background:rgba(95,208,255,.06)}
-@media (max-width:1400px){table.ftable th:nth-child(5),table.ftable td:nth-child(5),table.ftable th:nth-child(9),table.ftable td:nth-child(9){display:none}}
+@media (max-width:1900px){table.ftable th:nth-child(5),table.ftable td:nth-child(5),table.ftable th:nth-child(9),table.ftable td:nth-child(9){display:none}}
 @media (max-width:1100px){table.ftable th:nth-child(3),table.ftable td:nth-child(3),table.ftable th:nth-child(8),table.ftable td:nth-child(8){display:none}}
 table.ftable th{letter-spacing:.1em}
 table.ftable .f-ex{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
@@ -766,3 +766,5 @@ ul.brefs{margin-top:10px}
 
 p.napkin{margin:12px 0 0;padding:10px 14px;border:1px solid var(--line2);border-radius:10px;font:400 15px/1.5 var(--sans);color:var(--t1)}
 .napkin-line{margin:4px 0;font:500 14px/1.5 var(--mono);color:var(--t1)}
+table.ftable p.f-ex-t{margin:4px 0 0;font:400 13.5px/1.45 var(--sans);color:var(--t2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+table.ftable td.f-src{overflow-wrap:break-word;word-break:normal}

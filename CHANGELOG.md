@@ -2,6 +2,9 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.10.2
+- Feed: every row shows an excerpt under the headline (the article sentence that adds to the headline, else the summary's opening; up to three lines). Industry and Score columns give way to the headline below 1900px; source names no longer spill into the next column.
+
 ## 2026.12.10.1
 - Brief, "How priorities are changing": category rows name the priorities behind each shift instead of repeating a stock note; only rising categories get an action.
 - Vendor concentration: vendors are detected from headlines and KEV products (it used to know the vendor for about 1 in 25 priorities), counted once per event, and shown only when one vendor holds at least 10% of priorities, has at least 4, and leads the next by 2. The card names the top issues and any open CISA deadlines.
