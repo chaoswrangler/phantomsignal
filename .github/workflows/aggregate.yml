@@ -23,6 +23,7 @@ on:
       - "market.py"
       - "compete_intel.py"
       - "market_feeds.yaml"
+      - "compete_profiles.json"
       - "vulnintel.py"
       - "requirements.txt"
 
@@ -95,7 +96,7 @@ jobs:
             cp docs/briefing_packet.json /tmp/phantom-outputs/briefing_packet.json
             cp docs/briefing_packet.md /tmp/phantom-outputs/briefing_packet.md
             cp docs/rss.xml /tmp/phantom-outputs/rss.xml
-            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json; do
+            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json version.json; do
               if [ -f docs/$f ]; then cp docs/$f /tmp/phantom-outputs/$f; fi
             done
 
@@ -115,7 +116,7 @@ jobs:
             cp /tmp/phantom-outputs/briefing_packet.json docs/briefing_packet.json
             cp /tmp/phantom-outputs/briefing_packet.md docs/briefing_packet.md
             cp /tmp/phantom-outputs/rss.xml docs/rss.xml
-            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json; do
+            for f in market.json market_state.json vuln_intel.json site.json index.html priority_state.json version.json; do
               if [ -f /tmp/phantom-outputs/$f ]; then cp /tmp/phantom-outputs/$f docs/$f; git add docs/$f; fi
             done
             if [ -f /tmp/phantom-outputs/signals_state.json ]; then

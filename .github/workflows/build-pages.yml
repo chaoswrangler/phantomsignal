@@ -27,10 +27,10 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Build index.html from feed.json
+      - name: Build index.html + site.json from feed.json
         run: node scripts/build-page.js
       - name: Commit generated page
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Build PHANTOMSignal Feed page"
-          file_pattern: docs/index.html
+          file_pattern: docs/index.html docs/site.json docs/priority_state.json docs/version.json
