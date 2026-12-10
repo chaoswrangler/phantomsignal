@@ -763,3 +763,6 @@ table.t td b.nm,table.t td a{overflow-wrap:anywhere}
 .tag.mat{border-color:var(--cy);color:var(--cy);font-weight:600}
 ul.brefs{margin-top:10px}
 .ov-card .tag.mat{align-self:flex-start}
+
+p.napkin{margin:12px 0 0;padding:10px 14px;border:1px solid var(--line2);border-radius:10px;font:400 15px/1.5 var(--sans);color:var(--t1)}
+.napkin-line{margin:4px 0;font:500 14px/1.5 var(--mono);color:var(--t1)}

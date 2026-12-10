@@ -2527,7 +2527,12 @@ function exportSiteData() {
   ledger.updated_at = stamp;
   fs.writeFileSync(statePath, JSON.stringify(ledger));
   data.priority_log = Object.entries(ledger.items)
-    .map(([k, v]) => ({ ...v, live: liveKeys.has(k), rank: liveKeys.get(k) || null }))
+    .map(([k, v]) => {
+      // Re-label stored history with today's rules so period comparisons are like for like.
+      let threat = v.threat;
+      try { const t = getThreatCategory({ title: v.title || "", summary: v.summary || "", category: "", primary_cve: v.primary_cve }); if (t && t.label) threat = t.label; } catch (e) { /* keep stored label */ }
+      return { ...v, threat, live: liveKeys.has(k), rank: liveKeys.get(k) || null };
+    })
     .sort((a, b) => (b.first_prioritized || "").localeCompare(a.first_prioritized || "") || (a.best_rank - b.best_rank));
   data.priority_keep_days = PRIORITY_KEEP_DAYS;
   fs.writeFileSync(path.join(__dirname, "../docs/site.json"), JSON.stringify(data));

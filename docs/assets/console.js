@@ -782,19 +782,39 @@
     const vendorOf = (x) => (x.kev && x.kev.vendor) || (x.audience || "").replace(/^Teams running /, "").split(" ")[0] || null;
     const count = (arr, f) => { const m = new Map(); arr.forEach((x) => [].concat(f(x) || []).forEach((k) => k && m.set(k, (m.get(k) || 0) + 1))); return m; };
     const rows = [];
-    // 1. Category shifts, recent 15 days vs the 15 before
+    // 1. Category shifts, recent 15 days vs the 15 before — each row names the priorities behind it
     const cr = count(recent, (x) => x.threat), cp = count(prior, (x) => x.threat);
     const shifts = [...new Set([...cr.keys(), ...cp.keys()])].map((k) => ({ k, a: cr.get(k) || 0, b: cp.get(k) || 0, d: (cr.get(k) || 0) - (cp.get(k) || 0) }))
       .filter((x) => Math.abs(x.d) >= 2).sort((x, y) => Math.abs(y.d) - Math.abs(x.d)).slice(0, 3);
-    shifts.forEach((x) => rows.push({ stat: `${x.d > 0 ? "+" : ""}${x.d}`, sl: "priorities vs the prior 15 days",
-      h: `${x.k} is ${x.d > 0 ? "rising" : "cooling"}`, b: `${x.a} priority ${x.a === 1 ? "signal" : "signals"} in the last 15 days, against ${x.b} in the 15 days before.`,
-      sw: x.d > 0 ? "Expect this category to keep showing up; check detections and exposure for it first." : "Fewer new priorities here; keep standing coverage but shift attention.", swl: x.d > 0 ? "ACTION" : "NOTE" }));
-    // 2. Vendor concentration over 30 days
-    const vc = count(log.filter((x) => inRange(x, 30, 0)), (x) => vendorOf(x));
-    const [topV, topN] = [...vc.entries()].sort((a, b) => b[1] - a[1])[0] || [];
-    const total30 = log.filter((x) => inRange(x, 30, 0)).length;
-    if (topV && topN >= 3) rows.push({ stat: `${topN}/${total30}`, sl: `priorities involve ${topV}`, h: `${topV} is the most-targeted vendor in recent priorities`,
-      b: `${topN} of ${total30} signals that reached the top 10 in the last 30 days involve ${topV} products.`, sw: `Teams running ${topV} should treat its advisories as a standing weekly review.`, swl: "ACTION" });
+    const short = (t) => { t = nameCves(t || ""); return t.length > 90 ? t.slice(0, 87).replace(/\s+\S*$/, "") + "…" : t; };
+    const day = (x) => fmtTime(x.first_prioritized, { month: "short", day: "numeric" });
+    shifts.forEach((x) => {
+      const ex = (x.d > 0 ? recent : prior).filter((y) => y.threat === x.k).sort((p, q) => (p.best_rank || 99) - (q.best_rank || 99)).slice(0, 2);
+      const exTxt = ex.map((y) => `${short(y.title)} (${day(y)})`).join("; ");
+      rows.push({ stat: `${x.d > 0 ? "+" : ""}${x.d}`, sl: "priorities vs the prior 15 days",
+        h: `${x.k} is ${x.d > 0 ? "rising" : "cooling"}`,
+        b: `${x.a} in the last 15 days, against ${x.b} in the 15 before. ${x.d > 0 ? "Leading now" : "The earlier ones"}: ${exTxt}.`,
+        ...(x.d > 0 ? { sw: `Check detections and exposure for ${x.k.toLowerCase()} first.`, swl: "ACTION" } : {}) });
+    });
+    // 2. Vendor concentration over 30 days: only when one vendor really dominates, and name the issues
+    const VENDORS = [["Microsoft", /\b(Microsoft|Windows|Exchange|Azure|SharePoint|Outlook|Entra|\.NET|ASP\.NET|IIS|Teams|Office|Intune|Hyper-V)\b/i], ["Google", /\b(Google|Chrome|Chromium|Android|Gemini)\b/i],
+      ["Apple", /\b(Apple|iOS|iPadOS|macOS|Safari|WebKit)\b/i], ["Cisco", /\b(Cisco|Splunk|Webex)\b/i], ["Fortinet", /\b(Fortinet|FortiOS|FortiGate|FortiWeb|FortiManager|FortiClient)\b/i],
+      ["Ivanti", /\bIvanti\b/i], ["Citrix", /\b(Citrix|NetScaler)\b/i], ["Palo Alto Networks", /\b(Palo Alto|PAN-OS|GlobalProtect)\b/i], ["Oracle", /\b(Oracle|WebLogic)\b/i],
+      ["VMware/Broadcom", /\b(VMware|vCenter|ESXi|Broadcom)\b/i], ["SAP", /\bSAP\b/], ["Atlassian", /\b(Atlassian|Confluence|Jira)\b/i], ["SonicWall", /\bSonicWall\b/i],
+      ["Juniper", /\b(Juniper|Junos)\b/i], ["Ping Identity", /\b(Ping Identity|PingIDM|PingFederate)\b/i], ["Linux", /\b(Linux|glibc|kernel|Ubuntu|Debian)\b/i], ["Adobe", /\bAdobe\b/i], ["Apereo", /\bApereo\b/i], ["nginx", /\bnginx\b/i], ["Acronis", /\bAcronis\b/i]];
+    const vendorsOf = (x) => { if (/\b(week in review|roundup|round-up|recap|weekly|this week in|newsletter)\b/i.test(x.title || "")) return []; const t = `${x.title} ${(x.kev && (x.kev.vendor + " " + (x.kev.product || ""))) || ""}`; return VENDORS.filter(([, re]) => re.test(t)).map(([n]) => n); };
+    const last30 = log.filter((x) => inRange(x, 30, 0));
+    const evKey = (x) => x.ev || x.primary_cve || x.link;
+    const uniq = [...new Map(last30.map((x) => [evKey(x), x])).values()];
+    const vc = count(uniq, vendorsOf), ranked = [...vc.entries()].sort((a, b) => b[1] - a[1]);
+    const [topV, topN] = ranked[0] || [], second = (ranked[1] || [])[1] || 0, total30 = uniq.length;
+    if (topV && topN >= 4 && topN / total30 >= 0.1 && topN >= second + 2) {
+      const hits = uniq.filter((x) => vendorsOf(x).includes(topV)).sort((p, q) => (q.kev ? 1 : 0) - (p.kev ? 1 : 0) || (p.best_rank || 99) - (q.best_rank || 99));
+      const live = hits.filter((x) => x.kev && x.kev.due && x.kev.due >= new Date().toISOString().slice(0, 10));
+      rows.push({ stat: `${topN}/${total30}`, sl: `priorities in the last 30 days involve ${topV}`, h: `${topV} leads the priority list this month`,
+        b: `${topN} of ${total30} distinct priorities involve ${topV} products, ${topN - second} more than the next vendor. Top of the list: ${hits.slice(0, 3).map((x) => short(x.primary_cve ? `${x.title}` : x.title)).join("; ")}.`,
+        sw: live.length ? `Open CISA deadlines: ${live.slice(0, 3).map((x) => `${cveLbl(x.kev.cve)} (${x.kev.product || x.kev.vendor}), due ${fmtDay(x.kev.due)}`).join("; ")}.` : `None of these has an open CISA deadline; confirm patch status for the ones above.`, swl: "ACTION" });
+    }
     // 3. Exploitation share, recent vs prior
     const ex = (arr) => arr.filter((x) => x.kev || (x.urgency || []).some((u) => u === "actively_exploited" || u === "zero_day")).length;
     // Only compare periods where items carry exploitation data (older history lacks it).
@@ -1204,11 +1224,18 @@
     return { hours, dual, lo: Math.round(hours * 0.7 / 10) * 10, hi: Math.round(hours * 1.4 / 10) * 10,
       why: `${base} baseline hours × size ${(0.4 + 0.6 * size).toFixed(2)} (${emp.toLocaleString()} employees) × maturity ${mat}${reg > 1 ? ` × regulated ${reg}` : ""}` };
   }
+  const team = (org) => { const ppl = Math.max(1, num(org.people, 3)), rate = num(org.rate, 120), alloc = Math.min(100, Math.max(5, num(org.alloc, 50))) / 100;
+    return { ppl, rate, alloc, perHour: ppl * rate, perWeek: ppl * 40 * alloc }; };
+  const weeksFor = (hours, org) => hours / team(org).perWeek;
+  function napkin(P) {
+    const t = team(P.org), el = $("#napkin"); if (!el) return;
+    el.innerHTML = `<b>${t.ppl} ${t.ppl === 1 ? "person" : "people"} × ${usd(t.rate)}/hr = ${usd(t.perHour)} an hour of team time.</b> At ${Math.round(t.alloc * 100)}% of their time, that's ${Math.round(t.perWeek)} team-hours a week, about ${usd(t.perWeek * t.rate)} a week.`;
+  }
   function applyEstimates(P) { (P.changes || []).forEach((c) => { if (c.segment && c.auto !== false) { const e = estimate(c.segment, P.org); c.hours = e.hours; c.dual = e.dual; } }); }
   const INDUSTRIES = ["Financial services", "Healthcare", "Retail & eCommerce", "Manufacturing & industrial", "Government & public sector", "Technology & SaaS", "Energy & utilities", "Education", "Media & communications", "Professional services", "Other"];
   const PLAN_EXAMPLE = () => ({
-    example: true, exv: 3,
-    org: { name: "Example: regional bank", industry: "Financial services", employees: 6000, rate: 120, horizon: 3, maturity: "established" },
+    example: true, exv: 4,
+    org: { name: "Example: regional bank", industry: "Financial services", employees: 6000, people: 3, rate: 120, alloc: 50, horizon: 3, maturity: "established" },
     stack: {
       "Endpoint & XDR": { vendor: "CrowdStrike", product: "Falcon Insight XDR", cost: 540000, renewal: "2027-03-31" },
       "SIEM & SecOps": { vendor: "Cisco", product: "Splunk Enterprise Security", cost: 1200000, renewal: "2027-06-30" },
@@ -1241,7 +1268,8 @@
   function planLoad() {
     if (PLAN) return PLAN;
     try { const raw = localStorage.getItem(PLAN_KEY); if (raw) PLAN = JSON.parse(raw); } catch (e) { /* storage unavailable */ }
-    if (!PLAN || !PLAN.org || (PLAN.example && PLAN.exv !== 3)) PLAN = PLAN_EXAMPLE();  // refresh an untouched older example
+    if (!PLAN || !PLAN.org || (PLAN.example && PLAN.exv !== 4)) PLAN = PLAN_EXAMPLE();
+    if (PLAN.org.people == null) { PLAN.org.people = 3; PLAN.org.alloc = 50; }  // refresh an untouched older example
     PLAN.stack = PLAN.stack || {}; PLAN.changes = PLAN.changes || [];
     return PLAN;
   }
@@ -1336,14 +1364,15 @@
     return it.length ? `<ul class="pl">${it.map((f) => `<li><b>${esc(f.k)}:</b> ${esb(f.t)}${f.s && f.s.u ? ` <a class="cn" href="${esc(safe(f.s.u))}" ${ext} title="${esc(f.s.t)}">src</a>` : ""}</li>`).join("")}</ul>` : `<p class="sub">No signals on file for this vendor.</p>`;
   }
   function planOut() {
-    applyEstimates(PLAN);
+    applyEstimates(PLAN); napkin(PLAN);
     const P = PLAN, pr = project(P), today = new Date();
     const qual = pr.rows.map((r) => {
       const from = vendorSignals(r.cur.vendor), to = vendorSignals(r.c.to), prof = (M.compete.profiles || { vendors: {} }).vendors[r.c.to];
       const notes = [];
       if (prof && !prof.portfolio[r.c.segment]) notes.push(`${vName(r.c.to)}'s reported portfolio doesn't list a ${r.c.segment} product. Confirm the capability before committing.`);
-      if (r.cur.renewal) { const mo = Math.round((new Date(r.cur.renewal) - today) / 2.6298e9), need = Math.max(1, num(r.c.dual)) + Math.ceil(num(r.c.hours) / 320);
-        notes.push(mo < 0 ? `The ${r.c.segment} contract renewal date has passed; check the current term.` : need > mo ? `Renewal is in ${mo} months but the migration needs about ${need}. Negotiate a short extension or start now.` : `Renewal is in ${mo} months; the migration (about ${need} months) fits before it.`); }
+      if (r.cur.renewal) { const mo = Math.round((new Date(r.cur.renewal) - today) / 2.6298e9), need = Math.max(Math.ceil(weeksFor(num(r.c.hours), P.org) / 4.33), Math.max(1, num(r.c.dual)));
+        const tm = team(P.org);
+        notes.push(mo < 0 ? `The ${r.c.segment} contract renewal date has passed; check the current term.` : need > mo ? `Renewal is in ${mo} months but the migration needs about ${need} with ${tm.ppl} ${tm.ppl === 1 ? "person" : "people"} at ${Math.round(tm.alloc * 100)}% of their time. Add people, negotiate a short extension, or start now.` : `Renewal is in ${mo} months; the migration (about ${need} months with ${tm.ppl} ${tm.ppl === 1 ? "person" : "people"} at ${Math.round(tm.alloc * 100)}%) fits before it.`); }
       if (pr.aft.top === r.c.to && pr.aft.pct >= 50) notes.push(`After this scenario ${vName(r.c.to)} holds ${pr.aft.pct}% of the security spend. Concentration lowers integration cost but raises the impact of a single vendor's outage, breach or price rise.`);
       const mk = segMarket(r.c.segment); if (mk) notes.push(`Market activity in ${r.c.segment}: ${mk}.`);
       notes.unshift(...(SEG_SWITCH[r.c.segment] || []));
@@ -1356,14 +1385,14 @@
           <div class="ptile"><span>Net over ${pr.H} years</span><b class="${cls(totNet)}">${usd(totNet)}</b><i>${totNet >= 0 ? "saved" : "added"} vs keeping the current stack</i></div>
           <div class="ptile"><span>One-time cost</span><b>${usd(pr.oneT)}</b><i>migration labor, dual running, exit fees</i></div>
           <div class="ptile"><span>Payback</span><b>${payAll == null ? "None" : `${Math.ceil(payAll)} mo`}</b><i>${payAll == null ? "run-rate doesn't fall" : "months of run-rate savings to recover it"}</i></div>
-          <div class="ptile"><span>Annual run-rate</span><b>${usd(pr.newAnnual)}</b><i>from ${usd(pr.curAnnual)} · ${usd(pr.perEmpAfter)} per employee (was ${usd(pr.perEmpBefore)})</i></div>
+          <div class="ptile"><span>Annual run-rate</span><b>${usd(pr.newAnnual)}</b><i>from ${usd(pr.curAnnual)} · ${usd(pr.perEmpAfter)} per employee, was ${usd(pr.perEmpBefore)}</i></div>
         </div>
         ${costChart(pr)}
         <table class="t pt"><thead><tr><th>Change</th><th class="n">Annual now</th><th class="n">Annual after</th><th class="n">Labor</th><th class="n">Dual running</th><th class="n">Exit fee</th><th class="n">Ops saved / yr</th><th class="n">Net, ${pr.H} yrs</th><th class="n">Payback</th></tr></thead><tbody>
           ${pr.rows.map((r) => `<tr><td><b class="nm">${esc(r.c.segment)}</b><div class="sub">${esc(vName(r.cur.vendor || "—"))} → ${esc(vName(r.c.to))}${r.c.product ? ` (${esc(r.c.product)})` : ""}</div></td><td class="n" data-l="Annual now">${usd(r.ca)}</td><td class="n" data-l="Annual after">${usd(r.na)}</td><td class="n" data-l="Labor">${usd(r.labor)}</td><td class="n" data-l="Dual running">${usd(r.dual)}</td><td class="n" data-l="Exit fee">${usd(r.exit)}</td><td class="n" data-l="Ops saved / yr">${usd(r.ops)}</td><td class="n" data-l="Net"><b class="${cls(r.net)}">${usd(r.net)}</b></td><td class="n" data-l="Payback">${r.payback == null ? "None" : `${Math.ceil(r.payback)} mo`}</td></tr>`).join("")}
         </tbody></table>
         <div class="pshape"><div><span>Vendors</span><b>${pr.before.vendors} → ${pr.aft.vendors}</b></div><div><span>Largest vendor's share of spend</span><b>${esc(vName(pr.before.top))} ${pr.before.pct}% → ${esc(vName(pr.aft.top))} ${pr.aft.pct}%</b></div><div><span>Segments covered</span><b>${Object.keys(P.stack).filter((k) => P.stack[k] && P.stack[k].vendor).length} of ${(M.compete.profiles || { segments: [] }).segments.length || 11}</b></div></div>
-        <p class="sub">How it's calculated: labor = migration hours × labor rate (${usd(pr.rate)}/hr); dual running = months running both products × the current annual cost ÷ 12; ops saved = your team's hours saved a year × the labor rate. Cost per employee divides the annual stack cost by total employees. One-time costs are spread over the dual-running months in the chart. Prices are yours to enter; the planner doesn't assume list prices.</p>
+        <p class="sub">How it's calculated: labor = migration hours × hourly rate per person (${usd(pr.rate)}/hr); dual running = months running both products × the current annual cost ÷ 12; ops saved = your team's hours saved a year × the hourly rate. Cost per employee divides the annual stack cost by total employees. One-time costs are spread over the dual-running months in the chart. Prices are yours to enter; the planner doesn't assume list prices.</p>
       </div>
       <div class="panel"><div class="ptitle"><span class="pill">Impact</span>What the signals say about each change<small>baseline profiles plus live market and threat evidence</small></div>
         ${qual.length ? qual.map((q) => `<div class="pq">
@@ -1388,12 +1417,19 @@
         <p class="sub" style="margin:0 0 12px">Describe your organization and what you run today, then add the changes you're weighing. The projection prices the move and pulls in live signals on every vendor involved: pending deals, exploited-product headlines, open CISA deadlines, cited strengths and weaknesses, and market momentum in the segment. ${P.example ? "<b>An example scenario is loaded.</b> Replace it with your own figures, or clear it." : ""}</p>
         <div class="pbtns"><button class="btn" data-pa="example">Load example</button><button class="btn" data-pa="clear">Start blank</button><button class="btn" data-pa="export">Download JSON</button><label class="btn">Import JSON<input type="file" accept="application/json" data-pa="import" hidden></label><button class="btn" data-pa="copy">Copy summary</button></div>
       </div>
-      <div class="panel"><div class="ptitle"><span class="pill">Organization</span>Your profile</div>
-        <div class="pform">${f("name", "Name")}<label class="pf"><span>Industry</span><select data-org="industry">${INDUSTRIES.map((x) => `<option ${x === P.org.industry ? "selected" : ""}>${esc(x)}</option>`).join("")}</select></label>
-          ${f("employees", "Total employees", "number", 'min="1"', "Everyone in the organization, not the security team. Used only for cost per employee.")}
-          ${f("rate", "Labor rate ($/hr)", "number", 'min="0"', "Fully loaded hourly cost of the people doing the work: your security and IT staff, or a partner's rate if one runs the migration. Applies to migration hours and ops hours.")}
-          ${f("horizon", "Horizon (years)", "number", 'min="1" max="5"', "How many years to compare.")}
-          <label class="pf"><span>Security maturity</span><select data-org="maturity">${Object.entries(MATURITY).map(([k, [l]]) => `<option value="${k}" ${(P.org.maturity || "established") === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select><em>Drives the effort estimate: early programs take longer to migrate; mature ones with automation move faster.</em></label></div>
+      <div class="panel"><div class="ptitle"><span class="pill">Organization</span>How big the lift is</div>
+        <div class="pform">${f("name", "Name")}<label class="pf"><span>Industry</span><select data-org="industry">${INDUSTRIES.map((x) => `<option ${x === P.org.industry ? "selected" : ""}>${esc(x)}</option>`).join("")}</select><em>Regulated industries add 15% effort for change control and audit evidence.</em></label>
+          ${f("employees", "Organization size (total employees)", "number", 'min="1"', "Everyone in the company. Sets how much there is to move (users, devices, apps, policies), and the cost per employee.")}
+          <label class="pf"><span>Security maturity</span><select data-org="maturity">${Object.entries(MATURITY).map(([k, [l]]) => `<option value="${k}" ${(P.org.maturity || "established") === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select><em>Early programs take longer to migrate; mature ones with automation move faster.</em></label>
+          ${f("horizon", "Years to compare", "number", 'min="1" max="5"', "")}</div>
+      </div>
+      <div class="panel"><div class="ptitle"><span class="pill">Migration team</span>Who does the work, and what an hour of it costs</div>
+        <div class="pform">
+          ${f("people", "People on the migration", "number", 'min="1"', "Your staff plus any partner consultants working it.")}
+          ${f("rate", "Hourly rate per person ($)", "number", 'min="0"', "Fully loaded: salary and overhead for staff, or the partner's bill rate.")}
+          ${f("alloc", "Share of their time (%)", "number", 'min="5" max="100"', "Most teams migrate alongside their day jobs; 50% is typical.")}
+        </div>
+        <p class="napkin" id="napkin"></p>
       </div>
       <div class="panel"><div class="ptitle"><span class="pill">Current stack</span>What you run today, by segment<small>leave a segment's vendor blank if you don't have one</small></div>
         <div class="sgrid sgh"><span>Segment</span><span>Vendor</span><span>Product</span><span>Annual cost ($)</span><span>Renewal</span><span>Signals now</span></div>
@@ -1408,9 +1444,12 @@
             <div class="chg-nums">${fld("cost", "New annual ($)", "Annual cost of the new product")}${fld("hours", "Migration hours", "Total one-time effort across your staff and any partner")}${fld("dual", "Dual-run months", "Months you pay for both products")}${fld("exit", "Exit fee ($)", "Early-termination fees on the current contract")}${fld("opsSaved", "Ops hours saved / yr", "Your team's hours saved a year; negative means extra work")}</div></div>`; }).join("")}
         <button class="btn" data-pa="add" style="margin-top:12px">Add a change</button>
         ${P.changes.some((c) => c.segment) ? `<div class="estbox"><h5 class="dlh">How the effort is estimated</h5><ul class="pl">${P.changes.filter((c) => c.segment).map((c) => { const e = estimate(c.segment, P.org);
-          return `<li><b>${esc(c.segment)}:</b> about ${e.hours.toLocaleString()} hours (${(e.hours / 160).toFixed(1)} person-months), likely range ${e.lo.toLocaleString()}–${e.hi.toLocaleString()}, plus ${e.dual} months running both products. <span class="sub">${esc(e.why)}.</span></li>`; }).join("")}</ul>
+          const h = num(c.hours, e.hours), t = team(P.org), wk = weeksFor(h, P.org);
+          return `<li><b>${esc(c.segment)}:</b> ${h.toLocaleString()} hours${c.auto !== false ? ` (estimated; likely ${e.lo.toLocaleString()}–${e.hi.toLocaleString()})` : " (your figure)"}.
+            <div class="napkin-line">${h.toLocaleString()} h ÷ ${Math.round(t.perWeek)} team-hours a week ≈ <b>${Math.ceil(wk)} weeks</b> · ${h.toLocaleString()} h × ${usd(t.rate)} = <b>${usd(h * t.rate)}</b> in labor · plus ${num(c.dual, e.dual)} months paying for both products</div>
+            <span class="sub">Estimate: ${esc(e.why)}.</span></li>`; }).join("")}</ul>
           <p class="sub">Baselines assume a 5,000-employee organization with established practices; effort grows more slowly than headcount. Regulated industries add 15% for change control and audit evidence. Type your own figure in any cell to override; "re-estimate" puts the estimate back.</p></div>` : ""}
-        <p class="sub"><b>Migration hours:</b> total one-time effort to deploy, translate policies and cut over, across your staff and any partner. <b>Dual-run months:</b> how long you pay for both products. <b>Ops hours saved:</b> your security team's time each year after the move (negative means extra work). Hours are priced at the labor rate above.</p>
+        <p class="sub"><b>Migration hours:</b> total one-time effort to deploy, translate policies and cut over, across your staff and any partner. <b>Dual-run months:</b> how long you pay for both products. <b>Ops hours saved:</b> your security team's time each year after the move (negative means extra work). Hours are priced at the team's hourly rate per person.</p>
 
       </div>
       <datalist id="pv-list">${vn.filter((x) => x !== "Other").map((x) => `<option value="${esc(x)}">`).join("")}</datalist>
@@ -1418,7 +1457,7 @@
     const W = v.querySelector(".wrap");
     const touch = () => { PLAN.example = false; planSave(); planOut(); };
     $$("[data-org]", W).forEach((el) => { el.oninput = () => { const k = el.dataset.org; PLAN.org[k] = el.type === "number" ? num(el.value) : el.value; touch(); };
-      el.onchange = () => { el.oninput(); if (["employees", "industry", "maturity"].includes(el.dataset.org)) { const y = scrollY; viewCompete(); scrollTo(0, y); } }; });
+      el.onchange = () => { el.oninput(); if (["employees", "industry", "maturity", "people", "rate", "alloc"].includes(el.dataset.org)) { const y = scrollY; viewCompete(); scrollTo(0, y); } }; });
     $$("[data-st]", W).forEach((el) => { el.oninput = () => { const sg = el.dataset.st; PLAN.stack[sg] = PLAN.stack[sg] || {}; PLAN.stack[sg][el.dataset.f] = el.type === "number" ? num(el.value) : el.value.trim(); touch(); };
       if (el.dataset.f === "vendor") el.onchange = () => { el.oninput(); viewCompete(); }; });
     $$("[data-reest]", W).forEach((el) => el.onclick = () => { PLAN.changes[+el.dataset.reest].auto = true; touch(); viewCompete(); });
@@ -1432,7 +1471,7 @@
       if (a === "import") { el.onchange = () => { const fl = el.files[0]; if (!fl) return; fl.text().then((t) => { try { const j = JSON.parse(t); if (j && j.org) { PLAN = j; PLAN.example = false; planSave(); viewCompete(); } } catch (e) { el.closest(".panel").insertAdjacentHTML("beforeend", `<p class="sub">That file isn't a planner export.</p>`); } }); }; return; }
       el.onclick = () => {
         if (a === "example") { PLAN = PLAN_EXAMPLE(); planSave(); viewCompete(); }
-        else if (a === "clear") { PLAN = { example: false, org: { name: "", industry: "Other", employees: 1000, rate: 120, horizon: 3, maturity: "established" }, stack: {}, changes: [] }; planSave(); viewCompete(); }
+        else if (a === "clear") { PLAN = { example: false, org: { name: "", industry: "Other", employees: 1000, people: 2, rate: 120, alloc: 50, horizon: 3, maturity: "established" }, stack: {}, changes: [] }; planSave(); viewCompete(); }
         else if (a === "add") { PLAN.changes.push({ segment: "", to: "", product: "", cost: 0, auto: true, exit: 0, opsSaved: 0 }); touch(); viewCompete(); }
         else if (a === "export") { const blob = new Blob([JSON.stringify(PLAN, null, 2)], { type: "application/json" }); const u = URL.createObjectURL(blob); const ln = document.createElement("a"); ln.href = u; ln.download = `stack-plan-${(PLAN.org.name || "org").toLowerCase().replace(/[^a-z0-9]+/g, "-")}.json`; ln.click(); setTimeout(() => URL.revokeObjectURL(u), 1000); }
         else if (a === "copy") { const pr = project(PLAN);

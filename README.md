@@ -1,9 +1,9 @@
 # PHANTOMSignal
 
 ![Live version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fchaoswrangler.github.io%2Fphantomsignal%2Fversion.json&query=%24.version&label=live&color=0b3d91)
-![Build in this repo](https://img.shields.io/badge/build-v2026.12.09.15-1f6feb)
+![Build in this repo](https://img.shields.io/badge/build-v2026.12.10.1-1f6feb)
 
-**Version 2026.12.09.15**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
+**Version 2026.12.10.1**: what's in this repo. The **live** badge reads the version the site is actually serving; if the two differ, the latest upload hasn't been rebuilt yet (run **Aggregate Feeds**).
 
 A threat and market intelligence console built entirely from public sources. Every hour it reads about 175 security feeds and about 160 market and vendor sources, groups the coverage into distinct developments, enriches vulnerabilities with CISA and FIRST data, and publishes a single-page site on GitHub Pages.
 
@@ -115,7 +115,7 @@ Requires Python 3.11+ and Node 20+ (what the workflows use).
 - **Materiality beats money on the Market Desk.** Government urgency (CISA, NSA, NIST and peers urging, warning, setting deadlines or issuing directives), joint statements by several companies or an industry body, and CISA KEV additions in tracked companies' products take the first rundown slots and get their own brief cards, whatever the dollars. Breakout themes are ranked by acceleration, not volume.
 - **Market numbers** count distinct events. Stock commentary that mentions a deal is not counted as a deal; an announced deal is counted once even when outlets name the parties differently. Every figure on the Numbers board opens its sources.
 - **Company profiles** are a dated, reviewed snapshot with citations. Live evidence on the same panel updates every run. Where no public source supported a strength or weakness, the profile says so rather than guessing.
-- **Stack planner** figures are the user's own: it never assumes list prices. Migration hours and dual-run months are estimated from organization size, security maturity and industry until overridden. Plans are saved in the user's browser only; use **Download JSON** to keep or share one. "Signal risk" measures news exposure (ownership changes, exploited-product headlines, open CISA deadlines, reported weaknesses), not product quality.
+- **Stack planner** figures are the user's own: it never assumes list prices. Organization size, maturity and industry set how big the lift is (estimated migration hours and dual-run months, overridable); the migration team (people × hourly rate × share of their time) turns those hours into weeks and labor cost. Plans are saved in the user's browser only; use **Download JSON** to keep or share one. "Signal risk" measures news exposure (ownership changes, exploited-product headlines, open CISA deadlines, reported weaknesses), not product quality.
 - **Stock prices** come from Yahoo Finance's public chart endpoint, with Stooq as a fallback. If neither answers, the tape says so and the rest of the desk still builds.
 
 ---

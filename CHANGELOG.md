@@ -2,6 +2,14 @@
 
 Versions are dated: YEAR.MONTH.DAY.BUILD (the build number counts deliveries that day). The live site shows its version in the footer and on the About page.
 
+## 2026.12.10.1
+- Brief, "How priorities are changing": category rows name the priorities behind each shift instead of repeating a stock note; only rising categories get an action.
+- Vendor concentration: vendors are detected from headlines and KEV products (it used to know the vendor for about 1 in 25 priorities), counted once per event, and shown only when one vendor holds at least 10% of priorities, has at least 4, and leads the next by 2. The card names the top issues and any open CISA deadlines.
+- Stored priority history is relabeled with the current classifier each build, so 15-day comparisons are like for like.
+
+## 2026.12.09.16
+- Stack planner inputs split in two. **Organization** (size, industry, maturity) sets how big the lift is. **Migration team** is people × hourly rate × share of their time, with the napkin math shown live ("3 people × $120/hr = $360 an hour…") and, per change, hours ÷ team-hours a week = weeks, and hours × rate = labor cost. The renewal-timing check uses the team's capacity.
+
 ## 2026.12.09.15
 - Market materiality, regardless of dollars: **government urgency** (CISA, NSA, NIST, FBI, NCSC, White House, SEC urging, warning, setting deadlines or issuing directives), **joint industry statements** (several companies or an industry body urging or pledging together; awards and appointments excluded) and **CISA KEV additions** in tracked companies' products. Material stories take the first rundown slots (one per event), get their own Market brief cards with cited sources, and carry a "Material" tag.
 - The rundown's "theme to watch" leads with the fastest-accelerating theme (8+ stories, at least double the week before) instead of the biggest.
