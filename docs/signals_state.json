@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-17T19:48:42.988638+00:00",
+  "last_run": "2026-12-17T23:41:20.874167+00:00",
   "observations": {
     "cve_ids": {
       "CVE-2026-0257": [
@@ -123008,6 +123008,16 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-10134": [
@@ -138154,6 +138164,13 @@
           "products": [
             "Drupal"
           ]
+        },
+        {
+          "ts": "2026-12-14T07:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-12-14T07:00:00+00:00",
@@ -155788,6 +155805,16 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-129448": [
@@ -158543,6 +158570,13 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T20:53:21+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-123633": [
@@ -159777,6 +159811,13 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T20:53:21+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2024-36350": [
@@ -160376,6 +160417,13 @@
             "critical_infrastructure",
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-17T20:53:21+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
           "products": []
         }
       ],
@@ -161165,6 +161213,13 @@
             "critical_infrastructure",
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-17T20:53:21+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
           "products": []
         }
       ],
@@ -162116,6 +162171,13 @@
             "critical_infrastructure",
             "manufacturing_industrial"
           ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-17T20:53:21+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
           "products": []
         }
       ],
@@ -168656,6 +168718,17 @@
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
           "industries": [],
+          "products": [
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
           "products": [
             "VMware"
           ]
@@ -198056,6 +198129,43 @@
           "products": [
             "Azure"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-11T16:27:18+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "critical_infrastructure"
+          ],
+          "products": [
+            "Microsoft SharePoint"
+          ]
+        },
+        {
+          "ts": "2026-12-17T11:53:15+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-141275": [
@@ -199092,6 +199202,64 @@
           "industries": [],
           "products": [
             "Azure"
+          ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-11T16:27:18+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "critical_infrastructure"
+          ],
+          "products": [
+            "Microsoft SharePoint"
+          ]
+        },
+        {
+          "ts": "2026-12-17T11:53:15+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-17T20:58:54+00:00",
+          "cohort": "ransomware_ecrime_financial_crime",
+          "tier": "tier_2_operator",
+          "industries": [
+            "financial_services",
+            "government",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-12T03:20:24+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender"
           ]
         }
       ],
@@ -201411,6 +201579,17 @@
           "products": [
             "Cisco"
           ]
+        },
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
         }
       ],
       "CVE-2026-141249": [
@@ -203187,6 +203366,15 @@
           "products": [
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-14T04:45:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
         }
       ],
       "CVE-2026-0343": [
@@ -203264,6 +203452,15 @@
         },
         {
           "ts": "2026-12-11T23:45:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-14T04:45:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -203946,6 +204143,13 @@
           "products": [
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-15T22:45:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-12-15T22:45:00+00:00",
@@ -205049,6 +205253,17 @@
           "products": [
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-17T05:16:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Fortinet"
+          ]
         }
       ],
       "CVE-2026-105519": [
@@ -205433,6 +205648,41 @@
             "AWS",
             "Cisco",
             "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-12T03:20:24+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender"
+          ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-17T11:53:15+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
             "Microsoft Windows"
           ]
         },
@@ -208120,6 +208370,15 @@
           "products": [
             "Citrix"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
         }
       ],
       "CVE-2026-141123": [
@@ -208162,6 +208421,15 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-11T17:09:22+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
         },
         {
           "ts": "2026-12-11T17:09:22+00:00",
@@ -209881,6 +210149,13 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-132226": [
@@ -209921,6 +210196,13 @@
         },
         {
           "ts": "2026-12-11T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
           "industries": [],
@@ -210028,6 +210310,15 @@
         }
       ],
       "CVE-2026-141110": [
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
+        },
         {
           "ts": "2026-12-11T17:10:03+00:00",
           "cohort": "cloud_identity_infrastructure",
@@ -210245,6 +210536,15 @@
           "products": [
             "Citrix"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
         }
       ],
       "CVE-2026-141112": [
@@ -210355,9 +210655,27 @@
           "products": [
             "Citrix"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
         }
       ],
       "CVE-2026-141113": [
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
+        },
         {
           "ts": "2026-12-11T17:10:03+00:00",
           "cohort": "cloud_identity_infrastructure",
@@ -210624,6 +210942,21 @@
             "Kubernetes",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-14T19:16:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "Kubernetes",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "CVE-2026-149916": [
@@ -210754,6 +211087,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -210896,9 +211241,30 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-130807": [
+        {
+          "ts": "2026-12-11T17:09:22+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
+        },
         {
           "ts": "2026-12-11T17:09:22+00:00",
           "cohort": "cloud_identity_infrastructure",
@@ -211347,6 +211713,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-150272": [
@@ -211437,6 +211815,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -211539,6 +211929,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-150291": [
@@ -211635,6 +212037,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-126533": [
@@ -211711,6 +212125,16 @@
           "products": [
             "Kubernetes"
           ]
+        },
+        {
+          "ts": "2026-12-16T15:30:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub",
+            "Kubernetes"
+          ]
         }
       ],
       "CVE-2026-123146": [
@@ -211743,6 +212167,16 @@
         }
       ],
       "CVE-2026-127148": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -211884,9 +212318,26 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-127144": [
+        {
+          "ts": "2026-12-15T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-15T10:55:00+00:00",
           "cohort": "government_authoritative",
@@ -212007,9 +212458,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-101198": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -212158,9 +212629,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-64978": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -212288,9 +212779,27 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-136161": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -212418,9 +212927,25 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-147450": [
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-15T14:55:00+00:00",
           "cohort": "government_authoritative",
@@ -212520,9 +213045,23 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-151669": [
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-15T14:55:00+00:00",
           "cohort": "government_authoritative",
@@ -212622,9 +213161,26 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T14:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-103861": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -212766,9 +213322,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-33859": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -212910,9 +213486,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-33861": [
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-15T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -213360,6 +213956,15 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-81573": [
@@ -213416,6 +214021,15 @@
           "tier": "tier_1_government",
           "industries": [
             "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
             "manufacturing_industrial"
           ],
           "products": []
@@ -213496,6 +214110,15 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-81575": [
@@ -213564,6 +214187,15 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-81576": [
@@ -213620,6 +214252,15 @@
           "tier": "tier_1_government",
           "industries": [
             "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
             "manufacturing_industrial"
           ],
           "products": []
@@ -214334,6 +214975,16 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-140285": [
@@ -214769,6 +215420,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-151629": [
@@ -214839,6 +215502,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -214921,6 +215596,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-152803": [
@@ -214991,6 +215678,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -215073,6 +215772,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-142119": [
@@ -215080,6 +215791,17 @@
           "ts": "2026-12-16T06:54:57+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "VMware"
+          ]
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [
             "government"
           ],
@@ -219573,9 +220295,42 @@
           "products": [
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
+        },
+        {
+          "ts": "2026-12-17T05:16:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Fortinet"
+          ]
         }
       ],
       "CVE-2026-131525": [
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
+        },
         {
           "ts": "2026-12-16T17:31:30+00:00",
           "cohort": "offensive_vulnerability_research",
@@ -219687,9 +220442,31 @@
           "products": [
             "Cisco"
           ]
+        },
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
         }
       ],
       "CVE-2026-131527": [
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
+        },
         {
           "ts": "2026-12-16T17:31:30+00:00",
           "cohort": "offensive_vulnerability_research",
@@ -219801,6 +220578,17 @@
           "products": [
             "Cisco"
           ]
+        },
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
         }
       ],
       "CVE-2026-127506": [
@@ -219838,6 +220626,15 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-16T17:35:04+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
         }
       ],
       "CVE-2026-127507": [
@@ -219875,9 +220672,27 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-16T17:35:04+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
         }
       ],
       "CVE-2026-151084": [
+        {
+          "ts": "2026-12-15T16:09:22+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": [
+            "GitLab"
+          ]
+        },
         {
           "ts": "2026-12-15T16:09:22+00:00",
           "cohort": "government_authoritative",
@@ -220018,6 +220833,16 @@
             "Docker",
             "Linux kernel"
           ]
+        },
+        {
+          "ts": "2026-12-17T21:07:16+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Docker",
+            "Linux kernel"
+          ]
         }
       ],
       "CVE-2026-149930": [
@@ -220064,6 +220889,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -220122,6 +220959,18 @@
             "AWS",
             "PyPI"
           ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
         }
       ],
       "CVE-2026-152905": [
@@ -220168,6 +221017,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -220387,9 +221248,35 @@
             "F5 BIG-IP",
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
         }
       ],
       "CVE-2022-26771": [
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
+        },
         {
           "ts": "2026-12-16T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220495,9 +221382,35 @@
             "F5 BIG-IP",
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
         }
       ],
       "CVE-2023-45648": [
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
+        },
         {
           "ts": "2026-12-16T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220603,6 +221516,19 @@
             "F5 BIG-IP",
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
         }
       ],
       "CVE-2026-154269": [
@@ -220632,6 +221558,17 @@
           "products": [
             "Drupal"
           ]
+        },
+        {
+          "ts": "2026-12-17T11:48:34+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal"
+          ]
         }
       ],
       "CVE-2026-154272": [
@@ -220656,9 +221593,31 @@
             "telecommunications"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial",
+            "telecommunications"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-134906": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial",
+            "telecommunications"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220682,9 +221641,31 @@
             "telecommunications"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial",
+            "telecommunications"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-140328": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial",
+            "telecommunications"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220708,6 +221689,17 @@
             "telecommunications"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial",
+            "telecommunications"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-147700": [
@@ -220720,9 +221712,30 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-147536": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "legal_professional",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220746,9 +221759,31 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-44031": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220772,9 +221807,31 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "legal_professional",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-123793": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "legal_professional",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220794,9 +221851,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-110054": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-17T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -220812,6 +221883,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-118732": [
@@ -220821,9 +221899,26 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-146833": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220845,9 +221940,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-146410": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220869,9 +221984,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-149932": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220893,9 +222028,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-149934": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220917,9 +222072,29 @@
             "manufacturing_industrial"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
         }
       ],
       "CVE-2026-149936": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
         {
           "ts": "2026-12-17T12:00:00+00:00",
           "cohort": "government_authoritative",
@@ -220960,6 +222135,13 @@
         }
       ],
       "CVE-2026-119987": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-17T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -221030,6 +222212,17 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T11:48:34+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal"
+          ]
         }
       ],
       "CVE-2026-128988": [
@@ -221042,6 +222235,13 @@
         }
       ],
       "CVE-2026-150630": [
+        {
+          "ts": "2026-12-17T14:00:00+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-17T14:00:00+00:00",
           "cohort": "software_supply_chain",
@@ -221066,6 +222266,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-17T14:00:00+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-151113": [
@@ -221074,6 +222281,305 @@
           "cohort": "software_supply_chain",
           "tier": "tier_5_chatter",
           "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-17T14:00:00+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        }
+      ],
+      "CVE-2026-127508": [
+        {
+          "ts": "2026-12-16T17:35:04+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
+        }
+      ],
+      "CVE-2026-133146": [
+        {
+          "ts": "2026-12-17T11:48:34+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal"
+          ]
+        }
+      ],
+      "CVE-2026-149929": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-150292": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-150370": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-151627": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-151628": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-152764": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-154223": [
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        }
+      ],
+      "CVE-2026-125148": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        }
+      ],
+      "CVE-2026-89788": [
+        {
+          "ts": "2026-12-17T21:07:16+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Docker",
+            "Linux kernel"
+          ]
+        }
+      ],
+      "CVE-2026-143945": [
+        {
+          "ts": "2026-12-17T20:10:00+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude"
+          ]
+        }
+      ],
+      "CVE-2026-155310": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "healthcare",
+            "legal_professional",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        }
+      ],
+      "CVE-2026-155311": [
+        {
+          "ts": "2026-12-17T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "critical_infrastructure",
+            "healthcare",
+            "legal_professional",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        }
+      ],
+      "CVE-2026-109489": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Entra"
+          ]
+        }
+      ],
+      "CVE-2026-122186": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        }
+      ],
+      "CVE-2026-124115": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft/Copilot"
+          ]
+        }
+      ],
+      "CVE-2026-124132": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft/Copilot"
+          ]
+        }
+      ],
+      "CVE-2026-125457": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft/Copilot"
+          ]
+        }
+      ],
+      "CVE-2026-116716": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Azure"
+          ]
+        }
+      ],
+      "CVE-2026-136560": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Azure"
+          ]
+        }
+      ],
+      "CVE-2026-139928": [
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        }
+      ],
+      "CVE-2023-30135": [
+        {
+          "ts": "2026-12-17T21:16:18+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
+          "products": []
+        }
+      ],
+      "CVE-2025-9387": [
+        {
+          "ts": "2026-12-17T21:16:18+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government",
+            "healthcare",
+            "manufacturing_industrial"
+          ],
           "products": []
         }
       ]
@@ -245093,6 +246599,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-15T15:00:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": []
+        },
+        {
+          "ts": "2026-12-17T11:53:15+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "Lazarus": [
@@ -261755,6 +263282,18 @@
             "Apple iOS/macOS",
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-15T15:00:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Apple iOS/macOS",
+            "Palo Alto Networks"
+          ]
         }
       ],
       "Palo Alto Networks": [
@@ -270260,6 +271799,27 @@
         },
         {
           "ts": "2026-12-15T22:45:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-15T15:00:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Apple iOS/macOS",
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-14T04:45:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -290168,6 +291728,54 @@
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-14T19:16:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "Kubernetes",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-16T15:20:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-17T15:38:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services",
+            "government",
+            "legal_professional"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-17T20:10:00+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude"
+          ]
         }
       ],
       "Microsoft Windows": [
@@ -293675,6 +295283,32 @@
           ],
           "products": [
             "Microsoft SharePoint",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-17T11:53:15+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government",
+            "manufacturing_industrial"
+          ],
+          "products": [
             "Microsoft Windows"
           ]
         },
@@ -303913,6 +305547,44 @@
           "industries": [],
           "products": [
             "Cisco"
+          ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-16T17:31:30+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Cisco"
+          ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
           ]
         },
         {
@@ -336959,6 +338631,25 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:09:22+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-16T15:30:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub",
+            "Kubernetes"
+          ]
         }
       ],
       "OpenAI/ChatGPT": [
@@ -360756,6 +362447,45 @@
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-14T19:16:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "Kubernetes",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-16T15:20:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-17T15:38:00+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "financial_services",
+            "government",
+            "legal_professional"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "npm": [
@@ -372508,6 +374238,17 @@
           "products": [
             "Drupal"
           ]
+        },
+        {
+          "ts": "2026-12-17T11:48:34+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Drupal"
+          ]
         }
       ],
       "Microsoft SharePoint": [
@@ -377770,6 +379511,17 @@
           ],
           "products": [
             "Citrix",
+            "Microsoft SharePoint"
+          ]
+        },
+        {
+          "ts": "2026-12-11T16:27:18+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "critical_infrastructure"
+          ],
+          "products": [
             "Microsoft SharePoint"
           ]
         },
@@ -388639,6 +390391,40 @@
           "products": [
             "Microsoft Defender"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-14T18:45:07+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "manufacturing_industrial"
+          ],
+          "products": [
+            "Microsoft Defender"
+          ]
+        },
+        {
+          "ts": "2026-12-12T03:20:24+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender"
+          ]
         }
       ],
       "Docker": [
@@ -391576,6 +393362,16 @@
             "critical_infrastructure",
             "manufacturing_industrial"
           ],
+          "products": [
+            "Docker",
+            "Linux kernel"
+          ]
+        },
+        {
+          "ts": "2026-12-17T21:07:16+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
           "products": [
             "Docker",
             "Linux kernel"
@@ -395600,6 +397396,31 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": [
+            "Kubernetes"
+          ]
+        },
+        {
+          "ts": "2026-12-14T19:16:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "Kubernetes",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-16T15:30:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "GitHub",
             "Kubernetes"
           ]
         }
@@ -403729,6 +405550,16 @@
             "Docker",
             "Linux kernel"
           ]
+        },
+        {
+          "ts": "2026-12-17T21:07:16+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Docker",
+            "Linux kernel"
+          ]
         }
       ],
       "PyPI": [
@@ -406908,6 +408739,18 @@
           "tier": "tier_5_chatter",
           "industries": [
             "financial_services",
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
             "legal_professional"
           ],
           "products": [
@@ -416598,6 +418441,52 @@
           "products": [
             "AWS"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:15:40+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "AWS",
+            "Cisco",
+            "Microsoft Defender",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-16T17:35:04+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
+        },
+        {
+          "ts": "2026-12-17T22:42:06+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "legal_professional"
+          ],
+          "products": [
+            "AWS",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-12T17:00:00+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "AWS"
+          ]
         }
       ],
       "Azure": [
@@ -422907,6 +424796,15 @@
           "products": [
             "Azure"
           ]
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Azure"
+          ]
         }
       ],
       "Google/Gemini": [
@@ -428626,6 +430524,21 @@
           "products": [
             "Anthropic/Claude",
             "GitHub",
+            "Google/Gemini",
+            "Kubernetes",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-14T19:16:38+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [
+            "critical_infrastructure",
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
             "Google/Gemini",
             "Kubernetes",
             "OpenAI/ChatGPT"
@@ -446191,6 +448104,17 @@
           "products": [
             "VMware"
           ]
+        },
+        {
+          "ts": "2026-12-15T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "VMware"
+          ]
         }
       ],
       "ScreenConnect": [
@@ -462846,6 +464770,15 @@
           "products": [
             "GitLab"
           ]
+        },
+        {
+          "ts": "2026-12-15T16:09:22+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": [
+            "GitLab"
+          ]
         }
       ],
       "Fortinet": [
@@ -468627,6 +470560,30 @@
             "F5 BIG-IP",
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-17T05:16:22+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Fortinet"
+          ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
         }
       ],
       "Microsoft Entra": [
@@ -469941,6 +471898,15 @@
           "industries": [],
           "products": [
             "Azure",
+            "Microsoft Entra"
+          ]
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
             "Microsoft Entra"
           ]
         }
@@ -472608,6 +474574,15 @@
           "products": [
             "Azure",
             "Drupal",
+            "SonicWall"
+          ]
+        },
+        {
+          "ts": "2026-12-17T15:38:39+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": [
             "SonicWall"
           ]
         },
@@ -482793,6 +484768,15 @@
           "products": [
             "Citrix"
           ]
+        },
+        {
+          "ts": "2026-12-11T17:10:03+00:00",
+          "cohort": "cloud_identity_infrastructure",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Citrix"
+          ]
         }
       ],
       "Snowflake": [
@@ -486132,6 +488116,19 @@
             "F5 BIG-IP",
             "Fortinet"
           ]
+        },
+        {
+          "ts": "2026-12-16T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Cisco",
+            "F5 BIG-IP",
+            "Fortinet"
+          ]
         }
       ],
       "Google Workspace": [
@@ -489229,6 +491226,15 @@
             "Anthropic/Claude",
             "Microsoft/Copilot",
             "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-17T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft/Copilot"
           ]
         }
       ]
@@ -520680,6 +522686,7 @@
       "2026-12-15T12:00:00+00:00",
       "2026-12-16T14:41:48+00:00",
       "2026-12-15T12:00:00+00:00",
+      "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00"
     ],
     "actor_attribution:MuddyWater|affected_products:Android": [
@@ -523774,6 +525781,8 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-17T11:53:15+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-17T11:53:15+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-17T11:53:15+00:00"
     ],
     "cve_ids:CVE-2026-142748|affected_products:Microsoft SharePoint": [
@@ -523785,6 +525794,7 @@
       "2026-12-09T10:44:57+00:00",
       "2026-12-09T19:46:27+00:00",
       "2026-12-09T22:30:29+00:00",
+      "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
@@ -524361,6 +526371,7 @@
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00"
     ],
     "cve_ids:CVE-2026-12744|affected_products:Ivanti": [
@@ -524398,6 +526409,8 @@
       "2026-12-11T16:27:18+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T16:27:18+00:00",
+      "2026-12-11T17:15:40+00:00",
+      "2026-12-17T11:53:15+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-17T11:53:15+00:00",
       "2026-12-11T17:15:40+00:00",
@@ -524574,6 +526587,7 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-142748|affected_products:F5 BIG-IP": [
@@ -524725,6 +526739,7 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-145705|affected_products:F5 BIG-IP": [
@@ -524756,6 +526771,7 @@
     ],
     "cve_ids:CVE-2026-145705|affected_products:Microsoft SharePoint": [
       "2026-12-09T22:30:29+00:00",
+      "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
       "2026-12-11T16:27:18+00:00",
@@ -525021,6 +527037,7 @@
       "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00",
+      "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00"
     ],
     "cve_ids:CVE-2026-0343|affected_products:Palo Alto Networks": [
@@ -525033,6 +527050,7 @@
       "2026-12-11T23:45:00+00:00",
       "2026-12-11T23:45:00+00:00",
       "2026-12-11T23:45:00+00:00",
+      "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00",
       "2026-12-14T04:45:00+00:00",
@@ -525310,6 +527328,7 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-105519|affected_products:F5 BIG-IP": [
@@ -525338,6 +527357,8 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
+      "2026-12-17T11:53:15+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-17T11:53:15+00:00",
       "2026-12-11T17:15:40+00:00",
@@ -525666,6 +527687,7 @@
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
+      "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00"
     ],
     "cve_ids:CVE-2026-141123|affected_products:Citrix": [
@@ -525705,10 +527727,14 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-12T03:20:24+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-12T03:20:24+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-12T03:20:24+00:00"
     ],
     "cve_ids:CVE-2026-142748|affected_products:Microsoft Defender": [
       "2026-12-10T20:18:19+00:00",
+      "2026-12-11T17:15:40+00:00",
+      "2026-12-12T03:20:24+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-12T03:20:24+00:00",
       "2026-12-11T17:15:40+00:00",
@@ -525828,6 +527854,7 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-136858|affected_products:AWS": [
@@ -525840,6 +527867,7 @@
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-142748|affected_products:AWS": [
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
@@ -525865,9 +527893,11 @@
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00"
     ],
     "cve_ids:CVE-2026-145705|affected_products:Microsoft Defender": [
+      "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
       "2026-12-11T17:15:40+00:00",
@@ -525902,9 +527932,11 @@
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
+      "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00"
     ],
     "cve_ids:CVE-2026-141111|affected_products:Citrix": [
+      "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
@@ -525930,9 +527962,11 @@
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
+      "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00"
     ],
     "cve_ids:CVE-2026-141113|affected_products:Citrix": [
+      "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
       "2026-12-11T17:10:03+00:00",
@@ -525992,7 +528026,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-149916|affected_products:Azure": [
       "2026-12-11T21:56:26+00:00",
@@ -526019,7 +528054,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150127|affected_products:Azure": [
       "2026-12-11T21:56:26+00:00",
@@ -526046,9 +528082,11 @@
       "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00",
+      "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00"
     ],
     "cve_ids:CVE-2026-137827|affected_products:GitHub": [
+      "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00",
       "2026-12-11T17:09:22+00:00",
@@ -526153,9 +528191,11 @@
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
+      "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00"
     ],
     "cve_ids:CVE-2026-140097|affected_products:Google/Gemini": [
+      "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
@@ -526173,9 +528213,11 @@
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
+      "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00"
     ],
     "cve_ids:CVE-2026-140097|affected_products:OpenAI/ChatGPT": [
+      "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
       "2026-12-14T19:16:38+00:00",
@@ -526208,7 +528250,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150126|affected_products:Azure": [
       "2026-12-14T17:54:16+00:00",
@@ -526229,7 +528272,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150272|affected_products:Azure": [
       "2026-12-14T17:54:16+00:00",
@@ -526250,7 +528294,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150290|affected_products:Azure": [
       "2026-12-14T17:54:16+00:00",
@@ -526271,7 +528316,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150291|affected_products:Azure": [
       "2026-12-14T17:54:16+00:00",
@@ -526292,13 +528338,15 @@
       "2026-12-16T15:30:00+00:00",
       "2026-12-16T15:30:00+00:00",
       "2026-12-16T15:30:00+00:00",
+      "2026-12-16T15:30:00+00:00",
       "2026-12-16T15:30:00+00:00"
     ],
     "cve_ids:CVE-2026-140097|affected_products:GitHub": [
       "2026-12-14T19:16:38+00:00"
     ],
     "cve_ids:CVE-2026-126533|affected_products:GitHub": [
-      "2026-12-15T16:15:45+00:00"
+      "2026-12-15T16:15:45+00:00",
+      "2026-12-16T15:30:00+00:00"
     ],
     "cve_ids:CVE-2026-126533|affected_products:Microsoft 365": [
       "2026-12-15T16:15:45+00:00"
@@ -526349,6 +528397,7 @@
       "2026-12-10T18:44:25+00:00",
       "2026-12-10T18:44:25+00:00",
       "2026-12-17T05:16:22+00:00",
+      "2026-12-17T05:16:22+00:00",
       "2026-12-17T05:16:22+00:00"
     ],
     "cve_ids:CVE-2026-142383|affected_products:GitHub": [
@@ -526393,7 +528442,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151562|affected_products:Azure": [
       "2026-12-15T21:24:53+00:00",
@@ -526410,7 +528460,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151629|affected_products:Azure": [
       "2026-12-15T21:24:53+00:00",
@@ -526427,7 +528478,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151630|affected_products:Azure": [
       "2026-12-15T21:24:53+00:00",
@@ -526444,7 +528496,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152803|affected_products:Azure": [
       "2026-12-15T21:24:53+00:00",
@@ -526461,7 +528514,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152804|affected_products:Azure": [
       "2026-12-15T21:24:53+00:00",
@@ -526474,6 +528528,7 @@
     ],
     "cve_ids:CVE-2026-142119|affected_products:VMware": [
       "2026-12-16T06:54:57+00:00",
+      "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00",
@@ -526492,9 +528547,11 @@
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T19:04:36+00:00",
       "2026-12-16T19:44:26+00:00",
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00"
     ],
     "cve_ids:CVE-2026-131525|affected_products:Cisco": [
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
@@ -526506,6 +528563,7 @@
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00"
     ],
     "cve_ids:CVE-2026-131527|affected_products:Cisco": [
@@ -526513,9 +528571,11 @@
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00"
     ],
     "cve_ids:CVE-2026-131529|affected_products:Cisco": [
+      "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
       "2026-12-16T17:31:30+00:00",
@@ -526549,7 +528609,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150126|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526560,7 +528621,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150127|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526571,7 +528633,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150272|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526582,7 +528645,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150290|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526593,7 +528657,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-150291|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526604,7 +528669,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151562|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526615,7 +528681,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151629|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526626,7 +528693,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151630|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526637,7 +528705,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152803|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526648,7 +528717,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152804|affected_products:Microsoft 365": [
       "2026-12-15T21:24:53+00:00",
@@ -526659,9 +528729,11 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151084|affected_products:GitLab": [
+      "2026-12-15T16:09:22+00:00",
       "2026-12-15T16:09:22+00:00",
       "2026-12-15T16:09:22+00:00",
       "2026-12-15T16:09:22+00:00",
@@ -526681,12 +528753,14 @@
     "cve_ids:CVE-2026-145930|affected_products:Docker": [
       "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00",
-      "2026-12-15T12:00:00+00:00"
+      "2026-12-15T12:00:00+00:00",
+      "2026-12-17T21:07:16+00:00"
     ],
     "cve_ids:CVE-2026-145930|affected_products:Linux kernel": [
       "2026-12-15T12:00:00+00:00",
       "2026-12-15T12:00:00+00:00",
-      "2026-12-15T12:00:00+00:00"
+      "2026-12-15T12:00:00+00:00",
+      "2026-12-17T21:07:16+00:00"
     ],
     "cve_ids:CVE-2026-98432|affected_products:Docker": [
       "2026-12-15T12:00:00+00:00",
@@ -526702,7 +528776,8 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-149930|affected_products:Azure": [
       "2026-12-16T19:17:15+00:00"
@@ -526714,13 +528789,15 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151802|affected_products:AWS": [
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-151802|affected_products:Azure": [
       "2026-12-16T19:17:15+00:00"
@@ -526732,13 +528809,15 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152905|affected_products:AWS": [
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2026-152905|affected_products:Azure": [
       "2026-12-16T19:17:15+00:00"
@@ -526750,9 +528829,11 @@
       "2026-12-16T19:17:15+00:00",
       "2026-12-16T23:36:10+00:00",
       "2026-12-11T21:56:26+00:00",
-      "2026-12-11T21:56:26+00:00"
+      "2026-12-11T21:56:26+00:00",
+      "2026-12-17T22:42:06+00:00"
     ],
     "cve_ids:CVE-2022-0342|affected_products:Cisco": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526762,9 +528843,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2022-0342|affected_products:Fortinet": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526774,9 +528857,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2022-26771|affected_products:F5 BIG-IP": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526786,9 +528871,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2022-32793|affected_products:Cisco": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526798,9 +528885,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2022-32793|affected_products:Fortinet": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526810,9 +528899,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2023-45648|affected_products:F5 BIG-IP": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526822,9 +528913,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2024-3157|affected_products:Cisco": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526834,9 +528927,11 @@
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00"
     ],
     "cve_ids:CVE-2024-3157|affected_products:Fortinet": [
+      "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
       "2026-12-16T12:00:00+00:00",
@@ -526845,6 +528940,7 @@
     "cve_ids:CVE-2026-154269|affected_products:Drupal": [
       "2026-12-17T07:14:15+00:00",
       "2026-12-17T11:48:34+00:00",
+      "2026-12-17T11:48:34+00:00",
       "2026-12-17T11:48:34+00:00"
     ],
     "cve_ids:CVE-2026-154272|affected_products:Drupal": [
@@ -526852,21 +528948,26 @@
     ],
     "cve_ids:CVE-2026-131524|affected_products:Fortinet": [
       "2026-12-17T05:16:22+00:00",
+      "2026-12-17T05:16:22+00:00",
       "2026-12-17T05:16:22+00:00"
     ],
     "cve_ids:CVE-2026-105519|actor_attribution:Akira": [
+      "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00"
     ],
     "cve_ids:CVE-2026-142748|actor_attribution:Akira": [
       "2026-12-17T11:53:15+00:00",
+      "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00"
     ],
     "cve_ids:CVE-2026-145705|actor_attribution:Akira": [
       "2026-12-17T11:53:15+00:00",
+      "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00"
     ],
     "actor_attribution:Akira|affected_products:Microsoft Windows": [
+      "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00",
       "2026-12-17T11:53:15+00:00"
     ],
@@ -526884,6 +528985,90 @@
     ],
     "cve_ids:CVE-2026-149560|affected_products:VMware": [
       "2026-12-17T19:22:43+00:00"
+    ],
+    "cve_ids:CVE-2026-127506|affected_products:AWS": [
+      "2026-12-16T17:35:04+00:00"
+    ],
+    "cve_ids:CVE-2026-127507|affected_products:AWS": [
+      "2026-12-16T17:35:04+00:00"
+    ],
+    "cve_ids:CVE-2026-127508|affected_products:AWS": [
+      "2026-12-16T17:35:04+00:00"
+    ],
+    "cve_ids:CVE-2026-133146|affected_products:Drupal": [
+      "2026-12-17T11:48:34+00:00"
+    ],
+    "cve_ids:CVE-2026-151754|affected_products:Drupal": [
+      "2026-12-17T11:48:34+00:00"
+    ],
+    "cve_ids:CVE-2026-149929|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-149929|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-150292|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-150292|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-150370|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-150370|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-151627|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-151627|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-151628|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-151628|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-152764|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-152764|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-154223|affected_products:AWS": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-154223|affected_products:PyPI": [
+      "2026-12-17T22:42:06+00:00"
+    ],
+    "cve_ids:CVE-2026-89788|affected_products:Docker": [
+      "2026-12-17T21:07:16+00:00"
+    ],
+    "cve_ids:CVE-2026-89788|affected_products:Linux kernel": [
+      "2026-12-17T21:07:16+00:00"
+    ],
+    "cve_ids:CVE-2026-143945|affected_products:Anthropic/Claude": [
+      "2026-12-17T20:10:00+00:00"
+    ],
+    "cve_ids:CVE-2026-109489|affected_products:Microsoft Entra": [
+      "2026-12-17T16:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-124115|affected_products:Microsoft/Copilot": [
+      "2026-12-17T16:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-124132|affected_products:Microsoft/Copilot": [
+      "2026-12-17T16:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-125457|affected_products:Microsoft/Copilot": [
+      "2026-12-17T16:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-116716|affected_products:Azure": [
+      "2026-12-17T16:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-136560|affected_products:Azure": [
+      "2026-12-17T16:00:00+00:00"
     ]
   }
 }

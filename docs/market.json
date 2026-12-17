@@ -1,58 +1,68 @@
 {
- "generated_at": "2026-12-17T19:48:49.335587+00:00",
+ "generated_at": "2026-12-17T23:41:25.851056+00:00",
  "lookback_days": 30,
  "momentum_days": 7,
  "kpis": {
   "this_week": {
-   "stories": 211,
-   "deals": 21,
+   "stories": 217,
+   "deals": 22,
    "deal_value_musd": 10060.0,
    "rounds": 24,
    "funding_musd": 2534.4,
    "earnings": 2,
-   "launches": 100,
+   "launches": 104,
    "layoffs": 6,
    "ipos": 4,
    "incidents": 0
   },
   "prior_week": {
-   "stories": 256,
+   "stories": 254,
    "deals": 14,
    "deal_value_musd": 28300.0,
-   "rounds": 36,
+   "rounds": 37,
    "funding_musd": 9491.4,
    "earnings": 12,
-   "launches": 103,
+   "launches": 101,
    "layoffs": 7,
    "ipos": 16,
    "incidents": 2
   },
   "window": {
-   "stories": 747,
-   "deals": 49,
-   "deal_value_musd": 95662.0,
-   "rounds": 106,
+   "stories": 758,
+   "deals": 50,
+   "deal_value_musd": 100162.0,
+   "rounds": 107,
    "funding_musd": 16478.3,
    "earnings": 27,
-   "launches": 319,
+   "launches": 324,
    "layoffs": 23,
    "ipos": 24,
    "incidents": 2
   }
  },
  "number": {
-  "value": "$95.7B",
+  "value": "$100.2B",
   "label": "disclosed security M&A value, last 30 days",
-  "context": "across 49 deals the desk tracked"
+  "context": "across 50 deals the desk tracked"
  },
  "brief": [
   {
-   "stat": "9",
+   "stat": "8",
    "stat_label": "CISA KEV additions this week in tracked companies' products",
-   "headline": "CISA urgency: Veeam (2), Microsoft (2), Cisco (1)",
-   "body": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524), federal deadline Dec 19; Google Chromium (CVE-2024-3157), federal deadline Dec 30; Fortinet FortiWeb (CVE-2026-142383), federal deadline Dec 19; Veeam Service Provider Console (CVE-2026-58072), federal deadline Dec 19.",
+   "headline": "CISA urgency: Microsoft (2), Ping Identity (1), Cisco (1)",
+   "body": "Ping Identity PingAM (CVE-2026-133146), federal deadline Dec 20; Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524), federal deadline Dec 19; Google Chromium (CVE-2024-3157), federal deadline Dec 30; Microsoft Windows (CVE-2026-145705), federal deadline Dec 19.",
    "so_what": "A confirmed-exploited flaw with a federal deadline is customer-facing pressure on that vendor this week.",
    "refs": [
+    {
+     "title": "Ping Identity PingAM: CVE-2026-133146 added to CISA KEV Dec 17, federal deadline Dec 20",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+     "source": "CISA KEV",
+     "date": null,
+     "why": [
+      "CISA urgency"
+     ],
+     "outlets": 1
+    },
     {
      "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: CVE-2026-131524 added to CISA KEV Dec 16, federal deadline Dec 19",
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
@@ -74,26 +84,6 @@
      "outlets": 1
     },
     {
-     "title": "Fortinet FortiWeb: CVE-2026-142383 added to CISA KEV Dec 16, federal deadline Dec 19",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-     "source": "CISA KEV",
-     "date": null,
-     "why": [
-      "CISA urgency"
-     ],
-     "outlets": 1
-    },
-    {
-     "title": "Veeam Service Provider Console: CVE-2026-58072 added to CISA KEV Dec 16, federal deadline Dec 19",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-     "source": "CISA KEV",
-     "date": null,
-     "why": [
-      "CISA urgency"
-     ],
-     "outlets": 1
-    },
-    {
      "title": "Microsoft Windows: CVE-2026-145705 added to CISA KEV Dec 16, federal deadline Dec 19",
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
      "source": "CISA KEV",
@@ -104,8 +94,18 @@
      "outlets": 1
     },
     {
-     "title": "Veeam Service Provider Console: CVE-2026-58073 added to CISA KEV Dec 16, federal deadline Dec 19",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+     "title": "Fortinet FortiWeb: CVE-2026-142383 added to CISA KEV Dec 16, federal deadline Dec 19",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+     "source": "CISA KEV",
+     "date": null,
+     "why": [
+      "CISA urgency"
+     ],
+     "outlets": 1
+    },
+    {
+     "title": "Broadcom VMware vCenter Server: CVE-2026-123903 added to CISA KEV Dec 15, federal deadline Dec 18",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
      "source": "CISA KEV",
      "date": null,
      "why": [
@@ -116,38 +116,38 @@
    ]
   },
   {
-   "stat": "21",
+   "stat": "22",
    "stat_label": "M&A deals this week",
    "headline": "Consolidation keeps rolling",
-   "body": "21 security acquisitions this week vs 14 the week before (+50%).",
+   "body": "22 security acquisitions this week vs 14 the week before (+57%).",
    "so_what": "Platformization is the market's dominant story: vendors are buying adjacent categories to own the whole contract."
   },
   {
-   "stat": "$95.7B",
+   "stat": "$100.2B",
    "stat_label": "disclosed M&A, 30 days",
    "headline": "Disclosed deal value",
-   "body": "16 deals disclosed a price; the largest was $44B.",
+   "body": "17 deals disclosed a price; the largest was $44B.",
    "so_what": "Mega-deals reset the valuation anchor for every private company in the category."
   },
   {
-   "stat": "69%",
+   "stat": "68%",
    "stat_label": "of funding rounds are AI-related",
    "headline": "AI is where the venture money is going",
-   "body": "73 of 106 rounds in the last 30 days mention AI or agents; $16.5B raised in total.",
+   "body": "73 of 107 rounds in the last 30 days mention AI or agents; $16.5B raised in total.",
    "so_what": "Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
   },
   {
-   "stat": "12/89",
+   "stat": "12/91",
    "stat_label": "prints beat or raised",
    "headline": "Strong numbers, mixed reactions",
-   "body": "12 of 89 earnings stories show a beat or a raise; 8 saw shares fall anyway.",
+   "body": "12 of 91 earnings stories show a beat or a raise; 9 saw shares fall anyway.",
    "so_what": "When good numbers sell off, the market is debating valuation, not demand."
   },
   {
-   "stat": "35",
+   "stat": "40",
    "stat_label": "threat stories naming Microsoft",
    "headline": "Headline risk: Microsoft (MSFT)",
-   "body": "35 threat-intel stories this week name Microsoft products, 3 flagged actively exploited or zero-day.",
+   "body": "40 threat-intel stories this week name Microsoft products, 3 flagged actively exploited or zero-day.",
    "so_what": "Security incidents at a public vendor are a stock story when customers have to patch in a hurry."
   }
  ],
@@ -158,6 +158,55 @@
    {
     "slot": "A1 \u00b7 LEAD",
     "seconds": 90,
+    "story_id": "81811e3de7",
+    "type": "M&A",
+    "material": [],
+    "chyron": "PALO ALTO NETWORKS TO BUY CLUTCH FOR $500M",
+    "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+    "on_screen": [
+     {
+      "label": "Deal value",
+      "value": "$500M"
+     },
+     {
+      "label": "PANW 5-day",
+      "value": "+5.4%"
+     }
+    ],
+    "talking_points": [
+     "At $500M, it ranks #11 of 17 disclosed deals in the last 30 days.",
+     "It is Palo Alto Networks's 7th acquisition the desk has tracked in that window.",
+     "PANW is up 49.6% over the past month.",
+     "Network security is the largest addressable segment, and the zero-trust edge is where platforms are colliding."
+    ],
+    "questions": [
+     "What does the buyer get that it could not build?",
+     "How much customer overlap is there, and what is the cross-sell math?"
+    ],
+    "sources": [
+     {
+      "source": "PR Newswire",
+      "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
+      "published": "2026-12-17T14:00:00+00:00"
+     },
+     {
+      "source": "CTech",
+      "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
+      "published": "2026-12-17T14:37:00+00:00"
+     },
+     {
+      "source": "Quantisnow",
+      "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXJZdWZ2WjRaZUZYek9TeTI0Ukl1STR5N0dCb2VfM1l1RlFPVGdEaE9JTHdGWXFWSGhEUFE2OW5oeUlrWWxodnZTVkFXZEtYcGFiR2VHc1Joc3BNNTl0WTQ1NjlyVWxWOVhxT01xbHVKXzdCREk4Z3gzNjE1QUFtVDlWZl9lS29oenhQMlVzbkZPWjF1ZjZscTNpOEpEc2RLb2ZBSWdSQQ?oc=5",
+      "published": "2026-12-17T20:56:14+00:00"
+     }
+    ]
+   },
+   {
+    "slot": "A2",
+    "seconds": 60,
     "story_id": "15cae84aee",
     "type": "Funding",
     "material": [],
@@ -205,49 +254,6 @@
       "title": "Cyera hits $20 billion valuation as investors bet on AI security",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYkFwSnBuOEpSNU1kVzN6MmxzNHNLNWNNQmViTndPSTduN1B2aHhVQlNfbUNLQlpQTkxsWmtYWktPSF9LT0R1Y2UxVHVXQzVSSnpqRUVLZ0g0dFBLN25WZi1jUnBTTlhwODRfUnpNakpvbDFtd25tUm5DTVJ2VlVrUUJOaTJqYmdOVklYSGJiYUJrcnZGM3FGSHppMTNLMEdMTDZMWFdiQ29ZMFlDUnpfMWpWTVRGeGZHMXkxbEI0RVlWSXVXc1N1WjZtVFU2QQ?oc=5",
       "published": "2026-12-16T12:15:19+00:00"
-     }
-    ]
-   },
-   {
-    "slot": "A2",
-    "seconds": 60,
-    "story_id": "81811e3de7",
-    "type": "M&A",
-    "material": [],
-    "chyron": "PALO ALTO NETWORKS TO BUY CLUTCH FOR $500M",
-    "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-    "on_screen": [
-     {
-      "label": "Deal value",
-      "value": "$500M"
-     },
-     {
-      "label": "PANW 5-day",
-      "value": "+5.4%"
-     }
-    ],
-    "talking_points": [
-     "At $500M, it ranks #10 of 16 disclosed deals in the last 30 days.",
-     "It is Palo Alto Networks's 6th acquisition the desk has tracked in that window.",
-     "PANW is up 49.6% over the past month.",
-     "Network security is the largest addressable segment, and the zero-trust edge is where platforms are colliding."
-    ],
-    "questions": [
-     "What does the buyer get that it could not build?",
-     "How much customer overlap is there, and what is the cross-sell math?"
-    ],
-    "sources": [
-     {
-      "source": "PR Newswire",
-      "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
-      "published": "2026-12-17T14:00:00+00:00"
-     },
-     {
-      "source": "CTech",
-      "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
-      "published": "2026-12-17T14:37:00+00:00"
      }
     ]
    },
@@ -361,10 +367,10 @@
     "seconds": 20,
     "type": "Theme",
     "chyron": "AI & AGENT SECURITY",
-    "headline": "Theme to watch: AI & agent security \u2014 108 stories this week, 127 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now.",
+    "headline": "Theme to watch: AI & agent security \u2014 112 stories this week, 124 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now.",
     "on_screen": [],
     "talking_points": [
-     "Theme to watch: AI & agent security \u2014 108 stories this week, 127 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
+     "Theme to watch: AI & agent security \u2014 112 stories this week, 124 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
     ],
     "questions": [],
     "sources": []
@@ -375,31 +381,31 @@
   {
    "key": "ai",
    "label": "AI & agent security",
-   "this_week": 108,
-   "prior_week": 127,
-   "window": 372,
-   "delta": -19,
+   "this_week": 112,
+   "prior_week": 124,
+   "window": 378,
+   "delta": -12,
    "money_musd": 123091.4,
    "framing": "Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
   },
   {
    "key": "platform",
    "label": "Platform consolidation",
-   "this_week": 54,
-   "prior_week": 38,
-   "window": 163,
-   "delta": 16,
-   "money_musd": 94329.4,
+   "this_week": 58,
+   "prior_week": 35,
+   "window": 168,
+   "delta": 23,
+   "money_musd": 98829.4,
    "framing": "Platformization is the market's dominant story: vendors are buying adjacent categories to own the whole contract."
   },
   {
    "key": "network",
    "label": "Network, SASE & zero trust",
-   "this_week": 11,
-   "prior_week": 30,
-   "window": 83,
-   "delta": -19,
-   "money_musd": 94078.4,
+   "this_week": 12,
+   "prior_week": 29,
+   "window": 85,
+   "delta": -17,
+   "money_musd": 98578.4,
    "framing": "Network security is the largest addressable segment, and the zero-trust edge is where platforms are colliding."
   },
   {
@@ -407,7 +413,7 @@
    "label": "Post-quantum",
    "this_week": 10,
    "prior_week": 18,
-   "window": 43,
+   "window": 42,
    "delta": -8,
    "money_musd": 72.5,
    "framing": "Post-quantum migration is moving from research to procurement deadlines."
@@ -436,9 +442,9 @@
    "key": "data",
    "label": "Data security",
    "this_week": 5,
-   "prior_week": 15,
+   "prior_week": 14,
    "window": 35,
-   "delta": -10,
+   "delta": -9,
    "money_musd": 1048.0,
    "framing": "Data security is being pulled into AI governance: you cannot control what an agent touches if you cannot see the data."
   },
@@ -466,9 +472,9 @@
    "key": "exposure",
    "label": "Exposure & vuln management",
    "this_week": 3,
-   "prior_week": 4,
-   "window": 14,
-   "delta": -1,
+   "prior_week": 5,
+   "window": 15,
+   "delta": -2,
    "money_musd": 250.0,
    "framing": "Exposure management is the budget that wins when boards ask 'are we patched?' after every headline breach."
   },
@@ -518,7 +524,7 @@
    "name": "Amazon",
    "ticker": "AMZN",
    "segment": "platform",
-   "stories": 33,
+   "stories": 35,
    "quote": {
     "date": "2026-12-17",
     "close": 259.3,
@@ -567,7 +573,7 @@
    "name": "Alphabet",
    "ticker": "GOOGL",
    "segment": "platform",
-   "stories": 29,
+   "stories": 31,
    "quote": {
     "date": "2026-12-17",
     "close": 280.07,
@@ -616,7 +622,7 @@
    "name": "OpenAI",
    "ticker": null,
    "segment": "ai",
-   "stories": 24,
+   "stories": 25,
    "quote": null
   },
   {
@@ -664,6 +670,55 @@
      422.28,
      422.29,
      439.65
+    ],
+    "source": "Yahoo"
+   }
+  },
+  {
+   "name": "Palo Alto Networks",
+   "ticker": "PANW",
+   "segment": "network",
+   "stories": 19,
+   "quote": {
+    "date": "2026-12-17",
+    "close": 462.84,
+    "d1": 1.66,
+    "d5": 5.4,
+    "m1": 49.65,
+    "y1": null,
+    "hi52": 471.11,
+    "lo52": 141.67,
+    "spark": [
+     314.67,
+     313.84,
+     330.89,
+     326.36,
+     334.47,
+     322.66,
+     322.24,
+     316.09,
+     309.29,
+     339.92,
+     361.73,
+     343.32,
+     353.43,
+     352.99,
+     356.14,
+     366.76,
+     403.96,
+     397.57,
+     404.58,
+     461.91,
+     466.61,
+     455.14,
+     471.11,
+     455.87,
+     439.12,
+     439.82,
+     430.13,
+     439.64,
+     455.27,
+     462.84
     ],
     "source": "Yahoo"
    }
@@ -718,59 +773,10 @@
    }
   },
   {
-   "name": "Palo Alto Networks",
-   "ticker": "PANW",
-   "segment": "network",
-   "stories": 18,
-   "quote": {
-    "date": "2026-12-17",
-    "close": 462.84,
-    "d1": 1.66,
-    "d5": 5.4,
-    "m1": 49.65,
-    "y1": null,
-    "hi52": 471.11,
-    "lo52": 141.67,
-    "spark": [
-     314.67,
-     313.84,
-     330.89,
-     326.36,
-     334.47,
-     322.66,
-     322.24,
-     316.09,
-     309.29,
-     339.92,
-     361.73,
-     343.32,
-     353.43,
-     352.99,
-     356.14,
-     366.76,
-     403.96,
-     397.57,
-     404.58,
-     461.91,
-     466.61,
-     455.14,
-     471.11,
-     455.87,
-     439.12,
-     439.82,
-     430.13,
-     439.64,
-     455.27,
-     462.84
-    ],
-    "source": "Yahoo"
-   }
-  },
-  {
    "name": "Anthropic",
    "ticker": null,
    "segment": "ai",
-   "stories": 14,
+   "stories": 16,
    "quote": null
   },
   {
@@ -921,6 +927,55 @@
    }
   },
   {
+   "name": "Fortinet",
+   "ticker": "FTNT",
+   "segment": "network",
+   "stories": 8,
+   "quote": {
+    "date": "2026-12-17",
+    "close": 179.27,
+    "d1": 2.95,
+    "d5": 4.6,
+    "m1": 43.99,
+    "y1": null,
+    "hi52": 194.75,
+    "lo52": 75.23,
+    "spark": [
+     122.51,
+     118.84,
+     122.47,
+     123.57,
+     128.1,
+     129.54,
+     127.22,
+     123.27,
+     124.5,
+     131.81,
+     131.46,
+     124.56,
+     131.1,
+     132.5,
+     134.96,
+     139.48,
+     144.42,
+     145.5,
+     147.84,
+     164.58,
+     178.25,
+     168.39,
+     184.56,
+     175.81,
+     171.39,
+     173.11,
+     168.37,
+     171.6,
+     174.13,
+     179.27
+    ],
+    "source": "Yahoo"
+   }
+  },
+  {
    "name": "Cisco",
    "ticker": "CSCO",
    "segment": "network",
@@ -968,55 +1023,6 @@
     ],
     "source": "Yahoo"
    }
-  },
-  {
-   "name": "Fortinet",
-   "ticker": "FTNT",
-   "segment": "network",
-   "stories": 7,
-   "quote": {
-    "date": "2026-12-17",
-    "close": 179.27,
-    "d1": 2.95,
-    "d5": 4.6,
-    "m1": 43.99,
-    "y1": null,
-    "hi52": 194.75,
-    "lo52": 75.23,
-    "spark": [
-     122.51,
-     118.84,
-     122.47,
-     123.57,
-     128.1,
-     129.54,
-     127.22,
-     123.27,
-     124.5,
-     131.81,
-     131.46,
-     124.56,
-     131.1,
-     132.5,
-     134.96,
-     139.48,
-     144.42,
-     145.5,
-     147.84,
-     164.58,
-     178.25,
-     168.39,
-     184.56,
-     175.81,
-     171.39,
-     173.11,
-     168.37,
-     171.6,
-     174.13,
-     179.27
-    ],
-    "source": "Yahoo"
-   }
   }
  ],
  "deals": [
@@ -1051,7 +1057,7 @@
      "published": "2026-11-24T08:00:00+00:00"
     }
    ],
-   "score": 0.303
+   "score": 0.295
   },
   {
    "id": "fcb08024d4",
@@ -1134,7 +1140,7 @@
      "published": "2026-12-11T13:30:00+00:00"
     }
    ],
-   "score": 3.337
+   "score": 3.248
   },
   {
    "id": "01ca74603d",
@@ -1178,14 +1184,14 @@
      "published": "2026-12-11T06:41:34+00:00"
     }
    ],
-   "score": 5.359
+   "score": 5.216
   },
   {
    "id": "bc3e926678",
    "type": "funding",
    "type_label": "Funding",
    "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-   "summary": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts ET Enterprise AI",
+   "summary": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts TradingView",
    "primary": "Cloudflare",
    "acquirer": null,
    "target": null,
@@ -1258,7 +1264,7 @@
      "published": "2026-12-15T12:33:13+00:00"
     }
    ],
-   "score": 2.066
+   "score": 2.011
   },
   {
    "id": "16847acd0f",
@@ -1314,7 +1320,7 @@
      "published": "2026-11-24T08:00:00+00:00"
     }
    ],
-   "score": 0.211
+   "score": 0.205
   },
   {
    "id": "1622cdf9d8",
@@ -1356,7 +1362,45 @@
      "published": "2026-11-24T02:40:55+00:00"
     }
    ],
-   "score": 0.279
+   "score": 0.272
+  },
+  {
+   "id": "689a0d7838",
+   "type": "acquisition",
+   "type_label": "M&A",
+   "headline": "Palo Alto Networks to buy Yash Patil\u2019s Applied Compute for $4.5 billion",
+   "summary": "Palo Alto Networks to buy Yash Patil\u2019s Applied Compute for $4.5 billion Diya TV",
+   "primary": "Palo Alto Networks",
+   "acquirer": "Palo Alto Networks",
+   "target": "Yash Patil\u2019s Applied Compute",
+   "companies": [
+    "Palo Alto Networks"
+   ],
+   "tickers": [
+    "PANW"
+   ],
+   "amount_musd": 4500.0,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "network",
+    "platform"
+   ],
+   "first_seen": "2026-11-19T08:00:00+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Diya TV",
+     "title": "Palo Alto Networks to buy Yash Patil\u2019s Applied Compute for $4.5 billion",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFVYeGFtOFBfTVQ0Z2VQRnBiUUVobUItMm0wYnVRVG5wQldaWnFXcjRPbHRmT3dGVGNsb2NXVzN6bkJmdGZZTkhPQ2haQ0JISVpLMkFXTVhNMEIwend6aVc0Y1k2RVFucTEydS11NGY5ZVpkUDZmTjR6NXc4VGRNVEVTSE5UQzZ0M3BleUJXdUlHVzBaeURF?oc=5",
+     "published": "2026-11-19T08:00:00+00:00"
+    }
+   ],
+   "score": 0.123
   },
   {
    "id": "25cab1295c",
@@ -1367,7 +1411,9 @@
    "primary": "Salesforce in talks",
    "acquirer": "Salesforce",
    "target": "Noma",
-   "companies": [],
+   "companies": [
+    "Noma Security"
+   ],
    "tickers": [],
    "amount_musd": 1700.0,
    "valuation_musd": null,
@@ -1419,7 +1465,7 @@
      "published": "2026-12-10T10:50:48+00:00"
     }
    ],
-   "score": 4.42
+   "score": 4.302
   },
   {
    "id": "05513c97e2",
@@ -1456,7 +1502,7 @@
      "published": "2026-11-21T08:00:00+00:00"
     }
    ],
-   "score": 0.139
+   "score": 0.135
   },
   {
    "id": "15cae84aee",
@@ -1535,7 +1581,7 @@
      "published": "2026-12-16T13:31:34+00:00"
     }
    ],
-   "score": 12.826
+   "score": 12.486
   },
   {
    "id": "5e71f769db",
@@ -1602,7 +1648,7 @@
      "published": "2026-12-09T13:30:39+00:00"
     }
    ],
-   "score": 2.352
+   "score": 2.289
   },
   {
    "id": "589b5edea7",
@@ -1639,7 +1685,7 @@
      "published": "2026-12-06T23:00:00+00:00"
     }
    ],
-   "score": 1.992
+   "score": 1.939
   },
   {
    "id": "78097ba707",
@@ -1675,7 +1721,7 @@
      "published": "2026-11-19T08:00:00+00:00"
     }
    ],
-   "score": 0.081
+   "score": 0.079
   },
   {
    "id": "4eaa67487c",
@@ -1757,7 +1803,7 @@
      "published": "2026-12-04T08:00:00+00:00"
     }
    ],
-   "score": 0.977
+   "score": 0.951
   },
   {
    "id": "fa95445ff2",
@@ -1832,7 +1878,7 @@
      "published": "2026-12-07T11:34:00+00:00"
     }
    ],
-   "score": 2.795
+   "score": 2.72
   },
   {
    "id": "81811e3de7",
@@ -1863,7 +1909,7 @@
     "identity"
    ],
    "first_seen": "2026-12-17T14:00:00+00:00",
-   "source_count": 2,
+   "source_count": 3,
    "sources": [
     {
      "source": "PR Newswire",
@@ -1876,9 +1922,15 @@
      "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
      "published": "2026-12-17T14:37:00+00:00"
+    },
+    {
+     "source": "Quantisnow",
+     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXJZdWZ2WjRaZUZYek9TeTI0Ukl1STR5N0dCb2VfM1l1RlFPVGdEaE9JTHdGWXFWSGhEUFE2OW5oeUlrWWxodnZTVkFXZEtYcGFiR2VHc1Joc3BNNTl0WTQ1NjlyVWxWOVhxT01xbHVKXzdCREk4Z3gzNjE1QUFtVDlWZl9lS29oenhQMlVzbkZPWjF1ZjZscTNpOEpEc2RLb2ZBSWdSQQ?oc=5",
+     "published": "2026-12-17T20:56:14+00:00"
     }
    ],
-   "score": 12.716
+   "score": 13.126
   },
   {
    "id": "3467283f64",
@@ -1909,7 +1961,7 @@
      "published": "2026-12-16T08:54:55+00:00"
     }
    ],
-   "score": 8.585
+   "score": 8.357
   },
   {
    "id": "9e8dffc82f",
@@ -1942,7 +1994,7 @@
      "published": "2026-12-14T14:00:00+00:00"
     }
    ],
-   "score": 5.208
+   "score": 5.069
   },
   {
    "id": "65468ddb4b",
@@ -2023,7 +2075,7 @@
      "published": "2026-11-23T08:00:00+00:00"
     }
    ],
-   "score": 0.109
+   "score": 0.106
   },
   {
    "id": "594d6c3ac3",
@@ -2078,7 +2130,7 @@
      "published": "2026-12-02T08:00:00+00:00"
     }
    ],
-   "score": 0.897
+   "score": 0.873
   },
   {
    "id": "dafff1f590",
@@ -2111,7 +2163,7 @@
      "published": "2026-12-01T22:56:00+00:00"
     }
    ],
-   "score": 0.567
+   "score": 0.552
   },
   {
    "id": "dcd88cc2fd",
@@ -2149,7 +2201,7 @@
      "published": "2026-12-13T12:02:00+00:00"
     }
    ],
-   "score": 5.947
+   "score": 5.789
   },
   {
    "id": "e3a1682107",
@@ -2193,15 +2245,15 @@
      "published": "2026-12-03T06:21:53+00:00"
     },
     {
-     "source": "MLQ.ai",
-     "title": "Aikido Security raises $370M at $4B valuation to top Europe cyber",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbURQdUZZcDF2SjE1WGlDbHJaVkFaUl9SN0lILUJaSG5faE5CLUJYMHpmV01nSVVWRi05Vy0wcUQwN2x5cHJEWGRqdXg1Y2FJQmhuS2gzZjVESE5teUVoWDlsUGNZZTZpM0FVU2ZCZEt1VEhkQjg4ZlU4RnhWdS15cDZhLXVJYzBHTmlOdQ?oc=5",
-     "published": "2026-12-03T06:48:04+00:00"
-    },
-    {
      "source": "TechCrunch",
      "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdBcjRESlVfdURzRGtSbUx2UnAwSGZFVTdLeE5lWENtZlFpVUZJMlpzME5kb21tV3dhMVA2WVptcF9KYUs4UnJtdzcxMEVyMnVMWUdoQ0E2RXZJeHA4OG9kaFV1NFFqeTdXUGFwUUZySFNpeFRZZWk2dXdpMEJEWVUxWkcxM1hWeTZvV3lMdVhzaHpCY1pianY4ODZQVUYwck4tYmgyTFZ2NlhrajhPaXVsLXFyX01NYldNOWZFOHgxTXc?oc=5",
+     "published": "2026-12-03T08:00:00+00:00"
+    },
+    {
+     "source": "MLQ.ai",
+     "title": "Aikido Security raises $370M at $4B valuation to top Europe cyber",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbURQdUZZcDF2SjE1WGlDbHJaVkFaUl9SN0lILUJaSG5faE5CLUJYMHpmV01nSVVWRi05Vy0wcUQwN2x5cHJEWGRqdXg1Y2FJQmhuS2gzZjVESE5teUVoWDlsUGNZZTZpM0FVU2ZCZEt1VEhkQjg4ZlU4RnhWdS15cDZhLXVJYzBHTmlOdQ?oc=5",
      "published": "2026-12-03T08:00:00+00:00"
     },
     {
@@ -2241,7 +2293,7 @@
      "published": "2026-12-03T08:00:00+00:00"
     }
    ],
-   "score": 1.099
+   "score": 1.07
   },
   {
    "id": "67e80607bd",
@@ -2276,7 +2328,7 @@
      "published": "2026-12-10T14:28:35+00:00"
     }
    ],
-   "score": 2.484
+   "score": 2.418
   },
   {
    "id": "b833cfd1aa",
@@ -2351,7 +2403,7 @@
      "published": "2026-12-17T10:02:37+00:00"
     }
    ],
-   "score": 9.045
+   "score": 8.805
   },
   {
    "id": "30a1828fa4",
@@ -2387,7 +2439,7 @@
      "published": "2026-12-15T13:30:01+00:00"
     }
    ],
-   "score": 5.532
+   "score": 5.385
   },
   {
    "id": "5ce21b7c6b",
@@ -2426,7 +2478,7 @@
      "published": "2026-12-15T08:00:00+00:00"
     }
    ],
-   "score": 1.077
+   "score": 1.049
   },
   {
    "id": "5b311fe6ef",
@@ -2457,7 +2509,7 @@
      "published": "2026-12-02T20:37:48+00:00"
     }
    ],
-   "score": 0.666
+   "score": 0.648
   },
   {
    "id": "d075f2f8be",
@@ -2490,7 +2542,7 @@
      "published": "2026-12-15T21:06:12+00:00"
     }
    ],
-   "score": 7.495
+   "score": 7.296
   },
   {
    "id": "e3e4b5a24c",
@@ -2555,7 +2607,7 @@
      "published": "2026-12-16T14:01:08+00:00"
     }
    ],
-   "score": 9.133
+   "score": 8.891
   },
   {
    "id": "f3be2998ea",
@@ -2630,7 +2682,7 @@
      "published": "2026-12-07T14:26:42+00:00"
     }
    ],
-   "score": 1.183
+   "score": 1.152
   },
   {
    "id": "1d5379fcf1",
@@ -2661,7 +2713,7 @@
      "published": "2026-12-14T16:58:34+00:00"
     }
    ],
-   "score": 4.272
+   "score": 4.159
   },
   {
    "id": "39e86a190c",
@@ -2718,7 +2770,7 @@
      "published": "2026-12-13T11:15:53+00:00"
     }
    ],
-   "score": 3.183
+   "score": 3.098
   },
   {
    "id": "4405d29d26",
@@ -2762,7 +2814,7 @@
      "published": "2026-12-11T01:25:36+00:00"
     }
    ],
-   "score": 0.858
+   "score": 0.836
   },
   {
    "id": "e9ac2502a3",
@@ -2793,7 +2845,7 @@
      "published": "2026-12-02T14:09:02+00:00"
     }
    ],
-   "score": 0.563
+   "score": 0.548
   },
   {
    "id": "da55921b0c",
@@ -2873,7 +2925,7 @@
      "published": "2026-11-23T08:00:00+00:00"
     }
    ],
-   "score": 0.095
+   "score": 0.093
   },
   {
    "id": "7c09169d06",
@@ -2963,7 +3015,7 @@
      "published": "2026-12-10T10:00:00+00:00"
     }
    ],
-   "score": 2.504
+   "score": 2.437
   },
   {
    "id": "7b31862e8b",
@@ -2994,7 +3046,7 @@
      "published": "2026-12-17T06:56:00+00:00"
     }
    ],
-   "score": 8.164
+   "score": 7.947
   },
   {
    "id": "64be0aaa48",
@@ -3027,7 +3079,7 @@
      "published": "2026-12-03T06:35:58+00:00"
     }
    ],
-   "score": 0.613
+   "score": 0.597
   },
   {
    "id": "1fcb43ac16",
@@ -3103,40 +3155,7 @@
      "published": "2026-12-15T17:00:00+00:00"
     }
    ],
-   "score": 6.776
-  },
-  {
-   "id": "ddef5bb805",
-   "type": "funding",
-   "type_label": "Funding",
-   "headline": "AI Network-Security Startup Aurascape Raises $55M Series B Led by Seligman and Mayfield",
-   "summary": "AI Network-Security Startup Aurascape Raises $55M Series B Led by Seligman and Mayfield AI Weekly",
-   "primary": null,
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": 55.0,
-   "valuation_musd": null,
-   "round": "Series B",
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "ai"
-   ],
-   "first_seen": "2026-12-15T19:57:26+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "AI Weekly",
-     "title": "AI Network-Security Startup Aurascape Raises $55M Series B Led by Seligman and Mayfield",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX2VYMlZPakFWSTl5MFdabUN3MTNzMnowa3dRYVhFa2J6bnlTQlZ3SGJuQzdhMUhUak1kTlVQby1sdDd5MDhZTWh3anJiMWQ1eXJ5UEN2VVdPRl9nc1d5a1lIM1J6aWxwYUNoMlRLMXlRMG9zcTh5T3dpRHdJZ0Ezd2oyWExqeFNYWGVlaFVSWWRZdXhWWmVWZmQ4SUF2Y2o4ejdMSXdMdw?oc=5",
-     "published": "2026-12-15T19:57:26+00:00"
-    }
-   ],
-   "score": 4.91
+   "score": 6.596
   }
  ],
  "earnings": [
@@ -3175,7 +3194,7 @@
      "published": "2026-12-17T17:53:37+00:00"
     }
    ],
-   "score": 3.947
+   "score": 3.842
   },
   {
    "id": "2e1c37f2e3",
@@ -3212,7 +3231,7 @@
      "published": "2026-12-16T19:13:14+00:00"
     }
    ],
-   "score": 4.637
+   "score": 4.513
   },
   {
    "id": "e43ae0bae4",
@@ -3251,7 +3270,7 @@
      "published": "2026-12-16T11:02:34+00:00"
     }
    ],
-   "score": 1.991
+   "score": 1.938
   },
   {
    "id": "931bab34a1",
@@ -3286,7 +3305,7 @@
      "published": "2026-12-15T12:28:32+00:00"
     }
    ],
-   "score": 1.702
+   "score": 1.657
   },
   {
    "id": "e0c520a036",
@@ -3323,7 +3342,7 @@
      "published": "2026-12-15T08:39:54+00:00"
     }
    ],
-   "score": 2.176
+   "score": 2.119
   },
   {
    "id": "82fc128f88",
@@ -3354,7 +3373,7 @@
      "published": "2026-12-15T04:48:01+00:00"
     }
    ],
-   "score": 3.228
+   "score": 3.142
   },
   {
    "id": "16d774cff8",
@@ -3385,7 +3404,7 @@
      "published": "2026-12-15T00:07:26+00:00"
     }
    ],
-   "score": 1.562
+   "score": 1.521
   },
   {
    "id": "df9583e15a",
@@ -3420,7 +3439,7 @@
      "published": "2026-12-14T12:42:09+00:00"
     }
    ],
-   "score": 1.443
+   "score": 1.405
   },
   {
    "id": "1e9288ccba",
@@ -3465,7 +3484,7 @@
      "published": "2026-12-11T17:28:23+00:00"
     }
    ],
-   "score": 2.28
+   "score": 2.22
   },
   {
    "id": "1ca80c3043",
@@ -3514,7 +3533,7 @@
      "published": "2026-12-12T03:55:08+00:00"
     }
    ],
-   "score": 0.847
+   "score": 0.825
   },
   {
    "id": "5c0dc7bf4f",
@@ -3547,7 +3566,7 @@
      "published": "2026-12-10T17:25:47+00:00"
     }
    ],
-   "score": 0.957
+   "score": 0.932
   },
   {
    "id": "b3cd8e6dbd",
@@ -3582,7 +3601,7 @@
      "published": "2026-12-10T15:38:45+00:00"
     }
    ],
-   "score": 0.756
+   "score": 0.736
   },
   {
    "id": "27d6466142",
@@ -3619,7 +3638,7 @@
      "published": "2026-12-10T09:42:12+00:00"
     }
    ],
-   "score": 1.597
+   "score": 1.554
   },
   {
    "id": "3a6958eddc",
@@ -3662,7 +3681,7 @@
      "published": "2026-12-09T17:10:11+00:00"
     }
    ],
-   "score": 1.63
+   "score": 1.587
   },
   {
    "id": "dd50ee3e5a",
@@ -3700,7 +3719,7 @@
      "published": "2026-12-09T16:34:47+00:00"
     }
    ],
-   "score": 1.031
+   "score": 1.004
   },
   {
    "id": "2290c9f666",
@@ -3737,7 +3756,7 @@
      "published": "2026-12-09T15:30:12+00:00"
     }
    ],
-   "score": 1.407
+   "score": 1.37
   },
   {
    "id": "406d82f7a3",
@@ -3775,7 +3794,7 @@
      "published": "2026-12-09T14:56:00+00:00"
     }
    ],
-   "score": 0.971
+   "score": 0.946
   },
   {
    "id": "c4e3e408d6",
@@ -3806,7 +3825,7 @@
      "published": "2026-12-09T08:00:00+00:00"
     }
    ],
-   "score": 0.971
+   "score": 0.946
   },
   {
    "id": "39c427394d",
@@ -3837,7 +3856,7 @@
      "published": "2026-12-09T05:24:26+00:00"
     }
    ],
-   "score": 0.596
+   "score": 0.58
   },
   {
    "id": "011a03d694",
@@ -3868,31 +3887,31 @@
      "published": "2026-12-08T23:45:00+00:00"
     }
    ],
-   "score": 0.573
+   "score": 0.558
   }
  ],
  "headline_risk": [
   {
    "name": "Microsoft",
    "ticker": "MSFT",
-   "stories": 35,
+   "stories": 40,
    "urgent": 3,
    "examples": [
     {
-     "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
-     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+     "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
      "source": "Microsoft Security Update Guide",
      "urgent": false
     },
     {
-     "title": "CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability",
-     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+     "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
      "source": "Microsoft Security Update Guide",
      "urgent": false
     },
     {
-     "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
-     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+     "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
      "source": "Microsoft Security Update Guide",
      "urgent": false
     }
@@ -3944,9 +3963,15 @@
   {
    "name": "Cisco",
    "ticker": "CSCO",
-   "stories": 16,
+   "stories": 15,
    "urgent": 2,
    "examples": [
+    {
+     "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+     "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+     "source": "Cisco PSIRT",
+     "urgent": false
+    },
     {
      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
@@ -3957,12 +3982,6 @@
      "title": "TB20261217 \u2013 Cisco ASA FTD CVE-2026-131524",
      "link": "https://sra.io/wp-content/uploads/2026/12/TB20261217-Cisco_ASA_FTD_CVE-2026-131524.pdf#new_tab",
      "source": "Security Risk Advisors",
-     "urgent": false
-    },
-    {
-     "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-     "link": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
-     "source": "Help Net Security",
      "urgent": false
     }
    ],
@@ -4013,7 +4032,7 @@
   {
    "name": "Alphabet",
    "ticker": "GOOGL",
-   "stories": 90,
+   "stories": 81,
    "urgent": 1,
    "examples": [
     {
@@ -4029,8 +4048,8 @@
      "urgent": true
     },
     {
-     "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-     "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+     "title": "The best of Cyber Defense Summit 2026, now on demand",
+     "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
      "source": "Google Cloud Security",
      "urgent": false
     }
@@ -4082,7 +4101,7 @@
   {
    "name": "Fortinet",
    "ticker": "FTNT",
-   "stories": 6,
+   "stories": 5,
    "urgent": 1,
    "examples": [
     {
@@ -4098,9 +4117,9 @@
      "urgent": true
     },
     {
-     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-     "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-     "source": "BleepingComputer",
+     "title": "Fortinet security advisory (AV26-1256) \u2013 Update 2",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256",
+     "source": "Canadian Centre for Cyber Security",
      "urgent": false
     }
    ],
@@ -4214,25 +4233,25 @@
   {
    "name": "Amazon",
    "ticker": "AMZN",
-   "stories": 17,
+   "stories": 23,
    "urgent": 0,
    "examples": [
     {
-     "title": "[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale",
-     "link": "https://tldrsec.com/p/tldr-sec-358",
-     "source": "tl;dr sec",
+     "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+     "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+     "source": "AWS Security Bulletins",
      "urgent": false
     },
     {
-     "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-     "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-     "source": "AWS Security Blog",
+     "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+     "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+     "source": "AWS Security Bulletins",
      "urgent": false
     },
     {
-     "title": "What to do when you suspect a security event in your AWS account",
-     "link": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-     "source": "AWS Security Blog",
+     "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+     "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+     "source": "AWS Security Bulletins",
      "urgent": false
     }
    ],
@@ -4276,6 +4295,75 @@
      250.87,
      250.29,
      259.3
+    ],
+    "source": "Yahoo"
+   }
+  },
+  {
+   "name": "Palo Alto Networks",
+   "ticker": "PANW",
+   "stories": 4,
+   "urgent": 0,
+   "examples": [
+    {
+     "title": "Unit 42 Argues OAuth\u2019s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens",
+     "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/#new_tab",
+     "source": "Security Risk Advisors",
+     "urgent": false
+    },
+    {
+     "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+     "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+     "source": "Unit 42",
+     "urgent": false
+    },
+    {
+     "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+     "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+     "source": "Palo Alto Networks Security Advisories",
+     "urgent": false
+    }
+   ],
+   "quote": {
+    "date": "2026-12-17",
+    "close": 462.84,
+    "d1": 1.66,
+    "d5": 5.4,
+    "m1": 49.65,
+    "y1": null,
+    "hi52": 471.11,
+    "lo52": 141.67,
+    "spark": [
+     314.67,
+     313.84,
+     330.89,
+     326.36,
+     334.47,
+     322.66,
+     322.24,
+     316.09,
+     309.29,
+     339.92,
+     361.73,
+     343.32,
+     353.43,
+     352.99,
+     356.14,
+     366.76,
+     403.96,
+     397.57,
+     404.58,
+     461.91,
+     466.61,
+     455.14,
+     471.11,
+     455.87,
+     439.12,
+     439.82,
+     430.13,
+     439.64,
+     455.27,
+     462.84
     ],
     "source": "Yahoo"
    }
@@ -4348,79 +4436,20 @@
     ],
     "source": "Yahoo"
    }
-  },
-  {
-   "name": "Palo Alto Networks",
-   "ticker": "PANW",
-   "stories": 3,
-   "urgent": 0,
-   "examples": [
-    {
-     "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-     "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-     "source": "Unit 42",
-     "urgent": false
-    },
-    {
-     "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-     "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-     "source": "Palo Alto Networks Security Advisories",
-     "urgent": false
-    },
-    {
-     "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-     "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-     "source": "Palo Alto Networks Security Advisories",
-     "urgent": false
-    }
-   ],
-   "quote": {
-    "date": "2026-12-17",
-    "close": 462.84,
-    "d1": 1.66,
-    "d5": 5.4,
-    "m1": 49.65,
-    "y1": null,
-    "hi52": 471.11,
-    "lo52": 141.67,
-    "spark": [
-     314.67,
-     313.84,
-     330.89,
-     326.36,
-     334.47,
-     322.66,
-     322.24,
-     316.09,
-     309.29,
-     339.92,
-     361.73,
-     343.32,
-     353.43,
-     352.99,
-     356.14,
-     366.76,
-     403.96,
-     397.57,
-     404.58,
-     461.91,
-     466.61,
-     455.14,
-     471.11,
-     455.87,
-     439.12,
-     439.82,
-     430.13,
-     439.64,
-     455.27,
-     462.84
-    ],
-    "source": "Yahoo"
-   }
   }
  ],
  "material": [],
  "kev_material": [
+  {
+   "cve": "CVE-2026-133146",
+   "company": "Ping Identity",
+   "ticker": null,
+   "product": "Ping Identity PingAM",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+  },
   {
    "cve": "CVE-2026-131524",
    "company": "Cisco",
@@ -4442,26 +4471,6 @@
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
   },
   {
-   "cve": "CVE-2026-142383",
-   "company": "Fortinet",
-   "ticker": "FTNT",
-   "product": "Fortinet FortiWeb",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "company": "Veeam",
-   "ticker": null,
-   "product": "Veeam Service Provider Console",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-  },
-  {
    "cve": "CVE-2026-145705",
    "company": "Microsoft",
    "ticker": "MSFT",
@@ -4472,14 +4481,14 @@
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705"
   },
   {
-   "cve": "CVE-2026-58073",
-   "company": "Veeam",
-   "ticker": null,
-   "product": "Veeam Service Provider Console",
+   "cve": "CVE-2026-142383",
+   "company": "Fortinet",
+   "ticker": "FTNT",
+   "product": "Fortinet FortiWeb",
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
   },
   {
    "cve": "CVE-2026-123903",
@@ -4513,6 +4522,58 @@
   }
  ],
  "stories": [
+  {
+   "id": "81811e3de7",
+   "type": "acquisition",
+   "type_label": "M&A",
+   "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+   "summary": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise PR Newswire",
+   "primary": "Palo Alto Networks",
+   "acquirer": "Palo Alto Networks",
+   "target": "Clutch",
+   "companies": [
+    "Palo Alto Networks"
+   ],
+   "tickers": [
+    "PANW"
+   ],
+   "amount_musd": 500.0,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "network",
+    "platform",
+    "ai",
+    "identity"
+   ],
+   "first_seen": "2026-12-17T14:00:00+00:00",
+   "source_count": 3,
+   "sources": [
+    {
+     "source": "PR Newswire",
+     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
+     "published": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "source": "CTech",
+     "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
+     "published": "2026-12-17T14:37:00+00:00"
+    },
+    {
+     "source": "Quantisnow",
+     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdXJZdWZ2WjRaZUZYek9TeTI0Ukl1STR5N0dCb2VfM1l1RlFPVGdEaE9JTHdGWXFWSGhEUFE2OW5oeUlrWWxodnZTVkFXZEtYcGFiR2VHc1Joc3BNNTl0WTQ1NjlyVWxWOVhxT01xbHVKXzdCREk4Z3gzNjE1QUFtVDlWZl9lS29oenhQMlVzbkZPWjF1ZjZscTNpOEpEc2RLb2ZBSWdSQQ?oc=5",
+     "published": "2026-12-17T20:56:14+00:00"
+    }
+   ],
+   "score": 13.126
+  },
   {
    "id": "15cae84aee",
    "type": "funding",
@@ -4590,53 +4651,7 @@
      "published": "2026-12-16T13:31:34+00:00"
     }
    ],
-   "score": 12.826
-  },
-  {
-   "id": "81811e3de7",
-   "type": "acquisition",
-   "type_label": "M&A",
-   "headline": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-   "summary": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise PR Newswire",
-   "primary": "Palo Alto Networks",
-   "acquirer": "Palo Alto Networks",
-   "target": "Clutch",
-   "companies": [
-    "Palo Alto Networks"
-   ],
-   "tickers": [
-    "PANW"
-   ],
-   "amount_musd": 500.0,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "network",
-    "platform",
-    "ai",
-    "identity"
-   ],
-   "first_seen": "2026-12-17T14:00:00+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "PR Newswire",
-     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0tiUncwLWpfRFo0cDd5ZnJrSktYcDFYZko3Z1NhcEpPOHE0RTdYODMwc3dKVk9icEYyWDFkZkZ6bmg5eWhWeUFESFlicEhjQXlKai1pdlNtdVFvRS1mY3BBNDh3T0JwVDJyUU1BUTl4MmVJaW9qSlBnLVFqMHlic1IxUEszLURKMDY3NEdxSEk3SDJQUkhtR09qVlNHb1BqUzZnT0xPaENFSnp6OFZoREVkZG44bFhvTGZjODZrckpNbExJTEVsMzkwTUNyT0dwczFoWDNrLTl0TW91dTg1RTNVMTF0emxzZi1kR3RaRnptMFd1T2paQnNnYmp0N0E?oc=5",
-     "published": "2026-12-17T14:00:00+00:00"
-    },
-    {
-     "source": "CTech",
-     "title": "Palo Alto Networks to acquire Israeli cyber startup Clutch Security in $500 million deal",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fQkRXWUhYSllCakkyRE9IMFhLRzNqcHVtenUyb2pfZmRnWnFGLTF6RDVOYmY1VG5Fd3pLeTRlZDZSSWh5THJRNko1QV9ldWdudGlpMU9YMEVabm43a09JNndVTWRDN0U?oc=5",
-     "published": "2026-12-17T14:37:00+00:00"
-    }
-   ],
-   "score": 12.716
+   "score": 12.486
   },
   {
    "id": "e3e4b5a24c",
@@ -4701,7 +4716,7 @@
      "published": "2026-12-16T14:01:08+00:00"
     }
    ],
-   "score": 9.133
+   "score": 8.891
   },
   {
    "id": "b833cfd1aa",
@@ -4776,7 +4791,7 @@
      "published": "2026-12-17T10:02:37+00:00"
     }
    ],
-   "score": 9.045
+   "score": 8.805
   },
   {
    "id": "3467283f64",
@@ -4807,7 +4822,7 @@
      "published": "2026-12-16T08:54:55+00:00"
     }
    ],
-   "score": 8.585
+   "score": 8.357
   },
   {
    "id": "7b31862e8b",
@@ -4838,7 +4853,7 @@
      "published": "2026-12-17T06:56:00+00:00"
     }
    ],
-   "score": 8.164
+   "score": 7.947
   },
   {
    "id": "d075f2f8be",
@@ -4871,7 +4886,7 @@
      "published": "2026-12-15T21:06:12+00:00"
     }
    ],
-   "score": 7.495
+   "score": 7.296
   },
   {
    "id": "1fcb43ac16",
@@ -4947,7 +4962,7 @@
      "published": "2026-12-15T17:00:00+00:00"
     }
    ],
-   "score": 6.776
+   "score": 6.596
   },
   {
    "id": "828c6331f5",
@@ -4984,7 +4999,7 @@
      "published": "2026-12-17T17:55:00+00:00"
     }
    ],
-   "score": 6.415
+   "score": 6.245
   },
   {
    "id": "dcd88cc2fd",
@@ -5022,7 +5037,81 @@
      "published": "2026-12-13T12:02:00+00:00"
     }
    ],
-   "score": 5.947
+   "score": 5.789
+  },
+  {
+   "id": "a1f980c769",
+   "type": "acquisition",
+   "type_label": "M&A",
+   "headline": "STMicro acquires tech and R&D from Almae, signs deal with AWS",
+   "summary": "STMicro acquires tech and R&D from Almae, signs deal with AWS CNBC",
+   "primary": "Amazon",
+   "acquirer": "STMicro",
+   "target": "tech and R&D",
+   "companies": [
+    "Amazon"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "platform"
+   ],
+   "first_seen": "2026-12-17T06:34:00+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "CNBC",
+     "title": "STMicro acquires tech and R&D from Almae, signs deal with AWS",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUFrWUlLRjRQYTRSZzAwaTJFSFRLZVE3RTV6WFp5S1RzWTBLX3FnRHdNMDNzX2Z5Q0RGaHFhT2lsWDhXOFluUmR3UXVOVUt4aWZUa3I0WWhXLUpWR2NPcmFVUGxuM0toYUY3ZXdJdlc5Vm42R29vbmFSOHo2Vm1YSjY4NnJmWk40anFVR0VETDd2Nlg3RmtpanRpbXpwLURtUXQxTlZjdTJKZDFk?oc=5",
+     "published": "2026-12-17T06:34:00+00:00"
+    }
+   ],
+   "score": 5.771
+  },
+  {
+   "id": "f74064d74d",
+   "type": "acquisition",
+   "type_label": "M&A",
+   "headline": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
+   "summary": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec GlobeNewswire",
+   "primary": null,
+   "acquirer": null,
+   "target": "EverSec",
+   "companies": [],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [],
+   "first_seen": "2026-12-17T14:00:00+00:00",
+   "source_count": 2,
+   "sources": [
+    {
+     "source": "Yahoo Finance",
+     "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjczaGFtcnJETjBOY1FuRk9xOWNUeGZydFNMS0lOX08taF80V01kdTZjLUV3VHpDQTJ6MmQ5Y2doZER6N0M5VENuVWNTa05pMWpiQXJCZ0o1cWVjeXVqRm1lRVRRWFZRZEd2aEdsazVicTlURDYyeHJJeGU2SHVNd0VhYmJycV9iUlM3ZWwtWkNvYWVGeFlUN1Z6MVBuSGMyY2hFTHUtWU5sZEVkMURnQkdYdjU4YnVuMUE?oc=5",
+     "published": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "source": "GlobeNewswire",
+     "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVk9QUmNqMUR1ODJEVUF1bFBfQjJoVVNRTkw0T1ozMENXMTMyRWdnMjFlT0c0UlRzakMwXzNYUkliM0xHS1ZKRktCTGNyUlFzcl95ZjQ2YjctRGw3LUowbWh4VnVUSFJzTmdvd3REblZyT3NZUWl0RlpKNjUzVmZtMzRTalp5d2VTUEp0LWMzNEQtZGoyWjk2Z2FzTmVqWkpTLTJUZkdDVEx0MTU0amNoOUtiU180RWdWOUtDNEdkQlRoejVpQ1lmZU9vUEFFRTRhVThjeTVlRXNRMndORGNxeEdTU3VibXRodnc?oc=5",
+     "published": "2026-12-17T14:00:00+00:00"
+    }
+   ],
+   "score": 5.423
   },
   {
    "id": "30a1828fa4",
@@ -5058,7 +5147,7 @@
      "published": "2026-12-15T13:30:01+00:00"
     }
    ],
-   "score": 5.532
+   "score": 5.385
   },
   {
    "id": "262aee9248",
@@ -5138,51 +5227,7 @@
      "published": "2026-12-17T13:27:25+00:00"
     }
    ],
-   "score": 5.397
-  },
-  {
-   "id": "01ca74603d",
-   "type": "acquisition",
-   "type_label": "M&A",
-   "headline": "An $8.6 Billion Reason to Buy Cloudflare Stock Now",
-   "summary": "An $8.6 Billion Reason to Buy Cloudflare Stock Now Yahoo Finance",
-   "primary": "Cloudflare",
-   "acquirer": null,
-   "target": "Cloudflare",
-   "companies": [
-    "Cloudflare"
-   ],
-   "tickers": [
-    "NET"
-   ],
-   "amount_musd": 8600.0,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "network",
-    "platform"
-   ],
-   "first_seen": "2026-12-11T06:41:34+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "Yahoo Finance",
-     "title": "An $8.6 Billion Reason to Buy Cloudflare Stock Now",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXd0WFFpZHhaSF9nZ3c2T0stRWI5NFBhX05OVkNLWmZncEt2NjNsU3dCbnA5NzVRbFBIZkhBNjhhdzY1VFFNb2pKYVFGdEU3dlZDQjNFNkxKWTM4VnRNc2RNWGhUeXpJV0o2RGNlX1BSRzlVZEFwbkNUVEFUcm9YVU41U1c2bk0zcDB5aEhPbw?oc=5",
-     "published": "2026-12-15T22:19:07+00:00"
-    },
-    {
-     "source": "Investing.com",
-     "title": "Jefferies upgrades Cloudflare stock rating to Buy, lifts price target to $500",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3lJNHNsOEtKTkFaaWFLNWpxdW1GWUlrYVlFbkVQSVljcHJJNmV4cVdaNzQwRmVnSjByRnJMSmRrcHNsMmZzbW9YWHJTMV9TdFBhX3J6S0Q1NTR3c0dhVklHY0Q0RDM0bVh2bTdUN2xwbWxNSEVlZUlWa2I5X0dfYUFrZy1CQ0Q3YWRrQjh4bm5DcXRVcUFxN3Jaam1DaDdWSjdpZHpWMExFVFJ1b1dOa3RfWjN1LUVwMmZvRmEtWllkS2FLZl9DOGhMWlVLRG5h?oc=5",
-     "published": "2026-12-11T06:41:34+00:00"
-    }
-   ],
-   "score": 5.359
+   "score": 5.254
   },
   {
    "id": "eefa2abdff",
@@ -5262,7 +5307,51 @@
      "published": "2026-12-16T18:26:28+00:00"
     }
    ],
-   "score": 5.359
+   "score": 5.217
+  },
+  {
+   "id": "01ca74603d",
+   "type": "acquisition",
+   "type_label": "M&A",
+   "headline": "An $8.6 Billion Reason to Buy Cloudflare Stock Now",
+   "summary": "An $8.6 Billion Reason to Buy Cloudflare Stock Now Yahoo Finance",
+   "primary": "Cloudflare",
+   "acquirer": null,
+   "target": "Cloudflare",
+   "companies": [
+    "Cloudflare"
+   ],
+   "tickers": [
+    "NET"
+   ],
+   "amount_musd": 8600.0,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "network",
+    "platform"
+   ],
+   "first_seen": "2026-12-11T06:41:34+00:00",
+   "source_count": 2,
+   "sources": [
+    {
+     "source": "Yahoo Finance",
+     "title": "An $8.6 Billion Reason to Buy Cloudflare Stock Now",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXd0WFFpZHhaSF9nZ3c2T0stRWI5NFBhX05OVkNLWmZncEt2NjNsU3dCbnA5NzVRbFBIZkhBNjhhdzY1VFFNb2pKYVFGdEU3dlZDQjNFNkxKWTM4VnRNc2RNWGhUeXpJV0o2RGNlX1BSRzlVZEFwbkNUVEFUcm9YVU41U1c2bk0zcDB5aEhPbw?oc=5",
+     "published": "2026-12-15T22:19:07+00:00"
+    },
+    {
+     "source": "Investing.com",
+     "title": "Jefferies upgrades Cloudflare stock rating to Buy, lifts price target to $500",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS3lJNHNsOEtKTkFaaWFLNWpxdW1GWUlrYVlFbkVQSVljcHJJNmV4cVdaNzQwRmVnSjByRnJMSmRrcHNsMmZzbW9YWHJTMV9TdFBhX3J6S0Q1NTR3c0dhVklHY0Q0RDM0bVh2bTdUN2xwbWxNSEVlZUlWa2I5X0dfYUFrZy1CQ0Q3YWRrQjh4bm5DcXRVcUFxN3Jaam1DaDdWSjdpZHpWMExFVFJ1b1dOa3RfWjN1LUVwMmZvRmEtWllkS2FLZl9DOGhMWlVLRG5h?oc=5",
+     "published": "2026-12-11T06:41:34+00:00"
+    }
+   ],
+   "score": 5.216
   },
   {
    "id": "ed66476d25",
@@ -5295,7 +5384,7 @@
      "published": "2026-12-16T14:52:27+00:00"
     }
    ],
-   "score": 5.268
+   "score": 5.128
   },
   {
    "id": "9e8dffc82f",
@@ -5328,7 +5417,7 @@
      "published": "2026-12-14T14:00:00+00:00"
     }
    ],
-   "score": 5.208
+   "score": 5.069
   },
   {
    "id": "ddef5bb805",
@@ -5361,7 +5450,7 @@
      "published": "2026-12-15T19:57:26+00:00"
     }
    ],
-   "score": 4.91
+   "score": 4.78
   },
   {
    "id": "aa33876e5e",
@@ -5394,7 +5483,7 @@
      "published": "2026-12-17T16:28:20+00:00"
     }
    ],
-   "score": 4.885
+   "score": 4.756
   },
   {
    "id": "6688b91fa4",
@@ -5450,7 +5539,7 @@
      "published": "2026-12-17T12:27:38+00:00"
     }
    ],
-   "score": 4.87
+   "score": 4.741
   },
   {
    "id": "f585c5791c",
@@ -5483,38 +5572,7 @@
      "published": "2026-12-17T14:24:20+00:00"
     }
    ],
-   "score": 4.816
-  },
-  {
-   "id": "f74064d74d",
-   "type": "acquisition",
-   "type_label": "M&A",
-   "headline": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
-   "summary": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec GlobeNewswire",
-   "primary": null,
-   "acquirer": null,
-   "target": "EverSec",
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [],
-   "first_seen": "2026-12-17T14:00:00+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "GlobeNewswire",
-     "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVk9QUmNqMUR1ODJEVUF1bFBfQjJoVVNRTkw0T1ozMENXMTMyRWdnMjFlT0c0UlRzakMwXzNYUkliM0xHS1ZKRktCTGNyUlFzcl95ZjQ2YjctRGw3LUowbWh4VnVUSFJzTmdvd3REblZyT3NZUWl0RlpKNjUzVmZtMzRTalp5d2VTUEp0LWMzNEQtZGoyWjk2Z2FzTmVqWkpTLTJUZkdDVEx0MTU0amNoOUtiU180RWdWOUtDNEdkQlRoejVpQ1lmZU9vUEFFRTRhVThjeTVlRXNRMndORGNxeEdTU3VibXRodnc?oc=5",
-     "published": "2026-12-17T14:00:00+00:00"
-    }
-   ],
-   "score": 4.802
+   "score": 4.688
   },
   {
    "id": "8930e77b47",
@@ -5545,7 +5603,7 @@
      "published": "2026-12-17T10:57:36+00:00"
     }
    ],
-   "score": 4.702
+   "score": 4.577
   },
   {
    "id": "2e1c37f2e3",
@@ -5582,7 +5640,7 @@
      "published": "2026-12-16T19:13:14+00:00"
     }
    ],
-   "score": 4.637
+   "score": 4.513
   },
   {
    "id": "6bd2f98fcc",
@@ -5616,7 +5674,7 @@
      "published": "2026-12-17T12:00:09+00:00"
     }
    ],
-   "score": 4.603
+   "score": 4.48
   },
   {
    "id": "25cab1295c",
@@ -5627,7 +5685,9 @@
    "primary": "Salesforce in talks",
    "acquirer": "Salesforce",
    "target": "Noma",
-   "companies": [],
+   "companies": [
+    "Noma Security"
+   ],
    "tickers": [],
    "amount_musd": 1700.0,
    "valuation_musd": null,
@@ -5679,7 +5739,7 @@
      "published": "2026-12-10T10:50:48+00:00"
     }
    ],
-   "score": 4.42
+   "score": 4.302
   },
   {
    "id": "1d5379fcf1",
@@ -5710,7 +5770,7 @@
      "published": "2026-12-14T16:58:34+00:00"
     }
    ],
-   "score": 4.272
+   "score": 4.159
   },
   {
    "id": "85c610e886",
@@ -5741,7 +5801,7 @@
      "published": "2026-12-16T18:00:00+00:00"
     }
    ],
-   "score": 4.179
+   "score": 4.068
   },
   {
    "id": "4459177c19",
@@ -5780,7 +5840,52 @@
      "published": "2026-12-15T02:46:53+00:00"
     }
    ],
-   "score": 4.138
+   "score": 4.028
+  },
+  {
+   "id": "9e85e34a23",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
+   "summary": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric GlobeNewswire",
+   "primary": "Fortinet",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Fortinet"
+   ],
+   "tickers": [
+    "FTNT"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "secops",
+    "network",
+    "ai"
+   ],
+   "first_seen": "2026-12-17T14:00:00+00:00",
+   "source_count": 2,
+   "sources": [
+    {
+     "source": "GlobeNewswire",
+     "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeDk1NFV3dlRYaDJRdHZHTi1jT0VRd1FUVkQ0eFlxZzJWa1pWNEpvSFB5RU5BT3hZOGpTaHJQTlVCYXd0T2JXa2ltWndvVUJXd2xVYnNiLTA5MjgxeFBxdG15eS1ENnBIR1czc1BrX3ZOa2hBMTB1N29fWlc3ekJrUlY5ZFF6NVAtVUZvcVcxdUZHb183OEl0TEpobDdPQnNTSERoMWM2al9XMW94dlpzdnZkd1NpNHFVd2JWNWp3eUVLVUFvQlF3S0RYbmJlYVhfMHgzVWg0X1V5U2JGZkNsWVhpU2JfLWRySGFaZmE5LVV4ODF6V2NCRmZZSnlZdGs?oc=5",
+     "published": "2026-12-17T14:00:00+00:00"
+    },
+    {
+     "source": "The Fast Mode",
+     "title": "Fortinet Introduces FortiAgent to Extend Agentic AI Operations Across Security Fabric",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ0N6STNJRVRTWk1scS1nZXZ4b21UZUxqVDF6RlZPUTgwbTlkS3g0Y1hsQ0lGejNvY09DcnFEbE1LTFZWbS1YZ2hhSFA5ZXA3b0I0UThucGxvYXQ5OXMyWFBZOEVtWHBjUHk5U2pUX0RTQVBkbC1SRjl3RWdjWFUxemExQzB1YmJYYkRUR0lOQUJtdzNxeWNsajRlOHpLQ1ZXNG5iei1KOUxVSjFjeEo1QjFSS01NMmp4THZSY1Z5MnpNeTdtZXBmQ2RneTRDcG5RUUFBT29OZw?oc=5",
+     "published": "2026-12-17T23:20:41+00:00"
+    }
+   ],
+   "score": 4.02
   },
   {
    "id": "cc0d73711d",
@@ -5817,7 +5922,7 @@
      "published": "2026-12-17T05:04:19+00:00"
     }
    ],
-   "score": 4.062
+   "score": 3.954
   },
   {
    "id": "40937181b8",
@@ -5856,7 +5961,7 @@
      "published": "2026-12-17T19:22:39+00:00"
     }
    ],
-   "score": 4.054
+   "score": 3.947
   },
   {
    "id": "dda01bf099",
@@ -5894,7 +5999,7 @@
      "published": "2026-12-14T23:09:30+00:00"
     }
    ],
-   "score": 4.035
+   "score": 3.928
   },
   {
    "id": "7a3351c5d5",
@@ -5931,7 +6036,7 @@
      "published": "2026-12-17T17:53:37+00:00"
     }
    ],
-   "score": 3.947
+   "score": 3.842
   },
   {
    "id": "e13af7d317",
@@ -5970,7 +6075,7 @@
      "published": "2026-12-16T13:00:00+00:00"
     }
    ],
-   "score": 3.899
+   "score": 3.795
   },
   {
    "id": "a884bfcc1b",
@@ -6009,7 +6114,7 @@
      "published": "2026-12-14T08:36:00+00:00"
     }
    ],
-   "score": 3.647
+   "score": 3.55
   },
   {
    "id": "98172a758e",
@@ -6053,22 +6158,22 @@
      "published": "2026-12-16T20:03:30+00:00"
     }
    ],
-   "score": 3.567
+   "score": 3.472
   },
   {
-   "id": "8fa1a556e8",
+   "id": "9b8f864e24",
    "type": "product",
    "type_label": "Product",
-   "headline": "Google introduces Gemini Titanium cybersecurity model for vetted defenders",
-   "summary": "Google introduces Gemini Titanium cybersecurity model for vetted defenders StreetInsider",
-   "primary": "Alphabet",
+   "headline": "Fortinet launches FortiAgent to unite network & security",
+   "summary": "Fortinet launches FortiAgent to unite network & security SecurityBrief New Zealand",
+   "primary": "Fortinet",
    "acquirer": null,
    "target": null,
    "companies": [
-    "Alphabet"
+    "Fortinet"
    ],
    "tickers": [
-    "GOOGL"
+    "FTNT"
    ],
    "amount_musd": null,
    "valuation_musd": null,
@@ -6078,25 +6183,19 @@
    "guidance": null,
    "vs_estimates": null,
    "themes": [
-    "platform"
+    "network"
    ],
-   "first_seen": "2026-12-16T16:09:41+00:00",
-   "source_count": 2,
+   "first_seen": "2026-12-17T22:33:00+00:00",
+   "source_count": 1,
    "sources": [
     {
-     "source": "StreetInsider",
-     "title": "Google introduces Gemini Titanium cybersecurity model for vetted defenders",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTZwaGFRUkxWeUVlU09sNm1PRS1nVmdZQXBINklaemJINXVXM3dLT3N4RjhOOVFfSGdXWC01TlJ6bmNaaklfczhmNHVRb3pTWi1scmFrMFZqQ2JnNkIyOTZJNDF0b0ppTWY2MU9mMjItcF9mV2lLcnktdEhVaFBvWE1ZY0xMdU9FY3NXUEx5MkxBZW5VSHJTV0M5WG4zbDRYR1pxUVl6RWRBVS1oM3NGX3MwUmhBWm9mTkQ0SG4tc3RZRWMzcE1DM2FKbm9oZw?oc=5",
-     "published": "2026-12-16T16:09:41+00:00"
-    },
-    {
-     "source": "marketscreener.com",
-     "title": "Alphabet's Google Introduces Gemini Titanium Cybersecurity Model",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHpqOV9GeVBfcktkNHlQRG9wNGJ0RGNnQ0dyZ0FqbkdlR1hzWjdqa0NGMWlhcmszQWNiMTVKTkxlU3RtRFU3a3hzVmZUQzl6WFpPbVNVb3g3UVl6VDBSV3V0YVR2TWttOEFaT0JfT1QzdDhwQ0lrd0xHbFNLWTk0UFFRQ2tjeVpjel81cURLTzd1OFU5SHQ0X29UMWdRZFdQMFB0TkJ5blZmcFhzS0xwRUx3YTlSc2o5?oc=5",
-     "published": "2026-12-16T16:54:33+00:00"
+     "source": "SecurityBrief New Zealand",
+     "title": "Fortinet launches FortiAgent to unite network & security",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1hOTGw4V0xackpSV1U4YVpMR0g2T1VDd242UlhoTzlSNHFIN3RnOXFRY0FYcFpyRXNTV2pqSlNTQ1h1dDlDaHdlM3ZRWXlkakRxOE5DZ1Q5N2gwYk13dzFTOEFEZ3pscnR1TDRiSUFqLUFXUzQ3M1l4dmpPN1h6SmczZW1JTngzUUFJUEI2ek85Zw?oc=5",
+     "published": "2026-12-17T22:33:00+00:00"
     }
    ],
-   "score": 3.549
+   "score": 3.472
   },
   {
    "id": "6c9452a3cc",
@@ -6142,7 +6241,50 @@
      "published": "2026-12-17T02:56:20+00:00"
     }
    ],
-   "score": 3.549
+   "score": 3.455
+  },
+  {
+   "id": "8fa1a556e8",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Google introduces Gemini Titanium cybersecurity model for vetted defenders",
+   "summary": "Google introduces Gemini Titanium cybersecurity model for vetted defenders StreetInsider",
+   "primary": "Alphabet",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Alphabet"
+   ],
+   "tickers": [
+    "GOOGL"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "platform"
+   ],
+   "first_seen": "2026-12-16T16:09:41+00:00",
+   "source_count": 2,
+   "sources": [
+    {
+     "source": "StreetInsider",
+     "title": "Google introduces Gemini Titanium cybersecurity model for vetted defenders",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTZwaGFRUkxWeUVlU09sNm1PRS1nVmdZQXBINklaemJINXVXM3dLT3N4RjhOOVFfSGdXWC01TlJ6bmNaaklfczhmNHVRb3pTWi1scmFrMFZqQ2JnNkIyOTZJNDF0b0ppTWY2MU9mMjItcF9mV2lLcnktdEhVaFBvWE1ZY0xMdU9FY3NXUEx5MkxBZW5VSHJTV0M5WG4zbDRYR1pxUVl6RWRBVS1oM3NGX3MwUmhBWm9mTkQ0SG4tc3RZRWMzcE1DM2FKbm9oZw?oc=5",
+     "published": "2026-12-16T16:09:41+00:00"
+    },
+    {
+     "source": "marketscreener.com",
+     "title": "Alphabet's Google Introduces Gemini Titanium Cybersecurity Model",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHpqOV9GeVBfcktkNHlQRG9wNGJ0RGNnQ0dyZ0FqbkdlR1hzWjdqa0NGMWlhcmszQWNiMTVKTkxlU3RtRFU3a3hzVmZUQzl6WFpPbVNVb3g3UVl6VDBSV3V0YVR2TWttOEFaT0JfT1QzdDhwQ0lrd0xHbFNLWTk0UFFRQ2tjeVpjel81cURLTzd1OFU5SHQ0X29UMWdRZFdQMFB0TkJ5blZmcFhzS0xwRUx3YTlSc2o5?oc=5",
+     "published": "2026-12-16T16:54:33+00:00"
+    }
+   ],
+   "score": 3.454
   },
   {
    "id": "16ed29bbdb",
@@ -6186,7 +6328,7 @@
      "published": "2026-12-16T16:40:10+00:00"
     }
    ],
-   "score": 3.546
+   "score": 3.452
   },
   {
    "id": "362ee943b9",
@@ -6250,7 +6392,7 @@
      "published": "2026-12-17T15:26:40+00:00"
     }
    ],
-   "score": 3.479
+   "score": 3.386
   },
   {
    "id": "8e515a000f",
@@ -6281,7 +6423,7 @@
      "published": "2026-12-15T13:45:00+00:00"
     }
    ],
-   "score": 3.435
+   "score": 3.344
   },
   {
    "id": "37d5a23abd",
@@ -6312,45 +6454,7 @@
      "published": "2026-12-15T12:34:17+00:00"
     }
    ],
-   "score": 3.407
-  },
-  {
-   "id": "9e85e34a23",
-   "type": "product",
-   "type_label": "Product",
-   "headline": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
-   "summary": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric GlobeNewswire",
-   "primary": "Fortinet",
-   "acquirer": null,
-   "target": null,
-   "companies": [
-    "Fortinet"
-   ],
-   "tickers": [
-    "FTNT"
-   ],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "secops",
-    "network"
-   ],
-   "first_seen": "2026-12-17T14:00:00+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "GlobeNewswire",
-     "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeDk1NFV3dlRYaDJRdHZHTi1jT0VRd1FUVkQ0eFlxZzJWa1pWNEpvSFB5RU5BT3hZOGpTaHJQTlVCYXd0T2JXa2ltWndvVUJXd2xVYnNiLTA5MjgxeFBxdG15eS1ENnBIR1czc1BrX3ZOa2hBMTB1N29fWlc3ekJrUlY5ZFF6NVAtVUZvcVcxdUZHb183OEl0TEpobDdPQnNTSERoMWM2al9XMW94dlpzdnZkd1NpNHFVd2JWNWp3eUVLVUFvQlF3S0RYbmJlYVhfMHgzVWg0X1V5U2JGZkNsWVhpU2JfLWRySGFaZmE5LVV4ODF6V2NCRmZZSnlZdGs?oc=5",
-     "published": "2026-12-17T14:00:00+00:00"
-    }
-   ],
-   "score": 3.362
+   "score": 3.316
   },
   {
    "id": "fcb08024d4",
@@ -6433,7 +6537,44 @@
      "published": "2026-12-11T13:30:00+00:00"
     }
    ],
-   "score": 3.337
+   "score": 3.248
+  },
+  {
+   "id": "fde84b902a",
+   "type": "people",
+   "type_label": "Leadership",
+   "headline": "Amazon Pay's India CEO resigns",
+   "summary": "Amazon Pay's India CEO resigns Reuters",
+   "primary": "Amazon",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Amazon"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "platform"
+   ],
+   "first_seen": "2026-12-17T08:48:30+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Reuters",
+     "title": "Amazon Pay's India CEO resigns",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU?oc=5",
+     "published": "2026-12-17T08:48:30+00:00"
+    }
+   ],
+   "score": 3.156
   },
   {
    "id": "82fc128f88",
@@ -6464,7 +6605,7 @@
      "published": "2026-12-15T04:48:01+00:00"
     }
    ],
-   "score": 3.228
+   "score": 3.142
   },
   {
    "id": "0726e68a49",
@@ -6495,7 +6636,7 @@
      "published": "2026-12-14T08:18:15+00:00"
     }
    ],
-   "score": 3.22
+   "score": 3.134
   },
   {
    "id": "39e86a190c",
@@ -6552,7 +6693,7 @@
      "published": "2026-12-13T11:15:53+00:00"
     }
    ],
-   "score": 3.183
+   "score": 3.098
   },
   {
    "id": "b197a451a0",
@@ -6583,7 +6724,7 @@
      "published": "2026-12-14T16:12:27+00:00"
     }
    ],
-   "score": 3.016
+   "score": 2.936
   },
   {
    "id": "42ce905e50",
@@ -6620,7 +6761,7 @@
      "published": "2026-12-16T22:01:11+00:00"
     }
    ],
-   "score": 3.008
+   "score": 2.929
   },
   {
    "id": "12b30fbfd8",
@@ -6653,7 +6794,7 @@
      "published": "2026-12-14T16:50:00+00:00"
     }
    ],
-   "score": 2.971
+   "score": 2.892
   },
   {
    "id": "5ad8f16007",
@@ -6691,7 +6832,7 @@
      "published": "2026-12-16T19:52:28+00:00"
     }
    ],
-   "score": 2.964
+   "score": 2.885
   },
   {
    "id": "9c99a8ac6d",
@@ -6725,7 +6866,45 @@
      "published": "2026-12-17T16:53:48+00:00"
     }
    ],
-   "score": 2.94
+   "score": 2.862
+  },
+  {
+   "id": "1815162c55",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Google launches dedicated cybersecurity AI model for vetted partners",
+   "summary": "Google launches dedicated cybersecurity AI model for vetted partners Quartz",
+   "primary": "Alphabet",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Alphabet"
+   ],
+   "tickers": [
+    "GOOGL"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai",
+    "platform"
+   ],
+   "first_seen": "2026-12-16T18:30:38+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Quartz",
+     "title": "Google launches dedicated cybersecurity AI model for vetted partners",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
+     "published": "2026-12-16T18:30:38+00:00"
+    }
+   ],
+   "score": 2.858
   },
   {
    "id": "a7ae1662c7",
@@ -6763,7 +6942,7 @@
      "published": "2026-12-16T17:48:01+00:00"
     }
    ],
-   "score": 2.922
+   "score": 2.844
   },
   {
    "id": "5c71a367f7",
@@ -6801,7 +6980,7 @@
      "published": "2026-12-16T16:46:57+00:00"
     }
    ],
-   "score": 2.901
+   "score": 2.824
   },
   {
    "id": "9db6951f5c",
@@ -6834,7 +7013,7 @@
      "published": "2026-12-14T12:48:00+00:00"
     }
    ],
-   "score": 2.888
+   "score": 2.812
   },
   {
    "id": "8b1bfb8bb6",
@@ -6871,7 +7050,7 @@
      "published": "2026-12-16T16:04:42+00:00"
     }
    ],
-   "score": 2.887
+   "score": 2.81
   },
   {
    "id": "95d70ebaaf",
@@ -6909,7 +7088,44 @@
      "published": "2026-12-16T16:00:01+00:00"
     }
    ],
-   "score": 2.885
+   "score": 2.809
+  },
+  {
+   "id": "537005d6b6",
+   "type": "people",
+   "type_label": "Leadership",
+   "headline": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO",
+   "summary": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO www.newswire.com",
+   "primary": null,
+   "acquirer": null,
+   "target": null,
+   "companies": [],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [],
+   "first_seen": "2026-12-17T19:47:00+00:00",
+   "source_count": 2,
+   "sources": [
+    {
+     "source": "www.newswire.com",
+     "title": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX2JxVVQyMVJST2pDRlIxRmRIalNSM1VmLTJnOC1BeDhjbmt6Z0JmVUFMNGQ4LUhKWExGb2NLaTBMTV9La2pWRTU4MGVadEp3TXc4MFlBQ0dLb2dLdFZmaUUwLUVBTHlvOG1lVWdmTVZfMGJmcUZsVjFJSUJySEtSSXYzNmt4ZVVuODh1d1NXbE5mRk5vbEZEaXRidElNU3h0Wkk0T1BhQ2dlRzZlcFJEamItNnBKVVgwS0lEU2Q3aFpZdmJ6V19Ma0RFenA?oc=5",
+     "published": "2026-12-17T19:47:00+00:00"
+    },
+    {
+     "source": "ACCESS Newswire",
+     "title": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeU5Zam9UbWhZU0hZNjQ1XzNYM0xEd0h4NlQ2TW9saW5vVTI3d1ZUTGJoUUlldmFHR05RMmZpVnRpNkVBT2ZWWjZTNnBoTVQ1VlE0R1JlZ2JMaDVhSi16bzBfMEhOa3FJWGhGUFVxMFBKNEtCbHVzbkpVU05mekV1TG8wRTJMTnItUnFrNXNJcS11UGVjQ1QycUVRdTZwMXZ1QU5NcDZkZWpPV3RzNXdSSHlwNThHam9fazA3S0lVWW14bXRsLVFHZXBmd0RHdVd1Q1hzeQ?oc=5",
+     "published": "2026-12-17T19:47:00+00:00"
+    }
+   ],
+   "score": 2.725
   },
   {
    "id": "b36cb1464d",
@@ -6951,7 +7167,7 @@
      "published": "2026-12-16T11:36:03+00:00"
     }
    ],
-   "score": 2.798
+   "score": 2.724
   },
   {
    "id": "fa95445ff2",
@@ -7026,7 +7242,7 @@
      "published": "2026-12-07T11:34:00+00:00"
     }
    ],
-   "score": 2.795
+   "score": 2.72
   },
   {
    "id": "e54b275603",
@@ -7105,7 +7321,7 @@
      "published": "2026-12-15T03:49:05+00:00"
     }
    ],
-   "score": 2.794
+   "score": 2.72
   },
   {
    "id": "3e8a95e7d1",
@@ -7180,7 +7396,7 @@
      "published": "2026-12-09T14:38:00+00:00"
     }
    ],
-   "score": 2.781
+   "score": 2.707
   },
   {
    "id": "f33c95a9d0",
@@ -7211,7 +7427,7 @@
      "published": "2026-12-14T02:53:47+00:00"
     }
    ],
-   "score": 2.697
+   "score": 2.625
   },
   {
    "id": "1594629385",
@@ -7248,7 +7464,7 @@
      "published": "2026-12-12T08:27:46+00:00"
     }
    ],
-   "score": 2.676
+   "score": 2.605
   },
   {
    "id": "97eaf96e3e",
@@ -7279,7 +7495,7 @@
      "published": "2026-12-17T03:10:19+00:00"
     }
    ],
-   "score": 2.673
+   "score": 2.602
   },
   {
    "id": "235d095a00",
@@ -7331,7 +7547,7 @@
      "published": "2026-12-12T17:00:02+00:00"
     }
    ],
-   "score": 2.602
+   "score": 2.533
   },
   {
    "id": "11ee277af2",
@@ -7366,7 +7582,7 @@
      "published": "2026-12-16T22:56:15+00:00"
     }
    ],
-   "score": 2.595
+   "score": 2.526
   },
   {
    "id": "2ec783f9d2",
@@ -7401,7 +7617,7 @@
      "published": "2026-12-16T22:14:00+00:00"
     }
    ],
-   "score": 2.582
+   "score": 2.514
   },
   {
    "id": "aa1f839240",
@@ -7439,7 +7655,7 @@
      "published": "2026-12-15T22:24:50+00:00"
     }
    ],
-   "score": 2.554
+   "score": 2.486
   },
   {
    "id": "4dabaa3c69",
@@ -7472,7 +7688,7 @@
      "published": "2026-12-16T17:58:43+00:00"
     }
    ],
-   "score": 2.507
+   "score": 2.441
   },
   {
    "id": "7c09169d06",
@@ -7562,7 +7778,7 @@
      "published": "2026-12-10T10:00:00+00:00"
     }
    ],
-   "score": 2.504
+   "score": 2.437
   },
   {
    "id": "b4dc0b544e",
@@ -7597,7 +7813,7 @@
      "published": "2026-12-16T17:01:19+00:00"
     }
    ],
-   "score": 2.491
+   "score": 2.425
   },
   {
    "id": "67e80607bd",
@@ -7632,7 +7848,7 @@
      "published": "2026-12-10T14:28:35+00:00"
     }
    ],
-   "score": 2.484
+   "score": 2.418
   },
   {
    "id": "99c6e45874",
@@ -7676,7 +7892,7 @@
      "published": "2026-12-16T14:00:00+00:00"
     }
    ],
-   "score": 2.439
+   "score": 2.374
   },
   {
    "id": "8e37ea06ec",
@@ -7714,7 +7930,7 @@
      "published": "2026-12-15T12:00:00+00:00"
     }
    ],
-   "score": 2.375
+   "score": 2.312
   },
   {
    "id": "8705ab267e",
@@ -7794,7 +8010,7 @@
      "published": "2026-12-11T08:00:00+00:00"
     }
    ],
-   "score": 2.364
+   "score": 2.301
   },
   {
    "id": "5e71f769db",
@@ -7861,7 +8077,7 @@
      "published": "2026-12-09T13:30:39+00:00"
     }
    ],
-   "score": 2.352
+   "score": 2.289
   },
   {
    "id": "c9bb07cad9",
@@ -7900,7 +8116,7 @@
      "published": "2026-12-17T04:21:50+00:00"
     }
    ],
-   "score": 2.344
+   "score": 2.281
   },
   {
    "id": "b307b29171",
@@ -7933,7 +8149,7 @@
      "published": "2026-12-11T21:47:24+00:00"
     }
    ],
-   "score": 2.319
+   "score": 2.257
   },
   {
    "id": "1e9288ccba",
@@ -7978,7 +8194,7 @@
      "published": "2026-12-11T17:28:23+00:00"
     }
    ],
-   "score": 2.28
+   "score": 2.22
   },
   {
    "id": "e50e48315d",
@@ -8017,7 +8233,7 @@
      "published": "2026-12-10T01:29:24+00:00"
     }
    ],
-   "score": 2.213
+   "score": 2.154
   },
   {
    "id": "add9c96b0f",
@@ -8056,7 +8272,7 @@
      "published": "2026-12-15T22:28:10+00:00"
     }
    ],
-   "score": 2.19
+   "score": 2.131
   },
   {
    "id": "f0f25c9c16",
@@ -8094,7 +8310,7 @@
      "published": "2026-12-14T23:43:02+00:00"
     }
    ],
-   "score": 2.181
+   "score": 2.123
   },
   {
    "id": "e0c520a036",
@@ -8131,7 +8347,7 @@
      "published": "2026-12-15T08:39:54+00:00"
     }
    ],
-   "score": 2.176
+   "score": 2.119
   },
   {
    "id": "2c3ddcaeca",
@@ -8169,7 +8385,7 @@
      "published": "2026-12-14T22:09:19+00:00"
     }
    ],
-   "score": 2.158
+   "score": 2.1
   },
   {
    "id": "e4fb52f697",
@@ -8207,7 +8423,45 @@
      "published": "2026-12-14T18:13:09+00:00"
     }
    ],
-   "score": 2.099
+   "score": 2.044
+  },
+  {
+   "id": "5d295f510a",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Google unveils new Gemini AI agent",
+   "summary": "Google unveils new Gemini AI agent CNBC",
+   "primary": "Alphabet",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Alphabet"
+   ],
+   "tickers": [
+    "GOOGL"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai",
+    "platform"
+   ],
+   "first_seen": "2026-12-14T17:31:00+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "CNBC",
+     "title": "Google unveils new Gemini AI agent",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
+     "published": "2026-12-14T17:31:00+00:00"
+    }
+   ],
+   "score": 2.034
   },
   {
    "id": "f87ff1ed5b",
@@ -8245,14 +8499,14 @@
      "published": "2026-12-14T17:12:47+00:00"
     }
    ],
-   "score": 2.085
+   "score": 2.029
   },
   {
    "id": "bc3e926678",
    "type": "funding",
    "type_label": "Funding",
    "headline": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-   "summary": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts ET Enterprise AI",
+   "summary": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts TradingView",
    "primary": "Cloudflare",
    "acquirer": null,
    "target": null,
@@ -8325,7 +8579,7 @@
      "published": "2026-12-15T12:33:13+00:00"
     }
    ],
-   "score": 2.066
+   "score": 2.011
   },
   {
    "id": "e302b661c6",
@@ -8363,7 +8617,42 @@
      "published": "2026-12-15T14:00:00+00:00"
     }
    ],
-   "score": 2.065
+   "score": 2.01
+  },
+  {
+   "id": "6ff79d60a5",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+   "summary": "Artificial intelligence model developer Anthropic PBC today launched Claude Conjectures, an open catalog of potential biology discoveries found by Claude AI agents, alongside up to $100 million in grants for scientists to test them. The catalog comes out of two months of work in which Anthropic\u2019s molecular biology team ran thousands of Claude agents across [ ] The post Anthropic launches Claude Conjectures biology ca",
+   "primary": "Anthropic",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Anthropic"
+   ],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T22:29:39+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "SiliconANGLE AI",
+     "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
+     "link": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+     "published": "2026-12-17T22:29:39+00:00"
+    }
+   ],
+   "score": 1.983
   },
   {
    "id": "223ed683e9",
@@ -8400,7 +8689,7 @@
      "published": "2026-12-15T20:08:18+00:00"
     }
    ],
-   "score": 2.01
+   "score": 1.956
   },
   {
    "id": "754fb76d50",
@@ -8443,7 +8732,7 @@
      "published": "2026-12-16T10:04:49+00:00"
     }
    ],
-   "score": 2.002
+   "score": 1.949
   },
   {
    "id": "78c8791284",
@@ -8511,38 +8800,7 @@
      "published": "2026-12-10T08:53:37+00:00"
     }
    ],
-   "score": 2.001
-  },
-  {
-   "id": "537005d6b6",
-   "type": "people",
-   "type_label": "Leadership",
-   "headline": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO",
-   "summary": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO www.newswire.com",
-   "primary": null,
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [],
-   "first_seen": "2026-12-17T19:47:00+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "www.newswire.com",
-     "title": "Dymium Names Cybersecurity Veteran Kevin Brown as CEO",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX2JxVVQyMVJST2pDRlIxRmRIalNSM1VmLTJnOC1BeDhjbmt6Z0JmVUFMNGQ4LUhKWExGb2NLaTBMTV9La2pWRTU4MGVadEp3TXc4MFlBQ0dLb2dLdFZmaUUwLUVBTHlvOG1lVWdmTVZfMGJmcUZsVjFJSUJySEtSSXYzNmt4ZVVuODh1d1NXbE5mRk5vbEZEaXRidElNU3h0Wkk0T1BhQ2dlRzZlcFJEamItNnBKVVgwS0lEU2Q3aFpZdmJ6V19Ma0RFenA?oc=5",
-     "published": "2026-12-17T19:47:00+00:00"
-    }
-   ],
-   "score": 2.0
+   "score": 1.948
   },
   {
    "id": "8ae0ea2612",
@@ -8580,7 +8838,7 @@
      "published": "2026-12-14T11:00:00+00:00"
     }
    ],
-   "score": 1.997
+   "score": 1.944
   },
   {
    "id": "54213d033b",
@@ -8601,7 +8859,7 @@
    "guidance": null,
    "vs_estimates": null,
    "themes": [],
-   "first_seen": "2026-12-17T19:31:37+00:00",
+   "first_seen": "2026-12-17T19:31:07+00:00",
    "source_count": 1,
    "sources": [
     {
@@ -8611,7 +8869,7 @@
      "published": "2026-12-17T19:31:37+00:00"
     }
    ],
-   "score": 1.996
+   "score": 1.943
   },
   {
    "id": "589b5edea7",
@@ -8648,7 +8906,7 @@
      "published": "2026-12-06T23:00:00+00:00"
     }
    ],
-   "score": 1.992
+   "score": 1.939
   },
   {
    "id": "e43ae0bae4",
@@ -8687,7 +8945,7 @@
      "published": "2026-12-16T11:02:34+00:00"
     }
    ],
-   "score": 1.991
+   "score": 1.938
   },
   {
    "id": "686f5dd067",
@@ -8721,7 +8979,7 @@
      "published": "2026-12-17T19:08:00+00:00"
     }
    ],
-   "score": 1.991
+   "score": 1.938
   },
   {
    "id": "2dff9b250f",
@@ -8755,7 +9013,43 @@
      "published": "2026-12-17T18:34:10+00:00"
     }
    ],
-   "score": 1.983
+   "score": 1.93
+  },
+  {
+   "id": "3405277486",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'",
+   "summary": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive' CNBC",
+   "primary": "Anthropic",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai"
+   ],
+   "first_seen": "2026-12-17T18:33:34+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "CNBC",
+     "title": "Anthropic unveils new dictation tool for Claude after OpenAi launches 'Skydive'",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0NKUEZaay1lVElwME1uRUpVT2V4TWo2cFNhNmFJb0lvdG5WaUwyZU9xYklJaFp1YjN4dmJ0UWhBa0tURmltS2ZycTJ6amhxWnFXZzNnU1FvQ0JBTEhndWxaS1N0Qm1fTURmcjc3b3lzNXdIbHI3cGpGYXVCQjNQNHd1ejc4MVp4SUIzVjBmYll5dlpMVE5aSmxjQTVyb3I1T3VueXVhazEyeVZrdXctUjNZamVCOEFqZkt6NA?oc=5",
+     "published": "2026-12-17T18:33:34+00:00"
+    }
+   ],
+   "score": 1.93
   },
   {
    "id": "e04d0de394",
@@ -8800,7 +9094,7 @@
      "published": "2026-12-10T16:14:51+00:00"
     }
    ],
-   "score": 1.973
+   "score": 1.92
   },
   {
    "id": "1214424b2a",
@@ -8831,7 +9125,7 @@
      "published": "2026-12-15T07:16:02+00:00"
     }
    ],
-   "score": 1.97
+   "score": 1.918
   },
   {
    "id": "37b545fba0",
@@ -8864,7 +9158,7 @@
      "published": "2026-12-17T17:15:15+00:00"
     }
    ],
-   "score": 1.965
+   "score": 1.913
   },
   {
    "id": "7d797630b7",
@@ -8897,7 +9191,7 @@
      "published": "2026-12-17T16:54:17+00:00"
     }
    ],
-   "score": 1.96
+   "score": 1.908
   },
   {
    "id": "9739940e08",
@@ -8931,7 +9225,7 @@
      "published": "2026-12-17T15:59:18+00:00"
     }
    ],
-   "score": 1.948
+   "score": 1.896
   },
   {
    "id": "449f0690ea",
@@ -8964,7 +9258,7 @@
      "published": "2026-12-17T14:56:08+00:00"
     }
    ],
-   "score": 1.933
+   "score": 1.882
   },
   {
    "id": "959fa05093",
@@ -9004,7 +9298,7 @@
      "published": "2026-12-10T12:00:00+00:00"
     }
    ],
-   "score": 1.917
+   "score": 1.866
   },
   {
    "id": "4bd142e4b7",
@@ -9035,7 +9329,7 @@
      "published": "2026-12-17T13:32:50+00:00"
     }
    ],
-   "score": 1.915
+   "score": 1.864
   },
   {
    "id": "d915a91c8a",
@@ -9070,7 +9364,7 @@
      "published": "2026-12-17T13:30:00+00:00"
     }
    ],
-   "score": 1.914
+   "score": 1.863
   },
   {
    "id": "34ba1b59c2",
@@ -9101,7 +9395,7 @@
      "published": "2026-12-17T13:00:00+00:00"
     }
    ],
-   "score": 1.908
+   "score": 1.857
   },
   {
    "id": "a84305861e",
@@ -9135,7 +9429,7 @@
      "published": "2026-12-17T11:00:03+00:00"
     }
    ],
-   "score": 1.881
+   "score": 1.831
   },
   {
    "id": "be359a1b36",
@@ -9168,7 +9462,7 @@
      "published": "2026-12-14T23:32:00+00:00"
     }
    ],
-   "score": 1.867
+   "score": 1.818
   },
   {
    "id": "c767a83607",
@@ -9201,7 +9495,7 @@
      "published": "2026-12-14T23:09:30+00:00"
     }
    ],
-   "score": 1.862
+   "score": 1.813
   },
   {
    "id": "d6489e2aec",
@@ -9240,7 +9534,7 @@
      "published": "2026-12-17T14:03:45+00:00"
     }
    ],
-   "score": 1.862
+   "score": 1.812
   },
   {
    "id": "df4961c6e8",
@@ -9274,7 +9568,7 @@
      "published": "2026-12-17T09:05:52+00:00"
     }
    ],
-   "score": 1.857
+   "score": 1.807
   },
   {
    "id": "35b4c64056",
@@ -9319,7 +9613,7 @@
      "published": "2026-12-15T17:33:17+00:00"
     }
    ],
-   "score": 1.848
+   "score": 1.799
   },
   {
    "id": "eac6a84f4a",
@@ -9357,7 +9651,7 @@
      "published": "2026-12-10T06:39:00+00:00"
     }
    ],
-   "score": 1.847
+   "score": 1.798
   },
   {
    "id": "66d93210a6",
@@ -9391,7 +9685,7 @@
      "published": "2026-12-17T08:15:00+00:00"
     }
    ],
-   "score": 1.846
+   "score": 1.797
   },
   {
    "id": "65482bdf8f",
@@ -9424,7 +9718,7 @@
      "published": "2026-12-17T04:50:10+00:00"
     }
    ],
-   "score": 1.802
+   "score": 1.755
   },
   {
    "id": "35619f43bb",
@@ -9457,7 +9751,7 @@
      "published": "2026-12-09T21:16:28+00:00"
     }
    ],
-   "score": 1.773
+   "score": 1.726
   },
   {
    "id": "460d2c2c4f",
@@ -9496,7 +9790,7 @@
      "published": "2026-12-15T18:01:39+00:00"
     }
    ],
-   "score": 1.761
+   "score": 1.714
   },
   {
    "id": "9e5a0717bb",
@@ -9527,7 +9821,7 @@
      "published": "2026-12-09T17:35:58+00:00"
     }
    ],
-   "score": 1.754
+   "score": 1.707
   },
   {
    "id": "f0d57cebec",
@@ -9561,7 +9855,7 @@
      "published": "2026-12-11T12:22:50+00:00"
     }
    ],
-   "score": 1.747
+   "score": 1.7
   },
   {
    "id": "931bab34a1",
@@ -9596,7 +9890,7 @@
      "published": "2026-12-15T12:28:32+00:00"
     }
    ],
-   "score": 1.702
+   "score": 1.657
   },
   {
    "id": "0356edeb04",
@@ -9629,7 +9923,7 @@
      "published": "2026-12-14T10:00:00+00:00"
     }
    ],
-   "score": 1.7
+   "score": 1.655
   },
   {
    "id": "70c7cd218f",
@@ -9662,7 +9956,7 @@
      "published": "2026-12-16T20:24:00+00:00"
     }
    ],
-   "score": 1.7
+   "score": 1.655
   },
   {
    "id": "e260e7b854",
@@ -9695,7 +9989,7 @@
      "published": "2026-12-16T20:01:44+00:00"
     }
    ],
-   "score": 1.695
+   "score": 1.65
   },
   {
    "id": "d81bbde830",
@@ -9726,7 +10020,7 @@
      "published": "2026-12-16T19:23:55+00:00"
     }
    ],
-   "score": 1.688
+   "score": 1.643
   },
   {
    "id": "29b7d4caf6",
@@ -9761,7 +10055,7 @@
      "published": "2026-12-16T18:55:52+00:00"
     }
    ],
-   "score": 1.683
+   "score": 1.638
   },
   {
    "id": "60cc92c454",
@@ -9794,7 +10088,7 @@
      "published": "2026-12-16T14:34:14+00:00"
     }
    ],
-   "score": 1.632
+   "score": 1.589
   },
   {
    "id": "1522f3724a",
@@ -9833,7 +10127,7 @@
      "published": "2026-12-15T01:55:28+00:00"
     }
    ],
-   "score": 1.631
+   "score": 1.588
   },
   {
    "id": "3a6958eddc",
@@ -9876,7 +10170,7 @@
      "published": "2026-12-09T17:10:11+00:00"
     }
    ],
-   "score": 1.63
+   "score": 1.587
   },
   {
    "id": "90b82775cf",
@@ -9909,7 +10203,7 @@
      "published": "2026-12-16T14:00:58+00:00"
     }
    ],
-   "score": 1.626
+   "score": 1.583
   },
   {
    "id": "fdee9564f2",
@@ -9940,7 +10234,7 @@
      "published": "2026-12-16T14:00:00+00:00"
     }
    ],
-   "score": 1.626
+   "score": 1.583
   },
   {
    "id": "2b2e8c89cc",
@@ -9973,7 +10267,7 @@
      "published": "2026-12-16T14:00:00+00:00"
     }
    ],
-   "score": 1.626
+   "score": 1.583
   },
   {
    "id": "98e6f61c3e",
@@ -10006,7 +10300,7 @@
      "published": "2026-12-16T12:18:52+00:00"
     }
    ],
-   "score": 1.607
+   "score": 1.564
   },
   {
    "id": "27d6466142",
@@ -10043,7 +10337,7 @@
      "published": "2026-12-10T09:42:12+00:00"
     }
    ],
-   "score": 1.597
+   "score": 1.554
   },
   {
    "id": "7063c69701",
@@ -10080,7 +10374,7 @@
      "published": "2026-12-11T14:26:10+00:00"
     }
    ],
-   "score": 1.595
+   "score": 1.552
   },
   {
    "id": "cefc1b99b7",
@@ -10167,7 +10461,7 @@
      "published": "2026-12-08T13:11:11+00:00"
     }
    ],
-   "score": 1.588
+   "score": 1.546
   },
   {
    "id": "9c00547c51",
@@ -10230,7 +10524,7 @@
      "published": "2026-12-09T12:55:58+00:00"
     }
    ],
-   "score": 1.587
+   "score": 1.545
   },
   {
    "id": "39fb8c68d6",
@@ -10299,7 +10593,7 @@
      "published": "2026-12-10T03:25:57+00:00"
     }
    ],
-   "score": 1.579
+   "score": 1.537
   },
   {
    "id": "0d03325534",
@@ -10332,7 +10626,7 @@
      "published": "2026-12-16T08:55:08+00:00"
     }
    ],
-   "score": 1.57
+   "score": 1.528
   },
   {
    "id": "16d774cff8",
@@ -10363,7 +10657,7 @@
      "published": "2026-12-15T00:07:26+00:00"
     }
    ],
-   "score": 1.562
+   "score": 1.521
   },
   {
    "id": "7bc6c306bd",
@@ -10394,7 +10688,7 @@
      "published": "2026-12-11T13:56:13+00:00"
     }
    ],
-   "score": 1.559
+   "score": 1.518
   },
   {
    "id": "fde743ae61",
@@ -10429,7 +10723,7 @@
      "published": "2026-12-16T07:46:42+00:00"
     }
    ],
-   "score": 1.557
+   "score": 1.516
   },
   {
    "id": "8728954d1b",
@@ -10454,8 +10748,8 @@
    "guidance": "raised",
    "vs_estimates": "beat",
    "themes": [
-    "identity",
-    "ai"
+    "ai",
+    "identity"
    ],
    "first_seen": "2026-12-07T14:46:56+00:00",
    "source_count": 8,
@@ -10509,353 +10803,7 @@
      "published": "2026-12-08T13:58:55+00:00"
     }
    ],
-   "score": 1.55
-  },
-  {
-   "id": "6d72e9436a",
-   "type": "funding",
-   "type_label": "Funding",
-   "headline": "QIZ Security Raises Series A Led by Team8 to Reach $36 Million in Total Funding for Cryptographic Posture Management",
-   "summary": "QIZ Security Raises Series A Led by Team8 to Reach $36 Million in Total Funding for Cryptographic Posture Management Quantum Computing Report",
-   "primary": "QIZ Security",
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": 19.0,
-   "valuation_musd": null,
-   "round": "Series A",
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "data",
-    "quantum",
-    "ai"
-   ],
-   "first_seen": "2026-12-07T08:00:00+00:00",
-   "source_count": 8,
-   "sources": [
-    {
-     "source": "Yahoo Finance",
-     "title": "QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQTRObnhzRkp5TmtWNmR1Vk1PamhaTkhzS2ViNkNfNTRCbzAtNWIwRFpfNVhuN0RqYzZQcWIwcGlhdnJwb0hUdzJuVWhlVnZIZjFUYk5weklVeXNCVDEwSnZnbkFIbXNWQm80TlNRZnZwN29xalE0bXpLUTU3RGVUWHJKNzZMMGpZTmpqSE52c2VWdHIxWi03dnZB?oc=5",
-     "published": "2026-12-07T08:00:00+00:00"
-    },
-    {
-     "source": "TechCrunch",
-     "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmh4LWg3Smd3Yi05Z2phS1hqNFJ2eGhqeUU4UmxvRjFWcnF2ZHZlOEJIQXI4ZnVfWEJQU3paM3V2Uy14YVZzZmJaTmVGUjVvVTBZQnRXbm4xNGR4akhpWnRFaFQzRzRnZTJ0YmVmRWV3aGZNbE9uZzUyVlZINU8wS3cxX010ZjhLR1lseDJJNzhYeGlhMU5HejhxNlBWQ1hKUUxxR0VDaUlVcTdLdlVCd3c0ZVB6OWxpVjJsVEFLaWVqaXRwM0NLMw?oc=5",
-     "published": "2026-12-07T13:00:00+00:00"
-    },
-    {
-     "source": "Morningstar",
-     "title": "QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVkNMakYwdTJFZWctWXdXOEFlZjdRcUlmTnNXYmRJaGlOLV9DOE0zaDBmRUE5ZGlma3Y1Wk9yWXZGdHFZQzZDRm5tZUVXU2hfakY3T1RuVy1YdEUtNXhMTTR3VE9PQVM3c1hSS1hfclVnSGJITnBBa0dOT3EtYko3Y2Rnd2pOSHF4WDNGdlMwR0dNdGI1N3hoRmhNM0tpOGY0XzRDenFVakd2NWxQekpDLWltcVFUN2daMG01V3NDdi1kYVJPdEVRajB5aEJrN0NjZkpHWGxCbnktQzNnSzRFNzh2NF9IQWRLZjViajJDUnc5Mk9YWVZQSWFBS0w3ZGlLV25EYVIwOEpaaDE4YnAzLTlZUEw?oc=5",
-     "published": "2026-12-07T13:00:00+00:00"
-    },
-    {
-     "source": "Unite.AI",
-     "title": "QIZ Security Reaches $36 Million in Funding to Help Enterprises Prepare for Post-Quantum Cryptography",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94amhrc01BbWlhd28teHpULVkxYjItMnlaRVk5NTJ1UHdlODVXNjRuT3JpSHNYUTJaaWRsQjNUVU1hbFFWNi1QNFY2UGxwNnNqeW1jdXpIZzI5dXZmYmc2VTVaNlVidk03MEhLcTVhNHFCNTRk?oc=5",
-     "published": "2026-12-07T13:00:00+00:00"
-    },
-    {
-     "source": "Business Wire",
-     "title": "QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMzA5ODJxYmM4bDNNdzBQUXNWV1p2SEdlUVQyenE1SExna29LZU9neUV6cG9jZy1QOC1fTDd1d0gwT2dqOGJ3U3BSNFkyQXFfUXdzRlAtWTA3SF9qRkZENjZRX2FvZnVmakFzTkFXN3pLN0ExMGRFYVU4UE9QQmFtVi1BV0Z4a0pVRUxOWlp0ajZwYVo1a0h1dTZyOVdJVk9KUmc0SFlLNVdUaWMyYXkzMnRQMEVNUzBOTGZUeVIycFVrYjVwQUR6ZUpNeHBKWl92a1c0WlZ2Y0VkRGs1b2ZnZ0h4MF80bHczWFN4dlVIQTBiZHdIOGd6RU5SbzdBQTI5cC1vcnpSTHZqT2g3ZDJaRkp3?oc=5",
-     "published": "2026-12-07T13:00:00+00:00"
-    },
-    {
-     "source": "FinSMEs",
-     "title": "Qiz Security Closes Series A Funding; Brings Total Funding To $36M",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2X2I1akxvMWVIdjB6S2IyQl93QTEteUw4OXkxNWpBc0gwcEVwaTM0MVBzOEtCU2pfMlloZzRySWJDb0JIT1pEakRpejZCNGVEQmRsbHNpVnNZa0JMWHd2WE5KaGc1Vk12OFZrdjZtbzRVNk9FZFNzMlZ4bDJEQQ?oc=5",
-     "published": "2026-12-07T13:01:00+00:00"
-    },
-    {
-     "source": "Rutland Herald",
-     "title": "QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNY3pxUHVuQ3pHSXEtakJOR1NjWENDYU9Yal9pdUdtWjhmcGQ5WlAzTHNRWUgySVlVeWN4NW1UT1JYSHBhUF9SbVVZWHlIWndHMFFpVThibHc5ZVdIZ1R1VE1MMkltMldwYVRQSUZXS1d0Y2dwT1JSZGFGNVg4WG9zVjFaeUFfRHA0UW1HTWRGR21DcGRJR1I3WkRfcklWLV9iZF9sbUhVMl9HS25VWEZFSTlVOFh4WnBSWXp2UW9zMndONXQ3dlJUVkNUcnZ5WG9YQ2RYWmdWNWdTMjFTRTB1MGxEb3ctQWpsRTg0OWlocm95WG9qMmpfVEwzekgxSFhpd015Z19hbw?oc=5",
-     "published": "2026-12-07T13:03:05+00:00"
-    },
-    {
-     "source": "Eagle-Tribune",
-     "title": "QIZ Security Raises Series A Led by Team8, Bringing Total Funding to $36M to Deliver Crypto Agility for the AI and Quantum Era - Eagle-Tribune",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORnhZSmh6TXk1azBYanEyVUVBVnhJbjFqLUJGTnh1X2diTnJhRTFmWlJQTmtfMkZiRXVrN0NBVFpkam1PMW9aOU0yaV9QSndGUUx3VDhrSDhWdVBLT1laSWI0eFFfVHMxRlJVYkcxSVp6c0xVM3FNOEtGQVpSd3pNTXdiT2QwN25hT3lqcmc5RERLVl9OazFPNk9vMmphNHFLNHAtZlpJR1N3WERGZHBjdFN6X1BnZDVHblU4T0s0cS1SYVJNSkJfLS02bUZTR25vUW1KRU9hcWl4TDMtZXhvUGdwRFhpbzVXcG1nclJkME8tNG1IOFpJelJmNTE?oc=5",
-     "published": "2026-12-07T13:03:05+00:00"
-    }
-   ],
-   "score": 1.542
-  },
-  {
-   "id": "a4ac4df1f2",
-   "type": "stock",
-   "type_label": "Stock move",
-   "headline": "Cybersecurity Stocks Surge as Datadog Draws a $1.62M Put-Selling Bullish Bet | Options Income Daily",
-   "summary": "Cybersecurity Stocks Surge as Datadog Draws a $1.62M Put-Selling Bullish Bet | Options Income Daily Moomoo",
-   "primary": "Datadog",
-   "acquirer": null,
-   "target": null,
-   "companies": [
-    "Datadog",
-    "SailPoint"
-   ],
-   "tickers": [
-    "DDOG",
-    "SAIL"
-   ],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": 8.0,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "cloud",
-    "identity"
-   ],
-   "first_seen": "2026-12-08T21:05:00+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "BigGo Finance",
-     "title": "Datadog Shares Jump 8% as SailPoint's Strong Quarter Signals Resilient Security Demand",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOOHNZclNPUlhSb1hIODhmTno4RUp5OUNaY3ZvOEc1bXQxZGxyUTBLMWF5bUQyLTNIQVFYMmMwNk5VSXFnSWQtZmphWlRxcTJCZlhtQ1YwSnd3cjVtZWhYT3B0WHhvVmFTSTR5RWtIMnFWZ3RIa2c?oc=5",
-     "published": "2026-12-08T21:06:03+00:00"
-    },
-    {
-     "source": "Moomoo",
-     "title": "Cybersecurity Stocks Surge as Datadog Draws a $1.62M Put-Selling Bullish Bet | Options Income Daily",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZXJEcTUtNl9RYmRvMGJTN3owQ3RHaUFNWlpkSldNNEtDU1Z6ZUNVU2NISWdobTMzdS1vd2Itd01CUlVKT09kMnExY3c2Z1REX08tZVJmZThFZDZuUzRtT1NoRmEwVENOQ0dVOE9adVpJaFBKS0VrT3R2ZHJ6N0FhdTdsanpzbGtkVEdCOFdta0xRLXZpRzhac2pVeHYtWGZ4LWlHNkVSMEZvQmtwRkE?oc=5",
-     "published": "2026-12-09T01:42:56+00:00"
-    }
-   ],
-   "score": 1.531
-  },
-  {
-   "id": "0775ed7615",
-   "type": "acquisition",
-   "type_label": "M&A",
-   "headline": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology",
-   "summary": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology The Globe and Mail",
-   "primary": "Accenture",
-   "acquirer": "Accenture",
-   "target": "Global Security Experts",
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [],
-   "first_seen": "2026-12-08T08:00:00+00:00",
-   "source_count": 4,
-   "sources": [
-    {
-     "source": "The Globe and Mail",
-     "title": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology",
-     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQdXNneW5BTjNJVTlTSjhQRzluSXdPVGpoRjVXcnY2QXFZMXVjYWVKVkxNSmMxaW4wNVdnNmQwUkdTMVNGSUJ6bnctcFdhQjBrRElmZG53RDhyanRZelR6VXFwNjdnYU9fQ0VTanFpUl9aYjRrdHVyb3NwTWxVWmNhMUx6dFJPM1I2OU5vR2Z3Zmc5NmhtYU5pcUczR1diM3c4ZUlWc3oyMHNIT2JtdFZhTTNjM25tVkk5QnJROWZxelpkMGNZRExxeEVhUlo1c2lYMVJFTDd5b1dnbzhZWXhFY1czTXhmRmpJQTYtZ0NLX2tWODJBX1JROGw4NVhxVV95QklrT2Z6R2FJQndobjg5OXh0VzJfcnpwb0NaWVl0ZEFuWkU2NTNtVEY5V003cFU0Mk0ta3VvY3Y?oc=5",
-     "published": "2026-12-08T08:00:00+00:00"
-    },
-    {
-     "source": "TradingView",
-     "title": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWU5jZ2c4WmNmT3FxSHEwZDd1QVF6VUpDWS1yTlIyalN0YXpPMkd4Slo2WXBlYWE2UmdDN1Z6UTBzQzRNY1dzQnVVRTNiVUVVNjF1VlFaaGJmVTFPelprZUxublFOaHVDdndxa24zTk1QMk1BbmotVHF4aHVrbVNtN2gxb1BXZXFtYUh2NXBwM0xMakJfQXFfMXltbUN6SjBvUmpJWGtNOVYyTjRBVUpVQU1QdEhjamNodzVkbmZLSGNNWndSSUpmTjFJQmIyc2dSaTl2Y3BWQlJ6MUtJNUhEamxjUm9xcEd6U1htREJ4Szdsc1BFaTJoekJ6eWQxRHlXYnVGRUhyVENoWkN2T0dKMEJoQmd5U1U1?oc=5",
-     "published": "2026-12-09T02:46:00+00:00"
-    },
-    {
-     "source": "TradingView",
-     "title": "Global Compliance Applications Corp. (APP) Signs Non-Binding MOU for Cybersecurity Acquisition",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSmNGZnpNUlFyUTI1eWpyT2oxME5xanZ2SHdOMm5mYUpfTDZsZEtRVC1fSXQycHVwODZUQUlSSGYzWWRuX0k3U2VDa2t3UG5PbVhVY2RfaHNwN0Nmdi1mY2NNbHdBSXZzN3Q5RHJRbmpJTVBCRnVkbHIybWtkZjdnZFNEcDItM0VBNUtwQ1BkeUhpYzlIOTBRS0RKVlg2OXB4emZWUVhaR2psRVVWUFBDX0Q4a3ZBcGVRSXRNY1huM3BENmVBUXpSbHhOQ3J0T0xDUV9BSFo2Q0NScE4zcXRkbnNvUmFMdlFn?oc=5",
-     "published": "2026-12-09T02:46:00+00:00"
-    },
-    {
-     "source": "StockTitan",
-     "title": "A proposed acquisition could make cybersecurity Global Compliance's fifth tech pillar.",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdGktaElBVXdNY0h5LWgycG9BYmdpZ0NTYlRDWmVmQ3VwRVVlZHdJblNwRXVCdXdzcG1JeG1JVVZGRHRudEk2OHB2d3Z2MkdlbXZtM2lTc1Zob2NRNTVlaHRsNEszX1NEdlJ2YnJoa3YybmpvYzItS3Y5bE1IYXB1Yy0xX0tXUjJ1THZUdlJ0V21QTHFhOWVKWEJuVE5ieTc5RkdobnY5M0R3aWNwdTZic1dnTmtpaDN1QnVMNEZYVQ?oc=5",
-     "published": "2026-12-09T02:46:00+00:00"
-    },
-    {
-     "source": "TradingView",
-     "title": "Global Compliance Applications Corp. (APP) Signs Non-Binding Cybersecurity Acquisition MOU",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVkhMWjh2Q21oN0pibHRBUnAzOEhSaW9BU1ZsVFpYVl82X1lHTGplRC0xUnIwZEVtYVRkaHFmQmtuc0sxQWlNWVFsa183V1BFUW11d0lsSnFXem9FUWhoekk5ODhERGhsODdOYW96d0lYVFh5WVpQcWZtN2RJazN5Wk1EaXBLN2EyRU9nX1R6aDhCSURmR2IwdC00X211RmRYcHhIRGIxYUtVNWRtcE5FZlhMOFRLNS0weTVYS1ZDREstUDlsTWFvdFdkUUwxUl9yWmZSZ29qTDg0WExuZ3BLTGhlbw?oc=5",
-     "published": "2026-12-09T02:46:00+00:00"
-    },
-    {
-     "source": "Business Wire",
-     "title": "Accenture to Acquire Global Security Experts in Japan",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkM0cnJJTFFnZ1FBdlRzQ0kzQUgwOGNvZm92UFNOTktPWnFoZE1xWmFfY2kxVnpLbk9CZXpLZWpqUFkwajFOc2VNVWsteHRSbkJGRmxONW1jWXRCRTVCTWhBNVpaQWUwRF9BMXgwSFpfYlhlejZXeXg3LTl1MU1XX1ZMYVFCTllZOFdsVjYyUlJxSTBRVzdiVGItMmFvVDhCLTE0UjRCMFQ1amFOM25N?oc=5",
-     "published": "2026-12-16T04:45:00+00:00"
-    }
-   ],
-   "score": 1.521
-  },
-  {
-   "id": "2f5cc09c24",
-   "type": "product",
-   "type_label": "Product",
-   "headline": "Bitdefender launches unified security platform for MSPs",
-   "summary": "Bitdefender launches unified security platform for MSPs SecurityBrief Australia",
-   "primary": "Bitdefender",
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "secops",
-    "platform"
-   ],
-   "first_seen": "2026-12-16T04:13:53+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "SecurityBrief Australia",
-     "title": "Bitdefender launches unified security platform for MSPs",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNm01MXVkVWJRTTFaMDdzZ0xLdGYtdWtZd3FnWEJQOFAyRldLTkdMMDlUUDBZUW9yVXloelhlVGJDbHZxSlVtaTZkamZab0x3SGh1dkRyVU00TDRxMGlCajlLRWw2ZXZaWUx6Qnc1cHZkN3R0Ym1lT21VV09aQzNOeERjYXVNeW9uSEZwT2Y3TEpqZmtL?oc=5",
-     "published": "2026-12-16T04:13:53+00:00"
-    }
-   ],
-   "score": 1.519
-  },
-  {
-   "id": "0382a96733",
-   "type": "product",
-   "type_label": "Product",
-   "headline": "Sattrix launches AI-native security platform NewEvol 2.0",
-   "summary": "Sattrix launches AI-native security platform NewEvol 2.0 IT Brief Asia",
-   "primary": "Sattrix",
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "ai",
-    "platform"
-   ],
-   "first_seen": "2026-12-14T03:00:00+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "IT Brief Asia",
-     "title": "Sattrix launches AI-native security platform NewEvol 2.0",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZlZCaUYzRlZNXy1zRnA0aG1JbTZBMnpoV0dGTy01YWdRTUVQTXVLeV9XQ3phdFRVTWNTZDlpLWpjUlR4SHMtNmRPV0d5R2UxWmFMT2Q2VkZsbzZpWHFoZGhUTDdBeFY2WGlZTEhaSHViUno0LXdvX0FTMDRVLXBPR201ZUxTc2lGTGxN?oc=5",
-     "published": "2026-12-14T03:00:00+00:00"
-    },
-    {
-     "source": "SecurityBrief Asia",
-     "title": "Sattrix launches AI-native security platform NewEvol 2.0",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGlXaWpYdXV3azEyTnFuXzAyWFNDaW1YbkxOYVlFSzdXd2FYYWlUWVRYUkcxaG1neGxKQ1JIYTdlN0UxVzgwRXU5Sy1tSW1LaUQ2cnR5aFFQaDZPeHJRM1owdmZvREtYVXJPejlndGVGMTBDd3dNdUluMVFuRUNoVVZTcHJNY2xTMWlzZ2pFWmxZQjQ?oc=5",
-     "published": "2026-12-14T03:00:00+00:00"
-    }
-   ],
-   "score": 1.511
-  },
-  {
-   "id": "4c1d983c0c",
-   "type": "funding",
-   "type_label": "Funding",
-   "headline": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree?",
-   "summary": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree? Trefis",
-   "primary": "Fortinet",
-   "acquirer": null,
-   "target": null,
-   "companies": [
-    "Fortinet"
-   ],
-   "tickers": [
-    "FTNT"
-   ],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": 10.0,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "network"
-   ],
-   "first_seen": "2026-12-07T08:00:00+00:00",
-   "source_count": 3,
-   "sources": [
-    {
-     "source": "Trefis",
-     "title": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree?",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOVk5WU9aUnJ4QndMU2MtTWRpX2Z3OUNKMUtCOGpuYWtkMm8yMDFVZTVCOUhiTkFyUDRVQ2JhamFSQkpLWmJDdXB6YUREZTN0YnBnc3UyMHdtWHVsODhEMTlLZk04dHNTa3pnV1Nvd3ExVGh3Z1d4Z1hZQjQ4eHlKMkhka0pTY19MRnp5Y1pFenltWkJMSXROQUJPVW5ScHdHTGo0TzFaSE9IS3REMzJWM25lMWJzczBkejdZOThPS2Y2cndi?oc=5",
-     "published": "2026-12-07T21:02:46+00:00"
-    },
-    {
-     "source": "Yahoo Finance",
-     "title": "Management Raised the Bar For Fortinet Stock; Does The Chart Agree?",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX21PcGllZ2NsUDRGMG1BMno0WWpFbXhrckkxWG1BX2p0S3duQXhaclBvaEZUZC1FOXRTN1JqSWI2Q0RwWWI1RXRLZkRXT0ZvVzFUYXhZWkxuNEY2Vy1SRm1FYVZsVWFyNnhBZ2otcnAyUzZoVDlWaUNOYTJVbWZEc19yN3lENmhZMUFwNWhPNjFmMDJ0WG1UM3NLN1RwdFVTeDYw?oc=5",
-     "published": "2026-12-07T21:03:19+00:00"
-    },
-    {
-     "source": "NAI500",
-     "title": "Fortinet Shares Surge Nearly 10% on Analyst Target Raises and AI Cybersecurity Demand",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmEyMG1qX1VDTGNubWZxN1ZCaUViYkU2ZWpnT3R5LVNoUXJIUnF1QnAxVWxNRW90SjU3Ti14anAwak1rOGpXakFKaVJiUXAzbDdaN3dBTkd0QXhPNXBLT01xX3ZMaVVxekFCbGdQUWlEUlBnMFpLcHNEcGw2Yk5CSk1Lb3N4cUZMdzdSU0xGc3RvbGZmbEluWTJfS09tdzZkUUNFN01Xem00ZENEMllxRWpiYXNaVVN5?oc=5",
-     "published": "2026-12-09T01:26:54+00:00"
-    }
-   ],
-   "score": 1.496
-  },
-  {
-   "id": "148490d6ff",
-   "type": "funding",
-   "type_label": "Funding",
-   "headline": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
-   "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
-   "primary": null,
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": 35.0,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "ai"
-   ],
-   "first_seen": "2026-12-08T08:00:00+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "TechCrunch Security",
-     "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI\u2019s fundamental cybersecurity problem",
-     "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-     "published": "2026-12-08T16:41:00+00:00"
-    },
-    {
-     "source": "TechCrunch",
-     "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHVRaEl1cEJiNmxVaUlwZFFkdlNRTVlLTzJmTWR3R1Jqczc2ZjRGNF96RHB0V2hvcG5RNTYtVktCaUtxT2dNQ2R2dGRjU3A2TkNDNy13WEs2elpqWHVBa1lDVjVSamtYVzFrZVlsVGcyQlBKdnBaRmJLVXRrZ3BSOVpFWTFUYS02TUdhalZwclgzM3BRTUZKMXlQWUZUOXRCV0xfbEwyQk4xd3hkcHYxbDE5VklPMUhnUWRaQWlRTUVkWFRGaXpleQ?oc=5",
-     "published": "2026-12-08T16:41:00+00:00"
-    }
-   ],
-   "score": 1.485
+   "score": 1.509
   }
  ],
  "quotes": {
@@ -13801,7 +13749,7 @@
    {
     "key": "deals",
     "label": "M&A deals",
-    "now": 21,
+    "now": 22,
     "prev": 14,
     "money": false,
     "refs_now": [
@@ -13832,7 +13780,7 @@
       "date": "2026-12-17T14:00:00+00:00",
       "amount": 500.0,
       "valuation": null,
-      "outlets": 2,
+      "outlets": 3,
       "status": null
      },
      {
@@ -13976,6 +13924,16 @@
       "status": null
      },
      {
+      "title": "STMicro acquires tech and R&D from Almae, signs deal with AWS",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUFrWUlLRjRQYTRSZzAwaTJFSFRLZVE3RTV6WFp5S1RzWTBLX3FnRHdNMDNzX2Z5Q0RGaHFhT2lsWDhXOFluUmR3UXVOVUt4aWZUa3I0WWhXLUpWR2NPcmFVUGxuM0toYUY3ZXdJdlc5Vm42R29vbmFSOHo2Vm1YSjY4NnJmWk40anFVR0VETDd2Nlg3RmtpanRpbXpwLURtUXQxTlZjdTJKZDFk?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-17T06:34:00+00:00",
+      "amount": null,
+      "valuation": null,
+      "outlets": 1,
+      "status": null
+     },
+     {
       "title": "Celeste to buy Paris-based cybersecurity firm Alekso",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMy1FUDg5Wlk1Wkt0YkdtU2t5WVRIeElOZVd6UFdfS2Z3dzRncnU4MXVIY2lidHo0aHgwUlBEWkZjd0RKWnVRbmdxOWJweXNOdnlEUDIxYi1NRFlBZGhjdVdLVGRjWFBwQXJDQnlCRUpsaTJIRnJ0bUh5elNhbWxTLS1ZdC1ZMVk3VEZ4Umh1aG04Uks4U2g3X1V2Zw?oc=5",
       "source": "Telecompaper",
@@ -13987,12 +13945,12 @@
      },
      {
       "title": "Presidio Expands Enterprise Cybersecurity Capabilities with Acquisition of EverSec",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVk9QUmNqMUR1ODJEVUF1bFBfQjJoVVNRTkw0T1ozMENXMTMyRWdnMjFlT0c0UlRzakMwXzNYUkliM0xHS1ZKRktCTGNyUlFzcl95ZjQ2YjctRGw3LUowbWh4VnVUSFJzTmdvd3REblZyT3NZUWl0RlpKNjUzVmZtMzRTalp5d2VTUEp0LWMzNEQtZGoyWjk2Z2FzTmVqWkpTLTJUZkdDVEx0MTU0amNoOUtiU180RWdWOUtDNEdkQlRoejVpQ1lmZU9vUEFFRTRhVThjeTVlRXNRMndORGNxeEdTU3VibXRodnc?oc=5",
-      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUjczaGFtcnJETjBOY1FuRk9xOWNUeGZydFNMS0lOX08taF80V01kdTZjLUV3VHpDQTJ6MmQ5Y2doZER6N0M5VENuVWNTa05pMWpiQXJCZ0o1cWVjeXVqRm1lRVRRWFZRZEd2aEdsazVicTlURDYyeHJJeGU2SHVNd0VhYmJycV9iUlM3ZWwtWkNvYWVGeFlUN1Z6MVBuSGMyY2hFTHUtWU5sZEVkMURnQkdYdjU4YnVuMUE?oc=5",
+      "source": "Yahoo Finance",
       "date": "2026-12-17T14:00:00+00:00",
       "amount": null,
       "valuation": null,
-      "outlets": 1,
+      "outlets": 2,
       "status": null
      },
      {
@@ -14193,7 +14151,7 @@
       "date": "2026-12-17T14:00:00+00:00",
       "amount": 500.0,
       "valuation": null,
-      "outlets": 2,
+      "outlets": 3,
       "status": null
      },
      {
@@ -14264,7 +14222,7 @@
     "key": "rounds",
     "label": "Funding rounds",
     "now": 24,
-    "prev": 36,
+    "prev": 37,
     "money": false,
     "refs_now": [
      {
@@ -14854,6 +14812,16 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcHVVdERaZG85SHFFMTJ6ZzhNQ2xtdnE2UkJOM0lPNkNEOEQwa3N5ZHhaNk1fZFRjRUtKcHhQcTJ0QWtoWVdmU04yajJyTjdMRnpyYVZ3amtUNEpPQWs3RmFUdFlTWExEU1NlLUZtN1ZteUtpMUNlNmN5SmNWSFg0eEFNZ2FQWHJqVzhVMVZXNDJaS3Nvb0Nab2Eyci1jdkQ5eDRKall6M0ZwWXA3OTVCZmtyNV8wRU9kQTN0cm9GSHdESnRVUnI0NlBPYXdxdGs?oc=5",
       "source": "SaasRise",
       "date": "2026-12-08T03:00:29+00:00",
+      "amount": null,
+      "valuation": null,
+      "outlets": 1,
+      "status": null
+     },
+     {
+      "title": "Wheeler Real Estate Investment Trust, Inc. Reports Unregistered Sales of Equity Securities and Series D Preferred Stock Redemption Results",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnctVENaMmdNRnBoNGxPTGI5RGRJN2VZaDZyaEJxQURCUzcydFoxX3JfWEsyS3BZQWJ5czZMVmF3TkhwdnpoWHoxVmFQVHhNZEtvaWxmVldVelVYYjNXLUlpNnp3LTNJRHRvRXItQmRDaTdObGs0V1QyWk1xN1ZraXFMZzQyaDkyZVJWUkZiMml2Z3F1UFpReHZ5X09UOVM3ZmJCVW15dFlFZ0lCcVpYYXZDTmd3UlBjeHdGSlJ3?oc=5",
+      "source": "Nasdaq",
+      "date": "2026-12-08T08:00:00+00:00",
       "amount": null,
       "valuation": null,
       "outlets": 1,
@@ -16002,15 +15970,16 @@
    "acquirers": [
     {
      "name": "Palo Alto Networks",
-     "deals": 6,
-     "value": 26070.0,
+     "deals": 7,
+     "value": 30570.0,
      "targets": [
       "Tamnoon",
       "bootstrapped Israeli R&D firm Botanica",
       "Terra",
       "3 Israeli startups",
       "CyberArk",
-      "Clutch"
+      "Clutch",
+      "Yash Patil\u2019s Applied Compute"
      ]
     },
     {
@@ -16345,6 +16314,16 @@
      "followups": 0
     },
     {
+     "acquirer": "Palo Alto Networks",
+     "target": "Yash Patil\u2019s Applied Compute",
+     "amount": 4500.0,
+     "announced": "2026-11-19T08:00:00+00:00",
+     "days": 28,
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWFVYeGFtOFBfTVQ0Z2VQRnBiUUVobUItMm0wYnVRVG5wQldaWnFXcjRPbHRmT3dGVGNsb2NXVzN6bkJmdGZZTkhPQ2haQ0JISVpLMkFXTVhNMEIwend6aVc0Y1k2RVFucTEydS11NGY5ZVpkUDZmTjR6NXc4VGRNVEVTSE5UQzZ0M3BleUJXdUlHVzBaeURF?oc=5",
+     "headline": "Palo Alto Networks to buy Yash Patil\u2019s Applied Compute for $4.5 billion",
+     "followups": 0
+    },
+    {
      "acquirer": "Salesforce",
      "target": "Noma",
      "amount": 1700.0,
@@ -16359,7 +16338,7 @@
      "target": "OpenText Cybersecurity Businesses",
      "amount": 800.0,
      "announced": "2026-12-06T23:00:00+00:00",
-     "days": 10,
+     "days": 11,
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeXVKLXJRb003U3RnQmNnMVdoTFpkSzhhMjdSVVpFTjhoZEVFMVdvNURWYUFWRXh6XzhXQWVCRWhJZWcwQVh3VlFyaGNZV0VOWlJfdnRxZkpCbTlJZTBscFJMWGNybWw2WjdBLUd5TGgxRnk2X3I2S3M2VXI2UHcySVVhNEJ0LTRCUWQ4YlhfeW1DSlVycjZuU3dndEVESWRYZXVuMWs5elh0RGF1dThCbmI1Uzk3U0xzUS1ib3ByYXpmS2RmLXVtelYyU09tRFZJd0V6bTdOWGttLV9MVnhfQXRBSnA?oc=5",
      "headline": "Securonix, Inc. agreed to acquire Cybersecurity SMB/C Business of Open Text Corporation from Open Text Corporation for $800 million.",
      "followups": 0
@@ -16369,7 +16348,7 @@
      "target": "businesses",
      "amount": 800.0,
      "announced": "2026-12-06T23:00:00+00:00",
-     "days": 10,
+     "days": 11,
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0pYbS1zOUJrdE05T21WRFVWNHZKblNfekdyZlY4NVJ0MDhvY1g0M0tRSUl0Vjg2TDVkSG8zNXpMUURvNWo2MUpIYlk1VWlENjlXQ2lVSW5pUnRac3RxSExaV1c3YWVVa1YwS1FTUHUtbzJ3dDFwMUpnSl9SS0p2Ml8xR1pLVEF1REFteDVNUGhNVElTcXpPbm9CSkFERWdRcE9Zd0lzaWplc1NDem51M21UX3lONmE3ckVUM09BVWR6dw?oc=5",
      "headline": "Plano-based Securonix agrees to acquire cybersecurity businesses from Canada\u2019s OpenText for $800M",
      "followups": 0
@@ -16423,16 +16402,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYVTZ0VEZqX1B6RmdKVTRRRGlGMUR5THZLbmNQRVVFeVpKS0xsejFyMzlRbUhqWWlBVzMtbVIySnZzTnIyZE1ZMl9lTUJVeUFJQVVFZ1htZ09jZm45TlB0Wl9ybzJFMFFa?oc=5",
      "headline": "SailPoint in talks to acquire Israeli cyber startup Akeyless for up to $400 million",
      "followups": 0
-    },
-    {
-     "acquirer": "Palo Alto Networks",
-     "target": "Applied Compute",
-     "amount": 200.0,
-     "announced": "2026-11-16T08:00:00+00:00",
-     "days": 31,
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13dVI3WGNnQU04aXBBOHdZblRUTkV3Nld2Ymh2cEk5VGUtSlBQanBVZXlUa0pldEZlam5kN3NmMUNORVJJVVZHUDREbzRlcFRoMTBCTERGTUJiRFZWMmR0Y2dxaDlmUk0?oc=5",
-     "headline": "Nikesh Arora says Palo Alto buys companies to turn $200 million bets into $10 billion assets",
-     "followups": 0
     }
    ],
    "ipos": [
@@ -16477,11 +16446,13 @@
     "ticker": "AMZN",
     "segment": "platform",
     "home": false,
-    "moves": 67,
-    "moves_7d": 10,
-    "moves_prev_7d": 17,
+    "moves": 69,
+    "moves_7d": 13,
+    "moves_prev_7d": 15,
     "plays": {
-     "Partner program": 9,
+     "Leadership change": 1,
+     "Partner program": 10,
+     "Tuck-in acquisition": 2,
      "Partner-delivered service": 2,
      "Cross-platform": 4,
      "Now generally available": 6,
@@ -16491,22 +16462,21 @@
      "End of life": 1,
      "Marketplace": 7,
      "Preview": 10,
-     "Launch": 12,
+     "Launch": 11,
      "Pricing & packaging": 1,
      "Breaking change": 1,
-     "Reported marketplace sales": 1,
-     "Tuck-in acquisition": 1
+     "Reported marketplace sales": 1
     },
     "groups": {
-     "sell": 11,
+     "news": 12,
+     "sell": 12,
+     "deal": 2,
      "switch": 6,
-     "product": 28,
-     "news": 11,
+     "product": 27,
      "adoption": 2,
-     "buy": 8,
-     "deal": 1
+     "buy": 8
     },
-    "distribution": 21,
+    "distribution": 22,
     "themes": [
      "AI & agent security",
      "Network, SASE & zero trust",
@@ -16623,10 +16593,10 @@
       "weight": 4.6
      }
     ],
-    "research": 39,
-    "research_7d": 13,
-    "voice_pct": 10,
-    "risk": 17,
+    "research": 41,
+    "research_7d": 20,
+    "voice_pct": 11,
+    "risk": 23,
     "risk_urgent": 0,
     "quote": {
      "date": "2026-12-17",
@@ -16673,51 +16643,51 @@
     },
     "risk_items": [
      {
+      "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "CVE-2026-149929 - Unverified ownership of the default S3 bucket in the SageMaker Python SDK",
+      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-228-aws/",
+      "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
       "title": "[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale",
       "link": "https://tldrsec.com/p/tldr-sec-358",
       "source": "tl;dr sec",
-      "urgent": false
-     },
-     {
-      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-      "link": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-      "source": "AWS Security Blog",
-      "urgent": false
-     },
-     {
-      "title": "What to do when you suspect a security event in your AWS account",
-      "link": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "source": "AWS Security Blog",
-      "urgent": false
-     },
-     {
-      "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
-      "source": "AWS Security Bulletins",
-      "urgent": false
-     },
-     {
-      "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
-      "source": "AWS Security Bulletins",
-      "urgent": false
-     },
-     {
-      "title": "CVE-2026-152905 - Incomplete list of approval-required options for trusted commands in Kiro CLI",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-221-aws/",
-      "source": "AWS Security Bulletins",
-      "urgent": false
-     },
-     {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "urgent": false
-     },
-     {
-      "title": "CVE-2026-151629 - Uncontrolled search path element in the update command in AWS CLI v2 on Windows",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-220-aws/",
-      "source": "AWS Security Bulletins",
       "urgent": false
      }
     ]
@@ -16728,16 +16698,16 @@
     "ticker": "GOOGL",
     "segment": "platform",
     "home": false,
-    "moves": 46,
-    "moves_7d": 27,
+    "moves": 49,
+    "moves_7d": 30,
     "moves_prev_7d": 12,
     "plays": {
      "Pricing & packaging": 1,
-     "Launch": 19,
+     "Preview": 9,
+     "Launch": 21,
      "AI push": 1,
      "Now generally available": 8,
      "Partnership": 2,
-     "Preview": 8,
      "Product launch": 1,
      "Financial signal": 2,
      "Breaking change": 1,
@@ -16747,7 +16717,7 @@
     },
     "groups": {
      "buy": 1,
-     "product": 35,
+     "product": 38,
      "news": 5,
      "numbers": 2,
      "switch": 2,
@@ -16866,7 +16836,7 @@
     "research": 19,
     "research_7d": 5,
     "voice_pct": 5,
-    "risk": 90,
+    "risk": 81,
     "risk_urgent": 1,
     "quote": {
      "date": "2026-12-17",
@@ -16925,12 +16895,6 @@
       "urgent": false
      },
      {
-      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-      "source": "Google Cloud Security",
-      "urgent": false
-     },
-     {
       "title": "The best of Cyber Defense Summit 2026, now on demand",
       "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
       "source": "Google Cloud Security",
@@ -16939,6 +16903,12 @@
      {
       "title": "Which ADK runtime control to choose and when",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+      "source": "Google Cloud Security",
+      "urgent": false
+     },
+     {
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
       "source": "Google Cloud Security",
       "urgent": false
      },
@@ -17111,7 +17081,7 @@
       "weight": 5.0
      }
     ],
-    "research": 13,
+    "research": 12,
     "research_7d": 2,
     "voice_pct": 3,
     "risk": 2,
@@ -17191,13 +17161,12 @@
      "Partnership": 1,
      "Breaking change": 1,
      "Cross-platform": 2,
-     "Strong quarter": 2,
-     "Stock or guidance pressure": 1,
-     "Being acquired": 1
+     "Strong quarter": 3,
+     "Stock or guidance pressure": 1
     },
     "groups": {
-     "deal": 2,
-     "numbers": 9,
+     "deal": 1,
+     "numbers": 10,
      "adoption": 7,
      "news": 1,
      "switch": 3
@@ -17381,15 +17350,13 @@
      "AI push": 1,
      "Financial signal": 2,
      "Funding": 1,
-     "Strong quarter": 1,
-     "Stock or guidance pressure": 1,
-     "Buys into a new segment": 1
+     "Strong quarter": 2,
+     "Stock or guidance pressure": 1
     },
     "groups": {
      "news": 5,
      "product": 6,
-     "numbers": 5,
-     "deal": 1
+     "numbers": 6
     },
     "distribution": 0,
     "themes": [
@@ -17483,7 +17450,7 @@
       }
      }
     ],
-    "research": 46,
+    "research": 45,
     "research_7d": 10,
     "voice_pct": 12,
     "risk": 3,
@@ -17558,12 +17525,12 @@
     "ticker": "PANW",
     "segment": "network",
     "home": false,
-    "moves": 15,
+    "moves": 16,
     "moves_7d": 1,
     "moves_prev_7d": 7,
     "plays": {
      "Buys into a new segment": 2,
-     "Tuck-in acquisition": 4,
+     "Tuck-in acquisition": 5,
      "Channel & MSSP": 1,
      "Financial signal": 2,
      "Funding": 2,
@@ -17572,7 +17539,7 @@
      "Restructuring": 1
     },
     "groups": {
-     "deal": 7,
+     "deal": 8,
      "news": 2,
      "numbers": 6
     },
@@ -17671,7 +17638,7 @@
     "research": 32,
     "research_7d": 7,
     "voice_pct": 8,
-    "risk": 3,
+    "risk": 4,
     "risk_urgent": 0,
     "quote": {
      "date": "2026-12-17",
@@ -17717,6 +17684,12 @@
      "source": "Yahoo"
     },
     "risk_items": [
+     {
+      "title": "Unit 42 Argues OAuth\u2019s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens",
+      "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/#new_tab",
+      "source": "Security Risk Advisors",
+      "urgent": false
+     },
      {
       "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
       "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
@@ -17767,6 +17740,40 @@
     "latest": [
      {
       "vendor": "Microsoft",
+      "story_id": "3caec740d2",
+      "play": "ga",
+      "play_label": "Now generally available",
+      "type_label": "Product",
+      "group": "product",
+      "headline": "Microsoft Makes AI Agent Defenses Generally Available on Windows, Blocking Malicious Instructions to Claude Code",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nOXhpTFFoalBRVjdpLURscFVPT1BVNnA0R1RSLUloeTFfcExRcndnN2hDeDJRWlBxZkx0QnR2VGo1cTVoMUZuZUkxOW5GYjJLbEJKWmhfbmRubWYtMlNHUG9lZDZUU0l5d1M1U0hWSDRkLTRJRkE?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-11-19T08:00:00+00:00",
+      "theme": "AI & agent security",
+      "amount": null,
+      "lens": {
+       "seller": "Microsoft will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+       "customer": "It's generally available. Ask which capabilities your license includes and get a live demo in your environment.",
+       "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+       "partner": "GA means partners can deploy and support it. Check whether Microsoft pays for that work."
+      },
+      "first_party": false,
+      "weight": 2.6,
+      "stage": "ga",
+      "effective_date": null,
+      "effective_label": null,
+      "pair": null,
+      "rival_product": null,
+      "tags": [],
+      "answers": {
+       "changed": "Microsoft Makes AI Agent Defenses is generally available.",
+       "who": null,
+       "buy": null,
+       "next": "In a bakeoff, ask which features work in the customer's cloud, and which SKU includes them."
+      }
+     },
+     {
+      "vendor": "Microsoft",
       "story_id": "fb1d19835f",
       "play": "ga",
       "play_label": "Now generally available",
@@ -17796,40 +17803,6 @@
       ],
       "answers": {
        "changed": "Microsoft Edge for Business Agentic Browsing Goes is generally available.",
-       "who": null,
-       "buy": null,
-       "next": "In a bakeoff, ask which features work in the customer's cloud, and which SKU includes them."
-      }
-     },
-     {
-      "vendor": "Microsoft",
-      "story_id": "ff8f88d1c3",
-      "play": "ga",
-      "play_label": "Now generally available",
-      "type_label": "Product",
-      "group": "product",
-      "headline": "Microsoft Makes Azure Linux 4 Generally Available With Kernel 6.18 and Post-Quantum Security",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTNaZXpYbUNfOVpYQlltYi11elFKbzZSWjNNYWQ2VlF3X0pCdTRfWTV1MWJhUm04N0NGSW1SekxaNEdUdmxaNGhYcndha3JyNmt3OVo4cEJ6ZXdoNENOQjN4UldleFZRRzBVZHAtX19kTXRxNGZuZG1NWEFrLS1kUEE3VEZ3RWx5dUk2dzNCTHprc253a0xfQXlpOTM5eWl3QV8tbTNURUNfVUZkTmdXTDBhRGx5Zms1V0tv?oc=5",
-      "source": "Windows Report",
-      "date": "2026-11-17T20:24:22+00:00",
-      "theme": "Post-quantum",
-      "amount": null,
-      "lens": {
-       "seller": "Microsoft Makes Azure Linux 4 is shipping now, not on a roadmap. Expect it in bakeoffs.",
-       "customer": "It's generally available. Ask which capabilities your license includes and get a live demo in your environment.",
-       "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-       "partner": "GA means partners can deploy and support it. Check whether Microsoft pays for that work."
-      },
-      "first_party": false,
-      "weight": 2.6,
-      "stage": "ga",
-      "effective_date": null,
-      "effective_label": null,
-      "pair": null,
-      "rival_product": null,
-      "tags": [],
-      "answers": {
-       "changed": "Microsoft Makes Azure Linux 4 is generally available.",
        "who": null,
        "buy": null,
        "next": "In a bakeoff, ask which features work in the customer's cloud, and which SKU includes them."
@@ -17867,7 +17840,7 @@
     "research": 117,
     "research_7d": 109,
     "voice_pct": 30,
-    "risk": 35,
+    "risk": 40,
     "risk_urgent": 3,
     "quote": {
      "date": "2026-12-17",
@@ -17932,32 +17905,32 @@
       "urgent": true
      },
      {
-      "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+      "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
       "source": "Microsoft Security Update Guide",
       "urgent": false
      },
      {
-      "title": "CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+      "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
       "source": "Microsoft Security Update Guide",
       "urgent": false
      },
      {
-      "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+      "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
       "source": "Microsoft Security Update Guide",
       "urgent": false
      },
      {
-      "title": "CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+      "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
       "source": "Microsoft Security Update Guide",
       "urgent": false
      },
      {
-      "title": "CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability",
-      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
+      "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+      "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
       "source": "Microsoft Security Update Guide",
       "urgent": false
      }
@@ -17969,11 +17942,11 @@
     "ticker": "FTNT",
     "segment": "network",
     "home": false,
-    "moves": 10,
-    "moves_7d": 2,
-    "moves_prev_7d": 5,
+    "moves": 11,
+    "moves_7d": 3,
+    "moves_prev_7d": 4,
     "plays": {
-     "Launch": 1,
+     "Launch": 2,
      "Financial signal": 2,
      "Cross-platform": 2,
      "Strong quarter": 1,
@@ -17982,7 +17955,7 @@
      "Partnership": 2
     },
     "groups": {
-     "product": 1,
+     "product": 2,
      "numbers": 4,
      "switch": 2,
      "buy": 1,
@@ -17991,7 +17964,8 @@
     "distribution": 1,
     "themes": [
      "Network, SASE & zero trust",
-     "SecOps, SIEM & MDR"
+     "SecOps, SIEM & MDR",
+     "AI & agent security"
     ],
     "latest": [
      {
@@ -18100,7 +18074,7 @@
     "research": 20,
     "research_7d": 1,
     "voice_pct": 5,
-    "risk": 6,
+    "risk": 5,
     "risk_urgent": 1,
     "quote": {
      "date": "2026-12-17",
@@ -18156,12 +18130,6 @@
       "title": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
       "link": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
       "source": "GBHackers",
-      "urgent": false
-     },
-     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
       "urgent": false
      },
      {
@@ -18300,7 +18268,7 @@
     "research": 28,
     "research_7d": 7,
     "voice_pct": 7,
-    "risk": 16,
+    "risk": 15,
     "risk_urgent": 2,
     "quote": {
      "date": "2026-12-17",
@@ -18359,6 +18327,12 @@
       "urgent": true
      },
      {
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+      "source": "Cisco PSIRT",
+      "urgent": false
+     },
+     {
       "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
       "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
       "source": "Cisco PSIRT",
@@ -18386,12 +18360,6 @@
       "title": "Cisco security advisory (AV26-1273) \u2013 Update 1",
       "link": "https://cyber.gc.ca/en/alerts-advisories/cisco-security-advisory-av26-1273",
       "source": "Canadian Centre for Cyber Security",
-      "urgent": false
-     },
-     {
-      "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
-      "link": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
-      "source": "Rapid7",
       "urgent": false
      }
     ]
@@ -18529,9 +18497,9 @@
       "first_party_source": "Wiz blog"
      }
     ],
-    "research": 30,
+    "research": 28,
     "research_7d": 6,
-    "voice_pct": 8,
+    "voice_pct": 7,
     "risk": 0,
     "risk_urgent": 0,
     "quote": null,
@@ -19140,9 +19108,9 @@
       }
      }
     ],
-    "research": 10,
+    "research": 9,
     "research_7d": 1,
-    "voice_pct": 3,
+    "voice_pct": 2,
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
@@ -19525,9 +19493,9 @@
       }
      }
     ],
-    "research": 3,
-    "research_7d": 0,
-    "voice_pct": 1,
+    "research": 7,
+    "research_7d": 2,
+    "voice_pct": 2,
     "risk": 0,
     "risk_urgent": 0,
     "quote": null,
@@ -19652,7 +19620,7 @@
      "name": "Alphabet",
      "home": false,
      "cells": {
-      "ai": 20,
+      "ai": 22,
       "network": 0,
       "endpoint": 0,
       "identity": 0,
@@ -19713,7 +19681,7 @@
      "home": false,
      "cells": {
       "ai": 7,
-      "network": 15,
+      "network": 16,
       "endpoint": 1,
       "identity": 3,
       "secops": 2,
@@ -19727,12 +19695,12 @@
      "name": "Microsoft",
      "home": false,
      "cells": {
-      "ai": 9,
+      "ai": 10,
       "network": 0,
       "endpoint": 1,
       "identity": 1,
       "secops": 1,
-      "quantum": 1,
+      "quantum": 0,
       "cloud": 0,
       "data": 0,
       "email": 0
@@ -19742,8 +19710,8 @@
      "name": "Fortinet",
      "home": false,
      "cells": {
-      "ai": 0,
-      "network": 7,
+      "ai": 1,
+      "network": 8,
       "endpoint": 0,
       "identity": 0,
       "secops": 1,
@@ -19955,10 +19923,10 @@
     }
    },
    {
-    "stat": "6",
+    "stat": "7",
     "stat_label": "acquisitions by Palo Alto Networks",
     "headline": "Palo Alto Networks is the most acquisitive on the bench",
-    "body": "Palo Alto Networks made 6 acquisitions in the last 30 days; the bench made 12 in total.",
+    "body": "Palo Alto Networks made 7 acquisitions in the last 30 days; the bench made 13 in total.",
     "lens": {
      "seller": "Map Palo Alto Networks's acquired products against your accounts: those customers face integration change.",
      "customer": "If you depend on a product Palo Alto Networks bought, ask now about roadmap, pricing and support continuity.",
@@ -19982,7 +19950,7 @@
     "stat": "3",
     "stat_label": "exploited / zero-day stories naming Microsoft",
     "headline": "Microsoft carries the most security headline risk",
-    "body": "35 threat stories this week name Microsoft products; 3 are flagged actively exploited or zero-day.",
+    "body": "40 threat stories this week name Microsoft products; 3 are flagged actively exploited or zero-day.",
     "lens": {
      "seller": "Customers will ask about it. Stick to facts and patch guidance; fear-based selling backfires.",
      "customer": "Check exposure and patch status first; vendor choice is a later conversation.",
@@ -20853,6 +20821,40 @@
   },
   "moves": [
    {
+    "vendor": "Fortinet",
+    "story_id": "9b8f864e24",
+    "play": "launch",
+    "play_label": "Launch",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Fortinet launches FortiAgent to unite network & security",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb1hOTGw4V0xackpSV1U4YVpMR0g2T1VDd242UlhoTzlSNHFIN3RnOXFRY0FYcFpyRXNTV2pqSlNTQ1h1dDlDaHdlM3ZRWXlkakRxOE5DZ1Q5N2gwYk13dzFTOEFEZ3pscnR1TDRiSUFqLUFXUzQ3M1l4dmpPN1h6SmczZW1JTngzUUFJUEI2ek85Zw?oc=5",
+    "source": "SecurityBrief New Zealand",
+    "date": "2026-12-17T22:33:00+00:00",
+    "theme": "Network, SASE & zero trust",
+    "amount": null,
+    "lens": {
+     "seller": "New Fortinet capability. Check whether it's generally available and how it's packaged before treating it as a real competitor.",
+     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
+    },
+    "first_party": false,
+    "weight": 1.2,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check whether it's generally available, and which SKU includes it."
+    }
+   },
+   {
     "vendor": "Cloudflare",
     "signal_id": "ae0dc157904f",
     "play": "preview",
@@ -20990,7 +20992,7 @@
     "theme": "SecOps, SIEM & MDR",
     "amount": null,
     "lens": {
-     "seller": "New Fortinet capability. Check whether it's generally available and how it's packaged before treating it as a real competitor.",
+     "seller": "Fortinet will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
      "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
      "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
      "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
@@ -21046,6 +21048,68 @@
    },
    {
     "vendor": "Amazon",
+    "story_id": "fde84b902a",
+    "play": "leadership",
+    "play_label": "Leadership change",
+    "type_label": "Leadership",
+    "group": "news",
+    "headline": "Amazon Pay's India CEO resigns",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MSTdSSWVqZWpSRzhHYU9fTnB6dkFoa3dHTGVsV3ZsRE5zNFJyUTlJNnlpTUhxa1M5Y005R0hjeVBzanl3b1VEVGUybm5RaktUWXBDVFpKX0tibHlYMk5LODJKNFZYRFByQ1NGMk5hb3RNZnJraU51SVMwazZENUU?oc=5",
+    "source": "Reuters",
+    "date": "2026-12-17T08:48:30+00:00",
+    "theme": "",
+    "amount": null,
+    "lens": {
+     "seller": "New leaders re-plan territories and pricing. Expect changes to Amazon's go-to-market within two quarters.",
+     "customer": "Ask your Amazon account team what changes, and lock any promised terms into the contract.",
+     "marketing": "Watch the new leader's first public messages; they signal the next year's positioning.",
+     "partner": "New leaders often rework partner programs. Get current incentives and terms in writing."
+    },
+    "first_party": false,
+    "weight": 2.0,
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check the primary source for dates, packaging and who it applies to."
+    }
+   },
+   {
+    "vendor": "Alphabet",
+    "signal_id": "0ad86efb245e",
+    "play": "preview",
+    "play_label": "Preview",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Investigate Data Health Hub issues in Cloud Logging",
+    "link": "https://docs.cloud.google.com/chronicle/docs/secops/release-notes#December_17_2026",
+    "source": "Google SecOps release notes",
+    "date": "2026-12-17T08:00:00+00:00",
+    "theme": "Identity",
+    "amount": null,
+    "lens": {
+     "seller": "This Google SecOps capability is still in preview. Don't let it stall a deal; ask when it reaches GA.",
+     "customer": "Preview features can change or disappear. Don't build production processes on them yet.",
+     "marketing": "Preview announcements signal direction. Note it and wait for GA before responding loudly.",
+     "partner": "Previews are a good time to build skills before demand arrives."
+    },
+    "first_party": true,
+    "stage": "preview",
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": "Investigate Data Health Hub issues in Cloud Logging (preview).",
+     "who": null,
+     "buy": null,
+     "next": "It's in preview: don't treat it as a production commitment. Ask for the GA date and pricing."
+    },
+    "weight": 1.6
+   },
+   {
+    "vendor": "Amazon",
     "signal_id": "63e135483915",
     "play": "partner_program",
     "play_label": "Partner program",
@@ -21079,6 +21143,70 @@
      "next": "Track which security ISVs and MSSPs turn this into funded campaigns and transactable offers, and compare the terms with your own programs."
     },
     "weight": 4.0
+   },
+   {
+    "vendor": "Amazon",
+    "signal_id": "5a872ef2bb4f",
+    "play": "partner_program",
+    "play_label": "Partner program",
+    "type_label": "New way to sell or deliver",
+    "group": "sell",
+    "headline": "AWS Marketplace sellers can now set a custom disbursement frequency",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/",
+    "source": "AWS What's New",
+    "date": "2026-12-17T08:00:00+00:00",
+    "theme": "",
+    "amount": null,
+    "lens": {
+     "seller": "Partners in your accounts may now get paid to bring AWS in. Ask who's influencing the deal.",
+     "customer": "Partner incentives shape recommendations. Ask your provider how they're paid.",
+     "marketing": "AWS is funding partner campaigns. Match it with co-marketing your own partners can use.",
+     "partner": "Compare AWS's new terms with your current programs: funds, co-sell access and marketplace visibility."
+    },
+    "first_party": true,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [
+     "Marketplace"
+    ],
+    "answers": {
+     "changed": "AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days.",
+     "who": "AWS partners, through the program described; offers can surface on AWS Marketplace.",
+     "buy": "Through AWS Marketplace.",
+     "next": "Track which security ISVs and MSSPs turn this into funded campaigns and transactable offers, and compare the terms with your own programs."
+    },
+    "weight": 4.0
+   },
+   {
+    "vendor": "Amazon",
+    "story_id": "a1f980c769",
+    "play": "tuck_in",
+    "play_label": "Tuck-in acquisition",
+    "type_label": "M&A",
+    "group": "deal",
+    "headline": "STMicro acquires tech and R&D from Almae, signs deal with AWS",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUFrWUlLRjRQYTRSZzAwaTJFSFRLZVE3RTV6WFp5S1RzWTBLX3FnRHdNMDNzX2Z5Q0RGaHFhT2lsWDhXOFluUmR3UXVOVUt4aWZUa3I0WWhXLUpWR2NPcmFVUGxuM0toYUY3ZXdJdlc5Vm42R29vbmFSOHo2Vm1YSjY4NnJmWk40anFVR0VETDd2Nlg3RmtpanRpbXpwLURtUXQxTlZjdTJKZDFk?oc=5",
+    "source": "CNBC",
+    "date": "2026-12-17T06:34:00+00:00",
+    "theme": "",
+    "amount": null,
+    "lens": {
+     "seller": "Amazon is filling a gap in this segment. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
+     "customer": "A tuck-in usually takes 2\u20134 quarters to integrate. Do not let it delay a decision you need today.",
+     "marketing": "Expect Amazon launch messaging around this segment within a quarter. Get comparison content out first.",
+     "partner": "Partners selling this segment should ask whether Amazon will route the new product through existing partners or sell it direct."
+    },
+    "first_party": false,
+    "weight": 2.0,
+    "answers": {
+     "changed": "STMicro agreed to buy tech and R&D.",
+     "who": null,
+     "buy": null,
+     "next": "Track regulatory review and the close date, and map the target's customers in your accounts."
+    }
    },
    {
     "vendor": "Amazon",
@@ -21202,6 +21330,40 @@
      "who": null,
      "buy": null,
      "next": "Check the primary source for dates, packaging and who it applies to."
+    }
+   },
+   {
+    "vendor": "Alphabet",
+    "story_id": "1815162c55",
+    "play": "launch",
+    "play_label": "Launch",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Google launches dedicated cybersecurity AI model for vetted partners",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
+    "source": "Quartz",
+    "date": "2026-12-16T18:30:38+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Google will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
+    },
+    "first_party": false,
+    "weight": 1.2,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check whether it's generally available, and which SKU includes it."
     }
    },
    {
@@ -22077,6 +22239,40 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5",
     "source": "Reuters",
     "date": "2026-12-14T18:13:09+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Google will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
+    },
+    "first_party": false,
+    "weight": 1.2,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check whether it's generally available, and which SKU includes it."
+    }
+   },
+   {
+    "vendor": "Alphabet",
+    "story_id": "5d295f510a",
+    "play": "launch",
+    "play_label": "Launch",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Google unveils new Gemini AI agent",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWTBZVHpDUkNOREd6M1ZlMnFRaWgyNzlmdk5DWHhJOGxfUGNhcFJSYU56bXZqRWhQOEVhc3dXcDB3VUJRYU9uN3RpZW9Hb0dFSkE3R0pUZmJHMkM1dE5tUFVXLXFCWHV5NWxOVUVPZEZDdHk2OGV5VUs1UTF2bDJQS0NFSQ?oc=5",
+    "source": "CNBC",
+    "date": "2026-12-14T17:31:00+00:00",
     "theme": "AI & agent security",
     "amount": null,
     "lens": {
@@ -23051,40 +23247,6 @@
     }
    },
    {
-    "vendor": "Zscaler",
-    "story_id": "ef0843ea19",
-    "play": "launch",
-    "play_label": "Launch",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Zscaler (ZS) Unveils Broader AI Security Tools For Agents And Sensitive Data",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThVam4xcEY5UE1iTVJ0MzVCcWRleWNFbDlDdk5ELUVuUGliSkNPRUt4VGhvYlAxX1lfdVBWd1dVU2NkNk1tR2VncFN2Y3RoUEFkTHN6S0VPenJ1QW1sd2ZGdXFpRHhsQ1pzck56Vjh3TzctcVVFY2JTa3NNaTJncE9YREdBT3d5ZklaRF9hVDQzSGhidGNqaQ?oc=5",
-    "source": "Yahoo Finance",
-    "date": "2026-12-10T01:17:00+00:00",
-    "theme": "AI & agent security",
-    "amount": null,
-    "lens": {
-     "seller": "Zscaler will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
-     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
-     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
-    },
-    "first_party": false,
-    "weight": 1.2,
-    "stage": null,
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": null,
-     "who": null,
-     "buy": null,
-     "next": "Check whether it's generally available, and which SKU includes it."
-    }
-   },
-   {
     "vendor": "Alphabet",
     "story_id": "dd50ee3e5a",
     "play": "numbers",
@@ -23399,6 +23561,40 @@
      "next": "In a bakeoff, ask which actions work in the customer's cloud, and which SKU includes them."
     },
     "weight": 2.6
+   },
+   {
+    "vendor": "Zscaler",
+    "story_id": "ef0843ea19",
+    "play": "launch",
+    "play_label": "Launch",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Zscaler (ZS) Unveils Broader AI Security Tools For Agents And Sensitive Data",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThVam4xcEY5UE1iTVJ0MzVCcWRleWNFbDlDdk5ELUVuUGliSkNPRUt4VGhvYlAxX1lfdVBWd1dVU2NkNk1tR2VncFN2Y3RoUEFkTHN6S0VPenJ1QW1sd2ZGdXFpRHhsQ1pzck56Vjh3TzctcVVFY2JTa3NNaTJncE9YREdBT3d5ZklaRF9hVDQzSGhidGNqaQ?oc=5",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09T08:00:00+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Zscaler will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
+    },
+    "first_party": false,
+    "weight": 1.2,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check whether it's generally available, and which SKU includes it."
+    }
    },
    {
     "vendor": "Cloudflare",
@@ -24565,7 +24761,7 @@
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pZ2t1QjFmZWRCckRlWEJLTE5MSU9iTUZ3cDdMZV9yT2VscElxUkVoWXpPWldBRUVrNWdtNGpOV1RQd3ZDeWNwNU1qT2VaVVIzTkN5YjJ2a1pLZzJ1Z1VHTmFJejMzUkE?oc=5",
     "source": "CTech",
     "date": "2026-12-06T07:34:00+00:00",
-    "theme": "AI & agent security",
+    "theme": "Network, SASE & zero trust",
     "amount": null,
     "lens": {
      "seller": "Pressure on numbers means pressure on deals: expect aggressive discounting from Palo Alto Networks near quarter end.",
@@ -27023,246 +27219,6 @@
      "next": "Watch which products turn post-quantum support on by default, which services expose it to customers, and which partners start selling assessments around it."
     },
     "weight": 4.0
-   },
-   {
-    "vendor": "Cloudflare",
-    "signal_id": "6e806a2a75a9",
-    "play": "preview",
-    "play_label": "Preview",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Cloudflare Network Firewall, Magic Transit, Cloudflare WAN - Rate limiting supported in Unified Routing",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-unified-routing-rate-limiting/",
-    "source": "Cloudflare changelog",
-    "date": "2026-12-01T00:00:00+00:00",
-    "theme": "Network, SASE & zero trust",
-    "amount": null,
-    "lens": {
-     "seller": "This Cloudflare capability is still in preview. Don't let it stall a deal; ask when it reaches GA.",
-     "customer": "Preview features can change or disappear. Don't build production processes on them yet.",
-     "marketing": "Preview announcements signal direction. Note it and wait for GA before responding loudly.",
-     "partner": "Previews are a good time to build skills before demand arrives."
-    },
-    "first_party": true,
-    "stage": "preview",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "Cloudflare Network Firewall, Magic Transit, Cloudflare WAN - Rate limiting supported in Unified Routing (preview). Cloudflare Advanced Network Firewall rate limiting is now supported for accounts using Unified Routing mode.",
-     "who": null,
-     "buy": null,
-     "next": "It's in preview: don't treat it as a production commitment. Ask for the GA date and pricing."
-    },
-    "weight": 1.6
-   },
-   {
-    "vendor": "Cloudflare",
-    "signal_id": "4a46b16490ff",
-    "play": "eol",
-    "play_label": "End of life",
-    "type_label": "New reason to switch or act",
-    "group": "switch",
-    "headline": "WAF - WAF Release - 2026-12-01",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-01-waf-release/",
-    "source": "Cloudflare changelog",
-    "date": "2026-12-01T00:00:00+00:00",
-    "theme": "",
-    "amount": null,
-    "lens": {
-     "seller": "Cloudflare customers have to move. Get in front of them with a migration offer before Cloudflare upsells them.",
-     "customer": "Start migration planning now; end-of-life dates rarely move.",
-     "marketing": "Publish a clear migration path from Cloudflare, with real timelines.",
-     "partner": "End of life means migration projects. Line up a fixed-price offer."
-    },
-    "first_party": true,
-    "stage": "preview",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [
-     "Preview"
-    ],
-    "answers": {
-     "changed": "WAF - WAF Release - 2026-12-01 (preview).",
-     "who": null,
-     "buy": null,
-     "next": "Plan the move off it. Expect rivals to target the affected customers with migration offers."
-    },
-    "weight": 5.0
-   },
-   {
-    "vendor": "Cloudflare",
-    "signal_id": "8b5b2050c0b8",
-    "play": "preview",
-    "play_label": "Preview",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "WAF - WAF Release - Scheduled changes for 2026-12-08",
-    "link": "https://developers.cloudflare.com/changelog/post/scheduled-waf-release/",
-    "source": "Cloudflare changelog",
-    "date": "2026-12-01T00:00:00+00:00",
-    "theme": "",
-    "amount": null,
-    "lens": {
-     "seller": "This Cloudflare capability is still in preview. Don't let it stall a deal; ask when it reaches GA.",
-     "customer": "Preview features can change or disappear. Don't build production processes on them yet.",
-     "marketing": "Preview announcements signal direction. Note it and wait for GA before responding loudly.",
-     "partner": "Previews are a good time to build skills before demand arrives."
-    },
-    "first_party": true,
-    "stage": "preview",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "WAF - WAF Release - Scheduled changes for 2026-12-08 (preview).",
-     "who": null,
-     "buy": null,
-     "next": "It's in preview: don't treat it as a production commitment. Ask for the GA date and pricing."
-    },
-    "weight": 1.6
-   },
-   {
-    "vendor": "Cisco",
-    "story_id": "0b22c13601",
-    "play": "launch",
-    "play_label": "Launch",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Cisco launches Splunk SecOps on AWS with AI agents that work alongside human analysts",
-    "link": "https://siliconangle.com/2026/11/30/cisco-launches-splunk-secops-on-aws-with-ai-agents-that-work-alongside-human-analysts/",
-    "source": "SiliconANGLE Security",
-    "date": "2026-11-30T22:20:49+00:00",
-    "theme": "AI & agent security",
-    "amount": null,
-    "lens": {
-     "seller": "Cisco will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
-     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
-     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
-    },
-    "first_party": false,
-    "weight": 1.2,
-    "stage": null,
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "Networking and security giant Cisco Systems Inc. today announced Splunk SecOps on AWS, a security operations offering developed with Amazon Web Services Inc. that puts artificial intelligence agents to work alongside human analysts.",
-     "who": null,
-     "buy": null,
-     "next": "Check whether it's generally available, and which SKU includes it."
-    }
-   },
-   {
-    "vendor": "Wiz",
-    "signal_id": "b2f8c6c5304e",
-    "play": "preview",
-    "play_label": "Preview",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview",
-    "link": "https://www.wiz.io/blog/wiz-workstation-sensor-public-preview",
-    "source": "Wiz blog",
-    "date": "2026-11-30T17:08:00+00:00",
-    "theme": "AI & agent security",
-    "amount": null,
-    "lens": {
-     "seller": "This Wiz capability is still in preview. Don't let it stall a deal; ask when it reaches GA.",
-     "customer": "Preview features can change or disappear. Don't build production processes on them yet.",
-     "marketing": "Preview announcements signal direction. Note it and wait for GA before responding loudly.",
-     "partner": "Previews are a good time to build skills before demand arrives."
-    },
-    "first_party": true,
-    "stage": "preview",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "Map workstation-to-cloud blast radius, catch rogue coding agents drifting from user intent, and stop malicious packages before they lead to cloud breaches.",
-     "who": null,
-     "buy": null,
-     "next": "It's in preview: don't treat it as a production commitment. Ask for the GA date and pricing."
-    },
-    "weight": 1.6
-   },
-   {
-    "vendor": "Cloudflare",
-    "signal_id": "0dcb9941b369",
-    "play": "ga",
-    "play_label": "Now generally available",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Cloudflare One Client - Cloudflare One Client for Linux (version 2026.9.3927.0)",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-linux-ga/",
-    "source": "Cloudflare changelog",
-    "date": "2026-11-30T15:27:17+00:00",
-    "theme": "Endpoint",
-    "amount": null,
-    "lens": {
-     "seller": "Cloudflare is shipping now, not on a roadmap. Expect it in bakeoffs.",
-     "customer": "It's generally available. Ask which capabilities your license includes and get a live demo in your environment.",
-     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-     "partner": "GA means partners can deploy and support it. Check whether Cloudflare pays for that work."
-    },
-    "first_party": true,
-    "stage": "ga",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "Cloudflare One Client - Cloudflare One Client for Linux (version 2026.9.3927.0). Users can run a speed test from t",
-     "who": null,
-     "buy": null,
-     "next": "In a bakeoff, ask which actions work in the customer's cloud, and which SKU includes them."
-    },
-    "weight": 2.6
-   },
-   {
-    "vendor": "Cloudflare",
-    "signal_id": "31d7ef58924a",
-    "play": "ga",
-    "play_label": "Now generally available",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Cloudflare One Client - Cloudflare One Client for Windows (version 2026.9.3927.0)",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-11-30-warp-windows-ga/",
-    "source": "Cloudflare changelog",
-    "date": "2026-11-30T15:13:29+00:00",
-    "theme": "Endpoint",
-    "amount": null,
-    "lens": {
-     "seller": "Cloudflare is shipping now, not on a roadmap. Expect it in bakeoffs.",
-     "customer": "It's generally available. Ask which capabilities your license includes and get a live demo in your environment.",
-     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-     "partner": "GA means partners can deploy and support it. Check whether Cloudflare pays for that work."
-    },
-    "first_party": true,
-    "stage": "ga",
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "A new GA release for the Windows Cloudflare One Client is now available on the stable releases downloads page .",
-     "who": null,
-     "buy": null,
-     "next": "In a bakeoff, ask which actions work in the customer's cloud, and which SKU includes them."
-    },
-    "weight": 2.6
    }
   ],
   "play_labels": {
@@ -27625,7 +27581,7 @@
    }
   ],
   "intake": {
-   "signals": 106,
+   "signals": 107,
    "first_party_sources": 10,
    "news_queries": 5
   }
@@ -27761,7 +27717,7 @@
    "name": "GN: completes acquisition",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22completes+acquisition%22+%28security+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 54
+   "items": 56
   },
   {
    "name": "GN: private equity cyber",
@@ -27773,13 +27729,13 @@
    "name": "GN: cyber raises",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+startup+raises+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 69
+   "items": 71
   },
   {
    "name": "GN: security series rounds",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=security+%28%22series+a%22+OR+%22series+b%22+OR+%22series+c%22+OR+%22series+d%22+OR+%22seed+round%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 76
+   "items": 80
   },
   {
    "name": "GN: emerges from stealth",
@@ -27797,7 +27753,7 @@
    "name": "GN: cyber valuation",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+%28unicorn+OR+%22billion+valuation%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 63
+   "items": 64
   },
   {
    "name": "GN: cyber IPO",
@@ -27839,7 +27795,7 @@
    "name": "GN: AI agent security launches",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28launches+OR+unveils+OR+introduces%29+%28%22AI+agent%22+OR+agentic%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 73
+   "items": 75
   },
   {
    "name": "GN: generally available",
@@ -27851,13 +27807,13 @@
    "name": "GN: cyber partnerships",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+%28%22partners+with%22+OR+partnership+OR+alliance+OR+%22strategic+investment%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 80
+   "items": 81
   },
   {
    "name": "GN: cyber leadership",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+company+%28appoints+OR+names%29+%28CEO+OR+CFO+OR+president+OR+%22chief+executive%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 58
+   "items": 57
   },
   {
    "name": "GN: cyber layoffs",
@@ -27905,7 +27861,7 @@
    "name": "GN: Axios",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=site%3Aaxios.com+cybersecurity+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 93
+   "items": 94
   },
   {
    "name": "GN: CRN",
@@ -27923,7 +27879,7 @@
    "name": "GN: MSSP Alert",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=site%3Amsspalert.com+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 71
+   "items": 73
   },
   {
    "name": "GN: Calcalist cyber",
@@ -28302,16 +28258,13 @@
    "status": "ok",
    "url": "https://finance.yahoo.com",
    "items": 33,
-   "failed": 1,
-   "by_source": {
-    "Yahoo": 33
-   }
+   "cached": true
   },
   {
    "name": "Compete: Google SecOps release notes",
    "status": "ok",
    "url": "https://docs.cloud.google.com/feeds/chronicle-security-operations-release-notes.xml",
-   "items": 18
+   "items": 21
   },
   {
    "name": "Compete: Google Cloud security blog",
@@ -28329,13 +28282,13 @@
    "name": "Compete: Microsoft Defender XDR blog",
    "status": "ok",
    "url": "https://aka.ms/MTC/RSS-Board-Footer?board.id=MicrosoftThreatProtectionBlog",
-   "items": 2
+   "items": 1
   },
   {
    "name": "Compete: AWS Partner Network blog",
    "status": "ok",
    "url": "https://aws.amazon.com/blogs/apn/feed/",
-   "items": 9
+   "items": 6
   },
   {
    "name": "Compete: AWS Marketplace blog",
@@ -28353,7 +28306,7 @@
    "name": "Compete: Wiz blog",
    "status": "ok",
    "url": "https://www.wiz.io/feed/rss.xml",
-   "items": 33
+   "items": 31
   },
   {
    "name": "Compete: Cloudflare changelog",
@@ -28371,19 +28324,19 @@
    "name": "Compete: Marketplace sales news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22Marketplace%22+%28sales+OR+%22private+offer%22+OR+transactable%29+%28CrowdStrike+OR+%22Palo+Alto+Networks%22+OR+Zscaler+OR+Okta+OR+Wiz+OR+SentinelOne+OR+Fortinet+OR+Cloudflare%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 35
+   "items": 36
   },
   {
    "name": "Compete: Partner program news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28%22partner+program%22+OR+%22co-sell%22+OR+MSSP+OR+%22market+development+funds%22%29+%28Microsoft+OR+AWS+OR+Google+OR+CrowdStrike+OR+%22Palo+Alto+Networks%22+OR+Zscaler+OR+Fortinet%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 66
+   "items": 67
   },
   {
    "name": "Compete: Public-sector authorization news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28FedRAMP+OR+%22IL5%22+OR+%22contract+award%22%29+%28CrowdStrike+OR+%22Palo+Alto+Networks%22+OR+Zscaler+OR+Okta+OR+Wiz+OR+Cloudflare+OR+Fortinet+OR+SentinelOne%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 19
+   "items": 20
   },
   {
    "name": "Compete: Customer win news",
@@ -28395,19 +28348,19 @@
    "name": "Compete: Industry catalyst news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28%22joint+statement%22+OR+%22industry+coalition%22+OR+%22publicly+back%22%29+%28Microsoft+OR+Google+OR+Amazon+OR+Cloudflare%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 72
+   "items": 73
   }
  ],
  "inputs": {
-  "rss_items": 2760,
+  "rss_items": 2774,
   "edgar_items": 2,
-  "cti_items_scanned": 4107,
+  "cti_items_scanned": 4006,
   "seed_items": 0,
-  "pool": 3996,
-  "stories_this_run": 481,
-  "ledger_stories": 883,
-  "compete_items": 3132,
-  "compete_signals_this_run": 76,
-  "compete_signals_ledger": 124
+  "pool": 4008,
+  "stories_this_run": 485,
+  "ledger_stories": 895,
+  "compete_items": 3147,
+  "compete_signals_this_run": 75,
+  "compete_signals_ledger": 126
  }
 }
