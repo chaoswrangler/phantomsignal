@@ -35,8 +35,8 @@
   "@type": "ItemList",
   "name": "PHANTOMSignal Feed",
   "description": "Threat signal. Not threat noise. Curated cyber news and threat insight feed. Items are limited to the last 7 days, filtered for CTI relevance, deduplicated, tagged by likely affected industry and threat category, and dynamically filterable.",
-  "dateModified": "2026-12-18T05:32:06.140629+00:00",
-  "numberOfItems": 177,
+  "dateModified": "2026-12-18T12:55:03.009296+00:00",
+  "numberOfItems": 178,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -58,21 +58,6 @@
       "position": 2,
       "item": {
         "@type": "Article",
-        "headline": "🚩 FortiGuard Labs Tracks Multi-Architecture VShell Campaign Compromising Edge Devices Through Router Command Injection Flaws",
-        "url": "https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign#new_tab",
-        "datePublished": "2026-12-17T21:16:18+00:00",
-        "author": "TIGR Threat Watch",
-        "publisher": "Security Risk Advisors",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "FortiGuard Labs observed a campaign in October 2026 deploying the Go-based VShell backdoor to network edge devices across Vietnam, Brazil, India, South Africa and Indonesia, affecting technology, manufacturing, construction, government, MSSP, healthcare, transportation and logistics, and agriculture organizations. No threat actor is named. Initial access exploits command injection flaws in DCN DCME-720 9.1.5.11 (CVE-2025-9387) and Tenda AC18 v15.03.05.19(6318_)_cn, the latter reached through an unsanitized deviceName parameter and tracked under eight separate CVE identifiers including CVE-2023-30135. A shell script dropper named canary.sh is retrieved from an attacker-controlled host, detects the device architecture, and stages to /dev/shm or falls back to /tmp/var. The matching VShell build is saved as a hidden file named .m12 and executed, while MIPS devices receive a separate lightweight backdoor called m12-agent. Persistence is established by appending a command to /etc/rc.local th",
-        "keywords": "fortiguard, tracks, multi, architecture, vshell, campaign, compromising, devices, through, router, command, injection, flaws, fortiguard, observed, campaign, october, deploying, based, vshell, backdoor, network, devices, across, Vulnerability / Exploitability, Healthcare, Government & Public Sector, Critical Infrastructure, Manufacturing & Industrial"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "item": {
-        "@type": "Article",
         "headline": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
         "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
         "datePublished": "2026-12-16T17:31:30+00:00",
@@ -85,22 +70,52 @@
     },
     {
       "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Article",
+        "headline": "🚩 FortiGuard Labs Tracks Multi-Architecture VShell Campaign Compromising Edge Devices Through Router Command Injection Flaws",
+        "url": "https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign#new_tab",
+        "datePublished": "2026-12-17T21:16:18+00:00",
+        "author": "TIGR Threat Watch",
+        "publisher": "Security Risk Advisors",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "FortiGuard Labs observed a campaign in October 2026 deploying the Go-based VShell backdoor to network edge devices across Vietnam, Brazil, India, South Africa and Indonesia, affecting technology, manufacturing, construction, government, MSSP, healthcare, transportation and logistics, and agriculture organizations. No threat actor is named. Initial access exploits command injection flaws in DCN DCME-720 9.1.5.11 (CVE-2025-9387) and Tenda AC18 v15.03.05.19(6318_)_cn, the latter reached through an unsanitized deviceName parameter and tracked under eight separate CVE identifiers including CVE-2023-30135. A shell script dropper named canary.sh is retrieved from an attacker-controlled host, detects the device architecture, and stages to /dev/shm or falls back to /tmp/var. The matching VShell build is saved as a hidden file named .m12 and executed, while MIPS devices receive a separate lightweight backdoor called m12-agent. Persistence is established by appending a command to /etc/rc.local th",
+        "keywords": "fortiguard, tracks, multi, architecture, vshell, campaign, compromising, devices, through, router, command, injection, flaws, fortiguard, observed, campaign, october, deploying, based, vshell, backdoor, network, devices, across, Vulnerability / Exploitability, Healthcare, Government & Public Sector, Critical Infrastructure, Manufacturing & Industrial"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 4,
       "item": {
         "@type": "Article",
-        "headline": "WhatsApp scammers exploit stolen Hostelworld booking details",
-        "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-        "datePublished": "2026-12-17T11:51:00+00:00",
-        "author": "",
-        "publisher": "Malwarebytes Blog",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
-        "keywords": "whatsapp, scammers, exploit, stolen, hostelworld, booking, details, following, breach, hostelworld, affected, customers, report, receiving, whatsapp, messages, containing, booking, details, Vulnerability / Exploitability, Cross-Industry"
+        "headline": "A new Rekoobe variant seen in the wild",
+        "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+        "datePublished": "2026-12-18T08:00:20+00:00",
+        "author": "Cristian Souza, Kaspersky Security Services",
+        "publisher": "Kaspersky Securelist",
+        "articleSection": "Active Exploitation",
+        "description": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+        "keywords": "rekoobe, variant, kaspersky, discovered, variant, rekoobe, backdoor, targeting, linux, systems, based, source, shell, encryption, changes, selinux, context, Active Exploitation, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
       "position": 5,
+      "item": {
+        "@type": "Article",
+        "headline": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+        "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+        "datePublished": "2026-12-18T09:46:05+00:00",
+        "author": "Sinisa Markovic",
+        "publisher": "Help Net Security",
+        "articleSection": "Breach / Incident",
+        "description": "Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user. Booking.com didn’t name the provider or disclose when the unauthorized access took place, how the attackers got in, or how many customers are affected. … More → The post Booking.com discloses second breach this year, customers’ ID verification data exposed appeared first on Help Net Security .",
+        "keywords": "booking, discloses, second, breach, customers, verification, exposed, booking, customers, handed, verify, identity, accessed, unauthorized, third, parties, travel, platform, warned, users, incident, happened, independent, identity, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
       "item": {
         "@type": "Article",
         "headline": "The files are locked, but where did the ransomware go?",
@@ -115,13 +130,13 @@
     },
     {
       "@type": "ListItem",
-      "position": 6,
+      "position": 7,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers",
         "url": "https://any.run/cybersecurity-blog/nemesiis-ethersnake-backdoor/",
         "datePublished": "2026-12-17T13:04:33+00:00",
-        "author": "Sona Hakobyan",
+        "author": "ShiFu",
         "publisher": "ANY.RUN",
         "articleSection": "Active Exploitation",
         "description": "Did your team patch NemesIIS (CVE-2026-142748)? Attackers may still have access to your Microsoft IIS servers. Microsoft patched the critical ASP.NET flaw on December 8, 2026. But attackers who got in earlier may have left a backdoor behind. After reviewing 100 Sandbox analyses, ANY.RUN researchers identified EtherSnake, uncovered evidence of a possible connection to EtherRAT, […] The post NemesIIS Attacks: EtherSnake Backdoor Can Survive Patching on Microsoft IIS Servers appeared first on ANY.RUN's Cybersecurity Blog .",
@@ -130,82 +145,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 7,
-      "item": {
-        "@type": "Article",
-        "headline": "AI Phishing in 2027: Four Predictions for Security Leaders",
-        "url": "https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders",
-        "datePublished": "2026-12-17T06:00:00+00:00",
-        "author": "Cofense",
-        "publisher": "Cofense Blog",
-        "articleSection": "Phishing / Social Engineering",
-        "description": "Cofense’s Max Gannon and Chance Caldwell share four predictions for AI-driven phishing in 2027, including real-time personalization of phishing pages and continuous AI-driven campaign testing. They explore how growing third-party technology risks and increasingly convincing phishing emails will require organizations to rethink traditional defenses and what they teach employees to trust. To prepare, they recommend prioritizing campaign-level detection, secure employee behaviors, operational resilience, and a human-in-the-lead approach to AI automation.",
-        "keywords": "phishing, predictions, security, leaders, cofense, gannon, chance, caldwell, share, predictions, driven, phishing, including, personalization, phishing, pages, continuous, driven, campaign, testing, explore, growing, third, party, Phishing / Social Engineering, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
       "position": 8,
       "item": {
         "@type": "Article",
-        "headline": "NemesIIS",
-        "url": "https://www.intel471.com/blog/emerging-threat-nemesiis",
-        "datePublished": "2026-12-17T20:58:54+00:00",
-        "author": "",
-        "publisher": "Intel 471",
-        "articleSection": "Active Exploitation",
-        "description": "NemesIIS is a critical unauthenticated remote code execution vulnerability affecting Microsoft ASP.NET on .NET Framework running under Internet Information Services (IIS), publicly disclosed on December 8, 2026, with a CVSS score of 9.8. The vulnerability stems from improper handling of attacker-controlled input within the ASP.NET dynamic compilation pipeline, allowing malicious actors to execute arbitrary code through a specially crafted HTTP request without authentication or user interaction.",
-        "keywords": "nemesiis, nemesiis, critical, unauthenticated, remote, execution, vulnerability, affecting, microsoft, framework, running, internet, information, services, publicly, disclosed, december, score, vulnerability, stems, improper, handling, attacker, controlled, Active Exploitation, Cross-Industry"
+        "headline": "Self-Spreading Malware Drives Surge in Cyber Threats Against Industrial and Power Systems",
+        "url": "https://gbhackers.com/self-spreading-malware/",
+        "datePublished": "2026-12-18T07:38:17+00:00",
+        "author": "Mayura Kathir",
+        "publisher": "GBHackers",
+        "articleSection": "Malware / Infrastructure",
+        "description": "A self-propagating backdoor known as XRed sharply increased attack rates on East Asian industrial networks in the third quarter of 2026. Regional exposure ranged from 7.9% in Northern Europe to 28.0% in Africa. East Asia rose 5.37 percentage points, the sharpest regional jump, and Australia and New Zealand gained 1.53 points. Russia, Eastern Europe, Northern […] The post Self-Spreading Malware Drives Surge in Cyber Threats Against Industrial and Power Systems appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+        "keywords": "spreading, malware, drives, surge, cyber, threats, against, industrial, power, systems, propagating, backdoor, known, sharply, increased, attack, rates, asian, industrial, networks, third, quarter, regional, exposure, Malware / Infrastructure, Manufacturing & Industrial"
       }
     },
     {
       "@type": "ListItem",
       "position": 9,
-      "item": {
-        "@type": "Article",
-        "headline": "Redis suffers security breach exposing customer database backups",
-        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-        "datePublished": "2026-12-17T19:24:00+00:00",
-        "author": "Bill Toulas",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-        "keywords": "redis, suffers, security, breach, exposing, customer, database, backups, redis, disclosed, security, incident, which, attackers, gained, unauthorized, access, development, software, release, infrastructure, Breach / Incident, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 10,
-      "item": {
-        "@type": "Article",
-        "headline": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
-        "url": "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/",
-        "datePublished": "2026-12-17T08:46:46+00:00",
-        "author": "Help Net Security",
-        "publisher": "Help Net Security",
-        "articleSection": "Breach / Incident",
-        "description": "Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources? Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposure while leaving less capacity for proactive defense. ANY.RUN combines interactive malware analysis with real-world threat intelligence to help SOCs accelerate investigations, improve detection coverage, and make … More → The post Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources appeared first on Help Net Security .",
-        "keywords": "product, showcase, helps, triage, respond, threats, resources, growing, malware, phishing, workloads, present, security, leaders, difficult, question, handle, threats, without, continually, expanding, resources, analysts, spend, Breach / Incident, Government & Public Sector"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 11,
-      "item": {
-        "@type": "Article",
-        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-        "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-        "datePublished": "2026-12-17T22:35:32+00:00",
-        "author": "Nate Nelson",
-        "publisher": "Dark Reading",
-        "articleSection": "Breach / Incident",
-        "description": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-        "keywords": "abbott, suffers, breach, class, device, recall, healthcare, giant, juggling, cyber, incidents, across, separate, divisions, which, affect, millions, Breach / Incident, Healthcare"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 12,
       "item": {
         "@type": "Article",
         "headline": "November 2026: Major APT Group Trends",
@@ -220,7 +175,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 13,
+      "position": 10,
       "item": {
         "@type": "Article",
         "headline": "Threat landscape for industrial automation systems. Q3 2026",
@@ -235,37 +190,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 14,
+      "position": 11,
       "item": {
         "@type": "Article",
-        "headline": "How Project Hyenas found a missing reference in ksmbd",
-        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-        "datePublished": "2026-12-17T21:07:16+00:00",
-        "author": "FORGE Lab",
-        "publisher": "Microsoft Security Blog",
+        "headline": "WhatsApp scammers exploit stolen Hostelworld booking details",
+        "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+        "datePublished": "2026-12-17T11:51:00+00:00",
+        "author": "",
+        "publisher": "Malwarebytes Blog",
         "articleSection": "Vulnerability / Exploitability",
-        "description": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
-        "keywords": "project, hyenas, found, missing, reference, ksmbd, microsoft, researchers, project, hyenas, identify, validate, vulnerability, linux, kernel, server, project, hyenas, found, missing, reference, ksmbd, appeared, first, Vulnerability / Exploitability, Cross-Industry"
+        "description": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
+        "keywords": "whatsapp, scammers, exploit, stolen, hostelworld, booking, details, following, breach, hostelworld, affected, customers, report, receiving, whatsapp, messages, containing, booking, details, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 15,
-      "item": {
-        "@type": "Article",
-        "headline": "Unit 42 Argues OAuth’s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens",
-        "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/#new_tab",
-        "datePublished": "2026-12-17T21:14:29+00:00",
-        "author": "TIGR Threat Watch",
-        "publisher": "Security Risk Advisors",
-        "articleSection": "Identity / Cloud Abuse",
-        "description": "Unit 42 argues that OAuth grants capability without intent, so an AI agent hijacked through a malicious product review can take authorized actions that look entirely legitimate to every control in the chain The post Unit 42 Argues OAuth’s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens appeared first on Security Risk Advisors .",
-        "keywords": "argues, oauth, capability, model, breaks, autonomous, agents, tokens, argues, oauth, grants, capability, without, intent, agent, hijacked, through, malicious, product, review, authorized, actions, entirely, legitimate, Identity / Cloud Abuse, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 16,
+      "position": 12,
       "item": {
         "@type": "Article",
         "headline": "HashWhisker: A New Windows RAT with 22 Commands",
@@ -280,52 +220,52 @@
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 13,
       "item": {
         "@type": "Article",
-        "headline": "Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft",
-        "url": "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft",
-        "datePublished": "2026-12-17T11:00:00+00:00",
-        "author": "Priti More",
-        "publisher": "Symantec Threat Intelligence (Broadcom)",
-        "articleSection": "Identity / Cloud Abuse",
-        "description": "An attacker attempted to execute Model Context Protocol (MCP) code injection, SQL injection and cloud metadata theft targeting LiteLLM proxies, but was ultimately unsuccessful in achieving their objectives.",
-        "keywords": "mooncrack, attacker, targets, gateways, cloud, takeover, credential, theft, attacker, attempted, execute, model, context, protocol, injection, injection, cloud, metadata, theft, targeting, litellm, proxies, ultimately, unsuccessful, Identity / Cloud Abuse, Technology & SaaS"
+        "headline": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+        "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+        "datePublished": "2026-12-18T11:37:38+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Breach / Incident",
+        "description": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+        "keywords": "suspected, iranian, hackers, atlantic, council, sites, deliver, backdoors, suspected, iranian, cyber, espionage, campaign, leveraged, atlantic, council, pages, macos, windows, backdoors, according, findings, assessed, campaign, Breach / Incident, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 18,
+      "position": 14,
       "item": {
         "@type": "Article",
-        "headline": "Closing the Deal: How Threat Actors Are Targeting the Real Estate and Rental and Leasing Sector",
-        "url": "https://cofense.com/blog/closing-the-deal-how-threat-actors-are-targeting-the-real-estate-and-rental-and-leasing-sector",
-        "datePublished": "2026-12-16T06:00:00+00:00",
-        "author": "Cofense",
-        "publisher": "Cofense Blog",
-        "articleSection": "Phishing / Social Engineering",
-        "description": "Phishing email volume targeting the real estate and rental and leasing sector increased by more than 100% between January and September 2026. Threat actors are exploiting industry-specific business practices, including communication with unfamiliar senders, reliance on file-sharing services, and time-sensitive, high-value transactions. Cofense Intelligence highlights the limitations of traditional email security technologies and emphasizes the need for independent verification of sensitive requests and proactive incident response planning.",
-        "keywords": "closing, threat, actors, targeting, estate, rental, leasing, sector, phishing, email, volume, targeting, estate, rental, leasing, sector, increased, between, january, september, threat, actors, exploiting, industry, Phishing / Social Engineering, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 19,
-      "item": {
-        "@type": "Article",
-        "headline": "Booking.com warns of third-party breach exposing ID verification data",
-        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-        "datePublished": "2026-12-17T20:19:23+00:00",
-        "author": "Lawrence Abrams",
+        "headline": "Deloitte data breach exposed info of nearly 390,000 employees",
+        "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+        "datePublished": "2026-12-18T10:20:40+00:00",
+        "author": "Sergiu Gatlan",
         "publisher": "BleepingComputer",
         "articleSection": "Breach / Incident",
-        "description": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-        "keywords": "booking, warns, third, party, breach, exposing, verification, booking, warning, breach, third, party, identity, verification, service, provider, exposed, potentially, sensitive, personal, information, including, identification, document, Breach / Incident, Cross-Industry"
+        "description": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+        "keywords": "deloitte, breach, exposed, nearly, employees, deloitte, world, largest, accounting, firms, revealed, earlier, attackers, stole, payroll, nearly, employees, september, Breach / Incident, Legal & Professional Services"
       }
     },
     {
       "@type": "ListItem",
-      "position": 20,
+      "position": 15,
+      "item": {
+        "@type": "Article",
+        "headline": "1Password links November security breach to fake job interview",
+        "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+        "datePublished": "2026-12-18T08:13:51+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Breach / Incident",
+        "description": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+        "keywords": "1password, links, november, security, breach, interview, 1password, attackers, stole, customer, november, breach, first, infected, 1password, developer, personal, computer, malware, interview, Breach / Incident, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
       "item": {
         "@type": "Article",
         "headline": "US states sue AI giants to force stronger safety measures",
@@ -340,7 +280,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 17,
       "item": {
         "@type": "Article",
         "headline": "Holiday shopping? Don’t let scammers spoil the fun",
@@ -355,17 +295,77 @@
     },
     {
       "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Article",
+        "headline": "NemesIIS",
+        "url": "https://www.intel471.com/blog/emerging-threat-nemesiis",
+        "datePublished": "2026-12-17T20:58:54+00:00",
+        "author": "",
+        "publisher": "Intel 471",
+        "articleSection": "Active Exploitation",
+        "description": "NemesIIS is a critical unauthenticated remote code execution vulnerability affecting Microsoft ASP.NET on .NET Framework running under Internet Information Services (IIS), publicly disclosed on December 8, 2026, with a CVSS score of 9.8. The vulnerability stems from improper handling of attacker-controlled input within the ASP.NET dynamic compilation pipeline, allowing malicious actors to execute arbitrary code through a specially crafted HTTP request without authentication or user interaction.",
+        "keywords": "nemesiis, nemesiis, critical, unauthenticated, remote, execution, vulnerability, affecting, microsoft, framework, running, internet, information, services, publicly, disclosed, december, score, vulnerability, stems, improper, handling, attacker, controlled, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Article",
+        "headline": "Redis suffers security breach exposing customer database backups",
+        "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+        "datePublished": "2026-12-17T19:24:00+00:00",
+        "author": "Bill Toulas",
+        "publisher": "BleepingComputer",
+        "articleSection": "Breach / Incident",
+        "description": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+        "keywords": "redis, suffers, security, breach, exposing, customer, database, backups, redis, disclosed, security, incident, which, attackers, gained, unauthorized, access, development, software, release, infrastructure, Breach / Incident, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Article",
+        "headline": "Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances",
+        "url": "https://gbhackers.com/critical-sonicwall-vulnerability/",
+        "datePublished": "2026-12-18T10:50:29+00:00",
+        "author": "Divya",
+        "publisher": "GBHackers",
+        "articleSection": "Breach / Incident",
+        "description": "SonicWall disclosed a critical authentication bypass in the management console of its SMA 1000 Series appliances on December 17, 2026. Tracked as CVE-2026-152654, the flaw carries a CVSS v3 score of 9.8. A remote attacker who can reach the management interface can read the appliance configuration and change security settings without signing in. Critical SonicWall […] The post Critical SonicWall Vulnerability Lets Attackers Gain Unauthorized Access to Appliances appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+        "keywords": "critical, sonicwall, vulnerability, attackers, unauthorized, access, appliances, sonicwall, disclosed, critical, authentication, bypass, management, console, series, appliances, december, tracked, 152654, carries, score, remote, attacker, reach, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Article",
+        "headline": "AI Phishing in 2027: Four Predictions for Security Leaders",
+        "url": "https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders",
+        "datePublished": "2026-12-17T06:00:00+00:00",
+        "author": "Cofense",
+        "publisher": "Cofense Blog",
+        "articleSection": "Phishing / Social Engineering",
+        "description": "Cofense’s Max Gannon and Chance Caldwell share four predictions for AI-driven phishing in 2027, including real-time personalization of phishing pages and continuous AI-driven campaign testing. They explore how growing third-party technology risks and increasingly convincing phishing emails will require organizations to rethink traditional defenses and what they teach employees to trust. To prepare, they recommend prioritizing campaign-level detection, secure employee behaviors, operational resilience, and a human-in-the-lead approach to AI automation.",
+        "keywords": "phishing, predictions, security, leaders, cofense, gannon, chance, caldwell, share, predictions, driven, phishing, including, personalization, phishing, pages, continuous, driven, campaign, testing, explore, growing, third, party, Phishing / Social Engineering, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 22,
       "item": {
         "@type": "Article",
-        "headline": "Silent Push Uncovers a Ballet Voting Scheme that Steals Your WhatsApp",
-        "url": "https://www.silentpush.com/blog/pointe-fisher/",
-        "datePublished": "2026-12-17T10:58:16+00:00",
-        "author": "Peggy Kelly",
-        "publisher": "Silent Push",
+        "headline": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+        "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+        "datePublished": "2026-12-18T12:02:23+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
         "articleSection": "Vulnerability / Exploitability",
-        "description": "Silent Push uncovered a voting scheme campaign we named “Pointe Fisher” that steals victims' WhatsApp messages and contacts without exploiting a software bug. The post Silent Push Uncovers a Ballet Voting Scheme that Steals Your WhatsApp appeared first on Silent Push .",
-        "keywords": "silent, uncovers, ballet, voting, scheme, steals, whatsapp, silent, uncovered, voting, scheme, campaign, named, pointe, fisher, steals, victims, whatsapp, messages, contacts, without, exploiting, software, silent, Vulnerability / Exploitability, Technology & SaaS"
+        "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+        "keywords": "critical, litellm, proxy, flaws, enable, admin, takeover, provider, theft, flaws, litellm, proxy, caller, valid, administrative, control, gateway, secrets, holds, including, provider, master, project, maintainers, Vulnerability / Exploitability, Technology & SaaS"
       }
     },
     {
@@ -373,14 +373,14 @@
       "position": 23,
       "item": {
         "@type": "Article",
-        "headline": "What We Missed: Chinese Code Found in Air Force's Platform One",
-        "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-        "datePublished": "2026-12-17T21:30:07+00:00",
-        "author": "Rob Wright, Alexander Culafi",
-        "publisher": "Dark Reading",
-        "articleSection": "Breach / Incident",
-        "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-        "keywords": "missed, chinese, found, force, platform, video, reading, editors, discuss, chance, cover, including, major, breach, hashicorp, warning, microsoft, regarding, safety, Breach / Incident, Cross-Industry"
+        "headline": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+        "datePublished": "2026-12-18T08:56:08+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Active Exploitation",
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+        "keywords": "flags, flaws, active, attack, including, pingam, barracuda, drupal, cybersecurity, infrastructure, security, agency, added, three, security, flaws, impacting, identity, pingam, barracuda, email, security, gateway, drupal, Active Exploitation, Cross-Industry"
       }
     },
     {
@@ -388,14 +388,14 @@
       "position": 24,
       "item": {
         "@type": "Article",
-        "headline": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-        "datePublished": "2026-12-17T19:48:21+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-        "keywords": "critical, parse, allow, unauthenticated, remote, execution, critical, parse, function, built, remote, attacker, application, crash, login, needed, privately, reported, exploit, reproduced, project, security, further, server, Vulnerability / Exploitability, Cross-Industry"
+        "headline": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+        "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+        "datePublished": "2026-12-17T22:35:32+00:00",
+        "author": "Nate Nelson",
+        "publisher": "Dark Reading",
+        "articleSection": "Breach / Incident",
+        "description": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+        "keywords": "abbott, suffers, breach, class, device, recall, healthcare, giant, juggling, cyber, incidents, across, separate, divisions, which, affect, millions, Breach / Incident, Healthcare"
       }
     },
     {
@@ -433,6 +433,21 @@
       "position": 27,
       "item": {
         "@type": "Article",
+        "headline": "How Project Hyenas found a missing reference in ksmbd",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+        "datePublished": "2026-12-17T21:07:16+00:00",
+        "author": "FORGE Lab",
+        "publisher": "Microsoft Security Blog",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+        "keywords": "project, hyenas, found, missing, reference, ksmbd, microsoft, researchers, project, hyenas, identify, validate, vulnerability, linux, kernel, server, project, hyenas, found, missing, reference, ksmbd, appeared, first, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Article",
         "headline": "November 2026 Dark Web Breach Incident Trend Report",
         "url": "https://asec.ahnlab.com/en/97133/",
         "datePublished": "2026-12-13T15:00:00+00:00",
@@ -445,7 +460,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 28,
+      "position": 29,
       "item": {
         "@type": "Article",
         "headline": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
@@ -460,7 +475,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 29,
+      "position": 30,
+      "item": {
+        "@type": "Article",
+        "headline": "Unit 42 Argues OAuth’s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens",
+        "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/#new_tab",
+        "datePublished": "2026-12-17T21:14:29+00:00",
+        "author": "TIGR Threat Watch",
+        "publisher": "Security Risk Advisors",
+        "articleSection": "Identity / Cloud Abuse",
+        "description": "Unit 42 argues that OAuth grants capability without intent, so an AI agent hijacked through a malicious product review can take authorized actions that look entirely legitimate to every control in the chain The post Unit 42 Argues OAuth’s Capability Model Breaks Down When Autonomous AI Agents Hold the Tokens appeared first on Security Risk Advisors .",
+        "keywords": "argues, oauth, capability, model, breaks, autonomous, agents, tokens, argues, oauth, grants, capability, without, intent, agent, hijacked, through, malicious, product, review, authorized, actions, entirely, legitimate, Identity / Cloud Abuse, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Article",
+        "headline": "Mooncrack Campaign Targets LiteLLM and MCP Gateways With SSRF, SQL Injection and Code Injection",
+        "url": "https://gbhackers.com/mooncrack-campaign/",
+        "datePublished": "2026-12-18T10:47:22+00:00",
+        "author": "Mayura Kathir",
+        "publisher": "GBHackers",
+        "articleSection": "AI Security",
+        "description": "Mooncrack, a campaign against LiteLLM proxies and Model Context Protocol (MCP) interfaces. None of the attacker’s payloads worked against Symantec’s AI honeypot. However, the campaign shows that attackers now treat AI gateways as high-value targets. Symantec published the research on its Threat Intelligence hub on December 17, 2026. Between October 10 and October 16, a […] The post Mooncrack Campaign Targets LiteLLM and MCP Gateways With SSRF, SQL Injection and Code Injection appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+        "keywords": "mooncrack, campaign, targets, litellm, gateways, injection, injection, mooncrack, campaign, against, litellm, proxies, model, context, protocol, interfaces, attacker, payloads, worked, against, symantec, honeypot, however, campaign, AI Security, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
       "item": {
         "@type": "Article",
         "headline": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -475,37 +520,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 30,
+      "position": 33,
       "item": {
         "@type": "Article",
-        "headline": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-        "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-        "datePublished": "2026-12-18T05:21:26+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-        "keywords": "sonicwall, warns, suspected, exploitation, attempts, targeting, critical, vulnerability, sonicwall, released, security, fixes, address, critical, vulnerability, impacting, series, appliances, believed, witnessed, exploitation, attempts, vulnerability, tracked, Vulnerability / Exploitability, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 31,
-      "item": {
-        "@type": "Article",
-        "headline": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+        "headline": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
         "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
         "datePublished": "2026-12-18T05:18:19+00:00",
         "author": "info@thehackernews.com (The Hacker News)",
         "publisher": "The Hacker News",
         "articleSection": "Vulnerability / Exploitability",
-        "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
-        "keywords": "critical, vmware, flaws, enable, escape, arbitrary, execution, hosts, broadcom, thursday, released, updates, address, security, vulnerabilities, impacting, vmware, vcenter, workstation, fusion, remote, console, including, critical, Vulnerability / Exploitability, Cross-Industry"
+        "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+        "keywords": "critical, vmware, flaws, enable, escape, arbitrary, execution, hosts, broadcom, thursday, released, updates, address, security, vulnerabilities, impacting, vmware, vcenter, workstation, fusion, remote, console, including, three, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 32,
+      "position": 34,
       "item": {
         "@type": "Article",
         "headline": "Reservation Hijack Scam evolves: Hundreds of accommodations targeted worldwide",
@@ -520,7 +550,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 33,
+      "position": 35,
       "item": {
         "@type": "Article",
         "headline": "Analysis of the NemesIIS (CVE-2026-142748) Vulnerability",
@@ -535,37 +565,67 @@
     },
     {
       "@type": "ListItem",
-      "position": 34,
-      "item": {
-        "@type": "Article",
-        "headline": "US Justice Department confirms cyberattack amid AI hacking wave",
-        "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-        "datePublished": "2026-12-17T01:34:34+00:00",
-        "author": "Lawrence Abrams",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-        "keywords": "justice, department, confirms, cyberattack, hacking, department, justice, investigating, breach, hackers, compromised, emergency, communications, system, powered, cyberattack, exploiting, critical, nemesiis, vulnerability, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 35,
-      "item": {
-        "@type": "Article",
-        "headline": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
-        "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
-        "datePublished": "2026-12-17T19:41:41+00:00",
-        "author": "Tim Starks",
-        "publisher": "CyberScoop",
-        "articleSection": "APT / Geopolitical",
-        "description": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
-        "keywords": "iranian, espionage, campaign, targeting, academics, former, officials, tracks, alongside, likely, iranian, government, connected, campaign, lured, potential, victims, lookalike, atlantic, council, websites, including, guest, booking, APT / Geopolitical, Government & Public Sector"
-      }
-    },
-    {
-      "@type": "ListItem",
       "position": 36,
+      "item": {
+        "@type": "Article",
+        "headline": "Closing the Deal: How Threat Actors Are Targeting the Real Estate and Rental and Leasing Sector",
+        "url": "https://cofense.com/blog/closing-the-deal-how-threat-actors-are-targeting-the-real-estate-and-rental-and-leasing-sector",
+        "datePublished": "2026-12-16T06:00:00+00:00",
+        "author": "Cofense",
+        "publisher": "Cofense Blog",
+        "articleSection": "Phishing / Social Engineering",
+        "description": "Phishing email volume targeting the real estate and rental and leasing sector increased by more than 100% between January and September 2026. Threat actors are exploiting industry-specific business practices, including communication with unfamiliar senders, reliance on file-sharing services, and time-sensitive, high-value transactions. Cofense Intelligence highlights the limitations of traditional email security technologies and emphasizes the need for independent verification of sensitive requests and proactive incident response planning.",
+        "keywords": "closing, threat, actors, targeting, estate, rental, leasing, sector, phishing, email, volume, targeting, estate, rental, leasing, sector, increased, between, january, september, threat, actors, exploiting, industry, Phishing / Social Engineering, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "item": {
+        "@type": "Article",
+        "headline": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "datePublished": "2026-12-18T11:24:48+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Active Exploitation",
+        "description": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+        "keywords": "barracuda, vulnerability, exploited, attacks, barracuda, networks, released, security, patches, email, security, gateway, vulnerability, exploited, command, injection, attacks, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "item": {
+        "@type": "Article",
+        "headline": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "datePublished": "2026-12-18T11:13:35+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+        "keywords": "apache, traffic, server, patches, vulnerabilities, including, flaws, scoring, apache, software, foundation, fixed, security, flaws, apache, traffic, server, source, caching, proxy, front, websites, content, delivery, Vulnerability / Exploitability, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "item": {
+        "@type": "Article",
+        "headline": "Red Hat offers free readiness review to kick-start post-quantum migration",
+        "url": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
+        "datePublished": "2026-12-18T10:56:09+00:00",
+        "author": "Industry News",
+        "publisher": "Help Net Security",
+        "articleSection": "Breach / Incident",
+        "description": "Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness. While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt … More → The post Red Hat offers free readiness review to kick-start post-quantum migration appeared first on Help Net Security .",
+        "keywords": "offers, readiness, review, start, quantum, migration, announced, global, availability, quantum, cryptography, readiness, review, consulting, expert, engagement, designed, organizations, evaluate, current, infrastructure, establish, practical, quantum, Breach / Incident, Legal & Professional Services"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
       "item": {
         "@type": "Article",
         "headline": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
@@ -580,7 +640,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 37,
+      "position": 41,
+      "item": {
+        "@type": "Article",
+        "headline": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+        "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+        "datePublished": "2026-12-18T00:00:00+00:00",
+        "author": "",
+        "publisher": "The Record",
+        "articleSection": "Breach / Incident",
+        "description": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+        "keywords": "brands, britain, christmas, cyber, breach, spreads, least, brands, operating, britain, warned, customers, cyber, incidents, hackers, potentially, obtaining, personal, addresses, medical, prescriptions, often, through, breaches, Breach / Incident, Healthcare"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "item": {
+        "@type": "Article",
+        "headline": "Booking.com warns of third-party breach exposing ID verification data",
+        "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+        "datePublished": "2026-12-17T20:19:23+00:00",
+        "author": "Lawrence Abrams",
+        "publisher": "BleepingComputer",
+        "articleSection": "Breach / Incident",
+        "description": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+        "keywords": "booking, warns, third, party, breach, exposing, verification, booking, warning, breach, third, party, identity, verification, service, provider, exposed, potentially, sensitive, personal, information, including, identification, document, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS exploitation: From reconnaissance to ransomware",
@@ -595,67 +685,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 38,
-      "item": {
-        "@type": "Article",
-        "headline": "Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties",
-        "url": "https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
-        "datePublished": "2026-12-17T14:14:07+00:00",
-        "author": "Sinisa Markovic",
-        "publisher": "Help Net Security",
-        "articleSection": "Malware / Infrastructure",
-        "description": "A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET. The malware, dubbed RandReaper, goes after UEFI, the firmware that boots a computer and hands control to the operating system. The group behind it, tracked as Rusty Boots, first came onto the researchers’ radar in mid-March 2026, when it hit the same organization with an earlier bootkit-style tool meant to … More → The post Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties appeared first on Help Net Security .",
-        "keywords": "aligned, hackers, destructive, malware, israeli, military, suspected, aligned, threat, actor, tried, destroy, computers, israeli, construction, device, manufacturing, company, based, wiper, according, malware, dubbed, randreaper, Malware / Infrastructure, Government & Public Sector, Manufacturing & Industrial"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 39,
-      "item": {
-        "@type": "Article",
-        "headline": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-        "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-        "datePublished": "2026-12-17T10:54:33+00:00",
-        "author": "Eduard Kovacs",
-        "publisher": "SecurityWeek",
-        "articleSection": "Breach / Incident",
-        "description": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-        "keywords": "abbott, breach, reportedly, impacts, million, people, abbott, started, notifying, people, affected, cyberattack, cancer, diagnostics, business, formerly, exact, sciences, abbott, breach, reportedly, impacts, million, people, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 40,
-      "item": {
-        "@type": "Article",
-        "headline": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
-        "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
-        "datePublished": "2026-12-17T10:28:42+00:00",
-        "author": "Jonah Burgess",
-        "publisher": "Rapid7",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and reached command execution as the Unix account zimbra . This final post continues from that account to root through four local privilege-escalation flaws. Zimbra runs its mail application and supporting services as zimbra , reserving root for selected maintenance tasks. That separation should limit the damage caused by an application compromise. Instead, the Postfix, mailbox-startup and statistics-log findings each provide arbitrary root command execution. The fourth flaw uses Zimbra's DNS-cache wrapper to read protected files and create or append to files as root. It does not directly provide a root shell, but it exposes secrets and can change host security controls, includi",
-        "keywords": "roads, local, privilege, escalation, zimbra, overview, rapid7, reported, vulnerabilities, during, assessment, zimbra, collaboration, suite, covered, account, compromise, email, impersonation, unauthorized, mailbox, access, while, followed, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 41,
-      "item": {
-        "@type": "Article",
-        "headline": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-        "datePublished": "2026-12-17T08:01:26+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Breach / Incident",
-        "description": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-        "keywords": "hackers, breach, justice, department, emergency, alert, system, using, assisted, attack, tools, hackers, broke, justice, department, system, emergency, alerts, federal, personnel, according, security, researchers, people, Breach / Incident, Government & Public Sector"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 42,
+      "position": 44,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS intelligence. Now inside Cavalier.",
@@ -670,7 +700,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 43,
+      "position": 45,
       "item": {
         "@type": "Article",
         "headline": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -685,7 +715,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 44,
+      "position": 46,
+      "item": {
+        "@type": "Article",
+        "headline": "Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft",
+        "url": "https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft",
+        "datePublished": "2026-12-17T11:00:00+00:00",
+        "author": "Priti More",
+        "publisher": "Symantec Threat Intelligence (Broadcom)",
+        "articleSection": "Identity / Cloud Abuse",
+        "description": "An attacker attempted to execute Model Context Protocol (MCP) code injection, SQL injection and cloud metadata theft targeting LiteLLM proxies, but was ultimately unsuccessful in achieving their objectives.",
+        "keywords": "mooncrack, attacker, targets, gateways, cloud, takeover, credential, theft, attacker, attempted, execute, model, context, protocol, injection, injection, cloud, metadata, theft, targeting, litellm, proxies, ultimately, unsuccessful, Identity / Cloud Abuse, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
       "item": {
         "@type": "Article",
         "headline": "Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS",
@@ -700,7 +745,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 45,
+      "position": 48,
       "item": {
         "@type": "Article",
         "headline": "VZLoader malware: How a fake FTK Imager download hides a backdoor",
@@ -715,7 +760,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 49,
       "item": {
         "@type": "Article",
         "headline": "How Arctic Wolf’s Managed Detection and Response Defends Against Threats in the Modern AI Era",
@@ -730,7 +775,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 50,
       "item": {
         "@type": "Article",
         "headline": "TB20261217 – Cisco ASA FTD CVE-2026-131524",
@@ -745,37 +790,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
-      "item": {
-        "@type": "Article",
-        "headline": "Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data",
-        "url": "https://gbhackers.com/critical-drupal-core-vulnerability/",
-        "datePublished": "2026-12-17T11:48:34+00:00",
-        "author": "Divya",
-        "publisher": "GBHackers",
-        "articleSection": "Active Exploitation",
-        "description": "Attackers are actively exploiting a critical Drupal core vulnerability that exposes restricted data on sites with the affected web services module installed. The Drupal Security Team disclosed CVE-2026-154269 on December 16, 2026, and urged administrators to update immediately. The flaw requires no authentication, meaning attackers do not need a Drupal account to access certain nonpublic […] The post Critical Drupal Core Vulnerability Actively Exploited to Access Restricted Data appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-        "keywords": "critical, drupal, vulnerability, actively, exploited, access, restricted, attackers, actively, exploiting, critical, drupal, vulnerability, exposes, restricted, sites, affected, services, module, installed, drupal, security, disclosed, 154269, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 49,
-      "item": {
-        "@type": "Article",
-        "headline": "Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys",
-        "url": "https://gbhackers.com/critical-fortinet-fortiweb-flaw/",
-        "datePublished": "2026-12-17T11:29:40+00:00",
-        "author": "Divya",
-        "publisher": "GBHackers",
-        "articleSection": "Active Exploitation",
-        "description": "Attackers are exploiting a critical Fortinet FortiWeb vulnerability to create rogue administrator accounts and steal appliance configurations containing passwords and TLS private keys. Researchers observed one intruder use credentials recovered from a stolen backup to sign in to an internal application less than two hours after accessing the web application firewall. The activity took place […] The post Critical Fortinet FortiWeb Flaw Exploited to Steal Passwords and TLS Private Keys appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-        "keywords": "critical, fortinet, fortiweb, exploited, steal, passwords, private, attackers, exploiting, critical, fortinet, fortiweb, vulnerability, create, rogue, administrator, accounts, steal, appliance, configurations, containing, passwords, private, researchers, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 50,
+      "position": 51,
       "item": {
         "@type": "Article",
         "headline": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
@@ -790,7 +805,97 @@
     },
     {
       "@type": "ListItem",
-      "position": 51,
+      "position": 52,
+      "item": {
+        "@type": "Article",
+        "headline": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+        "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/",
+        "datePublished": "2026-12-18T12:05:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "APT / Geopolitical",
+        "description": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
+        "keywords": "north, korean, hackers, company, target, crypto, firms, north, korean, actor, tradertraitor, lured, crypto, company, developers, installing, malware, advertising, company, APT / Geopolitical, Financial Services, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "item": {
+        "@type": "Article",
+        "headline": "Critical Ping Identity Vulnerability Exploited in Attacks",
+        "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+        "datePublished": "2026-12-18T11:41:57+00:00",
+        "author": "Ionut Arghire",
+        "publisher": "SecurityWeek",
+        "articleSection": "Active Exploitation",
+        "description": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+        "keywords": "critical, identity, vulnerability, exploited, attacks, improper, validation, vulnerability, default, unhardened, hosted, pingam, installations, allow, attackers, elevated, access, critical, identity, vulnerability, exploited, attacks, appeared, first, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "item": {
+        "@type": "Article",
+        "headline": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+        "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+        "datePublished": "2026-12-18T11:04:15+00:00",
+        "author": "Eduard Kovacs",
+        "publisher": "SecurityWeek",
+        "articleSection": "Active Exploitation",
+        "description": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+        "keywords": "second, anthropic, found, drupal, comes, attack, 154269, unauthenticated, attackers, restricted, through, drupal, module, being, exploited, second, anthropic, found, drupal, comes, attack, appeared, first, securityweek, Active Exploitation, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "item": {
+        "@type": "Article",
+        "headline": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+        "datePublished": "2026-12-18T09:16:32+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+        "keywords": "sonicwall, warns, critical, sma1000, targeted, attacks, sonicwall, warned, customers, attackers, targeting, critical, sma1000, authentication, bypass, vulnerability, patched, thursday, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "item": {
+        "@type": "Article",
+        "headline": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+        "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+        "datePublished": "2026-12-18T09:12:30+00:00",
+        "author": "Eduard Kovacs",
+        "publisher": "SecurityWeek",
+        "articleSection": "Active Exploitation",
+        "description": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+        "keywords": "barracuda, warns, third, exploited, vulnerability, since, november, attackers, exploited, 151754, access, barracuda, appliances, delete, plant, persistent, files, barracuda, warns, third, exploited, vulnerability, since, november, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "item": {
+        "@type": "Article",
+        "headline": "Silent Push Uncovers a Ballet Voting Scheme that Steals Your WhatsApp",
+        "url": "https://www.silentpush.com/blog/pointe-fisher/",
+        "datePublished": "2026-12-17T10:58:16+00:00",
+        "author": "Peggy Kelly",
+        "publisher": "Silent Push",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Silent Push uncovered a voting scheme campaign we named “Pointe Fisher” that steals victims' WhatsApp messages and contacts without exploiting a software bug. The post Silent Push Uncovers a Ballet Voting Scheme that Steals Your WhatsApp appeared first on Silent Push .",
+        "keywords": "silent, uncovers, ballet, voting, scheme, steals, whatsapp, silent, uncovered, voting, scheme, campaign, named, pointe, fisher, steals, victims, whatsapp, messages, contacts, without, exploiting, software, silent, Vulnerability / Exploitability, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
       "item": {
         "@type": "Article",
         "headline": "When Terabit-Class DDoS Attacks Become an Operating Baseline",
@@ -805,37 +910,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 52,
-      "item": {
-        "@type": "Article",
-        "headline": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-        "url": "https://securelist.com/python-pickle-exploitation/122317/",
-        "datePublished": "2026-12-16T08:00:30+00:00",
-        "author": "Ilya Martynov",
-        "publisher": "Kaspersky Securelist",
-        "articleSection": "Active Exploitation",
-        "description": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-        "keywords": "pickle, attacks, threat, actors, models, pyinstaller, stealthy, execution, attackers, exploit, python, pickle, format, break, infected, models, hugging, hidden, threats, pyinstaller, files, protect, yourself, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 53,
-      "item": {
-        "@type": "Article",
-        "headline": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-        "datePublished": "2026-12-15T09:27:30+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-        "keywords": "spreading, exploits, critical, infect, microsoft, servers, cybersecurity, researchers, disclosed, details, spreading, exploits, newly, patched, critical, microsoft, breach, vulnerable, servers, according, exploits, 142748, score, known, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 54,
+      "position": 59,
       "item": {
         "@type": "Article",
         "headline": "Cairn AI Agent Campaign Targets Cloud Credentials",
@@ -850,7 +925,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 55,
+      "position": 60,
+      "item": {
+        "@type": "Article",
+        "headline": "What We Missed: Chinese Code Found in Air Force's Platform One",
+        "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+        "datePublished": "2026-12-17T21:30:07+00:00",
+        "author": "Rob Wright, Alexander Culafi",
+        "publisher": "Dark Reading",
+        "articleSection": "Breach / Incident",
+        "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+        "keywords": "missed, chinese, found, force, platform, video, reading, editors, discuss, chance, cover, including, major, breach, hashicorp, warning, microsoft, regarding, safety, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "item": {
+        "@type": "Article",
+        "headline": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+        "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+        "datePublished": "2026-12-17T19:48:21+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+        "keywords": "critical, parse, allow, unauthenticated, remote, execution, critical, parse, function, built, remote, attacker, application, crash, login, needed, privately, reported, exploit, reproduced, project, security, further, server, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
       "item": {
         "@type": "Article",
         "headline": "PHP fixes two critical RCE flaws in Apache mod_php",
@@ -865,22 +970,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 56,
-      "item": {
-        "@type": "Article",
-        "headline": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-        "datePublished": "2026-12-17T07:14:15+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-        "keywords": "drupal, warns, actively, exploited, critical, expose, restricted, attackers, exploiting, critical, vulnerability, drupal, module, expose, restricted, drupal, security, yesterday, module, gives, applications, interface, content, sites, Active Exploitation, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 57,
+      "position": 63,
       "item": {
         "@type": "Article",
         "headline": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
@@ -895,7 +985,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 58,
+      "position": 64,
       "item": {
         "@type": "Article",
         "headline": "Ransom & Dark Web Issues Week 3, December 2026",
@@ -910,22 +1000,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 59,
-      "item": {
-        "@type": "Article",
-        "headline": "EVE Online breach exposes players’ real names",
-        "url": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
-        "datePublished": "2026-12-15T10:32:54+00:00",
-        "author": "",
-        "publisher": "Malwarebytes Blog",
-        "articleSection": "Breach / Incident",
-        "description": "Stolen EVE Online data links characters to players’ emails and sometimes their real names and dates of birth.",
-        "keywords": "online, breach, exposes, players, names, stolen, online, links, characters, players, emails, sometimes, names, dates, birth, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 60,
+      "position": 65,
       "item": {
         "@type": "Article",
         "headline": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -940,7 +1015,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 61,
+      "position": 66,
       "item": {
         "@type": "Article",
         "headline": "November 2026 Dark Web Threat Actor Trend Report",
@@ -955,7 +1030,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 62,
+      "position": 67,
       "item": {
         "@type": "Article",
         "headline": "Inside a Second NemesIIS Attack Operation: 527 Compromised Hosts Across 273 Organizations",
@@ -970,7 +1045,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 63,
+      "position": 68,
       "item": {
         "@type": "Article",
         "headline": "Inside the Lorem Ipsum Loader",
@@ -985,82 +1060,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 64,
-      "item": {
-        "@type": "Article",
-        "headline": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-        "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-        "datePublished": "2026-12-14T07:57:25+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
-        "keywords": "attackers, exploit, critical, plant, backdoor, targeting, claude, codex, threat, actors, exploiting, recently, patched, security, impacting, deliver, implant, designed, steal, credentials, tokens, associated, artificial, intelligence, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 65,
-      "item": {
-        "@type": "Article",
-        "headline": "U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",
-        "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-        "datePublished": "2026-12-17T23:40:52+00:00",
-        "author": "Pierluigi Paganini",
-        "publisher": "Security Affairs",
-        "articleSection": "Active Exploitation",
-        "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway […]",
-        "keywords": "barracuda, drupal, identity, pingam, flaws, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, security, agency, barracuda, drupal, identity, pingam, flaws, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 66,
-      "item": {
-        "@type": "Article",
-        "headline": "Chrome update fixes 236 security flaws, 22 of them critical",
-        "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
-        "datePublished": "2026-12-16T11:53:19+00:00",
-        "author": "",
-        "publisher": "Malwarebytes Blog",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Chrome’s December 15 update fixes 236 security flaws, some of which could let attackers run malicious code on your computer when you visit a malicious website.",
-        "keywords": "chrome, update, fixes, security, flaws, critical, chrome, december, update, fixes, security, flaws, which, attackers, malicious, computer, visit, malicious, website, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 67,
-      "item": {
-        "@type": "Article",
-        "headline": "How to Get More from Your Security Investments with Actionable Threat Intelligence",
-        "url": "https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/",
-        "datePublished": "2026-12-16T09:55:24+00:00",
-        "author": "ANY.RUN",
-        "publisher": "ANY.RUN",
-        "articleSection": "Detection / Response",
-        "description": "Security leaders face more and more pressure to expand detection coverage and improve SOC performance without a proportional increase in security spending. This makes getting more value from existing security investments a strategic priority. The effectiveness of security tools depends on both their technological capabilities and the quality, coverage, and relevance of the data they […] The post How to Get More from Your Security Investments with Actionable Threat Intelligence appeared first on ANY.RUN's Cybersecurity Blog .",
-        "keywords": "security, investments, actionable, threat, intelligence, security, leaders, pressure, expand, detection, coverage, improve, performance, without, proportional, increase, security, spending, makes, getting, value, existing, security, investments, Detection / Response, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 68,
-      "item": {
-        "@type": "Article",
-        "headline": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-        "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-        "datePublished": "2026-12-15T12:40:00+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Breach / Incident",
-        "description": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
-        "keywords": "cyber, threat, trends, afford, ignore, eviltokens, forg365, accounted, tracked, phishing, detections, loaders, overtook, infostealers, broader, rankings, teams, shifts, important, establish, happened, first, alert, someone, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
       "position": 69,
+      "item": {
+        "@type": "Article",
+        "headline": "Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code",
+        "url": "https://gbhackers.com/critical-vmware-vulnerabilities/",
+        "datePublished": "2026-12-18T09:38:20+00:00",
+        "author": "Divya",
+        "publisher": "GBHackers",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Broadcom released security updates on December 17, 2026, to address 13 privately reported vulnerabilities across VMware ESX, vCenter, Workstation, Fusion, and Remote Console. The advisory, VMSA-2026-0012, is rated Critical, with CVSS v3 scores ranging from 4.4 to 9.3. Three flaws reach 9.3 and could allow attackers who already control an affected virtual machine to execute […] The post Critical VMware Vulnerabilities Allow Hackers to Escape Virtual Machines and Execute Host Code appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+        "keywords": "critical, vmware, vulnerabilities, allow, hackers, escape, virtual, machines, execute, broadcom, released, security, updates, december, address, privately, reported, vulnerabilities, across, vmware, vcenter, workstation, fusion, remote, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 70,
       "item": {
         "@type": "Article",
         "headline": "Redis Swaps Signing Key After Attack on Its Build Systems",
@@ -1075,37 +1090,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 70,
-      "item": {
-        "@type": "Article",
-        "headline": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
-        "url": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
-        "datePublished": "2026-12-17T12:30:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Active Exploitation",
-        "description": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
-        "keywords": "google, unveils, gemini, titanium, model, advanced, cybersecurity, operations, google, frontier, model, already, helped, vulnerabilities, critical, internet, systems, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
       "position": 71,
-      "item": {
-        "@type": "Article",
-        "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-        "datePublished": "2026-12-17T08:30:11+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Phishing / Social Engineering",
-        "description": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-        "keywords": "suspected, group, targets, strategic, sectors, targeted, credential, phishing, cybersecurity, researchers, disclosed, details, espionage, motivated, threat, cluster, called, ta393, mainly, singles, government, investment, energy, organizations, Phishing / Social Engineering, Government & Public Sector, Critical Infrastructure"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 72,
       "item": {
         "@type": "Article",
         "headline": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
@@ -1120,52 +1105,22 @@
     },
     {
       "@type": "ListItem",
+      "position": 72,
+      "item": {
+        "@type": "Article",
+        "headline": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+        "datePublished": "2026-12-18T06:00:54+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Active Exploitation",
+        "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+        "keywords": "hackers, exploit, acronis, backup, flaws, cpanel, privilege, escalation, attacks, attackers, flaws, acronis, backup, plugin, cpanel, limited, targeted, attacks, acronis, backup, protection, company, severity, privilege, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 73,
-      "item": {
-        "@type": "Article",
-        "headline": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-        "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
-        "datePublished": "2026-12-15T08:48:06+00:00",
-        "author": "Kaspersky",
-        "publisher": "Kaspersky Securelist",
-        "articleSection": "Phishing / Social Engineering",
-        "description": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
-        "keywords": "tracking, silver, belarus, messenger, phishing, valleyrat, break, valleyrat, attack, chain, targeting, belarusian, organization, possibly, silver, group, Phishing / Social Engineering, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 74,
-      "item": {
-        "@type": "Article",
-        "headline": "Old OT vulnerabilities can stay dangerous for years",
-        "url": "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
-        "datePublished": "2026-12-18T05:30:07+00:00",
-        "author": "Sinisa Markovic",
-        "publisher": "Help Net Security",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public. Researchers worked from the records of CISA, the federal cybersecurity agency, which keeps a catalog of vulnerabilities known to have been exploited. The catalog covers … More → The post Old OT vulnerabilities can stay dangerous for years appeared first on Help Net Security .",
-        "keywords": "vulnerabilities, dangerous, years, industrial, companies, running, patch, operational, technology, equipment, factories, utilities, supermarket, refrigeration, cyolo, through, three, years, government, found, flaws, being, exploited, within, Vulnerability / Exploitability, Government & Public Sector, Critical Infrastructure, Retail & eCommerce, Manufacturing & Industrial"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 75,
-      "item": {
-        "@type": "Article",
-        "headline": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-        "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-        "datePublished": "2026-12-17T19:33:00+00:00",
-        "author": "",
-        "publisher": "The Record",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-        "keywords": "spyware, maker, candiru, developed, click, exploit, targeting, wechat, users, researchers, showed, deployed, against, small, number, phone, numbers, israel, finland, china, yemen, though, researchers, believe, Vulnerability / Exploitability, Government & Public Sector"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 76,
       "item": {
         "@type": "Article",
         "headline": "A TerminalFix Lure to Hands-on-Keyboard Intrusion",
@@ -1180,7 +1135,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 77,
+      "position": 74,
       "item": {
         "@type": "Article",
         "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
@@ -1195,7 +1150,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 78,
+      "position": 75,
+      "item": {
+        "@type": "Article",
+        "headline": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+        "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+        "datePublished": "2026-12-17T19:41:41+00:00",
+        "author": "Tim Starks",
+        "publisher": "CyberScoop",
+        "articleSection": "APT / Geopolitical",
+        "description": "Iru said the likely Iranian government-connected campaign lured potential victims with lookalike CBS News and Atlantic Council websites, including with fake guest booking forms. The post Iranian espionage campaign targeting academics, former officials tracks alongside war appeared first on CyberScoop .",
+        "keywords": "iranian, espionage, campaign, targeting, academics, former, officials, tracks, alongside, likely, iranian, government, connected, campaign, lured, potential, victims, lookalike, atlantic, council, websites, including, guest, booking, APT / Geopolitical, Government & Public Sector"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 76,
       "item": {
         "@type": "Article",
         "headline": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -1210,7 +1180,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 79,
+      "position": 77,
       "item": {
         "@type": "Article",
         "headline": "TikTok fined $2 bilion in Europe over addictive design",
@@ -1225,7 +1195,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 80,
+      "position": 78,
       "item": {
         "@type": "Article",
         "headline": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -1240,82 +1210,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 81,
-      "item": {
-        "@type": "Article",
-        "headline": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-        "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-        "datePublished": "2026-12-17T12:34:51+00:00",
-        "author": "Eduard Kovacs",
-        "publisher": "SecurityWeek",
-        "articleSection": "Active Exploitation",
-        "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-        "keywords": "justice, department, reportedly, hacked, nemesiis, vulnerability, hackers, reportedly, exploited, nemesiis, breach, crisis, communications, system, steal, backups, eight, databases, justice, department, reportedly, hacked, nemesiis, vulnerability, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 82,
-      "item": {
-        "@type": "Article",
-        "headline": "Vibecoding comes to the mercenary spyware business",
-        "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
-        "datePublished": "2026-12-17T12:00:00+00:00",
-        "author": "Tim Starks",
-        "publisher": "CyberScoop",
-        "articleSection": "Breach / Incident",
-        "description": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop .",
-        "keywords": "vibecoding, comes, mercenary, spyware, business, candiru, might, helped, researchers, uncover, exploit, things, firms, becoming, agile, vibecoding, comes, mercenary, spyware, business, appeared, first, cyberscoop, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 83,
-      "item": {
-        "@type": "Article",
-        "headline": "NemesIIS Global Response: After the exploit, the work begins.",
-        "url": "https://www.infostealers.com/article/nemesiis-global-response-after-the-exploit-the-work-begins/",
-        "datePublished": "2026-12-15T10:56:58+00:00",
-        "author": "Alon Gal",
-        "publisher": "Infostealers by Hudson Rock",
-        "articleSection": "Active Exploitation",
-        "description": "HUDSON ROCK / FIELD NOTES15 DEC 2026 Disclosure • Coordination • Recovery NemesIIS Global Response: After the exploit, the work begins. Hudson Rock turned exposed attacker records into… The post NemesIIS Global Response: After the exploit, the work begins. appeared first on InfoStealers .",
-        "keywords": "nemesiis, global, response, exploit, begins, hudson, field, notes15, disclosure, coordination, recovery, nemesiis, global, response, exploit, begins, hudson, turned, exposed, attacker, records, nemesiis, global, response, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 84,
-      "item": {
-        "@type": "Article",
-        "headline": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-        "datePublished": "2026-12-16T05:46:48+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-        "keywords": "flags, critical, vmware, vcenter, onlyoffice, flaws, exploited, world, attacks, cybersecurity, infrastructure, security, agency, tuesday, added, critical, security, flaws, impacting, vmware, vcenter, onlyoffice, workspace, known, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 85,
-      "item": {
-        "@type": "Article",
-        "headline": "Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year",
-        "url": "https://any.run/cybersecurity-blog/holiday-phishing-2026/",
-        "datePublished": "2026-12-15T11:21:06+00:00",
-        "author": "TraceMoth",
-        "publisher": "ANY.RUN",
-        "articleSection": "Phishing / Social Engineering",
-        "description": "A corporate Christmas dinner invitation could conceal a credential theft attempt. A seemingly harmless New Year greeting could lead to the installation of remote access software. During the holiday season, familiar business communications give attackers new opportunities to blend in. Meanwhile, SOCs must investigate suspicious activity with potentially fewer analysts on duty, while MSSPs face […] The post Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year appeared first on ANY.RUN's Cybersecurity Blog .",
-        "keywords": "holiday, phishing, building, resilience, ahead, christmas, corporate, christmas, dinner, invitation, conceal, credential, theft, attempt, seemingly, harmless, greeting, installation, remote, access, software, during, holiday, season, Phishing / Social Engineering, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 86,
+      "position": 79,
       "item": {
         "@type": "Article",
         "headline": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
@@ -1330,22 +1225,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 87,
-      "item": {
-        "@type": "Article",
-        "headline": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-        "datePublished": "2026-12-15T12:35:00+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
-        "keywords": "suspected, agent, exploits, critical, citrix, netscaler, steals, configs, attack, agentic, threat, actor, exploiting, newly, patched, critical, security, impacting, citrix, netscaler, service, virtual, machine, according, Vulnerability / Exploitability, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 88,
+      "position": 80,
       "item": {
         "@type": "Article",
         "headline": "Poland’s Energy Sector Faces Another Cyberattack, One Year After DynoWiper",
@@ -1360,112 +1240,67 @@
     },
     {
       "@type": "ListItem",
-      "position": 89,
+      "position": 81,
       "item": {
         "@type": "Article",
-        "headline": "16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans",
-        "url": "https://gbhackers.com/16-malicious-open-vsx-extensions/",
-        "datePublished": "2026-12-17T13:56:18+00:00",
-        "author": "Mayura Kathir",
-        "publisher": "GBHackers",
-        "articleSection": "Breach / Incident",
-        "description": "A campaign in which 16 malicious Open VSX extensions typosquatted popular Solidity tools. The extensions pulled their payload URL from an Ethereum smart contract instead of a hardcoded domain. They accumulated more than 200,000 installs before removal. Unit 42 assesses that bots or scripted downloads inflated the figure. The extensions had been pulled from the […] The post 16 Malicious Open VSX Extensions Use Ethereum Blockchain to Deliver Hidden Trojans appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-        "keywords": "malicious, extensions, ethereum, blockchain, deliver, hidden, trojans, campaign, which, malicious, extensions, typosquatted, popular, solidity, tools, extensions, pulled, payload, ethereum, smart, contract, instead, hardcoded, domain, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 90,
-      "item": {
-        "@type": "Article",
-        "headline": "Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats",
-        "url": "https://gbhackers.com/fake-emails-attacks/",
-        "datePublished": "2026-12-17T12:52:17+00:00",
-        "author": "Mayura Kathir",
-        "publisher": "GBHackers",
-        "articleSection": "Breach / Incident",
-        "description": "A low-volume espionage cluster, TA393, that has phished government, energy, and finance targets in the UAE and Saudi Arabia. The group appears to be a hacker-for-hire operation working for unidentified clients. It steals Microsoft 365 sessions and hijacks Signal accounts without any malware. Between November 2025 and September 2026, TA393 sent carefully researched messages to […] The post Hackers-for-Hire Use Fake Emails to Steal Microsoft 365 Logins and Spy on Signal Chats appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-        "keywords": "hackers, emails, steal, microsoft, logins, signal, chats, volume, espionage, cluster, ta393, phished, government, energy, finance, targets, saudi, arabia, group, appears, hacker, operation, working, unidentified, Breach / Incident, Government & Public Sector, Critical Infrastructure"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 91,
-      "item": {
-        "@type": "Article",
-        "headline": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-        "datePublished": "2026-12-17T11:53:15+00:00",
-        "author": "Ionut Arghire",
+        "headline": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+        "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+        "datePublished": "2026-12-17T10:54:33+00:00",
+        "author": "Eduard Kovacs",
         "publisher": "SecurityWeek",
-        "articleSection": "Active Exploitation",
-        "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-        "keywords": "microsoft, flags, exploitation, iis2bleed, vulnerability, tracked, 145705, driver, allows, remote, unauthenticated, attackers, memory, privileged, process, microsoft, flags, exploitation, iis2bleed, vulnerability, appeared, first, securityweek, Active Exploitation, Cross-Industry"
+        "articleSection": "Breach / Incident",
+        "description": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
+        "keywords": "abbott, breach, reportedly, impacts, million, people, abbott, started, notifying, people, affected, cyberattack, cancer, diagnostics, business, formerly, exact, sciences, abbott, breach, reportedly, impacts, million, people, Breach / Incident, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 92,
+      "position": 82,
       "item": {
         "@type": "Article",
-        "headline": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
-        "url": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
-        "datePublished": "2026-12-17T11:20:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Ransomware / Extortion",
-        "description": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
-        "keywords": "group, makes, quarter, ransomware, attacks, november, group, highlighted, extensive, investment, tooling, emerge, active, ransomware, group, november, Ransomware / Extortion, Cross-Industry"
+        "headline": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
+        "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
+        "datePublished": "2026-12-17T10:28:42+00:00",
+        "author": "Jonah Burgess",
+        "publisher": "Rapid7",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and reached command execution as the Unix account zimbra . This final post continues from that account to root through four local privilege-escalation flaws. Zimbra runs its mail application and supporting services as zimbra , reserving root for selected maintenance tasks. That separation should limit the damage caused by an application compromise. Instead, the Postfix, mailbox-startup and statistics-log findings each provide arbitrary root command execution. The fourth flaw uses Zimbra's DNS-cache wrapper to read protected files and create or append to files as root. It does not directly provide a root shell, but it exposes secrets and can change host security controls, includi",
+        "keywords": "roads, local, privilege, escalation, zimbra, overview, rapid7, reported, vulnerabilities, during, assessment, zimbra, collaboration, suite, covered, account, compromise, email, impersonation, unauthorized, mailbox, access, while, followed, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 93,
+      "position": 83,
       "item": {
         "@type": "Article",
-        "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-        "datePublished": "2026-12-17T08:36:28+00:00",
+        "headline": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "datePublished": "2026-12-17T08:01:26+00:00",
         "author": "info@thehackernews.com (The Hacker News)",
         "publisher": "The Hacker News",
+        "articleSection": "Breach / Incident",
+        "description": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+        "keywords": "hackers, breach, justice, department, emergency, alert, system, using, assisted, attack, tools, hackers, broke, justice, department, system, emergency, alerts, federal, personnel, according, security, researchers, people, Breach / Incident, Government & Public Sector"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 84,
+      "item": {
+        "@type": "Article",
+        "headline": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+        "url": "https://securelist.com/python-pickle-exploitation/122317/",
+        "datePublished": "2026-12-16T08:00:30+00:00",
+        "author": "Ilya Martynov",
+        "publisher": "Kaspersky Securelist",
         "articleSection": "Active Exploitation",
-        "description": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-        "keywords": "hackers, exploit, critical, barracuda, hijack, email, security, gateways, erase, attackers, exploited, critical, barracuda, email, security, gateway, appliances, access, install, persistent, malicious, files, remove, entries, Active Exploitation, Cross-Industry"
+        "description": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
+        "keywords": "pickle, attacks, threat, actors, models, pyinstaller, stealthy, execution, attackers, exploit, python, pickle, format, break, infected, models, hugging, hidden, threats, pyinstaller, files, protect, yourself, Active Exploitation, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 94,
-      "item": {
-        "@type": "Article",
-        "headline": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-        "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-        "datePublished": "2026-12-16T22:32:21+00:00",
-        "author": "Bill Toulas",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-        "keywords": "luxury, watchmaker, omega, discloses, breach, impacting, customers, luxury, swiss, watchmaker, omega, disclosed, hackers, exploited, vulnerability, third, party, component, access, customers, personal, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 95,
-      "item": {
-        "@type": "Article",
-        "headline": "Hostelworld data breach exposes guest bookings, contact details",
-        "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-        "datePublished": "2026-12-16T21:37:40+00:00",
-        "author": "Bill Toulas",
-        "publisher": "BleepingComputer",
-        "articleSection": "Breach / Incident",
-        "description": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-        "keywords": "hostelworld, breach, exposes, guest, bookings, contact, details, online, booking, platform, hostelworld, notifying, customers, breach, which, attackers, exploited, vulnerability, systems, access, guest, booking, information, Breach / Incident, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 96,
+      "position": 85,
       "item": {
         "@type": "Article",
         "headline": "Gift card fraud actors use agents to probe for API misconfigurations | Threat Intelligence",
@@ -1480,7 +1315,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 97,
+      "position": 86,
       "item": {
         "@type": "Article",
         "headline": "Out There: See what a scammer can do with your exposed information",
@@ -1495,22 +1330,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 98,
+      "position": 87,
       "item": {
         "@type": "Article",
-        "headline": "Machine Speed: AI-Assisted Attacks in the Wild",
-        "url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
-        "datePublished": "2026-12-15T11:00:00+00:00",
-        "author": "Symantec Threat Hunter Team",
-        "publisher": "Symantec Threat Intelligence (Broadcom)",
+        "headline": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "datePublished": "2026-12-15T09:27:30+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
         "articleSection": "Active Exploitation",
-        "description": "New Threat Hunter whitepaper provides insights into a new wave of intrusions in which attackers used AI to work faster and smarter. While the tools and techniques are familiar, the speed is not.",
-        "keywords": "machine, speed, assisted, attacks, threat, hunter, whitepaper, provides, insights, intrusions, which, attackers, faster, smarter, while, tools, techniques, familiar, speed, Active Exploitation, Cross-Industry"
+        "description": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+        "keywords": "spreading, exploits, critical, infect, microsoft, servers, cybersecurity, researchers, disclosed, details, spreading, exploits, newly, patched, critical, microsoft, breach, vulnerable, servers, according, exploits, 142748, score, known, Active Exploitation, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 99,
+      "position": 88,
+      "item": {
+        "@type": "Article",
+        "headline": "EVE Online breach exposes players’ real names",
+        "url": "https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names",
+        "datePublished": "2026-12-15T10:32:54+00:00",
+        "author": "",
+        "publisher": "Malwarebytes Blog",
+        "articleSection": "Breach / Incident",
+        "description": "Stolen EVE Online data links characters to players’ emails and sometimes their real names and dates of birth.",
+        "keywords": "online, breach, exposes, players, names, stolen, online, links, characters, players, emails, sometimes, names, dates, birth, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 89,
       "item": {
         "@type": "Article",
         "headline": "14th December– Threat Intelligence Report",
@@ -1525,7 +1375,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 100,
+      "position": 90,
       "item": {
         "@type": "Article",
         "headline": "Hackers reportedly breached two Pentagon networks",
@@ -1540,7 +1390,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 101,
+      "position": 91,
       "item": {
         "@type": "Article",
         "headline": "Inside an Exposed NemesIIS Workspace Targeting Government Systems",
@@ -1555,7 +1405,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 102,
+      "position": 92,
       "item": {
         "@type": "Article",
         "headline": "An In Threat Hunting: How to Use AI Before AI Uses You",
@@ -1570,7 +1420,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 103,
+      "position": 93,
       "item": {
         "@type": "Article",
         "headline": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
@@ -1585,22 +1435,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 104,
+      "position": 94,
       "item": {
         "@type": "Article",
-        "headline": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
-        "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
-        "datePublished": "2026-12-17T07:06:58+00:00",
-        "author": "Pierluigi Paganini",
-        "publisher": "Security Affairs",
+        "headline": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+        "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+        "datePublished": "2026-12-17T07:14:15+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
         "articleSection": "Active Exploitation",
-        "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products […]",
-        "keywords": "record, breaking, vulnerabilities, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, security, agency, record, breaking, vulnerabilities, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, security, agency, added, following, Active Exploitation, Cross-Industry"
+        "description": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+        "keywords": "drupal, warns, actively, exploited, critical, expose, restricted, attackers, exploiting, critical, vulnerability, drupal, module, expose, restricted, drupal, security, yesterday, module, gives, applications, interface, content, sites, Active Exploitation, Technology & SaaS"
       }
     },
     {
       "@type": "ListItem",
-      "position": 105,
+      "position": 95,
       "item": {
         "@type": "Article",
         "headline": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
@@ -1615,37 +1465,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 106,
+      "position": 96,
       "item": {
         "@type": "Article",
-        "headline": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-        "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-        "datePublished": "2026-12-16T10:24:02+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-        "keywords": "hackers, exploit, netweaver, target, privileged, accounts, threat, actors, actively, exploiting, patched, maximum, severity, security, impacting, netweaver, platform, according, onapsis, vulnerability, question, 120017, score, which, Active Exploitation, Cross-Industry"
+        "headline": "Chrome update fixes 236 security flaws, 22 of them critical",
+        "url": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
+        "datePublished": "2026-12-16T11:53:19+00:00",
+        "author": "",
+        "publisher": "Malwarebytes Blog",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Chrome’s December 15 update fixes 236 security flaws, some of which could let attackers run malicious code on your computer when you visit a malicious website.",
+        "keywords": "chrome, update, fixes, security, flaws, critical, chrome, december, update, fixes, security, flaws, which, attackers, malicious, computer, visit, malicious, website, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 107,
+      "position": 97,
       "item": {
         "@type": "Article",
-        "headline": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
-        "url": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
-        "datePublished": "2026-12-16T09:56:01+00:00",
-        "author": "Pierluigi Paganini",
-        "publisher": "Security Affairs",
-        "articleSection": "Breach / Incident",
-        "description": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers […]",
-        "keywords": "athene, principal, metlife, joins, insurers, cyber, attacks, metlife, november, breach, exposed, information, group, benefits, portals, latest, insurer, speeds, attacks, metlife, tuesday, breach, month, exposed, Breach / Incident, Cross-Industry"
+        "headline": "How to Get More from Your Security Investments with Actionable Threat Intelligence",
+        "url": "https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/",
+        "datePublished": "2026-12-16T09:55:24+00:00",
+        "author": "ANY.RUN",
+        "publisher": "ANY.RUN",
+        "articleSection": "Detection / Response",
+        "description": "Security leaders face more and more pressure to expand detection coverage and improve SOC performance without a proportional increase in security spending. This makes getting more value from existing security investments a strategic priority. The effectiveness of security tools depends on both their technological capabilities and the quality, coverage, and relevance of the data they […] The post How to Get More from Your Security Investments with Actionable Threat Intelligence appeared first on ANY.RUN's Cybersecurity Blog .",
+        "keywords": "security, investments, actionable, threat, intelligence, security, leaders, pressure, expand, detection, coverage, improve, performance, without, proportional, increase, security, spending, makes, getting, value, existing, security, investments, Detection / Response, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 108,
+      "position": 98,
       "item": {
         "@type": "Article",
         "headline": "Agentic attacks target overprivileged clients, insecure OAuth grants | Threat Intelligence",
@@ -1660,7 +1510,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 109,
+      "position": 99,
+      "item": {
+        "@type": "Article",
+        "headline": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+        "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+        "datePublished": "2026-12-15T12:40:00+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Breach / Incident",
+        "description": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+        "keywords": "cyber, threat, trends, afford, ignore, eviltokens, forg365, accounted, tracked, phishing, detections, loaders, overtook, infostealers, broader, rankings, teams, shifts, important, establish, happened, first, alert, someone, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 100,
       "item": {
         "@type": "Article",
         "headline": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
@@ -1675,7 +1540,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 110,
+      "position": 101,
       "item": {
         "@type": "Article",
         "headline": "Pendlock Backdoor Waits for Attacker Sign-Off Before Deploying",
@@ -1690,7 +1555,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 111,
+      "position": 102,
+      "item": {
+        "@type": "Article",
+        "headline": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+        "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+        "datePublished": "2026-12-15T08:48:06+00:00",
+        "author": "Kaspersky",
+        "publisher": "Kaspersky Securelist",
+        "articleSection": "Phishing / Social Engineering",
+        "description": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+        "keywords": "tracking, silver, belarus, messenger, phishing, valleyrat, break, valleyrat, attack, chain, targeting, belarusian, organization, possibly, silver, group, Phishing / Social Engineering, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 103,
       "item": {
         "@type": "Article",
         "headline": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
@@ -1705,22 +1585,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 112,
+      "position": 104,
       "item": {
         "@type": "Article",
-        "headline": "Ironscales Agentic Shield quarantines emails carrying prompt injection",
-        "url": "https://www.helpnetsecurity.com/2026/12/17/ironscales-agentic-shield-prompt-injection-email/",
-        "datePublished": "2026-12-17T14:39:18+00:00",
-        "author": "Industry News",
-        "publisher": "Help Net Security",
-        "articleSection": "AI Security",
-        "description": "Ironscales announced Agentic Shield, which finds instructions hidden in email for AI assistants such as Microsoft 365 Copilot and Gemini and quarantines the message before the assistant reads it. Three more releases protect other paths attackers exploit because the inbox trusts them: employees’ own accounts, long-time vendors and outbound mail. AI assistants now read, summarize and act on employees’ email, and attackers have started writing email for them: hidden text a person never sees, telling … More → The post Ironscales Agentic Shield quarantines emails carrying prompt injection appeared first on Help Net Security .",
-        "keywords": "ironscales, agentic, shield, quarantines, emails, carrying, prompt, injection, ironscales, announced, agentic, shield, which, finds, instructions, hidden, email, assistants, microsoft, copilot, gemini, quarantines, message, assistant, AI Security, Cross-Industry"
+        "headline": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+        "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+        "datePublished": "2026-12-17T19:33:00+00:00",
+        "author": "",
+        "publisher": "The Record",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+        "keywords": "spyware, maker, candiru, developed, click, exploit, targeting, wechat, users, researchers, showed, deployed, against, small, number, phone, numbers, israel, finland, china, yemen, though, researchers, believe, Vulnerability / Exploitability, Government & Public Sector"
       }
     },
     {
       "@type": "ListItem",
-      "position": 113,
+      "position": 105,
       "item": {
         "@type": "Article",
         "headline": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
@@ -1735,37 +1615,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 114,
-      "item": {
-        "@type": "Article",
-        "headline": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-        "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-        "datePublished": "2026-12-17T12:40:00+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-        "keywords": "attackers, machine, speed, predictions, cybersecurity, systems, getting, better, finding, exploiting, software, flaws, changing, cybersecurity, world, haven, thirty, years, industry, while, concern, tremendously, exciting, presents, Active Exploitation, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 115,
-      "item": {
-        "@type": "Article",
-        "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-        "datePublished": "2026-12-17T11:19:46+00:00",
-        "author": "Sergiu Gatlan",
-        "publisher": "BleepingComputer",
-        "articleSection": "Active Exploitation",
-        "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-        "keywords": "microsoft, windows, iis2bleed, exploited, attacks, microsoft, warned, customers, wednesday, attackers, exploiting, severity, recently, patched, windows, kernel, driver, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 116,
+      "position": 106,
       "item": {
         "@type": "Article",
         "headline": "LegionRelay: Ukraine Targeted by Five Previously Unidentified C2 Servers",
@@ -1780,7 +1630,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 117,
+      "position": 107,
       "item": {
         "@type": "Article",
         "headline": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
@@ -1795,7 +1645,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 118,
+      "position": 108,
+      "item": {
+        "@type": "Article",
+        "headline": "NemesIIS Global Response: After the exploit, the work begins.",
+        "url": "https://www.infostealers.com/article/nemesiis-global-response-after-the-exploit-the-work-begins/",
+        "datePublished": "2026-12-15T10:56:58+00:00",
+        "author": "Alon Gal",
+        "publisher": "Infostealers by Hudson Rock",
+        "articleSection": "Active Exploitation",
+        "description": "HUDSON ROCK / FIELD NOTES15 DEC 2026 Disclosure • Coordination • Recovery NemesIIS Global Response: After the exploit, the work begins. Hudson Rock turned exposed attacker records into… The post NemesIIS Global Response: After the exploit, the work begins. appeared first on InfoStealers .",
+        "keywords": "nemesiis, global, response, exploit, begins, hudson, field, notes15, disclosure, coordination, recovery, nemesiis, global, response, exploit, begins, hudson, turned, exposed, attacker, records, nemesiis, global, response, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 109,
       "item": {
         "@type": "Article",
         "headline": "Infostealers Weekly Report: 2026-12-07 – 2026-12-14",
@@ -1810,7 +1675,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 119,
+      "position": 110,
+      "item": {
+        "@type": "Article",
+        "headline": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+        "url": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/",
+        "datePublished": "2026-12-17T12:30:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Active Exploitation",
+        "description": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+        "keywords": "google, unveils, gemini, titanium, model, advanced, cybersecurity, operations, google, frontier, model, already, helped, vulnerabilities, critical, internet, systems, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 111,
+      "item": {
+        "@type": "Article",
+        "headline": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+        "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+        "datePublished": "2026-12-17T08:30:11+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Phishing / Social Engineering",
+        "description": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+        "keywords": "suspected, group, targets, strategic, sectors, targeted, credential, phishing, cybersecurity, researchers, disclosed, details, espionage, motivated, threat, cluster, called, ta393, mainly, singles, government, investment, energy, organizations, Phishing / Social Engineering, Government & Public Sector, Critical Infrastructure"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 112,
       "item": {
         "@type": "Article",
         "headline": "AI-powered attack reportedly breached US Justice Department exploiting NemesIIS flaw",
@@ -1825,7 +1720,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 120,
+      "position": 113,
       "item": {
         "@type": "Article",
         "headline": "Common WordPress Vulnerabilities and How to Avoid Them",
@@ -1840,7 +1735,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 121,
+      "position": 114,
       "item": {
         "@type": "Article",
         "headline": "Julia Discloses Wide-Scale CI Secret Compromise Traced to a Reused Sealing Key Leaked in Benchmark Output",
@@ -1855,7 +1750,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 122,
+      "position": 115,
       "item": {
         "@type": "Article",
         "headline": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1870,22 +1765,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 123,
+      "position": 116,
       "item": {
         "@type": "Article",
-        "headline": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-        "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-        "datePublished": "2026-12-16T14:22:28+00:00",
-        "author": "Eduard Kovacs",
-        "publisher": "SecurityWeek",
+        "headline": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+        "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+        "datePublished": "2026-12-16T05:46:48+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
         "articleSection": "Active Exploitation",
-        "description": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-        "keywords": "recently, patched, fortiweb, vulnerability, comes, attack, hackers, exploiting, 142383, plant, fortiweb, admin, accounts, steal, stored, credentials, pivot, internally, recently, patched, fortiweb, vulnerability, comes, attack, Active Exploitation, Cross-Industry"
+        "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+        "keywords": "flags, critical, vmware, vcenter, onlyoffice, flaws, exploited, world, attacks, cybersecurity, infrastructure, security, agency, tuesday, added, critical, security, flaws, impacting, vmware, vcenter, onlyoffice, workspace, known, Active Exploitation, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 124,
+      "position": 117,
       "item": {
         "@type": "Article",
         "headline": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
@@ -1900,7 +1795,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 125,
+      "position": 118,
       "item": {
         "@type": "Article",
         "headline": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
@@ -1915,22 +1810,82 @@
     },
     {
       "@type": "ListItem",
-      "position": 126,
+      "position": 119,
       "item": {
         "@type": "Article",
-        "headline": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-        "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-        "datePublished": "2026-12-13T06:14:43+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
+        "headline": "Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year",
+        "url": "https://any.run/cybersecurity-blog/holiday-phishing-2026/",
+        "datePublished": "2026-12-15T11:21:06+00:00",
+        "author": "TraceMoth",
+        "publisher": "ANY.RUN",
         "articleSection": "Phishing / Social Engineering",
-        "description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-        "keywords": "china, linked, hackers, nepal, tibet, flood, lures, sliver, phishing, campaign, targeting, china, nexus, threat, actor, observed, leveraging, lures, related, august, nepal, tibet, floods, target, Phishing / Social Engineering, Cross-Industry"
+        "description": "A corporate Christmas dinner invitation could conceal a credential theft attempt. A seemingly harmless New Year greeting could lead to the installation of remote access software. During the holiday season, familiar business communications give attackers new opportunities to blend in. Meanwhile, SOCs must investigate suspicious activity with potentially fewer analysts on duty, while MSSPs face […] The post Holiday Phishing 2026: Building SOC Resilience Ahead of Christmas and New Year appeared first on ANY.RUN's Cybersecurity Blog .",
+        "keywords": "holiday, phishing, building, resilience, ahead, christmas, corporate, christmas, dinner, invitation, conceal, credential, theft, attempt, seemingly, harmless, greeting, installation, remote, access, software, during, holiday, season, Phishing / Social Engineering, Technology & SaaS"
       }
     },
     {
       "@type": "ListItem",
-      "position": 127,
+      "position": 120,
+      "item": {
+        "@type": "Article",
+        "headline": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+        "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+        "datePublished": "2026-12-17T12:34:51+00:00",
+        "author": "Eduard Kovacs",
+        "publisher": "SecurityWeek",
+        "articleSection": "Active Exploitation",
+        "description": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+        "keywords": "justice, department, reportedly, hacked, nemesiis, vulnerability, hackers, reportedly, exploited, nemesiis, breach, crisis, communications, system, steal, backups, eight, databases, justice, department, reportedly, hacked, nemesiis, vulnerability, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 121,
+      "item": {
+        "@type": "Article",
+        "headline": "Vibecoding comes to the mercenary spyware business",
+        "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+        "datePublished": "2026-12-17T12:00:00+00:00",
+        "author": "Tim Starks",
+        "publisher": "CyberScoop",
+        "articleSection": "Breach / Incident",
+        "description": "Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile. The post Vibecoding comes to the mercenary spyware business appeared first on CyberScoop .",
+        "keywords": "vibecoding, comes, mercenary, spyware, business, candiru, might, helped, researchers, uncover, exploit, things, firms, becoming, agile, vibecoding, comes, mercenary, spyware, business, appeared, first, cyberscoop, Breach / Incident, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 122,
+      "item": {
+        "@type": "Article",
+        "headline": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "datePublished": "2026-12-15T12:35:00+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+        "keywords": "suspected, agent, exploits, critical, citrix, netscaler, steals, configs, attack, agentic, threat, actor, exploiting, newly, patched, critical, security, impacting, citrix, netscaler, service, virtual, machine, according, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 123,
+      "item": {
+        "@type": "Article",
+        "headline": "Machine Speed: AI-Assisted Attacks in the Wild",
+        "url": "https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed",
+        "datePublished": "2026-12-15T11:00:00+00:00",
+        "author": "Symantec Threat Hunter Team",
+        "publisher": "Symantec Threat Intelligence (Broadcom)",
+        "articleSection": "Active Exploitation",
+        "description": "New Threat Hunter whitepaper provides insights into a new wave of intrusions in which attackers used AI to work faster and smarter. While the tools and techniques are familiar, the speed is not.",
+        "keywords": "machine, speed, assisted, attacks, threat, hunter, whitepaper, provides, insights, intrusions, which, attackers, faster, smarter, while, tools, techniques, familiar, speed, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 124,
       "item": {
         "@type": "Article",
         "headline": "The cloud’s External layer: how pentesters cross the first trust boundary",
@@ -1945,7 +1900,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 128,
+      "position": 125,
       "item": {
         "@type": "Article",
         "headline": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
@@ -1960,7 +1915,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 129,
+      "position": 126,
+      "item": {
+        "@type": "Article",
+        "headline": "Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins",
+        "url": "https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html",
+        "datePublished": "2026-12-16T14:54:12+00:00",
+        "author": "Pierluigi Paganini",
+        "publisher": "Security Affairs",
+        "articleSection": "Active Exploitation",
+        "description": "Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns. Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks […]",
+        "keywords": "attackers, exploit, severity, netweaver, forge, administrator, logins, attackers, exploit, critical, netweaver, forge, logins, impersonate, privileged, users, onapsis, warns, attackers, exploiting, patched, maximum, severity, tracked, Active Exploitation, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 127,
       "item": {
         "@type": "Article",
         "headline": "How Aurora Endpoint Defense Discovers, Defends, and Remediates NemesIIS",
@@ -1975,7 +1945,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 130,
+      "position": 128,
       "item": {
         "@type": "Article",
         "headline": "Patch Me if You Can: How to Prioritize and Defend when a CVE becomes a Celebrity",
@@ -1990,7 +1960,52 @@
     },
     {
       "@type": "ListItem",
+      "position": 129,
+      "item": {
+        "@type": "Article",
+        "headline": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+        "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+        "datePublished": "2026-12-17T11:53:15+00:00",
+        "author": "Ionut Arghire",
+        "publisher": "SecurityWeek",
+        "articleSection": "Active Exploitation",
+        "description": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
+        "keywords": "microsoft, flags, exploitation, iis2bleed, vulnerability, tracked, 145705, driver, allows, remote, unauthenticated, attackers, memory, privileged, process, microsoft, flags, exploitation, iis2bleed, vulnerability, appeared, first, securityweek, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 130,
+      "item": {
+        "@type": "Article",
+        "headline": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+        "url": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+        "datePublished": "2026-12-17T11:20:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Ransomware / Extortion",
+        "description": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+        "keywords": "group, makes, quarter, ransomware, attacks, november, group, highlighted, extensive, investment, tooling, emerge, active, ransomware, group, november, Ransomware / Extortion, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
       "position": 131,
+      "item": {
+        "@type": "Article",
+        "headline": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+        "datePublished": "2026-12-17T08:36:28+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Active Exploitation",
+        "description": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+        "keywords": "hackers, exploit, critical, barracuda, hijack, email, security, gateways, erase, attackers, exploited, critical, barracuda, email, security, gateway, appliances, access, install, persistent, malicious, files, remove, entries, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 132,
       "item": {
         "@type": "Article",
         "headline": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -2005,7 +2020,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 132,
+      "position": 133,
       "item": {
         "@type": "Article",
         "headline": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
@@ -2020,22 +2035,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 133,
+      "position": 134,
       "item": {
         "@type": "Article",
-        "headline": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
-        "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
-        "datePublished": "2026-12-16T12:16:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Active Exploitation",
-        "description": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
-        "keywords": "trend, micro, confirms, nemesiis, exploit, customer, leaked, sensitive, trend, micro, customers, including, names, email, addresses, passwords, leaked, following, cyber, attack, Active Exploitation, Cross-Industry"
+        "headline": "After Athene and Principal, MetLife Joins the List of Insurers Hit by Cyber Attacks",
+        "url": "https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html",
+        "datePublished": "2026-12-16T09:56:01+00:00",
+        "author": "Pierluigi Paganini",
+        "publisher": "Security Affairs",
+        "articleSection": "Breach / Incident",
+        "description": "MetLife says a November breach exposed information in its US group benefits portals. It’s the latest life insurer hit as AI speeds up attacks. MetLife said on Tuesday that a data breach last month exposed some information in its US group benefits portals. It’s the latest in a string of cyber attacks on life insurers […]",
+        "keywords": "athene, principal, metlife, joins, insurers, cyber, attacks, metlife, november, breach, exposed, information, group, benefits, portals, latest, insurer, speeds, attacks, metlife, tuesday, breach, month, exposed, Breach / Incident, Cross-Industry"
       }
     },
     {
       "@type": "ListItem",
-      "position": 134,
+      "position": 135,
       "item": {
         "@type": "Article",
         "headline": "How AI Complicates Pattern-Based Detection",
@@ -2050,7 +2065,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 135,
+      "position": 136,
       "item": {
         "@type": "Article",
         "headline": "IOFA Feeds Flag 100 New Google Impersonation Domains as They Are Set Up",
@@ -2065,7 +2080,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 136,
+      "position": 137,
       "item": {
         "@type": "Article",
         "headline": "Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport",
@@ -2080,7 +2095,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 137,
+      "position": 138,
       "item": {
         "@type": "Article",
         "headline": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
@@ -2095,7 +2110,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 138,
+      "position": 139,
       "item": {
         "@type": "Article",
         "headline": "Aurora Ransomware: From VPN Access to Encryption",
@@ -2106,21 +2121,6 @@
         "articleSection": "Ransomware / Extortion",
         "description": "Huntress traces an Aurora ransomware attack from VPN access to encrypted network shares and explains what defenders can do to reduce their risk.",
         "keywords": "aurora, ransomware, access, encryption, huntress, traces, aurora, ransomware, attack, access, encrypted, network, shares, explains, defenders, reduce, Ransomware / Extortion, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 139,
-      "item": {
-        "@type": "Article",
-        "headline": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-        "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-        "datePublished": "2026-12-14T10:03:00+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Active Exploitation",
-        "description": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-        "keywords": "etherscan, attackers, exploited, flaws, breach, servers, ethereum, blockchain, explorer, search, engine, etherscan, disclosed, monday, servers, compromised, exploiting, recently, disclosed, security, flaws, microsoft, internet, information, Active Exploitation, Cross-Industry"
       }
     },
     {
@@ -2158,6 +2158,21 @@
       "position": 142,
       "item": {
         "@type": "Article",
+        "headline": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+        "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html",
+        "datePublished": "2026-12-17T07:06:58+00:00",
+        "author": "Pierluigi Paganini",
+        "publisher": "Security Affairs",
+        "articleSection": "Active Exploitation",
+        "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products […]",
+        "keywords": "record, breaking, vulnerabilities, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, security, agency, record, breaking, vulnerabilities, known, exploited, vulnerabilities, catalog, cybersecurity, infrastructure, security, agency, added, following, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 143,
+      "item": {
+        "@type": "Article",
         "headline": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
         "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
         "datePublished": "2026-12-14T20:49:59+00:00",
@@ -2170,7 +2185,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 143,
+      "position": 144,
       "item": {
         "@type": "Article",
         "headline": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
@@ -2185,7 +2200,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 144,
+      "position": 145,
       "item": {
         "@type": "Article",
         "headline": "Anticipate Your Adversary With a Threat-Informed Exposure Strategy",
@@ -2200,7 +2215,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 145,
+      "position": 146,
       "item": {
         "@type": "Article",
         "headline": "Ask HN: How do I stop getting dumber",
@@ -2215,7 +2230,37 @@
     },
     {
       "@type": "ListItem",
-      "position": 146,
+      "position": 147,
+      "item": {
+        "@type": "Article",
+        "headline": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+        "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+        "datePublished": "2026-12-17T12:40:00+00:00",
+        "author": "info@thehackernews.com (The Hacker News)",
+        "publisher": "The Hacker News",
+        "articleSection": "Active Exploitation",
+        "description": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+        "keywords": "attackers, machine, speed, predictions, cybersecurity, systems, getting, better, finding, exploiting, software, flaws, changing, cybersecurity, world, haven, thirty, years, industry, while, concern, tremendously, exciting, presents, Active Exploitation, Technology & SaaS"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 148,
+      "item": {
+        "@type": "Article",
+        "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+        "datePublished": "2026-12-17T11:19:46+00:00",
+        "author": "Sergiu Gatlan",
+        "publisher": "BleepingComputer",
+        "articleSection": "Active Exploitation",
+        "description": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+        "keywords": "microsoft, windows, iis2bleed, exploited, attacks, microsoft, warned, customers, wednesday, attackers, exploiting, severity, recently, patched, windows, kernel, driver, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 149,
       "item": {
         "@type": "Article",
         "headline": "Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress",
@@ -2230,7 +2275,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 147,
+      "position": 150,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS: ARTEX ran full attack chains hours after the first exploit by Lucie Cardiet",
@@ -2245,7 +2290,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 148,
+      "position": 151,
       "item": {
         "@type": "Article",
         "headline": "Ledger flaw could let attackers spend your bitcoin remotely",
@@ -2260,7 +2305,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 149,
+      "position": 152,
       "item": {
         "@type": "Article",
         "headline": "How AI-driven Threat Detection is Reshaping Threat Intelligence",
@@ -2275,7 +2320,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 150,
+      "position": 153,
       "item": {
         "@type": "Article",
         "headline": "Operationalize Pure Signal™ in OpenCTI",
@@ -2290,7 +2335,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 151,
+      "position": 154,
       "item": {
         "@type": "Article",
         "headline": "From Discovery to Attribution, RADAR Makes Threat Hunting Seamless",
@@ -2305,7 +2350,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 152,
+      "position": 155,
       "item": {
         "@type": "Article",
         "headline": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
@@ -2320,7 +2365,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 153,
+      "position": 156,
       "item": {
         "@type": "Article",
         "headline": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -2335,7 +2380,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 154,
+      "position": 157,
       "item": {
         "@type": "Article",
         "headline": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
@@ -2350,7 +2395,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 155,
+      "position": 158,
       "item": {
         "@type": "Article",
         "headline": "ISMG Security Report: AI-Assisted Phishing Gets Real",
@@ -2365,7 +2410,22 @@
     },
     {
       "@type": "ListItem",
-      "position": 156,
+      "position": 159,
+      "item": {
+        "@type": "Article",
+        "headline": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked",
+        "url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
+        "datePublished": "2026-12-16T12:16:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Active Exploitation",
+        "description": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
+        "keywords": "trend, micro, confirms, nemesiis, exploit, customer, leaked, sensitive, trend, micro, customers, including, names, email, addresses, passwords, leaked, following, cyber, attack, Active Exploitation, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 160,
       "item": {
         "@type": "Article",
         "headline": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -2380,7 +2440,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 157,
+      "position": 161,
       "item": {
         "@type": "Article",
         "headline": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
@@ -2395,7 +2455,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 158,
+      "position": 162,
       "item": {
         "@type": "Article",
         "headline": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
@@ -2410,7 +2470,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 159,
+      "position": 163,
       "item": {
         "@type": "Article",
         "headline": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
@@ -2425,7 +2485,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 160,
+      "position": 164,
       "item": {
         "@type": "Article",
         "headline": "International Law Enforcement Dismantles Kazu Ransomware Operation",
@@ -2440,7 +2500,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 161,
+      "position": 165,
       "item": {
         "@type": "Article",
         "headline": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
@@ -2455,7 +2515,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 162,
+      "position": 166,
       "item": {
         "@type": "Article",
         "headline": "RADAR Takes the Guess Work Out of Vulnerability Exposure Management",
@@ -2470,7 +2530,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 163,
+      "position": 167,
       "item": {
         "@type": "Article",
         "headline": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
@@ -2485,7 +2545,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 164,
+      "position": 168,
       "item": {
         "@type": "Article",
         "headline": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
@@ -2500,7 +2560,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 165,
+      "position": 169,
       "item": {
         "@type": "Article",
         "headline": "Vite Flaw Exploited to Steal AI Coding Tool Logins",
@@ -2515,37 +2575,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 166,
-      "item": {
-        "@type": "Article",
-        "headline": "Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw",
-        "url": "https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/",
-        "datePublished": "2026-12-11T11:20:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Active Exploitation",
-        "description": "Microsoft customers have been urged to apply an emergency security update for a new ISS flaw, just days after disclosing NemesIIS",
-        "keywords": "microsoft, warns, active, exploitation, second, critical, microsoft, customers, urged, apply, emergency, security, update, disclosing, nemesiis, Active Exploitation, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 167,
-      "item": {
-        "@type": "Article",
-        "headline": "Unpatched critical vulnerabilities in orjson",
-        "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-        "datePublished": "2026-12-11T08:30:19+00:00",
-        "author": "",
-        "publisher": "Simon Willison",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
-        "keywords": "unpatched, critical, vulnerabilities, orjson, unpatched, critical, vulnerabilities, orjson, trail, found, critical, vulnerabilities, orjson, python, parsing, library, unable, maintainer, release, patched, version, handle, untrusted, sources, Vulnerability / Exploitability, Technology & SaaS"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 168,
+      "position": 170,
       "item": {
         "@type": "Article",
         "headline": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -2560,7 +2590,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 169,
+      "position": 171,
       "item": {
         "@type": "Article",
         "headline": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
@@ -2571,36 +2601,6 @@
         "articleSection": "Active Exploitation",
         "description": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
         "keywords": "researchers, identify, kryptos, logic, supplier, predator, spyware, attacks, kryptos, logic, security, company, supplied, exploits, intellexa, predator, spyware, break, phones, least, amnesty, international, security, investigative, Active Exploitation, Media & Communications"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 170,
-      "item": {
-        "@type": "Article",
-        "headline": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-        "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-        "datePublished": "2026-12-14T10:59:08+00:00",
-        "author": "info@thehackernews.com (The Hacker News)",
-        "publisher": "The Hacker News",
-        "articleSection": "Malware / Infrastructure",
-        "description": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-        "keywords": "malware, found, official, mailbird, email, client, installers, updates, windows, official, windows, installers, updates, mailbird, rebuilt, version, mailbird, email, client, modified, include, malware, company, weekend, Malware / Infrastructure, Cross-Industry"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 171,
-      "item": {
-        "@type": "Article",
-        "headline": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
-        "url": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
-        "datePublished": "2026-12-15T11:15:00+00:00",
-        "author": "",
-        "publisher": "Infosecurity Magazine",
-        "articleSection": "Vulnerability / Exploitability",
-        "description": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
-        "keywords": "attackers, exploit, attempts, legacy, vulnerabilities, fastly, reported, widely, probed, flaws, disclosed, exploits, log4shell, remaining, common, targets, Vulnerability / Exploitability, Cross-Industry"
       }
     },
     {
@@ -2668,6 +2668,21 @@
       "position": 176,
       "item": {
         "@type": "Article",
+        "headline": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
+        "url": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/",
+        "datePublished": "2026-12-15T11:15:00+00:00",
+        "author": "",
+        "publisher": "Infosecurity Magazine",
+        "articleSection": "Vulnerability / Exploitability",
+        "description": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
+        "keywords": "attackers, exploit, attempts, legacy, vulnerabilities, fastly, reported, widely, probed, flaws, disclosed, exploits, log4shell, remaining, common, targets, Vulnerability / Exploitability, Cross-Industry"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 177,
+      "item": {
+        "@type": "Article",
         "headline": "Shai-Hulud Returns, This Time Targeting AI Agents",
         "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
         "datePublished": "2026-12-14T15:33:19+00:00",
@@ -2680,7 +2695,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 177,
+      "position": 178,
       "item": {
         "@type": "Article",
         "headline": "GitHub Tightens Security for Development Workflows, but Threats Persist",
@@ -2743,8 +2758,8 @@
     <noscript>
       <div style="padding:20px 0;max-width:900px">
         <h2>PHANTOMSignal: top signals</h2>
-        <p>Updated Dec 18, 2026, 12:32 AM EST. Enable JavaScript for the full console.</p>
-        <ol><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> (Microsoft Security Blog)</li><li><a href="https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd">CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD</a> (Rapid7)</li><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> (Microsoft Security Blog)</li><li><a href="https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign#new_tab">🚩 FortiGuard Labs Tracks Multi-Architecture VShell Campaign Compromising Edge Devices Through Router Command Injection Flaws</a> (Security Risk Advisors)</li><li><a href="https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details">WhatsApp scammers exploit stolen Hostelworld booking details</a> (Malwarebytes Blog)</li><li><a href="https://asec.ahnlab.com/en/97153/">The files are locked, but where did the ransomware go?</a> (ASEC Blog - AhnLab)</li><li><a href="https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders">AI Phishing in 2027: Four Predictions for Security Leaders</a> (Cofense Blog)</li><li><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">Redis suffers security breach exposing customer database backups</a> (BleepingComputer)</li><li><a href="https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/">Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources</a> (Help Net Security)</li><li><a href="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall</a> (Dark Reading)</li></ol>
+        <p>Updated Dec 18, 2026, 7:55 AM EST. Enable JavaScript for the full console.</p>
+        <ol><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> (Microsoft Security Blog)</li><li><a href="https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd">CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD</a> (Rapid7)</li><li><a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</a> (The Hacker News)</li><li><a href="https://www.fortinet.com/blog/threat-research/from-edge-device-to-backdoor-inside-multi-architecture-vshell-campaign#new_tab">🚩 FortiGuard Labs Tracks Multi-Architecture VShell Campaign Compromising Edge Devices Through Router Command Injection Flaws</a> (Security Risk Advisors)</li><li><a href="https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/">Booking.com discloses second breach this year, customers’ ID verification data exposed</a> (Help Net Security)</li><li><a href="https://asec.ahnlab.com/en/97153/">The files are locked, but where did the ransomware go?</a> (ASEC Blog - AhnLab)</li><li><a href="https://gbhackers.com/self-spreading-malware/">Self-Spreading Malware Drives Surge in Cyber Threats Against Industrial and Power Systems</a> (GBHackers)</li><li><a href="https://asec.ahnlab.com/en/97207/">November 2026: Major APT Group Trends</a> (ASEC Blog - AhnLab)</li><li><a href="https://securelist.com/industrial-threat-report-q3-2026/122383/">Threat landscape for industrial automation systems. Q3 2026</a> (Kaspersky Securelist)</li><li><a href="https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis">HashWhisker: A New Windows RAT with 22 Commands</a> (Recorded Future)</li></ol>
       </div></noscript>
 
     <footer>
