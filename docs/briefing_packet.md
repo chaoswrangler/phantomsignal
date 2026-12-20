@@ -1,14 +1,14 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-20T18:31:47.563488+00:00
+- Generated: 2026-12-20T22:30:02.521561+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
-- Feeds OK: 160
-- Total items in window: 773
-- Total clusters raw: 348
+- Feeds OK: 159
+- Total items in window: 775
+- Total clusters raw: 347
 - Total clusters in packet: 80
-- Dropped low score: 131
+- Dropped low score: 130
 - Dropped overflow: 137
 
 ## Cohort metadata
@@ -90,11 +90,11 @@
   - Status: ok
   - Item count: 15
   - In window count: 4
-- **SentinelOne Labs** (threat_research_primary)
-  - URL: https://www.sentinelone.com/labs/feed/
+- **Trend Micro Research** (threat_research_primary)
+  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
   - Status: ok
-  - Item count: 10
-  - In window count: 1
+  - Item count: 25
+  - In window count: 0
 - **CrowdStrike** (threat_research_primary)
   - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
@@ -105,41 +105,41 @@
   - Status: ok
   - Item count: 10
   - In window count: 5
+- **SentinelOne Labs** (threat_research_primary)
+  - URL: https://www.sentinelone.com/labs/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
 - **Sekoia** (threat_research_primary)
   - URL: https://blog.sekoia.io/feed/
   - Status: fetch_error
   - Item count: 0
-  - In window count: 0
-- **Trend Micro Research** (threat_research_primary)
-  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
-  - Status: ok
-  - Item count: 25
   - In window count: 0
 - **Microsoft Threat Intelligence** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Kaspersky Securelist** (threat_research_primary)
-  - URL: https://securelist.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 5
-- **Citizen Lab** (threat_research_primary)
-  - URL: https://citizenlab.ca/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
 - **Check Point Research** (threat_research_primary)
   - URL: https://research.checkpoint.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 1
+- **Citizen Lab** (threat_research_primary)
+  - URL: https://citizenlab.ca/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
+- **Kaspersky Securelist** (threat_research_primary)
+  - URL: https://securelist.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
+- **ESET WeLiveSecurity** (threat_research_primary)
+  - URL: https://www.welivesecurity.com/en/rss/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **Cisco Talos** (threat_research_primary)
   - URL: https://feeds.feedburner.com/feedburner/Talos
   - Status: ok
@@ -147,21 +147,6 @@
   - In window count: 2
 - **Forcepoint X-Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/forcepoint/YTuM
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **ESET WeLiveSecurity** (threat_research_primary)
-  - URL: https://www.welivesecurity.com/en/rss/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **Intezer** (threat_research_primary)
-  - URL: https://www.intezer.com/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Volexity** (threat_research_primary)
-  - URL: https://www.volexity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -175,80 +160,90 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 5
 - **NETSCOUT ASERT** (threat_research_primary)
   - URL: https://www.netscout.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 5
-- **Cybereason Blog** (threat_research_primary)
-  - URL: https://www.cybereason.com/blog/rss.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Malwarebytes Blog** (threat_research_primary)
   - URL: https://blog.malwarebytes.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 17
-- **F5 Labs Threats** (threat_research_primary)
-  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **LevelBlue** (threat_research_primary)
   - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Epic Turla - The Lost Reports** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+- **Intezer** (threat_research_primary)
+  - URL: https://www.intezer.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Gen Digital** (threat_research_primary)
+  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
   - Status: ok
-  - Item count: 4
+  - Item count: 10
+  - In window count: 3
+- **Cybereason Blog** (threat_research_primary)
+  - URL: https://www.cybereason.com/blog/rss.xml
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **Cofense Blog** (threat_research_primary)
   - URL: https://cofense.com/feed/
   - Status: ok
   - Item count: 12
   - In window count: 3
-- **Gen Digital** (threat_research_primary)
-  - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
+- **F5 Labs Threats** (threat_research_primary)
+  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Epic Turla - The Lost Reports** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
   - Status: ok
-  - Item count: 10
-  - In window count: 3
-- **Lab52** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/Lab52?format=xml
-  - Status: ok
-  - Item count: 6
+  - Item count: 4
   - In window count: 0
 - **G Data SecurityBlog** (threat_research_primary)
   - URL: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Akamai Security Intelligence and Threat Research** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/akamai/sitr
-  - Status: ok
-  - Item count: 21
-  - In window count: 0
 - **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
   - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Infoblox** (threat_research_primary)
-  - URL: https://blogs.infoblox.com/feed/
-  - Status: parse_error
-  - Item count: 0
+- **Lab52** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/Lab52?format=xml
+  - Status: ok
+  - Item count: 6
+  - In window count: 0
+- **Objective-See** (threat_research_primary)
+  - URL: https://objective-see.com/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
+- **Akamai Security Intelligence and Threat Research** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/akamai/sitr
+  - Status: ok
+  - Item count: 21
   - In window count: 0
 - **EclecticIQ** (threat_research_primary)
   - URL: https://blog.eclecticiq.com/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Objective-See** (threat_research_primary)
-  - URL: https://objective-see.com/rss.xml
-  - Status: ok
-  - Item count: 100
+- **Infoblox** (threat_research_primary)
+  - URL: https://blogs.infoblox.com/feed/
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **Bitdefender Labs** (threat_research_primary)
   - URL: https://www.bitdefender.com/nuxt/api/en-us/rss/labs/
@@ -265,11 +260,6 @@
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **Okta - Threat Intelligence** (threat_research_primary)
-  - URL: https://www.okta.com/blog/threat-intelligence.rss
-  - Status: ok
-  - Item count: 15
-  - In window count: 3
 - **ASEC Blog - AhnLab** (threat_research_primary)
   - URL: https://asec.ahnlab.com/en/feed/
   - Status: ok
@@ -280,26 +270,36 @@
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
-  - Status: ok
-  - Item count: 50
-  - In window count: 34
 - **SANS Internet Storm Center** (government_authoritative)
   - URL: https://isc.sans.edu/rssfeed_full.xml
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **CERT-UA** (government_authoritative)
-  - URL: https://cert.gov.ua/api/articles/rss
+- **Okta - Threat Intelligence** (threat_research_primary)
+  - URL: https://www.okta.com/blog/threat-intelligence.rss
   - Status: ok
-  - Item count: 9
-  - In window count: 0
+  - Item count: 15
+  - In window count: 3
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
+  - Status: ok
+  - Item count: 50
+  - In window count: 34
 - **ANY.RUN** (threat_research_primary)
   - URL: https://any.run/cybersecurity-blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
+- **CERT-UA** (government_authoritative)
+  - URL: https://cert.gov.ua/api/articles/rss
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
+- **Group-IB Blog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **FBI IC3 Industry Alerts** (government_authoritative)
   - URL: https://www.ic3.gov/rssIndustry.xml
   - Status: ok
@@ -310,11 +310,11 @@
   - Status: ok
   - Item count: 15
   - In window count: 1
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - URL: https://security.paloaltonetworks.com/rss.xml
-  - Status: ok
-  - Item count: 25
-  - In window count: 7
+- **German BfV (Verfassungsschutz)** (government_authoritative)
+  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Dr.Web** (threat_research_primary)
   - URL: https://news.drweb.com/rss/get/?c=23
   - Status: ok
@@ -325,36 +325,41 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Group-IB Blog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
+- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
+  - URL: https://security.paloaltonetworks.com/rss.xml
   - Status: ok
-  - Item count: 100
+  - Item count: 25
+  - In window count: 7
+- **Volexity** (threat_research_primary)
+  - URL: https://www.volexity.com/feed/
+  - Status: fetch_error
+  - Item count: 0
   - In window count: 0
 - **McAfee Securing Tomorrow** (threat_research_primary)
   - URL: https://www.mcafee.com/blogs/feed
   - Status: fetch_error
   - Item count: 0
   - In window count: 0
-- **CERT Poland** (government_authoritative)
-  - URL: https://www.cert.pl/en/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 7
 - **PortSwigger Research** (offensive_vulnerability_research)
   - URL: https://portswigger.net/research/rss
   - Status: ok
   - Item count: 40
   - In window count: 1
+- **CERT Poland** (government_authoritative)
+  - URL: https://www.cert.pl/en/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 7
+- **Google Cloud Threat Intelligence** (threat_research_primary)
+  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - URL: https://github.blog/category/security/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **AWS Security Bulletins** (vendor_security_advisories)
-  - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
-  - Status: ok
-  - Item count: 27
-  - In window count: 21
 - **Horizon3 Attack Research** (offensive_vulnerability_research)
   - URL: https://horizon3.ai/feed/
   - Status: parse_error
@@ -365,61 +370,61 @@
   - Status: ok
   - Item count: 50
   - In window count: 1
-- **Google Project Zero** (offensive_vulnerability_research)
-  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+- **AWS Security Bulletins** (vendor_security_advisories)
+  - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
   - Status: ok
-  - Item count: 10
-  - In window count: 1
+  - Item count: 27
+  - In window count: 21
 - **Assetnote** (offensive_vulnerability_research)
   - URL: https://www.assetnote.io/resources/research/rss.xml
   - Status: ok
   - Item count: 78
-  - In window count: 0
-- **watchTowr Labs** (offensive_vulnerability_research)
-  - URL: https://labs.watchtowr.com/rss/
-  - Status: ok
-  - Item count: 15
   - In window count: 0
 - **Red Canary** (detection_response_operations)
   - URL: https://redcanary.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Google Project Zero** (offensive_vulnerability_research)
+  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
 - **Exploit-DB** (offensive_vulnerability_research)
   - URL: https://www.exploit-db.com/rss.xml
   - Status: ok
   - Item count: 50
-  - In window count: 0
-- **Google Cloud Threat Intelligence** (threat_research_primary)
-  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
-  - Status: ok
-  - Item count: 20
   - In window count: 0
 - **The DFIR Report** (detection_response_operations)
   - URL: https://thedfirreport.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **watchTowr Labs** (offensive_vulnerability_research)
+  - URL: https://labs.watchtowr.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **Calif Blog** (offensive_vulnerability_research)
   - URL: https://blog.calif.io/feed
   - Status: ok
   - Item count: 20
+  - In window count: 0
+- **TrustedSec** (detection_response_operations)
+  - URL: https://www.trustedsec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
+- **Active Countermeasures** (detection_response_operations)
+  - URL: https://www.activecountermeasures.com/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 0
 - **Black Hills Information Security** (detection_response_operations)
   - URL: https://www.blackhillsinfosec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **TrustedSec** (detection_response_operations)
-  - URL: https://www.trustedsec.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **SpecterOps** (detection_response_operations)
-  - URL: https://medium.com/feed/specter-ops-posts
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Cisco PSIRT** (vendor_security_advisories)
   - URL: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
   - Status: ok
@@ -430,11 +435,6 @@
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Active Countermeasures** (detection_response_operations)
-  - URL: https://www.activecountermeasures.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Trail of Bits** (offensive_vulnerability_research)
   - URL: https://blog.trailofbits.com/feed/
   - Status: ok
@@ -445,10 +445,10 @@
   - Status: ok
   - Item count: 15
   - In window count: 1
-- **German BfV (Verfassungsschutz)** (government_authoritative)
-  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
+- **SpecterOps** (detection_response_operations)
+  - URL: https://medium.com/feed/specter-ops-posts
   - Status: ok
-  - Item count: 100
+  - Item count: 10
   - In window count: 0
 - **Rapid7** (offensive_vulnerability_research)
   - URL: https://www.rapid7.com/blog/rss/
@@ -470,16 +470,16 @@
   - Status: ok
   - Item count: 11
   - In window count: 3
-- **Sysdig** (detection_response_operations)
-  - URL: https://sysdig.com/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 2
 - **Security Risk Advisors** (detection_response_operations)
   - URL: https://sra.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **Sysdig** (detection_response_operations)
+  - URL: https://sysdig.com/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 2
 - **Huntress** (detection_response_operations)
   - URL: https://www.huntress.com/blog/rss.xml
   - Status: ok
@@ -490,36 +490,36 @@
   - Status: ok
   - Item count: 30
   - In window count: 2
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - URL: https://orca.security/resources/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **CISA Advisories** (government_authoritative)
   - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
   - Status: ok
   - Item count: 30
   - In window count: 30
+- **Permiso Security** (cloud_identity_infrastructure)
+  - URL: https://permiso.io/blog/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **JUMPSEC** (detection_response_operations)
   - URL: https://www.jumpsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Orca Security Research** (cloud_identity_infrastructure)
-  - URL: https://orca.security/resources/blog/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Permiso Security** (cloud_identity_infrastructure)
-  - URL: https://permiso.io/blog/rss.xml
+- **Pulsedive** (detection_response_operations)
+  - URL: https://blog.pulsedive.com/rss/
   - Status: ok
-  - Item count: 10
+  - Item count: 15
   - In window count: 0
 - **AWS Security Blog** (cloud_identity_infrastructure)
   - URL: https://aws.amazon.com/blogs/security/feed/
   - Status: ok
   - Item count: 20
   - In window count: 9
-- **Pulsedive** (detection_response_operations)
-  - URL: https://blog.pulsedive.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
@@ -530,21 +530,31 @@
   - Status: ok
   - Item count: 100
   - In window count: 3
-- **Google DeepMind Blog** (ai_security_agentic_risk)
-  - URL: https://deepmind.google/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 5
 - **Cloudflare Security** (cloud_identity_infrastructure)
   - URL: https://blog.cloudflare.com/tag/security/rss/
   - Status: ok
   - Item count: 20
   - In window count: 3
+- **Google DeepMind Blog** (ai_security_agentic_risk)
+  - URL: https://deepmind.google/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 5
 - **Cloudflare Radar** (cloud_identity_infrastructure)
   - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
   - Status: ok
   - Item count: 20
   - In window count: 1
+- **Wiz Research** (cloud_identity_infrastructure)
+  - URL: https://www.wiz.io/feed/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 7
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
+  - Status: ok
+  - Item count: 100
+  - In window count: 100
 - **Chainalysis** (ransomware_ecrime_financial_crime)
   - URL: https://www.chainalysis.com/blog/feed/
   - Status: ok
@@ -555,56 +565,51 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Wiz Research** (cloud_identity_infrastructure)
-  - URL: https://www.wiz.io/feed/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 7
-- **Simon Willison** (ai_security_agentic_risk)
-  - URL: https://simonwillison.net/atom/everything/
-  - Status: ok
-  - Item count: 30
-  - In window count: 29
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
-  - Status: ok
-  - Item count: 100
-  - In window count: 100
-- **Interconnects** (ai_security_agentic_risk)
-  - URL: https://www.interconnects.ai/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 3
 - **OpenSSF Blog** (ai_security_agentic_risk)
   - URL: https://openssf.org/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
+- **Simon Willison** (ai_security_agentic_risk)
+  - URL: https://simonwillison.net/atom/everything/
+  - Status: ok
+  - Item count: 30
+  - In window count: 28
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **BankInfoSecurity** (ransomware_ecrime_financial_crime)
-  - URL: https://www.bankinfosecurity.com/rss-feeds
+- **Interconnects** (ai_security_agentic_risk)
+  - URL: https://www.interconnects.ai/feed
   - Status: ok
   - Item count: 20
-  - In window count: 0
-- **The Record** (cyber_news_breach_reporting)
-  - URL: https://therecord.media/feed
-  - Status: ok
-  - Item count: 5
-  - In window count: 5
+  - In window count: 3
 - **BleepingComputer** (cyber_news_breach_reporting)
   - URL: https://www.bleepingcomputer.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 15
+- **The Record** (cyber_news_breach_reporting)
+  - URL: https://therecord.media/feed
+  - Status: ok
+  - Item count: 5
+  - In window count: 5
 - **Google Cloud Security** (cloud_identity_infrastructure)
   - URL: https://cloudblog.withgoogle.com/rss/
   - Status: ok
   - Item count: 20
   - In window count: 18
+- **BankInfoSecurity** (ransomware_ecrime_financial_crime)
+  - URL: https://www.bankinfosecurity.com/rss-feeds
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 3
 - **AI Snake Oil** (ai_security_agentic_risk)
   - URL: https://www.aisnakeoil.com/feed
   - Status: ok
@@ -615,11 +620,6 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 3
 - **CyberScoop** (cyber_news_breach_reporting)
   - URL: https://cyberscoop.com/feed/
   - Status: ok
@@ -630,18 +630,13 @@
   - Status: ok
   - Item count: 10
   - In window count: 2
+- **Team Cymru** (ransomware_ecrime_financial_crime)
+  - URL: https://www.team-cymru.com/post/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 11
 - **Help Net Security** (cyber_news_breach_reporting)
   - URL: https://www.helpnetsecurity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Ars Technica - Security** (cyber_news_breach_reporting)
-  - URL: https://arstechnica.com/tag/security/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **GBHackers** (cyber_news_breach_reporting)
-  - URL: https://gbhackers.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
@@ -650,31 +645,31 @@
   - Status: ok
   - Item count: 10
   - In window count: 5
-- **Dark Reading** (cyber_news_breach_reporting)
-  - URL: https://www.darkreading.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 22
-- **Cyber Security News** (cyber_news_breach_reporting)
-  - URL: https://cybersecuritynews.com/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Team Cymru** (ransomware_ecrime_financial_crime)
-  - URL: https://www.team-cymru.com/post/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 11
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **Flashpoint** (ransomware_ecrime_financial_crime)
   - URL: https://flashpoint.io/blog/feed/
   - Status: ok
   - Item count: 29
   - In window count: 4
+- **Cyber Security News** (cyber_news_breach_reporting)
+  - URL: https://cybersecuritynews.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Dark Reading** (cyber_news_breach_reporting)
+  - URL: https://www.darkreading.com/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 22
+- **GBHackers** (cyber_news_breach_reporting)
+  - URL: https://gbhackers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Ars Technica - Security** (cyber_news_breach_reporting)
+  - URL: https://arstechnica.com/tag/security/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **RealClearWorld** (policy_strategy_geopolitics)
   - URL: https://www.realclearworld.com/index.xml
   - Status: ok
@@ -685,13 +680,8 @@
   - Status: ok
   - Item count: 20
   - In window count: 7
-- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.ft.com/geopolitics?format=rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -700,51 +690,81 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **United Nations News** (policy_strategy_geopolitics)
-  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **Security Affairs** (cyber_news_breach_reporting)
   - URL: https://securityaffairs.com/feed
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Morning Brew** (cyber_news_breach_reporting)
   - URL: https://www.morningbrew.com/feed
   - Status: ok
   - Item count: 1
   - In window count: 1
-- **Geopolitical Futures** (policy_strategy_geopolitics)
-  - URL: https://geopoliticalfutures.com/feed/
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **Al Jazeera English** (policy_strategy_geopolitics)
   - URL: https://www.aljazeera.com/xml/rss/all.xml
   - Status: ok
-  - Item count: 1
-  - In window count: 1
-- **The Hacker News** (cyber_news_breach_reporting)
-  - URL: https://feeds.feedburner.com/TheHackersNews
-  - Status: ok
-  - Item count: 50
-  - In window count: 50
+  - Item count: 0
+  - In window count: 0
 - **Infosecurity Magazine** (cyber_news_breach_reporting)
   - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
   - In window count: 29
+- **United Nations News** (policy_strategy_geopolitics)
+  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **The Hacker News** (cyber_news_breach_reporting)
+  - URL: https://feeds.feedburner.com/TheHackersNews
+  - Status: ok
+  - Item count: 50
+  - In window count: 50
+- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.ft.com/geopolitics?format=rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **The New York Times - World** (policy_strategy_geopolitics)
   - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
   - Status: ok
   - Item count: 2
   - In window count: 2
+- **Geopolitical Futures** (policy_strategy_geopolitics)
+  - URL: https://geopoliticalfutures.com/feed/
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
+  - Status: ok
+  - Item count: 1
+  - In window count: 1
+- **US Congressional Hearings** (policy_strategy_geopolitics)
+  - URL: https://www.govinfo.gov/rss/chrg.xml
+  - Status: ok
+  - Item count: 3
+  - In window count: 2
+- **Just Security** (policy_strategy_geopolitics)
+  - URL: https://www.justsecurity.org/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Russia Decoded - Podcast** (policy_strategy_geopolitics)
   - URL: https://media.rss.com/russian-news-decoded/feed.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
+  - Status: ok
+  - Item count: 10
+  - In window count: 7
 - **South China Morning Post** (policy_strategy_geopolitics)
   - URL: https://www.scmp.com/rss/91/feed/
   - Status: ok
@@ -760,26 +780,6 @@
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **Just Security** (policy_strategy_geopolitics)
-  - URL: https://www.justsecurity.org/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
-  - Status: ok
-  - Item count: 3
-  - In window count: 3
-- **US Congressional Hearings** (policy_strategy_geopolitics)
-  - URL: https://www.govinfo.gov/rss/chrg.xml
-  - Status: ok
-  - Item count: 3
-  - In window count: 2
-- **NK PRO** (policy_strategy_geopolitics)
-  - URL: https://www.nknews.org/pro/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
 - **Reddit r/cybersecurity** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
@@ -790,21 +790,11 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Reddit r/sysadmin** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/sysadmin/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Reddit r/msp** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/msp/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
+- **NK PRO** (policy_strategy_geopolitics)
+  - URL: https://www.nknews.org/pro/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 7
+  - In window count: 5
 - **Reddit r/blueteamsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/blueteamsec/.rss
   - Status: ok
@@ -815,19 +805,14 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Krebs on Security** (practitioner_analysis)
-  - URL: https://krebsonsecurity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **Reddit r/AskNetsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/AskNetsec/.rss
+- **Reddit r/msp** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/msp/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **SupplyChainAttack** (software_supply_chain)
-  - URL: https://supplychainattack.org/feed.xml
-  - Status: parse_error
+- **Reddit r/sysadmin** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/sysadmin/.rss
+  - Status: ok
   - Item count: 0
   - In window count: 0
 - **Troy Hunt** (practitioner_analysis)
@@ -835,16 +820,31 @@
   - Status: ok
   - Item count: 15
   - In window count: 2
+- **Reddit r/AskNetsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/AskNetsec/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Graham Cluley** (practitioner_analysis)
   - URL: https://grahamcluley.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 3
+- **SupplyChainAttack** (software_supply_chain)
+  - URL: https://supplychainattack.org/feed.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Virus Bulletin** (practitioner_analysis)
   - URL: https://www.virusbulletin.com/rss
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Krebs on Security** (practitioner_analysis)
+  - URL: https://krebsonsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
 - **Aryaka** (vendor_research_secondary)
   - URL: https://www.aryaka.com/blog/feed/
   - Status: parse_error
@@ -870,11 +870,6 @@
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **BforeAI** (vendor_research_secondary)
-  - URL: https://bfore.ai/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Brandefense** (vendor_research_secondary)
   - URL: https://brandefense.io/feed/
   - Status: ok
@@ -885,6 +880,16 @@
   - Status: ok
   - Item count: 20
   - In window count: 1
+- **BforeAI** (vendor_research_secondary)
+  - URL: https://bfore.ai/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Aikido Security** (software_supply_chain)
+  - URL: https://www.aikido.dev/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 6
 - **SecurityScorecard** (vendor_research_secondary)
   - URL: https://securityscorecard.com/feed/
   - Status: ok
@@ -895,16 +900,11 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Aikido Security** (software_supply_chain)
-  - URL: https://www.aikido.dev/blog/rss.xml
+- **StepSecurity** (software_supply_chain)
+  - URL: https://www.stepsecurity.io/blog/rss.xml
   - Status: ok
   - Item count: 100
-  - In window count: 6
-- **Netskope** (vendor_research_secondary)
-  - URL: https://www.netskope.com/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
+  - In window count: 4
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
   - Status: ok
@@ -915,26 +915,31 @@
   - Status: ok
   - Item count: 25
   - In window count: 2
-- **StepSecurity** (software_supply_chain)
-  - URL: https://www.stepsecurity.io/blog/rss.xml
+- **Netskope** (vendor_research_secondary)
+  - URL: https://www.netskope.com/feed
   - Status: ok
-  - Item count: 100
-  - In window count: 4
-- **Seqrite** (vendor_research_secondary)
-  - URL: https://www.seqrite.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
+  - Item count: 20
+  - In window count: 2
 - **ThreatMon** (vendor_research_secondary)
   - URL: https://threatmon.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 8
+- **Seqrite** (vendor_research_secondary)
+  - URL: https://www.seqrite.com/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **CloudSEK** (vendor_research_secondary)
   - URL: https://www.cloudsek.com/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 3
+- **Zscaler Blog** (vendor_research_secondary)
+  - URL: https://www.zscaler.com/blogs/feeds
+  - Status: ok
+  - Item count: 50
+  - In window count: 17
 - **IRONSCALES** (vendor_research_secondary)
   - URL: https://ironscales.com/threat-intelligence/rss.xml
   - Status: ok
@@ -945,11 +950,6 @@
   - Status: ok
   - Item count: 100
   - In window count: 4
-- **Zscaler Blog** (vendor_research_secondary)
-  - URL: https://www.zscaler.com/blogs/feeds
-  - Status: ok
-  - Item count: 50
-  - In window count: 17
 - **WatchGuard - Secplicity** (vendor_research_secondary)
   - URL: https://www.watchguard.com/wgrd-security-hub/secplicity-blog/feed
   - Status: ok
@@ -987,6 +987,27 @@
   - https://security.paloaltonetworks.com/CVE-2026-0332
   - https://security.paloaltonetworks.com/CVE-2026-0337
 
+### Apple iOS/macOS vulnerability activity
+- Anchor signal: Apple iOS/macOS
+- Theme key: apple-ios-macos
+- Cluster count: 3
+- Article count: 7
+- Cohesion: 0.2
+- Shared strong signals: Apple iOS/macOS
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - affected_products: Apple iOS/macOS
+- Cluster IDs: bdd37a6d2a, 553f6112e1, 420199320c
+- Links:
+  - https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/
+  - https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
+  - https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html
+  - https://projectzero.google/2026/12/linux-ip-concurrency.html
+  - https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
+  - https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+  - https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+
 ### Fortinet active exploitation
 - Anchor signal: Fortinet
 - Theme key: fortinet
@@ -1010,26 +1031,6 @@
   - https://cyber.gc.ca/en/alerts-advisories/fortinet-security-advisory-av26-1256
   - https://www.team-cymru.com/post/ai-driven-threat-detection-is-reshaping-cybersecurity
   - https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
-
-### Apple iOS/macOS vulnerability activity
-- Anchor signal: Apple iOS/macOS
-- Theme key: apple-ios-macos
-- Cluster count: 3
-- Article count: 6
-- Cohesion: 0.2
-- Shared strong signals: Apple iOS/macOS
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - affected_products: Apple iOS/macOS
-- Cluster IDs: 553f6112e1, 420199320c, 746511eb21
-- Links:
-  - https://projectzero.google/2026/12/linux-ip-concurrency.html
-  - https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
-  - https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
-  - https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
-  - https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
-  - https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html
 
 ### Drupal exploitation (CVE-2026-154269)
 - Anchor signal: Drupal
@@ -1128,21 +1129,46 @@
 - Anchor signal: AWS
 - Theme key: aws
 - Cluster count: 2
-- Article count: 24
+- Article count: 25
 - Cohesion: 0.2
 - Shared strong signals: AWS
 - Member CVEs: (none)
 - Also targets: (none)
 - Dominant features:
   - affected_products: AWS
-- Cluster IDs: 0d54a8cce1, 9881a7c982
+  - urgency_signals: preauth_unauth
+- Cluster IDs: aefcbfd95d, 9881a7c982
 - Links:
+  - https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/
   - https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/
   - https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/
   - https://aws.amazon.com/security/security-bulletins/rss/2026-217-aws/
   - https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/
   - https://tldrsec.com/p/tldr-sec-358
   - https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+
+### Kubernetes vulnerability activity
+- Anchor signal: Kubernetes
+- Theme key: kubernetes
+- Cluster count: 2
+- Article count: 9
+- Cohesion: 0.2
+- Shared strong signals: Kubernetes
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - affected_products: Kubernetes
+- Cluster IDs: bdd37a6d2a, 9b7ce634dc
+- Links:
+  - https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/
+  - https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
+  - https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html
+  - https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring
+  - https://research.jfrog.com/post/garbage-in-tokens-out/
+  - https://www.stepsecurity.io/blog/bex-co-bex-compromise
+  - https://socket.dev/blog/bex-compromise?utm_medium=feed
+  - https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/
+  - https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
 
 ## Forward signals
 
@@ -1176,11 +1202,11 @@
 - Pair: CVE-2026-131527 + Cisco (cluster 0d49069292, first observation: True)
 - Pair: CVE-2026-131529 + Cisco (cluster 0d49069292, first observation: True)
 - Pair: CVE-2026-131530 + Cisco (cluster 0d49069292, first observation: True)
-- Pair: CVE-2026-152654 + Fortinet (cluster ff5763794d, first observation: True)
-- Pair: CVE-2026-152654 + Palo Alto Networks (cluster ff5763794d, first observation: True)
-- Pair: CVE-2026-152654 + SonicWall (cluster ff5763794d, first observation: True)
-- Pair: CVE-2026-133146 + Drupal (cluster 6ae66fc613, first observation: True)
-- Pair: CVE-2026-151754 + Drupal (cluster 6ae66fc613, first observation: True)
+- Pair: CVE-2026-127506 + AWS (cluster aefcbfd95d, first observation: True)
+- Pair: CVE-2026-127507 + AWS (cluster aefcbfd95d, first observation: True)
+- Pair: CVE-2026-127508 + AWS (cluster aefcbfd95d, first observation: True)
+- Pair: CVE-2026-140097 + Apple iOS/macOS (cluster bdd37a6d2a, first observation: True)
+- Pair: CVE-2026-140097 + Kubernetes (cluster bdd37a6d2a, first observation: True)
 
 ### Drift (0)
 
@@ -1192,10 +1218,18 @@
 - cve_ids: CVE-2026-98432 (weeks observed: 3, cluster 553f6112e1)
 
 ### Tier inversion (10)
-- **Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)**
-  - Cluster: 0d54a8cce1
-  - Primary source: Datadog Security Labs
+- **Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution**
+  - Cluster: cd3e062ad9
+  - Primary source: Orca Security Research
+  - Strong signals: CVE-2026-143945
+- **CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution**
+  - Cluster: aefcbfd95d
+  - Primary source: Orca Security Research
   - Strong signals: CVE-2026-127506, CVE-2026-127507, CVE-2026-127508
+- **Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant**
+  - Cluster: bdd37a6d2a
+  - Primary source: Orca Security Research
+  - Strong signals: CVE-2026-140097
 - **Issue with Media Resource Manager - API authentication and authorization issues (CVE-2026-151562, CVE-2026-152803, CVE-CVE-2026-152804)**
   - Cluster: 9881a7c982
   - Primary source: AWS Security Bulletins
@@ -1204,10 +1238,6 @@
   - Cluster: 9b7ce634dc
   - Primary source: Elastic Security Labs
   - Strong signals: CVE-2026-126533
-- **Critical Node.js JSON.parse() RCE (CVE-2026-143945)**
-  - Cluster: 9885de3e06
-  - Primary source: Aikido Security
-  - Strong signals: CVE-2026-143945
 - **CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)**
   - Cluster: 2f127518b9
   - Primary source: Palo Alto Networks Security Advisories
@@ -1220,10 +1250,6 @@
   - Cluster: 74052280d7
   - Primary source: Fortinet PSIRT
   - Strong signals: CVE-2026-123158
-- **Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials**
-  - Cluster: 746511eb21
-  - Primary source: StepSecurity
-  - Strong signals: CVE-2026-140097
 - **CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)**
   - Cluster: 542ad08de6
   - Primary source: Palo Alto Networks Security Advisories
@@ -1392,6 +1418,181 @@ Rapid7 Intelligence CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and
   - Published: 2026-12-17T14:24:43+00:00
   - Link: https://sra.io/wp-content/uploads/2026/12/TB20261217-Cisco_ASA_FTD_CVE-2026-131524.pdf#new_tab
   - Summary: The post TB20261217 – Cisco ASA FTD CVE-2026-131524 appeared first on Security Risk Advisors .
+
+### Cluster cd3e062ad9 — score 33
+
+- Title: Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution
+- Source: Orca Security Research (cloud_identity_infrastructure)
+- Published: 2026-12-18T23:35:23+00:00
+- Link: https://orca.security/resources/blog/critical-node-js-26-json-parse-vulnerability-cve-2026-143945-enables-unauthenticated-remote-code-execution/
+- Fetch status: ok
+- Member count: 4
+- Corroborating source count: 4
+- Strong signals: CVE-2026-143945
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, ddos
+- cve_ids: CVE-2026-143945
+- urgency_signals: critical_cvss, preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_2_operator, tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: ddos, active_exploitation
+- cve_ids: CVE-2026-143945
+- urgency_signals: preauth_unauth, critical_cvss
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_2_operator
+
+#### Summary
+
+```
+A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1. CVE-2026-143945 at a glance […]
+```
+
+#### Full body
+
+```
+A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1. CVE-2026-143945 at a glance CVE: CVE-2026-143945 Severity: Critical, CVSS score 9.8 Weakness: Use-after-free (CWE-416) in V8’s iterative JSON parser (V8 14.6) Affected: Node.js 26.x through 26.15.0, and Node.js 27 alpha through 27.0.0-alpha.0.3.0 Not affected: Node.js 20, 22 and 24 Fixed in: Node.js 26.15.1 and 27.0.0-alpha.0.4.0 Authentication required: None Exploitation status: Proof-of-concept reproduced by the Node.js project under controlled conditions; no evidence of in-the-wild exploitation; not in the CISA KEV catalog Security advisory published: December 17, 2026 What causes the Node.js JSON.parse vulnerability? The issue originates from V8’s iterative JSON parser (V8 14.6), bundled with Node.js 26. When JSON.parse() processes deeply nested, malformed JSON documents (roughly 10,000 levels of nesting, approximately 10 KB of input), the parser’s error-handling paths exit without properly cleaning up internal state. Specifically, handle scopes in ParseJsonValue() are unwound in the wrong order, causing a use-after-free condition ( CWE -416). The call still throws a SyntaxError and the process continues running, but the underlying memory is now corrupted. Wrapping JSON.parse() in try/catch does not prevent the damage, and standard framework JSON body parsers do not block the malformed payload either. How attackers can exploit CVE-2026-143945 By sending a crafted JSON payload to any endpoint that parses JSON, attackers can corrupt process memory, potentially achieving remote code execution. No authentication is required to exploit this issue. The Node.js project confirmed that a privately reported exploit successfully achieved code execution against an official 26.15.0 binary running a minimal HTTP application. The exploit required an endpoint that echoes parsed data, the exact target binary, and a direct connection without a reverse proxy. However, denial-of-service through process crashes remains achievable more broadly, including behind reverse proxies, and the project cautions that other exploitation paths may exist. The malformed payload is approximately 10 KB in size, well below the default body-size limits of common Node.js frameworks, making it trivially easy to deliver to any JSON-accepting endpoint. Which Node.js versions are affected? The following components are affected: Node.js 26.x: all versions through 26.15.0 (the current LTS line) Node.js 27 alpha: through 27.0.0-alpha.0.3.0 Node.js 22 (V8 12.4), Node.js 24 (V8 13.6), and Node.js 20 (V8 11.3) are confirmed unaffected, as the vulnerable code path was introduced in V8 14.6. Any application, service, serverless function, or container running an affected Node.js version that processes JSON input is potentially vulnerable. This includes services using Express, Fastify, Koa, Hapi, or any other framework with built-in JSON body parsing. The vulnerability is particularly dangerous in internet-facing deployments where untrusted JSON input is accepted before authentication. How to fix CVE-2026-143945 There is no workaround: try/catch does not help, proxy configurations reduce but do not eliminate risk, and no depth-checking workaround has been endorsed by the project. Upgrading is the only fix. Upgrade: Move to Node.js 26.15.1 immediately. Alpha users should update to 27.0.0-alpha.0.4.0. Restart every Node.js process: This includes long-running services, background workers, and CI runners. Rebuild containers: Containers built on older base images (e.g., Dockerfiles pinned to node:26.15.0 or earlier) must be rebuilt. Prioritize exposed services: Upgrade internet-facing HTTP services that parse JSON before aut
+```
+
+#### Corroborating sources (4)
+
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - Title: Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution
+  - Published: 2026-12-18T23:35:23+00:00
+  - Link: https://orca.security/resources/blog/critical-node-js-26-json-parse-vulnerability-cve-2026-143945-enables-unauthenticated-remote-code-execution/
+  - Summary: A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1. CVE-2026-143945 at a glance […]
+- **Aikido Security** (software_supply_chain)
+  - Title: Critical Node.js JSON.parse() RCE (CVE-2026-143945)
+  - Published: 2026-12-17T20:10:00+00:00
+  - Link: https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945
+  - Summary: CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats
+- **JFrog** (software_supply_chain)
+  - Title: All You Need to Know About CVE-2026-143945
+  - Published: 2026-12-17T00:00:00+00:00
+  - Link: https://research.jfrog.com/post/all-you-need-to-know-about-cve-2026-143945/
+  - Summary: JFrog Security Research is tracking CVE-2026-143945, a critical use-after-free in the V8 JSON parser that affects Node.js 26. A single malformed JSON document can crash a Node.js process and, in an exploit shown to the maintainers, run code on the server. We cover who is affected, how to check, and how to remediate.
+- **Brandefense** (vendor_research_secondary)
+  - Title: Node.js JSON.parse Vulnerability CVE-2026-143945: Root Cause, Exploit Limits and the Fix
+  - Published: 2026-12-20T14:53:28+00:00
+  - Link: https://brandefense.io/security-news/nodejs-json-parse-vulnerability-cve-2026-143945/
+  - Summary: One malformed JSON document can corrupt a Node.js 26 process even when the error is caught. Here is the root cause, what the reported exploit needs and the version to run.
+
+### Cluster aefcbfd95d — score 31
+
+- Title: CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution
+- Source: Orca Security Research (cloud_identity_infrastructure)
+- Published: 2026-12-16T17:35:04+00:00
+- Link: https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 3
+- Strong signals: CVE-2026-127507
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, data_breach
+- affected_products: AWS
+- cve_ids: CVE-2026-127506, CVE-2026-127507, CVE-2026-127508
+- urgency_signals: actively_exploited, critical_cvss, preauth_unauth
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_2_operator, tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: data_breach, active_exploitation
+- cve_ids: CVE-2026-127507, CVE-2026-127506
+- urgency_signals: actively_exploited, preauth_unauth, critical_cvss
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_2_operator
+
+#### Summary
+
+```
+A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required. CVE-2026-127507 at a glance How […]
+```
+
+#### Full body
+
+```
+A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required. CVE-2026-127507 at a glance CVE: CVE-2026-127507 (“Oracle24Shell”) Severity: Critical, CVSS 9.8 Affected component: Oracle Database XML DB (HTTP Authorization header parser, qmhParseAuth) Authentication required: None Attack vector: The TNS listener on TCP 1521 (via PRESENTATION=HTTP) and the XDB HTTP/WebDAV interface (historically TCP 8080) Impact: OS-level command execution as the oracle user Vulnerable since: Oracle Database 9.2.0.1 (2002) Exploitation status: Technical write-up and demonstration published; no weaponized exploit code, no confirmed in-the-wild exploitation, not on CISA’s KEV catalog Fix: Oracle Database 19.33 or later, 23.26.4 or later, or the December 2026 Critical Security Patch Update (CPU465) for 21c How does the Oracle24Shell vulnerability work? The issue originates in the HTTP Authorization header parser (qmhParseAuth) in Oracle Database’s XML DB. A specially crafted credential string triggers an integer underflow, which leads to a one-byte out-of-bounds write. By sending a malformed authorization header in a specific format through the TNS listener (TCP 1521) or the XDB HTTP/WebDAV interface, attackers can achieve full OS-level command execution as the oracle user. That can compromise the entire database server and any data it holds. The vulnerable code has existed since Oracle Database 9.2.0.1, released in 2002, making this a 24-year latent vulnerability. Security researchers who discovered the flaw dubbed it “Oracle24Shell” and published a technical write-up and demonstration of the exploitation chain. Which Oracle Database versions are affected by CVE-2026-127507? The following Oracle Database XML DB versions are affected: 19.3 through 19.32 21.3 through 21.24 23.4.0 through 23.26.3 These versions are widely deployed across on-premises data centers and cloud-hosted IaaS environments. The vulnerability is reachable through the standard TNS listener on TCP 1521 (via PRESENTATION=HTTP) and through the XDB HTTP/WebDAV interface (historically on TCP 8080). Exploitation requires only network access and knowledge of a database service name. Service names follow a predictable format and default to FREEXDB on Oracle Database Free. Is CVE-2026-127507 being exploited in the wild? At the time of writing, security researchers have published a technical write-up and demonstration but no weaponized exploit code, and no in-the-wild exploitation has been confirmed. The vulnerability is not currently listed on CISA’s Known Exploited Vulnerabilities (KEV) catalog. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially for internet-facing Oracle Database deployments. For vulnerability management teams, that means treating exposed instances as a priority rather than waiting for a KEV listing. What can attackers do with Oracle24Shell? Successful exploitation could allow attackers to: Execute arbitrary commands on the database server Exfiltrate sensitive data from the database Move laterally within the network The result can be service disruption, data exposure, or full infrastructure compromise. How to fix CVE-2026-127507 Upgrade to a patched Oracle Database version 19c: Upgrade to 19.33 or later 23: Upgrade to 23.26.4 or later 21c: Apply the December 2026 Critical Security Patch Update (CPU465) Versions prior to 19c are unsupported and do not receive fixes. Upgrading to a supported release is essential. Apply the fix for CVE-2026-127506 too A separate critical flaw in Oracle Text (CVE-2026-127506, CVSS 9.9) is addressed in the same patch update. It requires authentication and is not resolved by patching
+```
+
+#### Corroborating sources (3)
+
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - Title: CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution
+  - Published: 2026-12-16T17:35:04+00:00
+  - Link: https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/
+  - Summary: A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required. CVE-2026-127507 at a glance How […]
+- **Datadog Security Labs** (cloud_identity_infrastructure)
+  - Title: Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)
+  - Published: 2026-12-18T00:00:00+00:00
+  - Link: https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/
+  - Summary: CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind.
+- **AWS Security Bulletins** (vendor_security_advisories)
+  - Title: Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)
+  - Published: 2026-12-17T22:41:44+00:00
+  - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/
+  - Summary: Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information.
+
+### Cluster bdd37a6d2a — score 30
+
+- Title: Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant
+- Source: Orca Security Research (cloud_identity_infrastructure)
+- Published: 2026-12-14T19:16:38+00:00
+- Link: https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/
+- Fetch status: ok
+- Member count: 3
+- Corroborating source count: 3
+- Strong signals: CVE-2026-140097
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation, data_breach, phishing_social_eng
+- affected_industries: critical_infrastructure, government
+- affected_products: Apple iOS/macOS, Kubernetes
+- cve_ids: CVE-2026-140097
+- urgency_signals: actively_exploited, critical_cvss
+- content_type: news_report, vulnerability_disclosure
+- confidence_tier: tier_2_operator, tier_4_news, tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: data_breach, active_exploitation
+- affected_industries: government, critical_infrastructure
+- affected_products: Kubernetes
+- cve_ids: CVE-2026-140097
+- urgency_signals: actively_exploited, critical_cvss
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_2_operator
+
+#### Summary
+
+```
+A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to […]
+```
+
+#### Full body
+
+```
+A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to the potential for full system compromise, immediate patching is required. CVE-2026-140097 at a glance Affected software: Vite dev server (versions 4.0.0 through 8.3.6) and vite-plus before 1.5.1 Severity: CVSS 9.1 (critical) Impact: arbitrary file read and remote code execution Authentication required: none, when the dev server is exposed to the network Exploitation status: exploited in the wild since December 10, 2026; public proof of concept available CISA KEV: added December 11, 2026, with a December 14 federal deadline Fixed versions: 6.4.6, 7.3.8, 8.1.7, 8.2.5, 8.3.7, and vite-plus 1.5.1 What is CVE-2026-140097? The issue originates from Vite’s resolver plugin, where request-derived module identifiers are inserted into generated JavaScript without proper escaping, leading to code injection. By sending specially crafted HTTP requests targeting two virtual module types (__vite-browser-external: and __vite-optional-peer-dep:), attackers can inject malicious code that extends the server filesystem allow list and reaches eval paths via import.meta.glob and new Worker evaluation. No authentication is required to exploit this issue when the dev server is exposed to the network. How attackers are exploiting the Vite vulnerability Security researchers observed active exploitation on December 10, 2026. The attack chain observed so far follows these stages: Initial access: threat actors gain code execution on a vulnerable, network-exposed Vite dev server. Reconnaissance: they perform system reconnaissance and test outbound connectivity. Loader delivery: they download and execute a Rust-compiled loader named cellbudget.exe. This binary masquerades as a battery utility and hides encrypted shellcode within embedded battery-chemistry data tables using steganography. Command and control: the decoded payload launches a customized Havoc Demon implant in memory, which beacons every 30 seconds over HTTPS to a command-and-control domain (verify.windows-upgrade[.]app), disguising its traffic as Kubernetes API calls to /api/v1/pods. Next stage: the implant prepares process hollowing into dllhost.exe for a third-stage payload. The staging infrastructure also hosted a kernel-mode driver dropper and obfuscated local privilege escalation binaries. What can attackers do after exploiting CVE-2026-140097? Successful exploitation could allow attackers to read sensitive files including environment variables, SSH keys, and cloud credentials, execute arbitrary code as the Vite process user, and potentially achieve full system compromise through C2 implantation and privilege escalation, leading to service disruption, data exposure, or full infrastructure compromise. At the time of writing, a public proof of concept exists, and CISA has added CVE-2026-140097 to the Known Exploited Vulnerabilities catalog on December 11, 2026, with a December 14 federal deadline. Together, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments. Which Vite versions are affected? The following components are affected: Vite 4.0.0 through 6.4.5 Vite 7.0.0 through 7.3.7 Vite 8.0.0 through 8.1.6 Vite 8.2.0 through 8.2.4 Vite 8.3.0 through 8.3.6 vite-plus before 1.5.1 These components are used widely across the JavaScript ecosystem. Who is at risk? Developers, CI/CD environments, and shared development servers running Vite with network-exposed dev servers (via –host, server.host, or a proxy) are at risk. Vite binds to localhost by default, so only servers deliberately exposed to a network are vulnerable. Production builds are not affected. H
+```
+
+#### Corroborating sources (3)
+
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - Title: Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant
+  - Published: 2026-12-14T19:16:38+00:00
+  - Link: https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/
+  - Summary: A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to […]
+- **StepSecurity** (software_supply_chain)
+  - Title: Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials
+  - Published: 2026-12-15T20:16:42+00:00
+  - Link: https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
+  - Summary: Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.
+- **Security Affairs** (cyber_news_breach_reporting)
+  - Title: SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127
+  - Published: 2026-12-20T14:38:23+00:00
+  - Link: https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html
+  - Summary: Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing Exploitation of CVE-2026-140097 Delivers Steganographic Rust Shellcode Loader Hidden in Embedded Chemistry Data Tables zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and […]
 
 ### Cluster ff5763794d — score 30
 
@@ -1828,58 +2029,6 @@ Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Pat
   - Published: 2026-12-14T20:31:25+00:00
   - Link: https://www.team-cymru.com/post/ai-driven-threat-detection-is-reshaping-cybersecurity
   - Summary: Fortinet's Aamir Lakhani on how AI is upskilling attackers, where security teams should focus, and what it means for the future of threat intelligence.
-
-### Cluster 0d54a8cce1 — score 22
-
-- Title: Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)
-- Source: Datadog Security Labs (cloud_identity_infrastructure)
-- Published: 2026-12-18T00:00:00+00:00
-- Link: https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: CVE-2026-127507
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, zero_day
-- affected_products: AWS, GitHub
-- cve_ids: CVE-2026-127506, CVE-2026-127507, CVE-2026-127508
-- urgency_signals: actively_exploited, zero_day
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_2_operator, tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: zero_day, active_exploitation
-- affected_products: GitHub
-- cve_ids: CVE-2026-127507
-- urgency_signals: actively_exploited, zero_day
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_2_operator
-
-#### Summary
-
-```
-CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind.
-```
-
-#### Full body
-
-```
-Greg Foss Manager, Detection Engineering Julie Agnes Sparks Senior Security Engineer Key points and observations Oracle fixed CVE-2026-127507 , a critical vulnerability in Oracle XML DB, in its December 2026 Critical Security Patch Update. Datadog Security Research independently confirmed that the flaw could run commands as the oracle operating-system user on a default Oracle Database Free 23.26.3.0.0 installation, before any database login. On December 16, Censys counted about 38,800 hosts with an internet-reachable Oracle Net listener. About 5,800 of those hosts reported running Oracle Database 19c or 21c. The scan measured listener exposure and reported release families, but the number of vulnerable systems remains unknown. To see if you're affected, check your Oracle Database version against Oracle's advisory. If your version is listed as affected, apply the December 2026 security update, starting with databases reachable from untrusted networks. Until you can patch, restrict access to the database listener to trusted clients. Datadog Security Research independently reproduced command execution as the oracle operating-system account on the default Oracle Database Free 23.26.3.0.0 configuration using an AI coding agent, for under $25 in API costs . What happened On December 15, 2026, Oracle released a Critical Patch Update that fixed CVE-2026-127507, a pre-authentication RCE in the HTTP Authorization parsing of Oracle XML DB, the component inside Oracle Database that serves HTTP and WebDAV. The flaw was discovered and reported by Xint and tracked by the Zero Day Initiative as ZDI-26-1268 . The National Vulnerability Database (NVD) scores it 9.8 (Critical). As of December 17, 2026, Datadog Security Research has not observed exploitation in the wild, and none has been publicly reported. However, scanning has started. Lupovis logged probes using the public exploit about ten hours after it was posted on GitHub, including from infrastructure tied to this week's NemesIIS campaign. None went past the vulnerability check. How to know if you are affected Check whether your Oracle Database release is affected and whether untrusted networks can reach the XML DB service. If both are true, prioritize patching and restrict access while you prepare the update. Depending on the release, the Oracle Database deployment may have a patch. The following table provides context to quickly assess if you are running affected deployments. Release line Affected releases First fixed release Pre-19c releases (unsupported) Unknown, not assessed by Oracle None. Upgrade, or restrict listener access Oracle Database 19c 19.3â19.32 19.33 or later Oracle Database 21c 21.3â21.24 December 2026 CPU (My Oracle Support Doc ID CPU465) Oracle Database 23ai 23.4.0â23.26.3 23.26.4 or later Older releases such as 9.2 and 10.2 exposed XDB HTTP on a separate listener on TCP port 8080. Oracle's fixed release announcement does not cover them, so review earlier releases as well. In 21c and 23ai releases, XDB is reached through the ordinary listener on TCP port 1521 by sending Oracle Net connect data that selects an XDB service with PRESENTATION=HTTP . The service name is the database name followed by XDB , so a database named PROD serves the XDB presentation under the service name PRODXDB . In the default Oracle Database Free configuration, the service name is FREEXDB , and no additional XDB setup is required to expose it. Run lsnrctl status on each database host and look for *XDB services registered on the listener. If any of them are reachable from networks you do not control, treat the database as exposed until it is patched. The database name requirement is weaker than it sounds. Oracle has no universal default like SQL Server's master database, but a few names cover a lot of installs: FREE (set on every default Oracle Database Free install), ORCL (the standard installation system identifier, or SID), and XE (Express Edition). How it works We confirmed command exe
-```
-
-#### Corroborating sources (2)
-
-- **Datadog Security Labs** (cloud_identity_infrastructure)
-  - Title: Oracle24Shell: Pre-authentication RCE in Oracle Database (CVE-2026-127507)
-  - Published: 2026-12-18T00:00:00+00:00
-  - Link: https://securitylabs.datadoghq.com/articles/oracle24shell-pre-authentication-rce-oracle-database/
-  - Summary: CVE-2026-127507 (Oracle24Shell) is a pre-authentication RCE in Oracle Database XML DB, present since 2002 and fixed in the December 2026 CPU. Datadog Security Research reproduced command execution on the default configuration and built detection content for the crash telemetry it leaves behind.
-- **AWS Security Bulletins** (vendor_security_advisories)
-  - Title: Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)
-  - Published: 2026-12-17T22:41:44+00:00
-  - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/
-  - Summary: Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon. We recommend upgrading to the latest available engine version. Refer to the article for the most up-to-date and complete information.
 
 ### Cluster dd3ab2b5ef — score 21
 
@@ -2976,63 +3125,6 @@ Share Link copied to clipboard! Tags ARTEX Credential theft Malware Supply chain
   - Link: https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
   - Summary: Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .
 
-### Cluster 9885de3e06 — score 17
-
-- Title: Critical Node.js JSON.parse() RCE (CVE-2026-143945)
-- Source: Aikido Security (software_supply_chain)
-- Published: 2026-12-17T20:10:00+00:00
-- Link: https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945
-- Fetch status: ok
-- Member count: 3
-- Corroborating source count: 3
-- Strong signals: CVE-2026-143945
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, ddos
-- affected_products: Anthropic/Claude
-- cve_ids: CVE-2026-143945
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: ddos, active_exploitation
-- affected_products: Anthropic/Claude
-- cve_ids: CVE-2026-143945
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats
-```
-
-#### Full body
-
-```
-December 17, 2026 Critical Node.js JSON.parse() RCE (CVE-2026-143945) Some Node.js 26 and 27 versions are affected. Read this post on how to fix. Blog Vulnerabilities & Threats Critical Node.js JSON.parse() RCE (CVE-2026-143945) Last updated: December 17, 2026 TL;DR CVE-2026-143945 is a critical memory corruption flaw in JSON.parse() . A remote attacker who can send JSON to a vulnerable Node.js app can crash the process without logging in and, under certain conditions, run code on the server. Every Node.js 26 release through 26.15.0 is affected, along with early Node.js 27 alpha builds. Node.js 22 and 24 are unaffected. The RCE exploit Node.js reproduced required the endpoint to send the parsed JSON back, either directly or inside another object. It also failed with nginx in front of the app, but attackers can still crash the process. Fix: Upgrade Node.js 26 to 26.15.1 or a later 26.x release. If you use Node.js 27 alpha, upgrade to 27.0.0-alpha.0.4.0 or later. Restart every affected process. The Node.js security team reproduced remote code execution (RCE) on an official Node.js build. It is currently unknown whether anyone has exploited the flaw in the wild. Am I affected? You’re affected if you run a vulnerable Node.js version listed below. Start with internet-facing services that parse JSON from users before they log in. Your framework may parse the request body before your route handler runs. A search for JSON.parse() in your own code can miss those calls. Apps behind nginx can still crash. The Node.js team’s findings about nginx apply only to the specific RCE demonstration it tested. Node.js 22 and 24 ship older versions of V8, the JavaScript engine that implements JSON.parse() . Neither contains the affected code. Affected and fixed versions (from the Node.js security advisory ): Release line Affected versions First fixed version Node.js 26 LTS All 26.x releases through 26.15.0 26.15.1 Node.js 27 alpha Through 27.0.0-alpha.0.3.0 27.0.0-alpha.0.4.0 Node.js 24 None No action needed Node.js 22 None No action needed How to check a deployment: Run node --version on each host and inside each application container. Include background workers and CI runners. Check your Dockerfiles and build settings for pinned versions. A Dockerfile that specifies node:26.15.0 will keep pulling in the vulnerable runtime whenever you rebuild. Start with internet-facing HTTP servers. You can run this minimal reproducer in a disposable process to prove the vulnerability: const t = '[1,\n' .repeat( 10000 ) + '1]' ; try { JSON .parse(t); } catch {} const s = t.split( '\n' ); console .log( Array .isArray(s), s.length); Safe behavior: logs true 10001 and a normal exit. Unsafe behavior: logs false 3, other unexpected output, or a process crash. How to fix CVE-2026-143945 Upgrade to Node.js 26.15.1 or a newer 26.x release. For Node.js 27 alpha, install 27.0.0-alpha.0.4.0 or later. Update any pinned base images, rebuild your application images and redeploy them. Restart or replace every affected Node.js process. Verify the version on each running replica using process.version or node --version . The Node.js project says upgrading is the only fix. Adding a proxy like nginx made the reported RCE exploit fail, but it is not a solution you should rely on as another exploit may get around it. What is the Node.js JSON.parse() vulnerability? Node.js 26 bundles V8 14.6. When its JSON parser rejects certain deeply nested, malformed documents, it can leave the engine’s internal state inconsistent. JSON.parse() throws a SyntaxError , but by the time your error handler runs, the parser may already have corrupted the process’s memory. The process can crash, causing a denial of service. The Node.js security team also confirmed that an attacker can run arbitrary code under specific conditions. Tyler Nighswander reported the vulnerability in collaboration with Claude and Anthropic Research. The V8 team fixed the parser upstream , and Node.js brought the fix into both aff
-```
-
-#### Corroborating sources (3)
-
-- **Aikido Security** (software_supply_chain)
-  - Title: Critical Node.js JSON.parse() RCE (CVE-2026-143945)
-  - Published: 2026-12-17T20:10:00+00:00
-  - Link: https://www.aikido.dev/blog/nodejs-json-parse-rce-cve-2026-143945
-  - Summary: CVE-2026-143945 is a critical Node.js JSON.parse() flaw that can crash apps or allow RCE. See affected Node.js 26 and 27 versions and how to fix it. Category: Vulnerabilities & Threats
-- **JFrog** (software_supply_chain)
-  - Title: All You Need to Know About CVE-2026-143945
-  - Published: 2026-12-17T00:00:00+00:00
-  - Link: https://research.jfrog.com/post/all-you-need-to-know-about-cve-2026-143945/
-  - Summary: JFrog Security Research is tracking CVE-2026-143945, a critical use-after-free in the V8 JSON parser that affects Node.js 26. A single malformed JSON document can crash a Node.js process and, in an exploit shown to the maintainers, run code on the server. We cover who is affected, how to check, and how to remediate.
-- **Brandefense** (vendor_research_secondary)
-  - Title: Node.js JSON.parse Vulnerability CVE-2026-143945: Root Cause, Exploit Limits and the Fix
-  - Published: 2026-12-20T14:53:28+00:00
-  - Link: https://brandefense.io/security-news/nodejs-json-parse-vulnerability-cve-2026-143945/
-  - Summary: One malformed JSON document can corrupt a Node.js 26 process even when the error is caught. Here is the root cause, what the reported exploit needs and the version to run.
-
 ### Cluster 420199320c — score 16
 
 - Title: Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
@@ -3398,58 +3490,6 @@ Acronis has warned that attackers exploited two high-severity vulnerabilities in
   - Published: 2026-12-19T06:49:06+00:00
   - Link: https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
   - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux
-
-### Cluster 746511eb21 — score 15
-
-- Title: Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials
-- Source: StepSecurity (software_supply_chain)
-- Published: 2026-12-15T20:16:42+00:00
-- Link: https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: CVE-2026-140097
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, phishing_social_eng, web_shell_backdoor
-- affected_products: Anthropic/Claude, Apple iOS/macOS, npm
-- cve_ids: CVE-2026-140097
-- urgency_signals: actively_exploited, preauth_unauth
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_4_news, tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: web_shell_backdoor, active_exploitation
-- affected_products: npm, Anthropic/Claude
-- cve_ids: CVE-2026-140097
-- urgency_signals: actively_exploited, preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.
-```
-
-#### Full body
-
-```
-Back to Blog Threat Intel Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it. Venkata Gopi Yamparala View LinkedIn December 15, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On November 10, 2026, the Vite team published GHSA-p4f5-76q4-ffq7 , a critical flaw in the Vite development server, now tracked as CVE-2026-140097. Fixed releases were already on npm the day before. Anyone who can reach a dev server started with --host or server.host can read files outside the project and run code as the developer who started it, with no login and no user interaction. On Vite 8 the vulnerable code ships in the rolldown package, so the Rolldown version in a project's lockfile, not only the Vite version, decides whether it is exposed. The flaw is being exploited. CISA added it to its Known Exploited Vulnerabilities catalog on December 11. Unit 42 documented a chain that ends in a Havoc implant on Windows, and Lupovis documented an in-memory backdoor that collects Claude Code, Codex and Antigravity logins, SSH keys and cloud credentials. In our lab, unauthenticated requests to Vite 7.3.7 read a planted Claude Code credential file and ran a shell command as the developer user; Vite 7.3.8 blocked both. At a glance CVE: CVE-2026-140097, Vite advisory GHSA-p4f5-76q4-ffq7 Severity: Critical, CVSS v4 9.1. CWE-116, improper encoding or escaping of output Component: the Vite dev server ( vite , vite dev ). On Vite 8, the resolver plugin inside Rolldown Impact: an unauthenticated attacker can read files outside server.fs.allow and run code as the user who started the dev server Affected: vite 4.0.0 to 6.4.5, 7.0.0 to 7.3.7, 8.0.0 to 8.1.6, 8.2.0 to 8.2.4, and 8.3.0 to 8.3.6; vite-plus up to 1.5.0 Fixed: vite 6.4.6, 7.3.8, 8.1.7, 8.2.6, and 8.3.7; vite-plus 1.5.1; rolldown 1.1.7, 1.2.18, and 1.3.1. The advisory names Vite 8.2.5, which was never published to npm What the attacker needs: network access to the port (5173 by default) of a dev server started with --host or server.host . In our lab, vite preview --host was not affected Exploited in the wild: yes. Documented by Unit 42 on December 10 and Lupovis on December 13. Added to CISA's KEV catalog on December 11, 2026, with a December 14 due date; CISA's entry also calls for forensic triage How the Bug Works When you run vite or vite dev , Vite starts a Node.js HTTP server that compiles your source files on request and sends them to the browser. It is meant for one developer's browser, and by default it listens only on localhost . The Vite documentation says that setting server.host to 0.0.0.0 or true makes it "listen on all addresses, including LAN and public addresses". The --host flag does the same from the command line. The browser asks the dev server for modules by URL. URLs that begin with /@id/ carry a raw module ID, used for modules that are not files on disk. Vite calls these virtual modules: a plugin generates their JavaScript source as a string. Two of them are involved here: __vite-browser-external:<name> replaces a Node.js built-in (for example fs ) that browser code tried to import. It throws a helpful error if the page touches it. __vite-optional-peer-dep:<peer>:<parent> replaces a missing optional dependency and throws "Could not resolve …". In the vulnerable versions, Vite took the part of the URL after the prefix and pasted it, unescaped, into a JavaScript template string inside the generated module. In Vite 7.3.7 ( packages/vite/src/node/plugins/resolve.ts ), the browser-external stub is built like this: id = id.slice(browserExternalId.length + 1) return `export default new Proxy({}, { get(_, key) { throw new
-```
-
-#### Corroborating sources (2)
-
-- **StepSecurity** (software_supply_chain)
-  - Title: Vite CVE-2026-140097: Dev Server Flaw Lets Attackers Run Code and Steal Developer Credentials
-  - Published: 2026-12-15T20:16:42+00:00
-  - Link: https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce
-  - Summary: Vite 6.4.6, 7.3.8 and 8.x releases fix a dev server flaw that attackers are using to run code and steal AI coding tool and cloud credentials. See what we reproduced in our lab, why the Rolldown version decides exposure on Vite 8, and how to find, fix and hunt for it.
-- **Security Affairs** (cyber_news_breach_reporting)
-  - Title: SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 127
-  - Published: 2026-12-20T14:38:23+00:00
-  - Link: https://securityaffairs.com/206032/malware/security-affairs-malware-newsletter-round-127.html
-  - Summary: Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter StormBamboo Exploits a Disaster in Nepal for Targeted Spear Phishing Exploitation of CVE-2026-140097 Delivers Steganographic Rust Shellcode Loader Hidden in Embedded Chemistry Data Tables zotero-mcp-server Compromised: Malicious 0.18.1 and 0.18.2 Releases Target macOS and […]
 
 ### Cluster 7fdba38ccd — score 14
 
