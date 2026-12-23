@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-22T22:05:10.064608+00:00",
+ "generated_at": "2026-12-23T02:29:45.411034+00:00",
  "lookback_days": 30,
  "momentum_days": 7,
  "kpis": {
   "this_week": {
-   "stories": 175,
+   "stories": 173,
    "deals": 16,
    "deal_value_musd": 660.0,
    "rounds": 19,
    "funding_musd": 8215.0,
    "earnings": 3,
-   "launches": 81,
+   "launches": 82,
    "layoffs": 6,
    "ipos": 7,
    "incidents": 0
   },
   "prior_week": {
-   "stories": 233,
-   "deals": 16,
+   "stories": 229,
+   "deals": 15,
    "deal_value_musd": 10700.0,
    "rounds": 27,
    "funding_musd": 2201.6,
    "earnings": 5,
-   "launches": 116,
+   "launches": 113,
    "layoffs": 7,
    "ipos": 4,
    "incidents": 0
   },
   "window": {
-   "stories": 803,
-   "deals": 50,
+   "stories": 806,
+   "deals": 51,
    "deal_value_musd": 97842.0,
    "rounds": 116,
    "funding_musd": 21817.3,
    "earnings": 25,
-   "launches": 337,
+   "launches": 339,
    "layoffs": 24,
    "ipos": 29,
    "incidents": 2
@@ -43,14 +43,14 @@
  "number": {
   "value": "$97.8B",
   "label": "disclosed security M&A value, last 30 days",
-  "context": "across 50 deals the desk tracked"
+  "context": "across 51 deals the desk tracked"
  },
  "brief": [
   {
-   "stat": "7",
+   "stat": "6",
    "stat_label": "CISA KEV additions this week in tracked companies' products",
-   "headline": "CISA urgency: ServiceNow (1), Ping Identity (1), Cisco (1)",
-   "body": "ServiceNow ServiceNow AI Platform (CVE-2026-138442), federal deadline Dec 25; Ping Identity PingAM (CVE-2026-133146), federal deadline Dec 20; Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524), federal deadline Dec 19; Microsoft Windows (CVE-2026-145705), federal deadline Dec 19.",
+   "headline": "CISA urgency: ServiceNow (1), Ping Identity (1), Fortinet (1)",
+   "body": "ServiceNow ServiceNow AI Platform (CVE-2026-138442), federal deadline Dec 25; Ping Identity PingAM (CVE-2026-133146), federal deadline Dec 20; Fortinet FortiWeb (CVE-2026-142383), federal deadline Dec 19; Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software (CVE-2026-131524), federal deadline Dec 19.",
    "so_what": "A confirmed-exploited flaw with a federal deadline is customer-facing pressure on that vendor this week.",
    "refs": [
     {
@@ -66,6 +66,16 @@
     {
      "title": "Ping Identity PingAM: CVE-2026-133146 added to CISA KEV Dec 17, federal deadline Dec 20",
      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+     "source": "CISA KEV",
+     "date": null,
+     "why": [
+      "CISA urgency"
+     ],
+     "outlets": 1
+    },
+    {
+     "title": "Fortinet FortiWeb: CVE-2026-142383 added to CISA KEV Dec 16, federal deadline Dec 19",
+     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
      "source": "CISA KEV",
      "date": null,
      "why": [
@@ -102,16 +112,6 @@
       "CISA urgency"
      ],
      "outlets": 1
-    },
-    {
-     "title": "Fortinet FortiWeb: CVE-2026-142383 added to CISA KEV Dec 16, federal deadline Dec 19",
-     "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-     "source": "CISA KEV",
-     "date": null,
-     "why": [
-      "CISA urgency"
-     ],
-     "outlets": 1
     }
    ]
   },
@@ -119,7 +119,7 @@
    "stat": "16",
    "stat_label": "M&A deals this week",
    "headline": "Consolidation keeps rolling",
-   "body": "16 security acquisitions this week vs 16 the week before (+0%).",
+   "body": "16 security acquisitions this week vs 15 the week before (+7%).",
    "so_what": "Platformization is the market's dominant story: vendors are buying adjacent categories to own the whole contract."
   },
   {
@@ -152,7 +152,7 @@
   }
  ],
  "segment": {
-  "date": "Tue Dec 22, 2026",
+  "date": "Wed Dec 23, 2026",
   "runtime_seconds": 260,
   "blocks": [
    {
@@ -279,11 +279,11 @@
     "slot": "KICKER",
     "seconds": 20,
     "type": "Theme",
-    "chyron": "AI & AGENT SECURITY",
-    "headline": "Theme to watch: AI & agent security \u2014 90 stories this week, 123 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now.",
+    "chyron": "SECOPS, SIEM & MDR",
+    "headline": "Theme to watch: SecOps, SIEM & MDR \u2014 11 stories this week, 5 the week before (2.2\u00d7). The SOC is being rebuilt around automation; the question is whether AI SOC tools replace headcount or just triage.",
     "on_screen": [],
     "talking_points": [
-     "Theme to watch: AI & agent security \u2014 90 stories this week, 123 the week before. Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
+     "Theme to watch: SecOps, SIEM & MDR \u2014 11 stories this week, 5 the week before (2.2\u00d7). The SOC is being rebuilt around automation; the question is whether AI SOC tools replace headcount or just triage."
     ],
     "questions": [],
     "sources": []
@@ -294,10 +294,10 @@
   {
    "key": "ai",
    "label": "AI & agent security",
-   "this_week": 90,
-   "prior_week": 123,
-   "window": 393,
-   "delta": -33,
+   "this_week": 89,
+   "prior_week": 121,
+   "window": 395,
+   "delta": -32,
    "money_musd": 107720.4,
    "framing": "Buyers are paying up for anything that can see and control AI agents; it is the fastest-moving budget line in security right now."
   },
@@ -305,17 +305,17 @@
    "key": "platform",
    "label": "Platform consolidation",
    "this_week": 51,
-   "prior_week": 42,
-   "window": 170,
-   "delta": 9,
-   "money_musd": 50220.4,
+   "prior_week": 41,
+   "window": 171,
+   "delta": 10,
+   "money_musd": 50195.4,
    "framing": "Platformization is the market's dominant story: vendors are buying adjacent categories to own the whole contract."
   },
   {
    "key": "network",
    "label": "Network, SASE & zero trust",
-   "this_week": 21,
-   "prior_week": 20,
+   "this_week": 20,
+   "prior_week": 19,
    "window": 95,
    "delta": 1,
    "money_musd": 48008.4,
@@ -324,11 +324,11 @@
   {
    "key": "secops",
    "label": "SecOps, SIEM & MDR",
-   "this_week": 12,
-   "prior_week": 7,
-   "window": 34,
-   "delta": 5,
-   "money_musd": 5525.0,
+   "this_week": 11,
+   "prior_week": 5,
+   "window": 32,
+   "delta": 6,
+   "money_musd": 4525.0,
    "framing": "The SOC is being rebuilt around automation; the question is whether AI SOC tools replace headcount or just triage."
   },
   {
@@ -352,24 +352,24 @@
    "framing": "Data security is being pulled into AI governance: you cannot control what an agent touches if you cannot see the data."
   },
   {
-   "key": "endpoint",
-   "label": "Endpoint",
-   "this_week": 5,
-   "prior_week": 4,
-   "window": 28,
-   "delta": 1,
-   "money_musd": 600.0,
-   "framing": "Endpoint is the beachhead the big platforms sell everything else from."
-  },
-  {
    "key": "identity",
    "label": "Identity",
    "this_week": 4,
-   "prior_week": 13,
+   "prior_week": 12,
    "window": 37,
-   "delta": -9,
+   "delta": -8,
    "money_musd": 25467.7,
    "framing": "Identity is becoming the control point for both people and AI agents, which is why it keeps showing up in platform deals."
+  },
+  {
+   "key": "endpoint",
+   "label": "Endpoint",
+   "this_week": 4,
+   "prior_week": 5,
+   "window": 28,
+   "delta": -1,
+   "money_musd": 600.0,
+   "framing": "Endpoint is the beachhead the big platforms sell everything else from."
   },
   {
    "key": "exposure",
@@ -414,10 +414,10 @@
   {
    "key": "appsec",
    "label": "AppSec & supply chain",
-   "this_week": 1,
-   "prior_week": 1,
+   "this_week": 0,
+   "prior_week": 2,
    "window": 4,
-   "delta": 0,
+   "delta": -2,
    "money_musd": 370.0,
    "framing": "AI-written code is expanding the attack surface faster than review teams can keep up, which is driving AppSec spend."
   },
@@ -437,17 +437,18 @@
    "name": "Amazon",
    "ticker": "AMZN",
    "segment": "platform",
-   "stories": 44,
+   "stories": 45,
    "quote": {
-    "date": "2026-12-22",
-    "close": 272.83,
-    "d1": 1.19,
-    "d5": 8.75,
-    "m1": 10.54,
+    "date": "2026-12-21",
+    "close": 269.62,
+    "d1": 1.98,
+    "d5": 6.45,
+    "m1": 4.76,
     "y1": null,
     "hi52": 284.02,
     "lo52": 198.79,
     "spark": [
+     266.93,
      270.87,
      266.17,
      267.44,
@@ -476,8 +477,7 @@
      250.29,
      259.43,
      264.38,
-     269.62,
-     272.83
+     269.62
     ],
     "source": "Yahoo"
    }
@@ -488,15 +488,16 @@
    "segment": "platform",
    "stories": 34,
    "quote": {
-    "date": "2026-12-22",
-    "close": 289.92,
-    "d1": -0.08,
-    "d5": 10.42,
-    "m1": 9.28,
+    "date": "2026-12-21",
+    "close": 290.16,
+    "d1": 2.72,
+    "d5": 8.84,
+    "m1": 6.42,
     "y1": null,
     "hi52": 402.62,
     "lo52": 262.57,
     "spark": [
+     288.15,
      287.38,
      293.45,
      298.7,
@@ -525,8 +526,7 @@
      266.0,
      279.92,
      282.49,
-     290.16,
-     289.92
+     290.16
     ],
     "source": "Yahoo"
    }
@@ -551,15 +551,16 @@
    "segment": "network",
    "stories": 16,
    "quote": {
-    "date": "2026-12-22",
-    "close": 282.74,
-    "d1": -1.21,
-    "d5": 9.39,
-    "m1": 45.13,
+    "date": "2026-12-21",
+    "close": 286.19,
+    "d1": 0.61,
+    "d5": 12.8,
+    "m1": 39.12,
     "y1": null,
     "hi52": 302.75,
     "lo52": 118.05,
     "spark": [
+     199.04,
      194.92,
      193.79,
      193.22,
@@ -588,8 +589,7 @@
      262.15,
      268.91,
      284.45,
-     286.19,
-     282.74
+     286.19
     ],
     "source": "Yahoo"
    }
@@ -600,15 +600,16 @@
    "segment": "platform",
    "stories": 15,
    "quote": {
-    "date": "2026-12-22",
-    "close": 458.91,
-    "d1": 0.03,
-    "d5": 8.67,
-    "m1": -5.29,
+    "date": "2026-12-21",
+    "close": 458.76,
+    "d1": 1.46,
+    "d5": 7.14,
+    "m1": -7.93,
     "y1": null,
     "hi52": 555.8,
     "lo52": 352.83,
     "spark": [
+     545.18,
      533.16,
      521.13,
      523.0,
@@ -637,8 +638,7 @@
      422.29,
      439.2,
      452.15,
-     458.76,
-     458.91
+     458.76
     ],
     "source": "Yahoo"
    }
@@ -649,15 +649,16 @@
    "segment": "network",
    "stories": 14,
    "quote": {
-    "date": "2026-12-22",
-    "close": 492.88,
-    "d1": -0.08,
-    "d5": 12.11,
-    "m1": 43.56,
+    "date": "2026-12-21",
+    "close": 493.26,
+    "d1": 1.19,
+    "d5": 14.68,
+    "m1": 36.36,
     "y1": null,
     "hi52": 493.26,
     "lo52": 141.67,
     "spark": [
+     330.89,
      326.36,
      334.47,
      322.66,
@@ -686,8 +687,7 @@
      455.27,
      465.99,
      487.45,
-     493.26,
-     492.88
+     493.26
     ],
     "source": "Yahoo"
    }
@@ -698,15 +698,16 @@
    "segment": "network",
    "stories": 12,
    "quote": {
-    "date": "2026-12-22",
-    "close": 388.59,
-    "d1": -2.36,
-    "d5": 13.11,
-    "m1": 41.33,
+    "date": "2026-12-21",
+    "close": 398.0,
+    "d1": 6.18,
+    "d5": 27.75,
+    "m1": 31.06,
     "y1": null,
     "hi52": 398.0,
     "lo52": 160.19,
     "spark": [
+     293.75,
      305.8,
      315.0,
      318.5,
@@ -735,8 +736,7 @@
      348.51,
      366.05,
      374.83,
-     398.0,
-     388.59
+     398.0
     ],
     "source": "Yahoo"
    }
@@ -747,15 +747,16 @@
    "segment": "endpoint",
    "stories": 12,
    "quote": {
-    "date": "2026-12-22",
-    "close": 253.46,
-    "d1": -1.04,
-    "d5": 9.37,
-    "m1": 10.47,
+    "date": "2026-12-21",
+    "close": 256.12,
+    "d1": 0.38,
+    "d5": 12.66,
+    "m1": 5.2,
     "y1": null,
     "hi52": 278.86,
     "lo52": 87.56,
     "spark": [
+     228.58,
      225.76,
      229.06,
      229.87,
@@ -784,8 +785,7 @@
      235.13,
      241.1,
      255.14,
-     256.12,
-     253.46
+     256.12
     ],
     "source": "Yahoo"
    }
@@ -796,15 +796,16 @@
    "segment": "network",
    "stories": 11,
    "quote": {
-    "date": "2026-12-22",
-    "close": 130.62,
-    "d1": -0.67,
-    "d5": 10.28,
-    "m1": 44.11,
+    "date": "2026-12-21",
+    "close": 131.5,
+    "d1": 0.4,
+    "d5": 10.49,
+    "m1": 38.86,
     "y1": null,
     "hi52": 131.5,
     "lo52": 73.35,
     "spark": [
+     98.65,
      98.15,
      100.76,
      102.01,
@@ -833,8 +834,7 @@
      120.15,
      125.22,
      130.97,
-     131.5,
-     130.62
+     131.5
     ],
     "source": "Yahoo"
    }
@@ -845,15 +845,16 @@
    "segment": "network",
    "stories": 11,
    "quote": {
-    "date": "2026-12-22",
-    "close": 196.73,
-    "d1": 0.82,
-    "d5": 14.64,
-    "m1": 57.94,
+    "date": "2026-12-21",
+    "close": 195.13,
+    "d1": 2.8,
+    "d5": 15.89,
+    "m1": 48.43,
     "y1": null,
-    "hi52": 196.73,
+    "hi52": 195.13,
     "lo52": 75.23,
     "spark": [
+     122.47,
      123.57,
      128.1,
      129.54,
@@ -882,8 +883,7 @@
      174.13,
      179.48,
      189.82,
-     195.13,
-     196.73
+     195.13
     ],
     "source": "Yahoo"
    }
@@ -894,15 +894,16 @@
    "segment": "identity",
    "stories": 9,
    "quote": {
-    "date": "2026-12-22",
-    "close": 27.64,
-    "d1": -3.79,
-    "d5": 14.12,
-    "m1": 29.64,
+    "date": "2026-12-21",
+    "close": 28.73,
+    "d1": 4.89,
+    "d5": 18.08,
+    "m1": 30.35,
     "y1": null,
     "hi52": 28.73,
     "lo52": 10.49,
     "spark": [
+     20.36,
      19.96,
      20.79,
      20.58,
@@ -931,8 +932,7 @@
      23.87,
      25.68,
      27.39,
-     28.73,
-     27.64
+     28.73
     ],
     "source": "Yahoo"
    }
@@ -970,7 +970,7 @@
      "published": "2026-11-24T08:00:00+00:00"
     }
    ],
-   "score": 0.13
+   "score": 0.126
   },
   {
    "id": "87d603e7a9",
@@ -1029,7 +1029,7 @@
      "published": "2026-12-01T08:00:00+00:00"
     }
    ],
-   "score": 0.141
+   "score": 0.137
   },
   {
    "id": "fcb08024d4",
@@ -1112,7 +1112,7 @@
      "published": "2026-12-11T13:30:00+00:00"
     }
    ],
-   "score": 1.427
+   "score": 1.384
   },
   {
    "id": "01ca74603d",
@@ -1162,7 +1162,7 @@
      "published": "2026-12-16T20:06:50+00:00"
     }
    ],
-   "score": 2.407
+   "score": 2.335
   },
   {
    "id": "bc3e926678",
@@ -1242,7 +1242,7 @@
      "published": "2026-12-15T12:33:13+00:00"
     }
    ],
-   "score": 0.884
+   "score": 0.857
   },
   {
    "id": "a884bfcc1b",
@@ -1287,7 +1287,7 @@
      "published": "2026-12-07T08:00:00+00:00"
     }
    ],
-   "score": 1.18
+   "score": 1.145
   },
   {
    "id": "1622cdf9d8",
@@ -1329,7 +1329,7 @@
      "published": "2026-11-24T02:40:55+00:00"
     }
    ],
-   "score": 0.119
+   "score": 0.116
   },
   {
    "id": "641d750293",
@@ -1362,7 +1362,7 @@
      "published": "2026-12-17T18:23:01+00:00"
     }
    ],
-   "score": 6.448
+   "score": 6.254
   },
   {
    "id": "27fb628ba6",
@@ -1393,7 +1393,7 @@
      "published": "2026-12-21T01:00:31+00:00"
     }
    ],
-   "score": 7.822
+   "score": 7.586
   },
   {
    "id": "7ac7e0367c",
@@ -1468,7 +1468,7 @@
      "published": "2026-12-09T14:05:35+00:00"
     }
    ],
-   "score": 0.423
+   "score": 0.41
   },
   {
    "id": "25cab1295c",
@@ -1533,7 +1533,7 @@
      "published": "2026-12-10T10:50:48+00:00"
     }
    ],
-   "score": 1.854
+   "score": 1.798
   },
   {
    "id": "15cae84aee",
@@ -1558,8 +1558,7 @@
    "themes": [
     "ai",
     "data",
-    "platform",
-    "secops"
+    "platform"
    ],
    "first_seen": "2026-12-16T08:00:00+00:00",
    "source_count": 7,
@@ -1613,7 +1612,7 @@
      "published": "2026-12-16T13:31:34+00:00"
     }
    ],
-   "score": 5.352
+   "score": 5.19
   },
   {
    "id": "5e71f769db",
@@ -1680,7 +1679,7 @@
      "published": "2026-12-09T13:30:39+00:00"
     }
    ],
-   "score": 1.006
+   "score": 0.976
   },
   {
    "id": "589b5edea7",
@@ -1717,7 +1716,7 @@
      "published": "2026-12-06T23:00:00+00:00"
     }
    ],
-   "score": 0.852
+   "score": 0.827
   },
   {
    "id": "4eaa67487c",
@@ -1799,7 +1798,7 @@
      "published": "2026-12-04T08:00:00+00:00"
     }
    ],
-   "score": 0.421
+   "score": 0.408
   },
   {
    "id": "fa95445ff2",
@@ -1874,7 +1873,7 @@
      "published": "2026-12-07T11:34:00+00:00"
     }
    ],
-   "score": 1.195
+   "score": 1.159
   },
   {
    "id": "3467283f64",
@@ -1905,7 +1904,7 @@
      "published": "2026-12-16T08:54:55+00:00"
     }
    ],
-   "score": 3.673
+   "score": 3.562
   },
   {
    "id": "9e8dffc82f",
@@ -1938,7 +1937,7 @@
      "published": "2026-12-14T14:00:00+00:00"
     }
    ],
-   "score": 2.228
+   "score": 2.161
   },
   {
    "id": "261e5f2e19",
@@ -1977,7 +1976,7 @@
      "published": "2026-11-23T08:00:00+00:00"
     }
    ],
-   "score": 0.09
+   "score": 0.087
   },
   {
    "id": "594d6c3ac3",
@@ -2034,7 +2033,7 @@
      "published": "2026-12-02T08:00:00+00:00"
     }
    ],
-   "score": 0.384
+   "score": 0.372
   },
   {
    "id": "dafff1f590",
@@ -2067,7 +2066,7 @@
      "published": "2026-12-01T22:56:00+00:00"
     }
    ],
-   "score": 0.243
+   "score": 0.235
   },
   {
    "id": "dcd88cc2fd",
@@ -2105,7 +2104,7 @@
      "published": "2026-12-13T12:02:00+00:00"
     }
    ],
-   "score": 2.474
+   "score": 2.399
   },
   {
    "id": "e3a1682107",
@@ -2197,7 +2196,7 @@
      "published": "2026-12-03T08:00:00+00:00"
     }
    ],
-   "score": 0.47
+   "score": 0.456
   },
   {
    "id": "8f35882374",
@@ -2230,7 +2229,7 @@
      "published": "2026-12-08T07:41:00+00:00"
     }
    ],
-   "score": 0.758
+   "score": 0.735
   },
   {
    "id": "67e80607bd",
@@ -2265,7 +2264,7 @@
      "published": "2026-12-10T14:28:35+00:00"
     }
    ],
-   "score": 1.063
+   "score": 1.031
   },
   {
    "id": "b833cfd1aa",
@@ -2340,7 +2339,7 @@
      "published": "2026-12-17T10:02:37+00:00"
     }
    ],
-   "score": 3.869
+   "score": 3.753
   },
   {
    "id": "30a1828fa4",
@@ -2376,7 +2375,7 @@
      "published": "2026-12-15T13:30:01+00:00"
     }
    ],
-   "score": 2.367
+   "score": 2.295
   },
   {
    "id": "5ce21b7c6b",
@@ -2415,7 +2414,7 @@
      "published": "2026-12-15T08:00:00+00:00"
     }
    ],
-   "score": 0.461
+   "score": 0.447
   },
   {
    "id": "5b311fe6ef",
@@ -2446,7 +2445,7 @@
      "published": "2026-12-02T20:37:48+00:00"
     }
    ],
-   "score": 0.285
+   "score": 0.276
   },
   {
    "id": "d075f2f8be",
@@ -2479,7 +2478,7 @@
      "published": "2026-12-15T21:06:12+00:00"
     }
    ],
-   "score": 3.206
+   "score": 3.11
   },
   {
    "id": "e3e4b5a24c",
@@ -2544,7 +2543,7 @@
      "published": "2026-12-16T14:01:08+00:00"
     }
    ],
-   "score": 3.907
+   "score": 3.789
   },
   {
    "id": "f3be2998ea",
@@ -2620,7 +2619,7 @@
      "published": "2026-12-07T14:26:42+00:00"
     }
    ],
-   "score": 0.506
+   "score": 0.491
   },
   {
    "id": "1d5379fcf1",
@@ -2651,7 +2650,7 @@
      "published": "2026-12-14T16:58:34+00:00"
     }
    ],
-   "score": 1.828
+   "score": 1.773
   },
   {
    "id": "8fe925071d",
@@ -2687,7 +2686,7 @@
      "published": "2026-12-09T04:21:43+00:00"
     }
    ],
-   "score": 0.772
+   "score": 0.749
   },
   {
    "id": "3caf3220ec",
@@ -2720,7 +2719,7 @@
      "published": "2026-12-21T23:42:18+00:00"
     }
    ],
-   "score": 8.055
+   "score": 7.812
   },
   {
    "id": "39e86a190c",
@@ -2777,7 +2776,7 @@
      "published": "2026-12-13T11:15:53+00:00"
     }
    ],
-   "score": 1.362
+   "score": 1.321
   },
   {
    "id": "4405d29d26",
@@ -2821,7 +2820,7 @@
      "published": "2026-12-11T01:25:36+00:00"
     }
    ],
-   "score": 0.367
+   "score": 0.356
   },
   {
    "id": "e9ac2502a3",
@@ -2852,7 +2851,7 @@
      "published": "2026-12-02T14:09:02+00:00"
     }
    ],
-   "score": 0.241
+   "score": 0.234
   },
   {
    "id": "f9cc281e5d",
@@ -2930,7 +2929,7 @@
      "published": "2026-12-10T04:58:21+00:00"
     }
    ],
-   "score": 1.039
+   "score": 1.008
   },
   {
    "id": "7b31862e8b",
@@ -2961,7 +2960,7 @@
      "published": "2026-12-17T06:56:00+00:00"
     }
    ],
-   "score": 3.492
+   "score": 3.387
   }
  ],
  "earnings": [
@@ -2994,7 +2993,7 @@
      "published": "2026-12-22T14:37:16+00:00"
     }
    ],
-   "score": 5.222
+   "score": 5.065
   },
   {
    "id": "f878a2508a",
@@ -3025,7 +3024,7 @@
      "published": "2026-12-22T14:08:12+00:00"
     }
    ],
-   "score": 2.366
+   "score": 2.294
   },
   {
    "id": "282d357724",
@@ -3056,7 +3055,7 @@
      "published": "2026-12-22T07:22:02+00:00"
     }
    ],
-   "score": 2.257
+   "score": 2.189
   },
   {
    "id": "8cfca8db6c",
@@ -3100,7 +3099,7 @@
      "published": "2026-12-22T15:10:24+00:00"
     }
    ],
-   "score": 4.047
+   "score": 3.925
   },
   {
    "id": "33f5359142",
@@ -3138,7 +3137,7 @@
      "published": "2026-12-21T11:00:00+00:00"
     }
    ],
-   "score": 4.311
+   "score": 4.181
   },
   {
    "id": "6a43be3733",
@@ -3176,7 +3175,7 @@
      "published": "2026-12-21T11:00:00+00:00"
     }
    ],
-   "score": 4.311
+   "score": 4.181
   },
   {
    "id": "3470c0343b",
@@ -3214,7 +3213,7 @@
      "published": "2026-12-21T09:10:13+00:00"
     }
    ],
-   "score": 3.095
+   "score": 3.002
   },
   {
    "id": "ca02262b6f",
@@ -3258,7 +3257,7 @@
      "published": "2026-12-20T16:16:41+00:00"
     }
    ],
-   "score": 3.302
+   "score": 3.202
   },
   {
    "id": "d419e35d7e",
@@ -3299,7 +3298,7 @@
      "published": "2026-12-18T17:56:47+00:00"
     }
    ],
-   "score": 1.995
+   "score": 1.935
   },
   {
    "id": "35b3d2a339",
@@ -3342,7 +3341,7 @@
      "published": "2026-12-21T14:46:31+00:00"
     }
    ],
-   "score": 4.243
+   "score": 4.115
   },
   {
    "id": "22b21af64e",
@@ -3391,7 +3390,7 @@
      "published": "2026-12-20T14:03:36+00:00"
     }
    ],
-   "score": 4.246
+   "score": 4.118
   },
   {
    "id": "dcb62dc5f8",
@@ -3428,7 +3427,7 @@
      "published": "2026-12-18T16:12:48+00:00"
     }
    ],
-   "score": 3.007
+   "score": 2.916
   },
   {
    "id": "b21a8fb9bb",
@@ -3472,7 +3471,7 @@
      "published": "2026-12-18T16:08:50+00:00"
     }
    ],
-   "score": 3.473
+   "score": 3.369
   },
   {
    "id": "7a3351c5d5",
@@ -3515,7 +3514,7 @@
      "published": "2026-12-18T18:20:08+00:00"
     }
    ],
-   "score": 1.689
+   "score": 1.638
   },
   {
    "id": "d6c5572857",
@@ -3552,7 +3551,7 @@
      "published": "2026-12-16T21:16:08+00:00"
     }
    ],
-   "score": 2.103
+   "score": 2.04
   },
   {
    "id": "2e1c37f2e3",
@@ -3595,7 +3594,7 @@
      "published": "2026-12-18T17:14:33+00:00"
     }
    ],
-   "score": 2.542
+   "score": 2.466
   },
   {
    "id": "48ec333eff",
@@ -3632,7 +3631,7 @@
      "published": "2026-12-16T18:55:22+00:00"
     }
    ],
-   "score": 1.44
+   "score": 1.396
   },
   {
    "id": "e43ae0bae4",
@@ -3671,7 +3670,7 @@
      "published": "2026-12-16T11:02:34+00:00"
     }
    ],
-   "score": 0.852
+   "score": 0.826
   },
   {
    "id": "931bab34a1",
@@ -3706,7 +3705,7 @@
      "published": "2026-12-15T12:28:32+00:00"
     }
    ],
-   "score": 0.728
+   "score": 0.706
   },
   {
    "id": "e0c520a036",
@@ -3743,7 +3742,7 @@
      "published": "2026-12-15T08:39:54+00:00"
     }
    ],
-   "score": 0.931
+   "score": 0.903
   }
  ],
  "headline_risk": [
@@ -3773,15 +3772,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 130.62,
-    "d1": -0.67,
-    "d5": 10.28,
-    "m1": 44.11,
+    "date": "2026-12-21",
+    "close": 131.5,
+    "d1": 0.4,
+    "d5": 10.49,
+    "m1": 38.86,
     "y1": null,
     "hi52": 131.5,
     "lo52": 73.35,
     "spark": [
+     98.65,
      98.15,
      100.76,
      102.01,
@@ -3810,8 +3810,7 @@
      120.15,
      125.22,
      130.97,
-     131.5,
-     130.62
+     131.5
     ],
     "source": "Yahoo"
    }
@@ -3823,7 +3822,7 @@
    "urgent": 1,
    "examples": [
     {
-     "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+     "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
      "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
      "source": "South China Morning Post",
      "urgent": false
@@ -3842,15 +3841,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 196.73,
-    "d1": 0.82,
-    "d5": 14.64,
-    "m1": 57.94,
+    "date": "2026-12-21",
+    "close": 195.13,
+    "d1": 2.8,
+    "d5": 15.89,
+    "m1": 48.43,
     "y1": null,
-    "hi52": 196.73,
+    "hi52": 195.13,
     "lo52": 75.23,
     "spark": [
+     122.47,
      123.57,
      128.1,
      129.54,
@@ -3879,71 +3879,7 @@
      174.13,
      179.48,
      189.82,
-     195.13,
-     196.73
-    ],
-    "source": "Yahoo"
-   }
-  },
-  {
-   "name": "ServiceNow",
-   "ticker": "NOW",
-   "stories": 2,
-   "urgent": 1,
-   "examples": [
-    {
-     "title": "ServiceNow security advisory (AV26-1285) \u2013 Update 1",
-     "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
-     "source": "Canadian Centre for Cyber Security",
-     "urgent": true
-    },
-    {
-     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-     "source": "The Hacker News",
-     "urgent": false
-    }
-   ],
-   "quote": {
-    "date": "2026-12-22",
-    "close": 78.9,
-    "d1": 0.39,
-    "d5": 2.11,
-    "m1": -9.94,
-    "y1": null,
-    "hi52": 158.96,
-    "lo52": 75.55,
-    "spark": [
-     99.61,
-     102.76,
-     100.66,
-     102.25,
-     99.37,
-     92.9,
-     90.59,
-     88.87,
-     87.61,
-     91.72,
-     91.74,
-     92.16,
-     92.8,
-     90.68,
-     90.58,
-     90.04,
-     87.75,
-     84.46,
-     83.49,
-     86.17,
-     83.98,
-     79.95,
-     75.55,
-     77.99,
-     77.27,
-     75.91,
-     79.14,
-     79.49,
-     78.59,
-     78.9
+     195.13
     ],
     "source": "Yahoo"
    }
@@ -3951,9 +3887,15 @@
   {
    "name": "Elastic",
    "ticker": "ESTC",
-   "stories": 2,
+   "stories": 3,
    "urgent": 1,
    "examples": [
+    {
+     "title": "Elastic Fixes Agent Builder, Fleet and APM Server Flaws",
+     "link": "https://brandefense.io/security-news/elastic-kibana-security-updates-apm-server/",
+     "source": "Brandefense",
+     "urgent": false
+    },
     {
      "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
      "link": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
@@ -3968,15 +3910,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 78.82,
-    "d1": -2.33,
-    "d5": 2.27,
-    "m1": 5.39,
+    "date": "2026-12-21",
+    "close": 80.7,
+    "d1": 1.59,
+    "d5": 5.57,
+    "m1": 5.73,
     "y1": null,
     "hi52": 106.58,
     "lo52": 43.3,
     "spark": [
+     90.26,
      87.25,
      87.31,
      89.06,
@@ -4005,8 +3948,70 @@
      79.61,
      76.61,
      79.44,
-     80.7,
-     78.82
+     80.7
+    ],
+    "source": "Yahoo"
+   }
+  },
+  {
+   "name": "ServiceNow",
+   "ticker": "NOW",
+   "stories": 2,
+   "urgent": 1,
+   "examples": [
+    {
+     "title": "ServiceNow security advisory (AV26-1285) \u2013 Update 1",
+     "link": "https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285",
+     "source": "Canadian Centre for Cyber Security",
+     "urgent": true
+    },
+    {
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "source": "The Hacker News",
+     "urgent": false
+    }
+   ],
+   "quote": {
+    "date": "2026-12-21",
+    "close": 78.59,
+    "d1": -1.13,
+    "d5": 0.77,
+    "m1": -11.57,
+    "y1": null,
+    "hi52": 158.96,
+    "lo52": 75.55,
+    "spark": [
+     102.76,
+     99.61,
+     102.76,
+     100.66,
+     102.25,
+     99.37,
+     92.9,
+     90.59,
+     88.87,
+     87.61,
+     91.72,
+     91.74,
+     92.16,
+     92.8,
+     90.68,
+     90.58,
+     90.04,
+     87.75,
+     84.46,
+     83.49,
+     86.17,
+     83.98,
+     79.95,
+     75.55,
+     77.99,
+     77.27,
+     75.91,
+     79.14,
+     79.49,
+     78.59
     ],
     "source": "Yahoo"
    }
@@ -4037,15 +4042,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 289.92,
-    "d1": -0.08,
-    "d5": 10.42,
-    "m1": 9.28,
+    "date": "2026-12-21",
+    "close": 290.16,
+    "d1": 2.72,
+    "d5": 8.84,
+    "m1": 6.42,
     "y1": null,
     "hi52": 402.62,
     "lo52": 262.57,
     "spark": [
+     288.15,
      287.38,
      293.45,
      298.7,
@@ -4074,8 +4080,7 @@
      266.0,
      279.92,
      282.49,
-     290.16,
-     289.92
+     290.16
     ],
     "source": "Yahoo"
    }
@@ -4083,7 +4088,7 @@
   {
    "name": "Amazon",
    "ticker": "AMZN",
-   "stories": 24,
+   "stories": 25,
    "urgent": 0,
    "examples": [
     {
@@ -4106,15 +4111,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 272.83,
-    "d1": 1.19,
-    "d5": 8.75,
-    "m1": 10.54,
+    "date": "2026-12-21",
+    "close": 269.62,
+    "d1": 1.98,
+    "d5": 6.45,
+    "m1": 4.76,
     "y1": null,
     "hi52": 284.02,
     "lo52": 198.79,
     "spark": [
+     266.93,
      270.87,
      266.17,
      267.44,
@@ -4143,8 +4149,7 @@
      250.29,
      259.43,
      264.38,
-     269.62,
-     272.83
+     269.62
     ],
     "source": "Yahoo"
    }
@@ -4152,7 +4157,7 @@
   {
    "name": "Microsoft",
    "ticker": "MSFT",
-   "stories": 14,
+   "stories": 13,
    "urgent": 0,
    "examples": [
     {
@@ -4175,15 +4180,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 458.91,
-    "d1": 0.03,
-    "d5": 8.67,
-    "m1": -5.29,
+    "date": "2026-12-21",
+    "close": 458.76,
+    "d1": 1.46,
+    "d5": 7.14,
+    "m1": -7.93,
     "y1": null,
     "hi52": 555.8,
     "lo52": 352.83,
     "spark": [
+     545.18,
      533.16,
      521.13,
      523.0,
@@ -4212,8 +4218,7 @@
      422.29,
      439.2,
      452.15,
-     458.76,
-     458.91
+     458.76
     ],
     "source": "Yahoo"
    }
@@ -4221,7 +4226,7 @@
   {
    "name": "Palo Alto Networks",
    "ticker": "PANW",
-   "stories": 5,
+   "stories": 4,
    "urgent": 0,
    "examples": [
     {
@@ -4244,15 +4249,16 @@
     }
    ],
    "quote": {
-    "date": "2026-12-22",
-    "close": 492.88,
-    "d1": -0.08,
-    "d5": 12.11,
-    "m1": 43.56,
+    "date": "2026-12-21",
+    "close": 493.26,
+    "d1": 1.19,
+    "d5": 14.68,
+    "m1": 36.36,
     "y1": null,
     "hi52": 493.26,
     "lo52": 141.67,
     "spark": [
+     330.89,
      326.36,
      334.47,
      322.66,
@@ -4281,8 +4287,7 @@
      455.27,
      465.99,
      487.45,
-     493.26,
-     492.88
+     493.26
     ],
     "source": "Yahoo"
    }
@@ -4309,6 +4314,16 @@
    "due": "2026-12-20",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "company": "Fortinet",
+   "ticker": "FTNT",
+   "product": "Fortinet FortiWeb",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
   },
   {
    "cve": "CVE-2026-131524",
@@ -4339,26 +4354,6 @@
    "due": "2026-12-30",
    "ransomware": false,
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
-  },
-  {
-   "cve": "CVE-2026-142383",
-   "company": "Fortinet",
-   "ticker": "FTNT",
-   "product": "Fortinet FortiWeb",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "company": "Broadcom",
-   "ticker": "AVGO",
-   "product": "Broadcom VMware vCenter Server",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
   }
  ],
  "stories": [
@@ -4395,7 +4390,7 @@
      "published": "2026-12-21T20:52:00+00:00"
     }
    ],
-   "score": 10.107
+   "score": 9.802
   },
   {
    "id": "63bc3d2857",
@@ -4426,7 +4421,7 @@
      "published": "2026-12-21T08:14:00+00:00"
     }
    ],
-   "score": 8.693
+   "score": 8.431
   },
   {
    "id": "3caf3220ec",
@@ -4459,7 +4454,7 @@
      "published": "2026-12-21T23:42:18+00:00"
     }
    ],
-   "score": 8.055
+   "score": 7.812
   },
   {
    "id": "27fb628ba6",
@@ -4490,7 +4485,7 @@
      "published": "2026-12-21T01:00:31+00:00"
     }
    ],
-   "score": 7.822
+   "score": 7.586
   },
   {
    "id": "641d750293",
@@ -4523,7 +4518,7 @@
      "published": "2026-12-17T18:23:01+00:00"
     }
    ],
-   "score": 6.448
+   "score": 6.254
   },
   {
    "id": "69e36f3d33",
@@ -4577,7 +4572,7 @@
      "published": "2026-12-21T18:33:35+00:00"
     }
    ],
-   "score": 5.918
+   "score": 5.74
   },
   {
    "id": "ef92802bb7",
@@ -4614,14 +4609,14 @@
      "published": "2026-12-22T07:01:11+00:00"
     }
    ],
-   "score": 5.854
+   "score": 5.678
   },
   {
    "id": "74e987bd49",
    "type": "ipo",
    "type_label": "IPO",
-   "headline": "Cybersecurity startup Cato Networks is aiming for a 2027 IPO - Business Insider",
-   "summary": "Cybersecurity startup Cato Networks is aiming for a 2027 IPO - Business Insider TradingView",
+   "headline": "Cato Networks Targets 2027 IPO as Cybersecurity Demand Fuels Growth, and AI-Powered Cyberattacks Overwhelm Incident Response",
+   "summary": "Cato Networks Targets 2027 IPO as Cybersecurity Demand Fuels Growth, and AI-Powered Cyberattacks Overwhelm Incident Response Tekedia",
    "primary": "Cato Networks",
    "acquirer": null,
    "target": null,
@@ -4641,7 +4636,7 @@
     "ai"
    ],
    "first_seen": "2026-12-18T18:39:00+00:00",
-   "source_count": 7,
+   "source_count": 8,
    "sources": [
     {
      "source": "Business Insider",
@@ -4684,9 +4679,15 @@
      "title": "Cato Networks eyes $9B valuation in 2027 US IPO",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzNjSVgzNlJKYWs1UE9TQXlKbFpYeGlQT09NV0N0VDc4ZzltZWtBb0hkaERpUHUwd2Y3bDVXUjJqQTNoZ2RrZVhNQ2phTnNHUmgzTk1jMm16YXExMUVua2FUQUhaQ3YxTXk0MXE5Zm9oa2JzVjgyUlhJTWQwNHpnbzRpMnI0UlE?oc=5",
      "published": "2026-12-20T19:58:44+00:00"
+    },
+    {
+     "source": "Tekedia",
+     "title": "Cato Networks Targets 2027 IPO as Cybersecurity Demand Fuels Growth, and AI-Powered Cyberattacks Overwhelm Incident Response",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVN2dllBY2x6T2NBV2d5Rk12VkxkX1hKeUxVWGpUSzZIMWJUSGlDc1hMUDRITVd6a0lXNllMbUkyUmlXek9TWHJhbWYwWUhOaTNDUnBNbWNkai0wYVBVN0JTLW1WSDlEamdWcGZXcXk0NUFLblpNR1hEdGpFRW9lekhGNWVsVFNucmJNcGpPYnVTZHRXSWpv?oc=5",
+     "published": "2026-12-22T17:56:49+00:00"
     }
    ],
-   "score": 5.596
+   "score": 5.428
   },
   {
    "id": "c304cf275c",
@@ -4717,7 +4718,7 @@
      "published": "2026-12-21T14:56:40+00:00"
     }
    ],
-   "score": 5.568
+   "score": 5.4
   },
   {
    "id": "15cae84aee",
@@ -4742,8 +4743,7 @@
    "themes": [
     "ai",
     "data",
-    "platform",
-    "secops"
+    "platform"
    ],
    "first_seen": "2026-12-16T08:00:00+00:00",
    "source_count": 7,
@@ -4797,7 +4797,7 @@
      "published": "2026-12-16T13:31:34+00:00"
     }
    ],
-   "score": 5.352
+   "score": 5.19
   },
   {
    "id": "6c879895c0",
@@ -4836,7 +4836,7 @@
      "published": "2026-12-21T17:46:31+00:00"
     }
    ],
-   "score": 5.34
+   "score": 5.179
   },
   {
    "id": "7139ceaf92",
@@ -4867,7 +4867,7 @@
      "published": "2026-12-22T14:37:16+00:00"
     }
    ],
-   "score": 5.222
+   "score": 5.065
   },
   {
    "id": "e076cc48e0",
@@ -4905,14 +4905,14 @@
      "published": "2026-12-21T12:44:03+00:00"
     }
    ],
-   "score": 5.156
+   "score": 5.001
   },
   {
    "id": "2f32e9623d",
    "type": "ipo",
    "type_label": "IPO",
-   "headline": "This cyber security\u2019s post-IPO pop is well-founded",
-   "summary": "This cyber security\u2019s post-IPO pop is well-founded Investors' Chronicle",
+   "headline": "This cyber security company\u2019s post-IPO pop is well-founded",
+   "summary": "This cyber security company\u2019s post-IPO pop is well-founded Investors' Chronicle",
    "primary": null,
    "acquirer": null,
    "target": null,
@@ -4936,7 +4936,7 @@
      "published": "2026-12-22T16:12:06+00:00"
     }
    ],
-   "score": 4.8
+   "score": 4.655
   },
   {
    "id": "e5eabbd193",
@@ -4967,44 +4967,7 @@
      "published": "2026-12-22T13:34:30+00:00"
     }
    ],
-   "score": 4.713
-  },
-  {
-   "id": "864cf0396f",
-   "type": "layoffs",
-   "type_label": "Layoffs",
-   "headline": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-   "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others Yahoo Tech",
-   "primary": "Amazon",
-   "acquirer": null,
-   "target": null,
-   "companies": [
-    "Amazon"
-   ],
-   "tickers": [
-    "AMZN"
-   ],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "platform"
-   ],
-   "first_seen": "2026-12-22T19:19:48+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "Yahoo Tech",
-     "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
-     "published": "2026-12-22T19:19:48+00:00"
-    }
-   ],
-   "score": 4.415
+   "score": 4.571
   },
   {
    "id": "33f5359142",
@@ -5042,7 +5005,7 @@
      "published": "2026-12-21T11:00:00+00:00"
     }
    ],
-   "score": 4.311
+   "score": 4.181
   },
   {
    "id": "6a43be3733",
@@ -5080,7 +5043,7 @@
      "published": "2026-12-21T11:00:00+00:00"
     }
    ],
-   "score": 4.311
+   "score": 4.181
   },
   {
    "id": "22b21af64e",
@@ -5129,7 +5092,7 @@
      "published": "2026-12-20T14:03:36+00:00"
     }
    ],
-   "score": 4.246
+   "score": 4.118
   },
   {
    "id": "35b3d2a339",
@@ -5172,7 +5135,44 @@
      "published": "2026-12-21T14:46:31+00:00"
     }
    ],
-   "score": 4.243
+   "score": 4.115
+  },
+  {
+   "id": "864cf0396f",
+   "type": "layoffs",
+   "type_label": "Layoffs",
+   "headline": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+   "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others Yahoo Tech",
+   "primary": "Amazon",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Amazon"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "platform"
+   ],
+   "first_seen": "2026-12-22T13:11:18+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Yahoo Tech",
+     "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+     "published": "2026-12-22T19:19:48+00:00"
+    }
+   ],
+   "score": 4.103
   },
   {
    "id": "8cfca8db6c",
@@ -5216,7 +5216,7 @@
      "published": "2026-12-22T15:10:24+00:00"
     }
    ],
-   "score": 4.047
+   "score": 3.925
   },
   {
    "id": "4dc1a2a762",
@@ -5247,7 +5247,7 @@
      "published": "2026-12-21T15:12:46+00:00"
     }
    ],
-   "score": 4.035
+   "score": 3.913
   },
   {
    "id": "7fbf9bf408",
@@ -5278,7 +5278,7 @@
      "published": "2026-12-21T11:52:30+00:00"
     }
    ],
-   "score": 3.943
+   "score": 3.824
   },
   {
    "id": "e3e4b5a24c",
@@ -5343,7 +5343,7 @@
      "published": "2026-12-16T14:01:08+00:00"
     }
    ],
-   "score": 3.907
+   "score": 3.789
   },
   {
    "id": "b833cfd1aa",
@@ -5418,7 +5418,7 @@
      "published": "2026-12-17T10:02:37+00:00"
     }
    ],
-   "score": 3.869
+   "score": 3.753
   },
   {
    "id": "3467283f64",
@@ -5449,7 +5449,7 @@
      "published": "2026-12-16T08:54:55+00:00"
     }
    ],
-   "score": 3.673
+   "score": 3.562
   },
   {
    "id": "2c1eb94454",
@@ -5480,7 +5480,7 @@
      "published": "2026-12-21T00:30:00+00:00"
     }
    ],
-   "score": 3.643
+   "score": 3.533
   },
   {
    "id": "7b31862e8b",
@@ -5511,7 +5511,7 @@
      "published": "2026-12-17T06:56:00+00:00"
     }
    ],
-   "score": 3.492
+   "score": 3.387
   },
   {
    "id": "b21a8fb9bb",
@@ -5555,7 +5555,7 @@
      "published": "2026-12-18T16:08:50+00:00"
     }
    ],
-   "score": 3.473
+   "score": 3.369
   },
   {
    "id": "15bd47f2a7",
@@ -5594,7 +5594,7 @@
      "published": "2026-12-21T07:22:47+00:00"
     }
    ],
-   "score": 3.439
+   "score": 3.336
   },
   {
    "id": "ad3a5dd2a7",
@@ -5632,7 +5632,7 @@
      "published": "2026-12-22T18:52:55+00:00"
     }
    ],
-   "score": 3.423
+   "score": 3.32
   },
   {
    "id": "ca02262b6f",
@@ -5676,7 +5676,7 @@
      "published": "2026-12-20T16:16:41+00:00"
     }
    ],
-   "score": 3.302
+   "score": 3.202
   },
   {
    "id": "d075f2f8be",
@@ -5709,7 +5709,7 @@
      "published": "2026-12-15T21:06:12+00:00"
     }
    ],
-   "score": 3.206
+   "score": 3.11
   },
   {
    "id": "7ab47d23f5",
@@ -5746,7 +5746,7 @@
      "published": "2026-12-21T19:24:00+00:00"
     }
    ],
-   "score": 3.157
+   "score": 3.062
   },
   {
    "id": "3470c0343b",
@@ -5784,7 +5784,7 @@
      "published": "2026-12-21T09:10:13+00:00"
     }
    ],
-   "score": 3.095
+   "score": 3.002
   },
   {
    "id": "828c6331f5",
@@ -5828,7 +5828,7 @@
      "published": "2026-12-18T14:54:05+00:00"
     }
    ],
-   "score": 3.082
+   "score": 2.989
   },
   {
    "id": "dcb62dc5f8",
@@ -5865,7 +5865,7 @@
      "published": "2026-12-18T16:12:48+00:00"
     }
    ],
-   "score": 3.007
+   "score": 2.916
   },
   {
    "id": "b55371b323",
@@ -5904,7 +5904,7 @@
      "published": "2026-12-21T10:57:00+00:00"
     }
    ],
-   "score": 2.977
+   "score": 2.887
   },
   {
    "id": "1c0a499bd4",
@@ -5957,7 +5957,7 @@
      "published": "2026-12-21T11:00:00+00:00"
     }
    ],
-   "score": 2.929
+   "score": 2.841
   },
   {
    "id": "e1b375bd16",
@@ -5988,7 +5988,7 @@
      "published": "2026-12-19T15:31:44+00:00"
     }
    ],
-   "score": 2.898
+   "score": 2.81
   },
   {
    "id": "1ddd3a8067",
@@ -6025,7 +6025,7 @@
      "published": "2026-12-21T15:59:00+00:00"
     }
    ],
-   "score": 2.84
+   "score": 2.754
   },
   {
    "id": "1fcb43ac16",
@@ -6101,7 +6101,7 @@
      "published": "2026-12-15T17:00:00+00:00"
     }
    ],
-   "score": 2.78
+   "score": 2.697
   },
   {
    "id": "08d4f599d7",
@@ -6134,7 +6134,7 @@
      "published": "2026-12-22T10:47:27+00:00"
     }
    ],
-   "score": 2.774
+   "score": 2.69
   },
   {
    "id": "c3ece4666d",
@@ -6173,7 +6173,7 @@
      "published": "2026-12-22T16:15:00+00:00"
     }
    ],
-   "score": 2.689
+   "score": 2.608
   },
   {
    "id": "c4adbeeedb",
@@ -6204,7 +6204,7 @@
      "published": "2026-12-22T05:31:05+00:00"
     }
    ],
-   "score": 2.674
+   "score": 2.593
   },
   {
    "id": "8a21c47945",
@@ -6242,7 +6242,7 @@
      "published": "2026-12-22T05:00:00+00:00"
     }
    ],
-   "score": 2.664
+   "score": 2.584
   },
   {
    "id": "7557412b55",
@@ -6282,7 +6282,7 @@
      "published": "2026-12-22T13:55:31+00:00"
     }
    ],
-   "score": 2.646
+   "score": 2.566
   },
   {
    "id": "2985922100",
@@ -6315,7 +6315,7 @@
      "published": "2026-12-22T02:37:00+00:00"
     }
    ],
-   "score": 2.621
+   "score": 2.542
   },
   {
    "id": "2e1c37f2e3",
@@ -6358,7 +6358,7 @@
      "published": "2026-12-18T17:14:33+00:00"
     }
    ],
-   "score": 2.542
+   "score": 2.466
   },
   {
    "id": "a1f980c769",
@@ -6395,7 +6395,7 @@
      "published": "2026-12-17T06:34:00+00:00"
     }
    ],
-   "score": 2.536
+   "score": 2.46
   },
   {
    "id": "dcd88cc2fd",
@@ -6433,7 +6433,7 @@
      "published": "2026-12-13T12:02:00+00:00"
     }
    ],
-   "score": 2.474
+   "score": 2.399
   },
   {
    "id": "f13b3d60ad",
@@ -6464,7 +6464,7 @@
      "published": "2026-12-18T16:46:06+00:00"
     }
    ],
-   "score": 2.474
+   "score": 2.399
   },
   {
    "id": "822511bc4e",
@@ -6502,7 +6502,7 @@
      "published": "2026-12-19T04:16:00+00:00"
     }
    ],
-   "score": 2.412
+   "score": 2.339
   },
   {
    "id": "01ca74603d",
@@ -6552,7 +6552,7 @@
      "published": "2026-12-16T20:06:50+00:00"
     }
    ],
-   "score": 2.407
+   "score": 2.335
   },
   {
    "id": "daa8a12066",
@@ -6590,7 +6590,7 @@
      "published": "2026-12-21T14:00:00+00:00"
     }
    ],
-   "score": 2.401
+   "score": 2.328
   },
   {
    "id": "f74064d74d",
@@ -6627,7 +6627,7 @@
      "published": "2026-12-17T14:00:00+00:00"
     }
    ],
-   "score": 2.383
+   "score": 2.311
   },
   {
    "id": "30a1828fa4",
@@ -6663,7 +6663,7 @@
      "published": "2026-12-15T13:30:01+00:00"
     }
    ],
-   "score": 2.367
+   "score": 2.295
   },
   {
    "id": "f878a2508a",
@@ -6694,87 +6694,7 @@
      "published": "2026-12-22T14:08:12+00:00"
     }
    ],
-   "score": 2.366
-  },
-  {
-   "id": "262aee9248",
-   "type": "product",
-   "type_label": "Product",
-   "headline": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
-   "summary": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hackers who have started automating cyberattacks with AI agents. According to Google, the new model [ ] The post Google launches Gemini Titanium cybersecurity model",
-   "primary": "Alphabet",
-   "acquirer": null,
-   "target": null,
-   "companies": [
-    "Alphabet"
-   ],
-   "tickers": [
-    "GOOGL"
-   ],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "ai",
-    "platform"
-   ],
-   "first_seen": "2026-12-16T17:02:19+00:00",
-   "source_count": 8,
-   "sources": [
-    {
-     "source": "PrimeXBT",
-     "title": "Google launches Gemini Titanium cybersecurity model with restricted access",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE96ZlFmV1c2R0NlWGZmdlR2X1dvUUtWanVmbklFa0hZb0R2dmRtZWpCd1NPZnV4WjNwV0Y2NFRnVWUtcVdzWl9IODIxSldGVUdkSDhnVXNLMlVmVkV2QmFYN002ZVgtemJqdnVpVUl0ZjVBS2lWSjNtUkJEcnV0RWNmWVZCWjU3MU1hMXNLb3NEREhhRDNzeF9EZ0p1eGVMXzNJ?oc=5",
-     "published": "2026-12-16T17:02:19+00:00"
-    },
-    {
-     "source": "GuruFocus",
-     "title": "Google (GOOGL) Launches Gemini Titanium AI Cybersecurity Model",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3ZzcUtYaUo3aGRnRU1OZXBrRWMwejA2cklNXzlHTlNzTXZ5eHRrcHFkZVh3SjFWRjhwMVoyOGtIUTlBZjlHcFU3czQyT2RNRnNrbnZLRksyaG5ocjlsNWx4UFAwZEp1U09jNzVrRDRpVmlndFNfX2gwRkpRVkhjckhkSE5FSEhtek52RDdidEpzRXNWNVlFVGlVYzBpWGt1?oc=5",
-     "published": "2026-12-16T17:26:14+00:00"
-    },
-    {
-     "source": "\u0623\u0631\u0627\u062c\u064a\u0643 - Arageek",
-     "title": "Google Launches Gemini Titanium, Its Most Powerful Cybersecurity AI Model - \u0623\u0631\u0627\u062c\u064a\u0643",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVMwWWlCendwRjRkcFZFX21JSTJqcGp5bm55SEJQRU9sSEFka1A4R2NqT2NsbWhFQkNkVXkteldJZnlrZUhNc05YVlg2SlBRblU2VXUtT19pX01qdkZhVnRvQ19QYlVVUHliSW5VdVJuN21Gb3VtaklLaUlwUzhBLXFiLW1Na3BvQ1Y5RlhyUVVBdGpXbmExWDZDS3VBeHRQ?oc=5",
-     "published": "2026-12-16T18:26:28+00:00"
-    },
-    {
-     "source": "Quartz",
-     "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
-     "published": "2026-12-16T18:30:38+00:00"
-    },
-    {
-     "source": "SiliconANGLE",
-     "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
-     "published": "2026-12-16T22:29:00+00:00"
-    },
-    {
-     "source": "SiliconANGLE Security",
-     "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
-     "link": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
-     "published": "2026-12-16T22:29:55+00:00"
-    },
-    {
-     "source": "ForkLog",
-     "title": "Google Launches Gemini Titanium AI Model for Cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0ZOa0tFajd4bEhYdGN6UW05WWZKU1FiSTBhRU5XeWFKNmRDZTQ1V29sY1lINmNRMkc0UExzZXB1Z2JxUl90cDBWNVNMOEpjZHVFY2N3MHE2T1ZMSGNKRU1Zbi1LYjB1RjNCeWMyc2dBN1M5eTdFMk9hZzFIMkRiZHdBYUVWM3JObFE?oc=5",
-     "published": "2026-12-17T10:42:49+00:00"
-    },
-    {
-     "source": "TechAfrica News",
-     "title": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWFDSDJCaVMzVW9tcGlmSTRxNlRHT05kMkc3T2ZWbThILWVwTEU3azV5UHVCcGlzWVVzT2hEOFNMTjNXX0c4OGh6VS0yeUZpdlc3SjlNVlRtSW5zZHdja0hSWTdrX0FZM2RMZFViRnRzcThSLUNCdFdwLTdSMFFtQ3dYNmtDa1Q5THp2QWpiZllkVXFtdHdqTC1ZWGJmcjlROEhsXzdJN01oZjA?oc=5",
-     "published": "2026-12-17T13:27:25+00:00"
-    }
-   ],
-   "score": 2.309
+   "score": 2.294
   },
   {
    "id": "8fa1a556e8",
@@ -6841,7 +6761,7 @@
      "published": "2026-12-18T13:53:32+00:00"
     }
    ],
-   "score": 2.295
+   "score": 2.226
   },
   {
    "id": "6688b91fa4",
@@ -6909,7 +6829,7 @@
      "published": "2026-12-18T05:26:23+00:00"
     }
    ],
-   "score": 2.295
+   "score": 2.226
   },
   {
    "id": "eefa2abdff",
@@ -7001,7 +6921,7 @@
      "published": "2026-12-17T02:59:32+00:00"
     }
    ],
-   "score": 2.293
+   "score": 2.223
   },
   {
    "id": "282d357724",
@@ -7032,7 +6952,7 @@
      "published": "2026-12-22T07:22:02+00:00"
     }
    ],
-   "score": 2.257
+   "score": 2.189
   },
   {
    "id": "ed66476d25",
@@ -7065,7 +6985,7 @@
      "published": "2026-12-16T14:52:27+00:00"
     }
    ],
-   "score": 2.254
+   "score": 2.186
   },
   {
    "id": "9e8dffc82f",
@@ -7098,7 +7018,87 @@
      "published": "2026-12-14T14:00:00+00:00"
     }
    ],
-   "score": 2.228
+   "score": 2.161
+  },
+  {
+   "id": "262aee9248",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+   "summary": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range. Titanium is aimed at security teams up against hackers who have started automating cyberattacks with AI agents. According to Google, the new model [ ] The post Google launches Gemini Titanium cybersecurity model",
+   "primary": "Alphabet",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Alphabet"
+   ],
+   "tickers": [
+    "GOOGL"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai",
+    "platform"
+   ],
+   "first_seen": "2026-12-16T08:00:00+00:00",
+   "source_count": 8,
+   "sources": [
+    {
+     "source": "PrimeXBT",
+     "title": "Google launches Gemini Titanium cybersecurity model with restricted access",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE96ZlFmV1c2R0NlWGZmdlR2X1dvUUtWanVmbklFa0hZb0R2dmRtZWpCd1NPZnV4WjNwV0Y2NFRnVWUtcVdzWl9IODIxSldGVUdkSDhnVXNLMlVmVkV2QmFYN002ZVgtemJqdnVpVUl0ZjVBS2lWSjNtUkJEcnV0RWNmWVZCWjU3MU1hMXNLb3NEREhhRDNzeF9EZ0p1eGVMXzNJ?oc=5",
+     "published": "2026-12-16T17:02:19+00:00"
+    },
+    {
+     "source": "GuruFocus",
+     "title": "Google (GOOGL) Launches Gemini Titanium AI Cybersecurity Model",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3ZzcUtYaUo3aGRnRU1OZXBrRWMwejA2cklNXzlHTlNzTXZ5eHRrcHFkZVh3SjFWRjhwMVoyOGtIUTlBZjlHcFU3czQyT2RNRnNrbnZLRksyaG5ocjlsNWx4UFAwZEp1U09jNzVrRDRpVmlndFNfX2gwRkpRVkhjckhkSE5FSEhtek52RDdidEpzRXNWNVlFVGlVYzBpWGt1?oc=5",
+     "published": "2026-12-16T17:26:14+00:00"
+    },
+    {
+     "source": "\u0623\u0631\u0627\u062c\u064a\u0643 - Arageek",
+     "title": "Google Launches Gemini Titanium, Its Most Powerful Cybersecurity AI Model - \u0623\u0631\u0627\u062c\u064a\u0643",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVMwWWlCendwRjRkcFZFX21JSTJqcGp5bm55SEJQRU9sSEFka1A4R2NqT2NsbWhFQkNkVXkteldJZnlrZUhNc05YVlg2SlBRblU2VXUtT19pX01qdkZhVnRvQ19QYlVVUHliSW5VdVJuN21Gb3VtaklLaUlwUzhBLXFiLW1Na3BvQ1Y5RlhyUVVBdGpXbmExWDZDS3VBeHRQ?oc=5",
+     "published": "2026-12-16T18:26:28+00:00"
+    },
+    {
+     "source": "Quartz",
+     "title": "Google launches Gemini Titanium cybersecurity AI model for partners",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYnJpUzdUSldMX1Z2UDh1Y3U3cXpobnJtRWNheE9QY2w5Vm5nRjJkcWtGQTVpRXpQOGYtalNHeVk4U0hHbU44WGlZaXBkUDRGajlvMzVSLWpWbl9ubVNhWHBtazlZaWZLRlpyb2dITzhPMXp2dm9sWU5UakFxN2ZsNEFn?oc=5",
+     "published": "2026-12-16T18:30:38+00:00"
+    },
+    {
+     "source": "SiliconANGLE",
+     "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXYtRDZnYUdWbnVCTVJmYXZzYkFja3V1b3l2UjdKMmlCZnJSZ1lLeEdJTk9GOElCMXFPRU95QnVvWFlLcjJUczRTM0t5QVRITllqTFY4cHFvMTlEb1lVNjhlTEc5c0VQS2lMemJxOEdFeURGQVB6ZlBSYlotUVk1RVNtajFuR0w3dkQyS2xIWTloVGxxVGZvWmNDUHpEbTd4eUhBc3RDR3lkRWpBVkxBMzc5VTA5eHlXbDVGdWpvRWpaTnM?oc=5",
+     "published": "2026-12-16T22:29:00+00:00"
+    },
+    {
+     "source": "SiliconANGLE Security",
+     "title": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+     "link": "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models/",
+     "published": "2026-12-16T22:29:55+00:00"
+    },
+    {
+     "source": "ForkLog",
+     "title": "Google Launches Gemini Titanium AI Model for Cybersecurity",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ0ZOa0tFajd4bEhYdGN6UW05WWZKU1FiSTBhRU5XeWFKNmRDZTQ1V29sY1lINmNRMkc0UExzZXB1Z2JxUl90cDBWNVNMOEpjZHVFY2N3MHE2T1ZMSGNKRU1Zbi1LYjB1RjNCeWMyc2dBN1M5eTdFMk9hZzFIMkRiZHdBYUVWM3JObFE?oc=5",
+     "published": "2026-12-17T10:42:49+00:00"
+    },
+    {
+     "source": "TechAfrica News",
+     "title": "Google Launches Gemini Titanium AI Model to Strengthen Cybersecurity",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWFDSDJCaVMzVW9tcGlmSTRxNlRHT05kMkc3T2ZWbThILWVwTEU3azV5UHVCcGlzWVVzT2hEOFNMTjNXX0c4OGh6VS0yeUZpdlc3SjlNVlRtSW5zZHdja0hSWTdrX0FZM2RMZFViRnRzcThSLUNCdFdwLTdSMFFtQ3dYNmtDa1Q5THp2QWpiZllkVXFtdHdqTC1ZWGJmcjlROEhsXzdJN01oZjA?oc=5",
+     "published": "2026-12-17T13:27:25+00:00"
+    }
+   ],
+   "score": 2.103
   },
   {
    "id": "420df2d848",
@@ -7135,7 +7135,7 @@
      "published": "2026-12-22T11:43:51+00:00"
     }
    ],
-   "score": 2.12
+   "score": 2.056
   },
   {
    "id": "d6c5572857",
@@ -7172,7 +7172,7 @@
      "published": "2026-12-16T21:16:08+00:00"
     }
    ],
-   "score": 2.103
+   "score": 2.04
   },
   {
    "id": "ddef5bb805",
@@ -7205,7 +7205,7 @@
      "published": "2026-12-15T19:57:26+00:00"
     }
    ],
-   "score": 2.101
+   "score": 2.037
   },
   {
    "id": "9e85e34a23",
@@ -7256,7 +7256,7 @@
      "published": "2026-12-18T01:25:36+00:00"
     }
    ],
-   "score": 2.095
+   "score": 2.032
   },
   {
    "id": "aa33876e5e",
@@ -7289,7 +7289,7 @@
      "published": "2026-12-17T16:28:20+00:00"
     }
    ],
-   "score": 2.09
+   "score": 2.027
   },
   {
    "id": "f585c5791c",
@@ -7322,7 +7322,7 @@
      "published": "2026-12-17T14:24:20+00:00"
     }
    ],
-   "score": 2.06
+   "score": 1.998
   },
   {
    "id": "8930e77b47",
@@ -7353,7 +7353,7 @@
      "published": "2026-12-17T10:57:36+00:00"
     }
    ],
-   "score": 2.011
+   "score": 1.951
   },
   {
    "id": "d419e35d7e",
@@ -7394,7 +7394,7 @@
      "published": "2026-12-18T17:56:47+00:00"
     }
    ],
-   "score": 1.995
+   "score": 1.935
   },
   {
    "id": "d6075334ed",
@@ -7435,7 +7435,7 @@
      "published": "2026-12-22T21:45:00+00:00"
     }
    ],
-   "score": 1.971
+   "score": 1.912
   },
   {
    "id": "6bd2f98fcc",
@@ -7469,7 +7469,7 @@
      "published": "2026-12-17T12:00:09+00:00"
     }
    ],
-   "score": 1.969
+   "score": 1.91
   },
   {
    "id": "d9c972dd8a",
@@ -7507,7 +7507,7 @@
      "published": "2026-12-19T10:31:52+00:00"
     }
    ],
-   "score": 1.959
+   "score": 1.9
   },
   {
    "id": "8e515a000f",
@@ -7550,7 +7550,7 @@
      "published": "2026-12-15T14:06:47+00:00"
     }
    ],
-   "score": 1.94
+   "score": 1.881
   },
   {
    "id": "e13af7d317",
@@ -7595,7 +7595,7 @@
      "published": "2026-12-16T10:11:18+00:00"
     }
    ],
-   "score": 1.935
+   "score": 1.877
   },
   {
    "id": "2373ae618a",
@@ -7628,7 +7628,7 @@
      "published": "2026-12-22T16:45:34+00:00"
     }
    ],
-   "score": 1.927
+   "score": 1.869
   },
   {
    "id": "22bb18a485",
@@ -7662,7 +7662,7 @@
      "published": "2026-12-22T14:34:10+00:00"
     }
    ],
-   "score": 1.898
+   "score": 1.841
   },
   {
    "id": "479311d68c",
@@ -7701,7 +7701,7 @@
      "published": "2026-12-22T15:33:45+00:00"
     }
    ],
-   "score": 1.884
+   "score": 1.827
   },
   {
    "id": "537005d6b6",
@@ -7753,7 +7753,7 @@
      "published": "2026-12-18T14:01:17+00:00"
     }
    ],
-   "score": 1.882
+   "score": 1.825
   },
   {
    "id": "25cab1295c",
@@ -7818,7 +7818,7 @@
      "published": "2026-12-10T10:50:48+00:00"
     }
    ],
-   "score": 1.854
+   "score": 1.798
   },
   {
    "id": "1d5379fcf1",
@@ -7849,7 +7849,7 @@
      "published": "2026-12-14T16:58:34+00:00"
     }
    ],
-   "score": 1.828
+   "score": 1.773
   },
   {
    "id": "24b89c77df",
@@ -7882,7 +7882,7 @@
      "published": "2026-12-22T08:32:38+00:00"
     }
    ],
-   "score": 1.82
+   "score": 1.766
   },
   {
    "id": "1a977193a5",
@@ -7913,7 +7913,38 @@
      "published": "2026-12-22T07:49:16+00:00"
     }
    ],
-   "score": 1.811
+   "score": 1.757
+  },
+  {
+   "id": "08d28f71ec",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "UNITAR launches Cybersecurity and Digital Risk Resilience online workshop 2027",
+   "summary": "UNITAR launches Cybersecurity and Digital Risk Resilience online workshop 2027 Digital Watch Observatory",
+   "primary": "UNITAR",
+   "acquirer": null,
+   "target": null,
+   "companies": [],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [],
+   "first_seen": "2026-12-22T07:31:49+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Digital Watch Observatory",
+     "title": "UNITAR launches Cybersecurity and Digital Risk Resilience online workshop 2027",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nVnlJZURBdllIc3NUWDREWENVUnNsbWVCV25ZV3loNE41cjZUX2t6ZEN6MXdKYnRxSjJ0QUNwSTh5TDZQdnlPcWk5WktpdlJQMFk1aG9XaUFBLWJ1M1JSVWJ0LXdDeUEwRjJqMHVXZzN4cVlQRFIwTHpCbw?oc=5",
+     "published": "2026-12-22T07:31:49+00:00"
+    }
+   ],
+   "score": 1.753
   },
   {
    "id": "33c24d3fea",
@@ -7944,7 +7975,7 @@
      "published": "2026-12-22T06:12:32+00:00"
     }
    ],
-   "score": 1.791
+   "score": 1.737
   },
   {
    "id": "85c610e886",
@@ -7975,7 +8006,7 @@
      "published": "2026-12-16T18:00:00+00:00"
     }
    ],
-   "score": 1.788
+   "score": 1.734
   },
   {
    "id": "4459177c19",
@@ -8014,7 +8045,7 @@
      "published": "2026-12-15T02:46:53+00:00"
     }
    ],
-   "score": 1.77
+   "score": 1.717
   },
   {
    "id": "5e8e3131a4",
@@ -8051,7 +8082,7 @@
      "published": "2026-12-18T08:00:00+00:00"
     }
    ],
-   "score": 1.769
+   "score": 1.716
   },
   {
    "id": "cc0d73711d",
@@ -8088,7 +8119,7 @@
      "published": "2026-12-17T05:04:19+00:00"
     }
    ],
-   "score": 1.738
+   "score": 1.685
   },
   {
    "id": "40937181b8",
@@ -8127,7 +8158,7 @@
      "published": "2026-12-17T19:22:39+00:00"
     }
    ],
-   "score": 1.734
+   "score": 1.682
   },
   {
    "id": "dda01bf099",
@@ -8165,7 +8196,7 @@
      "published": "2026-12-14T23:09:30+00:00"
     }
    ],
-   "score": 1.726
+   "score": 1.674
   },
   {
    "id": "7483aa1c4d",
@@ -8209,7 +8240,38 @@
      "published": "2026-12-18T16:00:01+00:00"
     }
    ],
-   "score": 1.723
+   "score": 1.671
+  },
+  {
+   "id": "0a7b0c359a",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Peabody launches cybersecurity task force",
+   "summary": "Peabody launches cybersecurity task force Itemlive",
+   "primary": "Peabody",
+   "acquirer": null,
+   "target": null,
+   "companies": [],
+   "tickers": [],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [],
+   "first_seen": "2026-12-21T23:11:24+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "Itemlive",
+     "title": "Peabody launches cybersecurity task force",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXN3JoaUY5SXJhaFc2SnhUMDY2a0MyNGJuT0VpSk9yQnBNa2puX1FPOTNGQnBvRUloYWFNWC1LUG0tWEdmUE50ZllhUUJ0Zm5ZQnpoalFLamg3UHlfUllVQzFoZklJbGZmNWFXdjBVMUlXM0NnSnlFaHppN01kSkE?oc=5",
+     "published": "2026-12-21T23:11:24+00:00"
+    }
+   ],
+   "score": 1.655
   },
   {
    "id": "3c87a19d4e",
@@ -8247,38 +8309,7 @@
      "published": "2026-12-18T14:35:05+00:00"
     }
    ],
-   "score": 1.706
-  },
-  {
-   "id": "0a7b0c359a",
-   "type": "product",
-   "type_label": "Product",
-   "headline": "Peabody launches cybersecurity task force",
-   "summary": "Peabody launches cybersecurity task force Itemlive",
-   "primary": "Peabody",
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": null,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [],
-   "first_seen": "2026-12-21T23:11:24+00:00",
-   "source_count": 1,
-   "sources": [
-    {
-     "source": "Itemlive",
-     "title": "Peabody launches cybersecurity task force",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXN3JoaUY5SXJhaFc2SnhUMDY2a0MyNGJuT0VpSk9yQnBNa2puX1FPOTNGQnBvRUloYWFNWC1LUG0tWEdmUE50ZllhUUJ0Zm5ZQnpoalFLamg3UHlfUllVQzFoZklJbGZmNWFXdjBVMUlXM0NnSnlFaHppN01kSkE?oc=5",
-     "published": "2026-12-21T23:11:24+00:00"
-    }
-   ],
-   "score": 1.706
+   "score": 1.654
   },
   {
    "id": "7a3351c5d5",
@@ -8321,7 +8352,45 @@
      "published": "2026-12-18T18:20:08+00:00"
     }
    ],
-   "score": 1.689
+   "score": 1.638
+  },
+  {
+   "id": "5a1ce8720f",
+   "type": "product",
+   "type_label": "Product",
+   "headline": "Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans",
+   "summary": "Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans CRN",
+   "primary": "Amazon",
+   "acquirer": null,
+   "target": null,
+   "companies": [
+    "Amazon"
+   ],
+   "tickers": [
+    "AMZN"
+   ],
+   "amount_musd": null,
+   "valuation_musd": null,
+   "round": null,
+   "move_pct": null,
+   "growth_pct": null,
+   "guidance": null,
+   "vs_estimates": null,
+   "themes": [
+    "ai",
+    "platform"
+   ],
+   "first_seen": "2026-12-18T13:00:00+00:00",
+   "source_count": 1,
+   "sources": [
+    {
+     "source": "CRN",
+     "title": "Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkFsS1dTb1ZQeFo1MkFYQ05UTjhVTUFMUUQ3MkRFMDByek5vc0hwX1BnMDRDTFNwRURIZlhpWmdWUEJNME9iYUYzWmwxY2xvN1NFVml2SWhsTHc1ZEJ5SnpYOVpNT1NkODBoMXFGZEU1LUd4LVRzRVFlaDFad09MUHI3ajBoNkRfNW1IQ0VyTW9QTGZOMG0yVHZXZ19WS0E3cWg4OTlTTTEzZjg?oc=5",
+     "published": "2026-12-18T13:00:00+00:00"
+    }
+   ],
+   "score": 1.636
   },
   {
    "id": "3394604cdc",
@@ -8366,7 +8435,7 @@
      "published": "2026-12-22T00:40:15+00:00"
     }
    ],
-   "score": 1.679
+   "score": 1.628
   },
   {
    "id": "d4259b4d5d",
@@ -8404,7 +8473,7 @@
      "published": "2026-12-18T11:48:00+00:00"
     }
    ],
-   "score": 1.673
+   "score": 1.623
   },
   {
    "id": "c3df17ef74",
@@ -8439,7 +8508,7 @@
      "published": "2026-12-21T19:39:43+00:00"
     }
    ],
-   "score": 1.665
+   "score": 1.614
   },
   {
    "id": "319b7c764f",
@@ -8473,9 +8542,15 @@
      "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5",
      "published": "2026-12-21T19:30:01+00:00"
+    },
+    {
+     "source": "CNBC",
+     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB?oc=5",
+     "published": "2026-12-21T19:30:01+00:00"
     }
    ],
-   "score": 1.663
+   "score": 1.613
   },
   {
    "id": "a9c3b4c2bd",
@@ -8510,7 +8585,7 @@
      "published": "2026-12-21T19:30:44+00:00"
     }
    ],
-   "score": 1.663
+   "score": 1.613
   },
   {
    "id": "856a3c752e",
@@ -8545,7 +8620,7 @@
      "published": "2026-12-21T13:45:01+00:00"
     }
    ],
-   "score": 1.598
+   "score": 1.55
   },
   {
    "id": "c12d731fe5",
@@ -8578,7 +8653,7 @@
      "published": "2026-12-21T12:11:07+00:00"
     }
    ],
-   "score": 1.58
+   "score": 1.533
   },
   {
    "id": "5cefba8078",
@@ -8629,7 +8704,7 @@
      "published": "2026-12-18T01:52:30+00:00"
     }
    ],
-   "score": 1.573
+   "score": 1.526
   },
   {
    "id": "934e57a643",
@@ -8667,7 +8742,7 @@
      "published": "2026-12-18T02:50:05+00:00"
     }
    ],
-   "score": 1.572
+   "score": 1.525
   },
   {
    "id": "01cbee0c4c",
@@ -8705,7 +8780,7 @@
      "published": "2026-12-18T01:54:34+00:00"
     }
    ],
-   "score": 1.562
+   "score": 1.515
   },
   {
    "id": "d587c29508",
@@ -8743,7 +8818,7 @@
      "published": "2026-12-18T00:27:00+00:00"
     }
    ],
-   "score": 1.546
+   "score": 1.5
   },
   {
    "id": "98172a758e",
@@ -8787,7 +8862,7 @@
      "published": "2026-12-16T20:03:30+00:00"
     }
    ],
-   "score": 1.526
+   "score": 1.48
   },
   {
    "id": "9b8f864e24",
@@ -8824,7 +8899,7 @@
      "published": "2026-12-17T22:33:00+00:00"
     }
    ],
-   "score": 1.526
+   "score": 1.48
   },
   {
    "id": "6c9452a3cc",
@@ -8870,7 +8945,7 @@
      "published": "2026-12-17T02:56:20+00:00"
     }
    ],
-   "score": 1.518
+   "score": 1.472
   },
   {
    "id": "16ed29bbdb",
@@ -8914,7 +8989,7 @@
      "published": "2026-12-16T16:40:10+00:00"
     }
    ],
-   "score": 1.517
+   "score": 1.471
   },
   {
    "id": "8cbddf923a",
@@ -8947,7 +9022,7 @@
      "published": "2026-12-18T16:22:00+00:00"
     }
    ],
-   "score": 1.48
+   "score": 1.436
   },
   {
    "id": "12b30fbfd8",
@@ -8986,7 +9061,7 @@
      "published": "2026-12-14T16:50:00+00:00"
     }
    ],
-   "score": 1.474
+   "score": 1.43
   },
   {
    "id": "47450a0225",
@@ -9029,7 +9104,7 @@
      "published": "2026-12-17T13:32:50+00:00"
     }
    ],
-   "score": 1.474
+   "score": 1.43
   },
   {
    "id": "37d5a23abd",
@@ -9060,7 +9135,7 @@
      "published": "2026-12-15T12:34:17+00:00"
     }
    ],
-   "score": 1.457
+   "score": 1.414
   },
   {
    "id": "b9eba1a59b",
@@ -9093,7 +9168,7 @@
      "published": "2026-12-20T23:12:00+00:00"
     }
    ],
-   "score": 1.444
+   "score": 1.401
   },
   {
    "id": "48ec333eff",
@@ -9130,7 +9205,7 @@
      "published": "2026-12-16T18:55:22+00:00"
     }
    ],
-   "score": 1.44
+   "score": 1.396
   },
   {
    "id": "fcb08024d4",
@@ -9213,7 +9288,7 @@
      "published": "2026-12-11T13:30:00+00:00"
     }
    ],
-   "score": 1.427
+   "score": 1.384
   },
   {
    "id": "fde84b902a",
@@ -9250,7 +9325,7 @@
      "published": "2026-12-17T08:48:30+00:00"
     }
    ],
-   "score": 1.387
+   "score": 1.345
   },
   {
    "id": "82fc128f88",
@@ -9287,7 +9362,7 @@
      "published": "2026-12-15T04:48:01+00:00"
     }
    ],
-   "score": 1.381
+   "score": 1.339
   },
   {
    "id": "362ee943b9",
@@ -9314,8 +9389,7 @@
    "themes": [
     "ai",
     "network",
-    "platform",
-    "secops"
+    "platform"
    ],
    "first_seen": "2026-12-11T08:00:00+00:00",
    "source_count": 8,
@@ -9369,7 +9443,7 @@
      "published": "2026-12-19T04:10:35+00:00"
     }
    ],
-   "score": 1.377
+   "score": 1.336
   },
   {
    "id": "0726e68a49",
@@ -9400,7 +9474,7 @@
      "published": "2026-12-14T08:18:15+00:00"
     }
    ],
-   "score": 1.377
+   "score": 1.336
   },
   {
    "id": "39e86a190c",
@@ -9457,7 +9531,7 @@
      "published": "2026-12-13T11:15:53+00:00"
     }
    ],
-   "score": 1.362
+   "score": 1.321
   },
   {
    "id": "1166b1181b",
@@ -9498,7 +9572,7 @@
      "published": "2026-12-17T06:05:44+00:00"
     }
    ],
-   "score": 1.361
+   "score": 1.32
   },
   {
    "id": "6c617b9c97",
@@ -9537,7 +9611,7 @@
      "published": "2026-12-17T05:55:00+00:00"
     }
    ],
-   "score": 1.36
+   "score": 1.319
   },
   {
    "id": "d9803a3362",
@@ -9570,7 +9644,7 @@
      "published": "2026-12-22T00:38:37+00:00"
     }
    ],
-   "score": 1.292
+   "score": 1.253
   },
   {
    "id": "b197a451a0",
@@ -9601,7 +9675,7 @@
      "published": "2026-12-14T16:12:27+00:00"
     }
    ],
-   "score": 1.29
+   "score": 1.251
   },
   {
    "id": "42ce905e50",
@@ -9638,7 +9712,7 @@
      "published": "2026-12-16T22:01:11+00:00"
     }
    ],
-   "score": 1.287
+   "score": 1.248
   },
   {
    "id": "c9e775ea01",
@@ -9669,7 +9743,7 @@
      "published": "2026-12-21T23:49:00+00:00"
     }
    ],
-   "score": 1.285
+   "score": 1.246
   },
   {
    "id": "5ad8f16007",
@@ -9707,7 +9781,7 @@
      "published": "2026-12-16T19:52:28+00:00"
     }
    ],
-   "score": 1.268
+   "score": 1.23
   },
   {
    "id": "0a37954a8c",
@@ -9745,7 +9819,7 @@
      "published": "2026-12-16T19:02:15+00:00"
     }
    ],
-   "score": 1.261
+   "score": 1.223
   },
   {
    "id": "dfa2ce82ae",
@@ -9778,7 +9852,7 @@
      "published": "2026-12-17T17:10:48+00:00"
     }
    ],
-   "score": 1.26
+   "score": 1.222
   },
   {
    "id": "9c99a8ac6d",
@@ -9812,7 +9886,7 @@
      "published": "2026-12-17T16:53:48+00:00"
     }
    ],
-   "score": 1.258
+   "score": 1.22
   },
   {
    "id": "1815162c55",
@@ -9850,7 +9924,7 @@
      "published": "2026-12-16T18:30:38+00:00"
     }
    ],
-   "score": 1.256
+   "score": 1.218
   },
   {
    "id": "a2ad3469cd",
@@ -9887,7 +9961,7 @@
      "published": "2026-12-16T18:20:23+00:00"
     }
    ],
-   "score": 1.255
+   "score": 1.217
   },
   {
    "id": "a7ae1662c7",
@@ -9925,7 +9999,7 @@
      "published": "2026-12-16T17:48:01+00:00"
     }
    ],
-   "score": 1.25
+   "score": 1.212
   },
   {
    "id": "8e37ea06ec",
@@ -9969,7 +10043,7 @@
      "published": "2026-12-15T12:00:00+00:00"
     }
    ],
-   "score": 1.248
+   "score": 1.211
   },
   {
    "id": "5c71a367f7",
@@ -10007,7 +10081,7 @@
      "published": "2026-12-16T16:46:57+00:00"
     }
    ],
-   "score": 1.241
+   "score": 1.204
   },
   {
    "id": "8b1bfb8bb6",
@@ -10044,7 +10118,7 @@
      "published": "2026-12-16T16:04:42+00:00"
     }
    ],
-   "score": 1.235
+   "score": 1.198
   },
   {
    "id": "95d70ebaaf",
@@ -10082,7 +10156,7 @@
      "published": "2026-12-16T16:00:01+00:00"
     }
    ],
-   "score": 1.234
+   "score": 1.197
   },
   {
    "id": "043208d798",
@@ -10127,7 +10201,7 @@
      "published": "2026-12-16T20:24:00+00:00"
     }
    ],
-   "score": 1.201
+   "score": 1.165
   },
   {
    "id": "b36cb1464d",
@@ -10169,7 +10243,7 @@
      "published": "2026-12-16T11:36:03+00:00"
     }
    ],
-   "score": 1.197
+   "score": 1.161
   },
   {
    "id": "fa95445ff2",
@@ -10244,7 +10318,7 @@
      "published": "2026-12-07T11:34:00+00:00"
     }
    ],
-   "score": 1.195
+   "score": 1.159
   },
   {
    "id": "9db6951f5c",
@@ -10277,7 +10351,7 @@
      "published": "2026-12-14T12:48:00+00:00"
     }
    ],
-   "score": 1.195
+   "score": 1.159
   },
   {
    "id": "e54b275603",
@@ -10362,7 +10436,7 @@
      "published": "2026-12-15T03:49:05+00:00"
     }
    ],
-   "score": 1.195
+   "score": 1.159
   },
   {
    "id": "df290a7b00",
@@ -10393,7 +10467,7 @@
      "published": "2026-12-19T19:31:45+00:00"
     }
    ],
-   "score": 1.192
+   "score": 1.156
   },
   {
    "id": "460d2c2c4f",
@@ -10444,140 +10518,21 @@
      "published": "2026-12-15T18:22:35+00:00"
     }
    ],
-   "score": 1.184
-  },
-  {
-   "id": "a884bfcc1b",
-   "type": "acquisition",
-   "type_label": "M&A",
-   "headline": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
-   "summary": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since CTech",
-   "primary": "ServiceNow",
-   "acquirer": "ServiceNow",
-   "target": "Armis",
-   "companies": [
-    "ServiceNow",
-    "Armis"
-   ],
-   "tickers": [
-    "NOW"
-   ],
-   "amount_musd": 7750.0,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "platform",
-    "ot_iot"
-   ],
-   "first_seen": "2026-12-07T08:00:00+00:00",
-   "source_count": 2,
-   "sources": [
-    {
-     "source": "CTech",
-     "title": "ServiceNow's security business doubled before Armis acquisition, and pipeline has surged since",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWWprS1ktOWtKcXlMLUVZNGFwNXo3a2JRLXUyR2llNGFvQS1TZ05kU2pXYUNMNXlpbUpMMG5VV2Y2SzVGS0QtX2FsSTlrRDRBMTY2V19Fam4xNkh3dTVma0xIb2JLQVE?oc=5",
-     "published": "2026-12-14T08:36:00+00:00"
-    },
-    {
-     "source": "www.crn.com",
-     "title": "No. 8: ServiceNow Completes $7.75B Armis Acquisition | The 10 Biggest Merger And Acquisition Deals In 2026",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMmlXbWxYUTFlOWJvckZOUE1DWHF2VDR4THFnR1YxNGxXd2hRRWpzenRsOTVsUDJ4VWpWSWpsWHBLV0I0WFhSRkFsZXYyWG4xOWdDNkNHNXZoNm9KNHA2TUZjNzdlcjRDOWQtZDF0Z2xicXdMbzV4MUN2XzFQWm9LOFFFNHhKNWlXRUJPUkNWNXc4c1lCaW54anctTUF5eFFESENJ?oc=5",
-     "published": "2026-12-07T08:00:00+00:00"
-    }
-   ],
-   "score": 1.18
-  },
-  {
-   "id": "878aac8158",
-   "type": "market_stat",
-   "type_label": "Market data",
-   "headline": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI",
-   "summary": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI GlobeNewswire",
-   "primary": null,
-   "acquirer": null,
-   "target": null,
-   "companies": [],
-   "tickers": [],
-   "amount_musd": 5100.0,
-   "valuation_musd": null,
-   "round": null,
-   "move_pct": null,
-   "growth_pct": null,
-   "guidance": null,
-   "vs_estimates": null,
-   "themes": [
-    "ai"
-   ],
-   "first_seen": "2026-12-08T08:00:00+00:00",
-   "source_count": 8,
-   "sources": [
-    {
-     "source": "GlobeNewswire",
-     "title": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI",
-     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZmd0UmFmaFV0UnZ4YWx5dDBoWmpxcXVCNU9nZ2tsX3BxNTdjVTV3TklIbUk3U1l3ZHRuMVVnTTVaZEItWGFaN3Q1WG54eTFXR3FhRXNCb0UweC1BcmdWNzFvVE5nMTlxdGQ4N0szM0lITWJZY2N3Q0V0ZnNTWFlVc1pVdjJZZjV3bFdydFpmMFVhSHlfRm13bUFNMF9BR0gwV0s0aDB3eFZWNDRhTXJMcDh6VWloMWhPZmpLOVlBaGpHS3phdkJ0aDhpWnZMNGYwSThvREZiOC1ZSXFtWGdyX2NOclNaUGl5ZWwwYXNvMnA2c25QTUgwRGM3Zkthbmtaa1d3N2RLU19JUmdXRVNiXzh3UnB5RnhT?oc=5",
-     "published": "2026-12-08T12:00:00+00:00"
-    },
-    {
-     "source": "The Manila Times",
-     "title": "Israeli Cybersecurity Startups Raise $5.1 Billion in 2026 as Investors Concentrate on the Next Wave of Security and AI",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNSVB4UGxRM0UzeHZfazY0eElQNEYwRDBaeXl3MWlZZUpqTkVZdzZIUU5mem56Y0VtR20yR0RvTzEzVVdfRVR3M1dpdVlfalNsSU51eW51TzlaX1ZiTE5NUFJ1aUJjZk1yUDlwU0dpczMzWEVZMjE1V2h5VjZIMUZ3SHRreTFwN0ZVS0hrZTJSTHp5VlJPWlpYam5nN3MzTkp1aHBYdjAtNFVOWVRWRy12RkVrMmhRbFd0c3gwRjhiNURybW9Qb01QN3FGUG5EZ1NlT2hCeWZaV2FaNzViMjVQUjV2QTlWU2lwTHhHN09qM3BVaGxQX1ItMVJQUG1HdGd1ZVMtaDVfdXpxcnN0a0NaaGJXMS1rbEMtemfSAZ8CQVVfeXFMTWVsVkVKME1nTFFCYXBFNXd5dFkyVENZVVN3VEdjOXZud2JHUjRoTE56M3ZLNFNvOGdsbEFkM09FeXpydTFCUi01VU5mWlZqdGF3OEhxWm9TN1NLamIwUzJmVTN2c1AwekE3SkpEYVh3OWdvWVFRd1JiT0ZBa0FvUjAyZUMycFJrWi1mOHlmbGhhUjZiejE4MmhWbFZycHRvUThkbTVOM3pJdjN4eTRTb0VJTk1mdnJLUzRlbTR4X2VNdnBfM2U2dm5vazZWd29mUm43WmtWeU9aTF9WVTdJemEzeElaWUswMHZZWGNmMzhCUl95WXhoaEVQZHdPb0VCMUhwcG1LalBtNFpDTVRERnl3eEswYXNsdFY3dkI4djQ?oc=5",
-     "published": "2026-12-08T12:18:46+00:00"
-    },
-    {
-     "source": "CTech",
-     "title": "Israeli cyber startups raise $5.1 billion in 2026 as investors concentrate capital among fewer companies",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pdVZpZk85LS1zZWszYU5VVmdzYmFXTDk3YVhBVzM0YVFnak1hT2dQeTl3WE04eUlaeFFpbHBnZ3QtTTc1WloyVWl5RTg5NmRhSF9ySHpaZU9KTHJaM3FuR3NpV05pazB0?oc=5",
-     "published": "2026-12-08T12:27:00+00:00"
-    },
-    {
-     "source": "Globes - Israel Business News",
-     "title": "Israeli cybersecurity startups raise $5.1b in 2026 - Globes",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzI5SHhleTV4dWtSYXJQa2dRMjRJblNzNV9fS1VpZ0hFTHZ3ejgwUV9mMlotbjJIaXJucVNHVUNITk56RTlYSDNTVlpWZk4zNVNKUjNWVlU3RmExNzhjQjJIMkV0S2FpYm1zR0psMVlKSGZNTUptNWprbF9NdGZxNjFEV1MzM2pQLUZxSXVtU3dXT1l6ak9oUWdn?oc=5",
-     "published": "2026-12-08T16:23:35+00:00"
-    },
-    {
-     "source": "Ynetnews",
-     "title": "Israeli cybersecurity startups raise $5.1 billion in 2026 as AI reshapes industry",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWSTJ1RzFkWE9xcTYyR1NOWjJnVkFZbTRueW1lM2oyNDZsSXEzRERleVplZ3hUcG9iYW9jQkJwd2wwYThzdUZEeGFnRVF4UFZMOFdiQ2o0MW5pZDBlQnJESXVR?oc=5",
-     "published": "2026-12-09T02:45:47+00:00"
-    },
-    {
-     "source": "Israel Defense",
-     "title": "Israeli Cyber Startups Raise $5.1 Billion in 2026",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YN1I5QkNORjJBWmdUUlRpeTRVUzlRTGZ4aHd6ZHpMbHBUOFlyd0VXbFh4UVhhbGdRdlJZbXpzUkF0eWlzRmFTWGdfR0RXdUh4c2FUcWljbVY?oc=5",
-     "published": "2026-12-09T11:34:18+00:00"
-    },
-    {
-     "source": "shattered.io",
-     "title": "Israeli Cybersecurity Startups Raise $5.1B in 96 Rounds",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeHZzSmxyYkRqWFZta1FEUnJIMlZ5MGZjU0RQTVR5SEtUMExqR2MyaG5ZbEk3c3M1d24yUk1NNnhNR0tiVzF2bTh6LXNTamVPSGJ1dFRvS0RhT0hzMWhCc01ESUxuVHZ2dGp6YVBaV3Q0Mm9SX1Y3Rmh6ZHVoZ19mU0twcEc0VGlYa2JaNEVROVpFcGk2cW5yck4zcW1VSkk?oc=5",
-     "published": "2026-12-09T12:25:06+00:00"
-    },
-    {
-     "source": "Jewish News",
-     "title": "Israeli cyber start-ups raise $5.1 billion as AI fuels next wave of innovation",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjduYUtrUDhleXk1YkVja1prZ3pTQzg1TkVVSUxEMkM3VHVUZUJYVW5jNFRwZXVoWGhxRThRZ0JFbTNENm1PNU1wa0FtZUs1SmZmNXh4SmtQYzdlNHFyRm9UcjdGakhLSEJRS2lXRTljbHlYbGhOTEdxVUI4SnlKU3dZSzBkNjh1TERyR0NKUzFXVkV2NmJreXFuMmlpQmNHNjZDS3VXTGlleEXSAbABQVVfeXFMTVd0VXRFdG1FeXhKQnpLVzJ2ZmUtT0ZvTTgxTWZ1YWJ5NTI0a3J4QUY1Y25ZdjlFXzJGMWtLS1NkS3l5U0liM2U1VVNOa0dURVNFVTRwdVNhZXJnbkh0Q1oySUNHeTVxZTRmS09XNkdfbWcyREhHOW5NQkVkUFk4YnNyTlEtUmxIeVc5UF9QU2xLRG1HTHM5SVhab3RvTXV2WlVHQVVvNHpQSlBYS2VlanI?oc=5",
-     "published": "2026-12-09T14:38:00+00:00"
-    }
-   ],
-   "score": 1.157
+   "score": 1.148
   }
  ],
  "quotes": {
   "CRWD": {
-   "date": "2026-12-22",
-   "close": 253.46,
-   "d1": -1.04,
-   "d5": 9.37,
-   "m1": 10.47,
+   "date": "2026-12-21",
+   "close": 256.12,
+   "d1": 0.38,
+   "d5": 12.66,
+   "m1": 5.2,
    "y1": null,
    "hi52": 278.86,
    "lo52": 87.56,
    "spark": [
+    228.58,
     225.76,
     229.06,
     229.87,
@@ -10606,21 +10561,21 @@
     235.13,
     241.1,
     255.14,
-    256.12,
-    253.46
+    256.12
    ],
    "source": "Yahoo"
   },
   "PANW": {
-   "date": "2026-12-22",
-   "close": 492.88,
-   "d1": -0.08,
-   "d5": 12.11,
-   "m1": 43.56,
+   "date": "2026-12-21",
+   "close": 493.26,
+   "d1": 1.19,
+   "d5": 14.68,
+   "m1": 36.36,
    "y1": null,
    "hi52": 493.26,
    "lo52": 141.67,
    "spark": [
+    330.89,
     326.36,
     334.47,
     322.66,
@@ -10649,21 +10604,21 @@
     455.27,
     465.99,
     487.45,
-    493.26,
-    492.88
+    493.26
    ],
    "source": "Yahoo"
   },
   "ZS": {
-   "date": "2026-12-22",
-   "close": 282.74,
-   "d1": -1.21,
-   "d5": 9.39,
-   "m1": 45.13,
+   "date": "2026-12-21",
+   "close": 286.19,
+   "d1": 0.61,
+   "d5": 12.8,
+   "m1": 39.12,
    "y1": null,
    "hi52": 302.75,
    "lo52": 118.05,
    "spark": [
+    199.04,
     194.92,
     193.79,
     193.22,
@@ -10692,21 +10647,21 @@
     262.15,
     268.91,
     284.45,
-    286.19,
-    282.74
+    286.19
    ],
    "source": "Yahoo"
   },
   "FTNT": {
-   "date": "2026-12-22",
-   "close": 196.73,
-   "d1": 0.82,
-   "d5": 14.64,
-   "m1": 57.94,
+   "date": "2026-12-21",
+   "close": 195.13,
+   "d1": 2.8,
+   "d5": 15.89,
+   "m1": 48.43,
    "y1": null,
-   "hi52": 196.73,
+   "hi52": 195.13,
    "lo52": 75.23,
    "spark": [
+    122.47,
     123.57,
     128.1,
     129.54,
@@ -10735,21 +10690,21 @@
     174.13,
     179.48,
     189.82,
-    195.13,
-    196.73
+    195.13
    ],
    "source": "Yahoo"
   },
   "S": {
-   "date": "2026-12-22",
-   "close": 34.02,
-   "d1": -0.09,
-   "d5": 6.88,
-   "m1": 48.49,
+   "date": "2026-12-21",
+   "close": 34.05,
+   "d1": 0.12,
+   "d5": 12.27,
+   "m1": 41.82,
    "y1": null,
    "hi52": 34.05,
    "lo52": 11.94,
    "spark": [
+    23.52,
     23.43,
     23.78,
     22.29,
@@ -10778,21 +10733,21 @@
     31.85,
     32.06,
     34.01,
-    34.05,
-    34.02
+    34.05
    ],
    "source": "Yahoo"
   },
   "OKTA": {
-   "date": "2026-12-22",
-   "close": 225.95,
-   "d1": 0.77,
-   "d5": 9.4,
-   "m1": 18.01,
+   "date": "2026-12-21",
+   "close": 224.23,
+   "d1": 0.16,
+   "d5": 14.21,
+   "m1": 8.4,
    "y1": null,
    "hi52": 232.17,
    "lo52": 62.93,
    "spark": [
+    177.57,
     178.36,
     182.25,
     182.54,
@@ -10821,21 +10776,21 @@
     209.54,
     212.77,
     223.88,
-    224.23,
-    225.95
+    224.23
    ],
    "source": "Yahoo"
   },
   "NET": {
-   "date": "2026-12-22",
-   "close": 388.59,
-   "d1": -2.36,
-   "d5": 13.11,
-   "m1": 41.33,
+   "date": "2026-12-21",
+   "close": 398.0,
+   "d1": 6.18,
+   "d5": 27.75,
+   "m1": 31.06,
    "y1": null,
    "hi52": 398.0,
    "lo52": 160.19,
    "spark": [
+    293.75,
     305.8,
     315.0,
     318.5,
@@ -10864,21 +10819,21 @@
     348.51,
     366.05,
     374.83,
-    398.0,
-    388.59
+    398.0
    ],
    "source": "Yahoo"
   },
   "CHKP": {
-   "date": "2026-12-22",
-   "close": 178.88,
-   "d1": 0.67,
-   "d5": 6.0,
-   "m1": 15.5,
+   "date": "2026-12-21",
+   "close": 177.69,
+   "d1": 0.82,
+   "d5": 5.09,
+   "m1": 14.27,
    "y1": null,
    "hi52": 192.67,
    "lo52": 112.47,
    "spark": [
+    143.96,
     144.57,
     146.58,
     147.49,
@@ -10907,21 +10862,21 @@
     165.2,
     166.93,
     176.25,
-    177.69,
-    178.88
+    177.69
    ],
    "source": "Yahoo"
   },
   "RPD": {
-   "date": "2026-12-22",
-   "close": 20.19,
-   "d1": -2.13,
-   "d5": 8.67,
-   "m1": 41.19,
+   "date": "2026-12-21",
+   "close": 20.63,
+   "d1": 1.43,
+   "d5": 10.79,
+   "m1": 34.57,
    "y1": null,
    "hi52": 20.63,
    "lo52": 5.05,
    "spark": [
+    14.97,
     14.49,
     14.78,
     14.4,
@@ -10950,21 +10905,21 @@
     18.47,
     18.94,
     20.34,
-    20.63,
-    20.19
+    20.63
    ],
    "source": "Yahoo"
   },
   "TENB": {
-   "date": "2026-12-22",
-   "close": 54.62,
-   "d1": -1.83,
-   "d5": 4.26,
-   "m1": 30.08,
+   "date": "2026-12-21",
+   "close": 55.64,
+   "d1": -2.69,
+   "d5": 6.57,
+   "m1": 26.2,
    "y1": null,
    "hi52": 57.54,
    "lo52": 16.04,
    "spark": [
+    43.67,
     41.96,
     42.93,
     41.05,
@@ -10993,21 +10948,21 @@
     52.13,
     53.03,
     57.18,
-    55.64,
-    54.62
+    55.64
    ],
    "source": "Yahoo"
   },
   "QLYS": {
-   "date": "2026-12-22",
-   "close": 232.23,
-   "d1": -0.74,
-   "d5": 0.16,
-   "m1": 24.91,
+   "date": "2026-12-21",
+   "close": 233.96,
+   "d1": -2.71,
+   "d5": 0.65,
+   "m1": 21.58,
    "y1": null,
    "hi52": 251.35,
    "lo52": 76.2,
    "spark": [
+    202.46,
     175.11,
     182.69,
     173.09,
@@ -11036,21 +10991,21 @@
     224.29,
     225.8,
     240.47,
-    233.96,
-    232.23
+    233.96
    ],
    "source": "Yahoo"
   },
   "VRNS": {
-   "date": "2026-12-22",
-   "close": 49.63,
-   "d1": -0.36,
-   "d5": 0.02,
-   "m1": 0.83,
+   "date": "2026-12-21",
+   "close": 49.81,
+   "d1": -0.12,
+   "d5": 0.22,
+   "m1": 1.36,
    "y1": null,
    "hi52": 50.12,
    "lo52": 20.19,
    "spark": [
+    48.96,
     49.1,
     49.03,
     49.07,
@@ -11079,21 +11034,21 @@
     49.71,
     49.78,
     49.87,
-    49.81,
-    49.63
+    49.81
    ],
    "source": "Yahoo"
   },
   "RBRK": {
-   "date": "2026-12-22",
-   "close": 140.37,
-   "d1": 0.7,
-   "d5": 31.46,
-   "m1": 31.52,
+   "date": "2026-12-21",
+   "close": 139.4,
+   "d1": 6.21,
+   "d5": 40.03,
+   "m1": 21.68,
    "y1": null,
-   "hi52": 140.37,
+   "hi52": 139.4,
    "lo52": 43.81,
    "spark": [
+    111.22,
     109.34,
     109.26,
     110.38,
@@ -11122,21 +11077,21 @@
     113.48,
     119.68,
     131.25,
-    139.4,
-    140.37
+    139.4
    ],
    "source": "Yahoo"
   },
   "NTSK": {
-   "date": "2026-12-22",
-   "close": 38.89,
-   "d1": 0.41,
-   "d5": 14.21,
-   "m1": 62.52,
+   "date": "2026-12-21",
+   "close": 38.73,
+   "d1": -1.43,
+   "d5": 18.04,
+   "m1": 56.17,
    "y1": null,
    "hi52": 39.29,
    "lo52": 7.73,
    "spark": [
+    22.49,
     21.44,
     22.37,
     22.3,
@@ -11165,21 +11120,21 @@
     35.68,
     36.04,
     39.29,
-    38.73,
-    38.89
+    38.73
    ],
    "source": "Yahoo"
   },
   "SAIL": {
-   "date": "2026-12-22",
-   "close": 27.64,
-   "d1": -3.79,
-   "d5": 14.12,
-   "m1": 29.64,
+   "date": "2026-12-21",
+   "close": 28.73,
+   "d1": 4.89,
+   "d5": 18.08,
+   "m1": 30.35,
    "y1": null,
    "hi52": 28.73,
    "lo52": 10.49,
    "spark": [
+    20.36,
     19.96,
     20.79,
     20.58,
@@ -11208,21 +11163,21 @@
     23.87,
     25.68,
     27.39,
-    28.73,
-    27.64
+    28.73
    ],
    "source": "Yahoo"
   },
   "AKAM": {
-   "date": "2026-12-22",
-   "close": 118.58,
-   "d1": -0.64,
-   "d5": 8.86,
-   "m1": 39.33,
+   "date": "2026-12-21",
+   "close": 119.34,
+   "d1": 0.14,
+   "d5": 9.77,
+   "m1": 30.13,
    "y1": null,
    "hi52": 161.14,
    "lo52": 77.84,
    "spark": [
+    80.29,
     83.71,
     86.68,
     86.56,
@@ -11251,21 +11206,21 @@
     110.35,
     112.42,
     119.17,
-    119.34,
-    118.58
+    119.34
    ],
    "source": "Yahoo"
   },
   "FFIV": {
-   "date": "2026-12-22",
-   "close": 444.89,
-   "d1": -1.91,
-   "d5": 8.33,
-   "m1": 46.35,
+   "date": "2026-12-21",
+   "close": 453.54,
+   "d1": -0.08,
+   "d5": 15.05,
+   "m1": 42.58,
    "y1": null,
    "hi52": 479.83,
    "lo52": 255.26,
    "spark": [
+    317.75,
     317.31,
     320.01,
     317.64,
@@ -11294,21 +11249,21 @@
     436.95,
     441.85,
     453.9,
-    453.54,
-    444.89
+    453.54
    ],
    "source": "Yahoo"
   },
   "CSCO": {
-   "date": "2026-12-22",
-   "close": 130.62,
-   "d1": -0.67,
-   "d5": 10.28,
-   "m1": 44.11,
+   "date": "2026-12-21",
+   "close": 131.5,
+   "d1": 0.4,
+   "d5": 10.49,
+   "m1": 38.86,
    "y1": null,
    "hi52": 131.5,
    "lo52": 73.35,
    "spark": [
+    98.65,
     98.15,
     100.76,
     102.01,
@@ -11337,21 +11292,21 @@
     120.15,
     125.22,
     130.97,
-    131.5,
-    130.62
+    131.5
    ],
    "source": "Yahoo"
   },
   "MSFT": {
-   "date": "2026-12-22",
-   "close": 458.91,
-   "d1": 0.03,
-   "d5": 8.67,
-   "m1": -5.29,
+   "date": "2026-12-21",
+   "close": 458.76,
+   "d1": 1.46,
+   "d5": 7.14,
+   "m1": -7.93,
    "y1": null,
    "hi52": 555.8,
    "lo52": 352.83,
    "spark": [
+    545.18,
     533.16,
     521.13,
     523.0,
@@ -11380,21 +11335,21 @@
     422.29,
     439.2,
     452.15,
-    458.76,
-    458.91
+    458.76
    ],
    "source": "Yahoo"
   },
   "GOOGL": {
-   "date": "2026-12-22",
-   "close": 289.92,
-   "d1": -0.08,
-   "d5": 10.42,
-   "m1": 9.28,
+   "date": "2026-12-21",
+   "close": 290.16,
+   "d1": 2.72,
+   "d5": 8.84,
+   "m1": 6.42,
    "y1": null,
    "hi52": 402.62,
    "lo52": 262.57,
    "spark": [
+    288.15,
     287.38,
     293.45,
     298.7,
@@ -11423,21 +11378,21 @@
     266.0,
     279.92,
     282.49,
-    290.16,
-    289.92
+    290.16
    ],
    "source": "Yahoo"
   },
   "AMZN": {
-   "date": "2026-12-22",
-   "close": 272.83,
-   "d1": 1.19,
-   "d5": 8.75,
-   "m1": 10.54,
+   "date": "2026-12-21",
+   "close": 269.62,
+   "d1": 1.98,
+   "d5": 6.45,
+   "m1": 4.76,
    "y1": null,
    "hi52": 284.02,
    "lo52": 198.79,
    "spark": [
+    266.93,
     270.87,
     266.17,
     267.44,
@@ -11466,21 +11421,21 @@
     250.29,
     259.43,
     264.38,
-    269.62,
-    272.83
+    269.62
    ],
    "source": "Yahoo"
   },
   "NOW": {
-   "date": "2026-12-22",
-   "close": 78.9,
-   "d1": 0.39,
-   "d5": 2.11,
-   "m1": -9.94,
+   "date": "2026-12-21",
+   "close": 78.59,
+   "d1": -1.13,
+   "d5": 0.77,
+   "m1": -11.57,
    "y1": null,
    "hi52": 158.96,
    "lo52": 75.55,
    "spark": [
+    102.76,
     99.61,
     102.76,
     100.66,
@@ -11509,21 +11464,21 @@
     75.91,
     79.14,
     79.49,
-    78.59,
-    78.9
+    78.59
    ],
    "source": "Yahoo"
   },
   "DDOG": {
-   "date": "2026-12-22",
-   "close": 196.45,
-   "d1": -3.77,
-   "d5": 5.04,
-   "m1": 24.83,
+   "date": "2026-12-21",
+   "close": 204.14,
+   "d1": 0.5,
+   "d5": 15.99,
+   "m1": 22.64,
    "y1": null,
    "hi52": 293.26,
    "lo52": 102.61,
    "spark": [
+    179.62,
     178.4,
     184.38,
     184.46,
@@ -11552,21 +11507,21 @@
     186.3,
     201.23,
     203.12,
-    204.14,
-    196.45
+    204.14
    ],
    "source": "Yahoo"
   },
   "GEN": {
-   "date": "2026-12-22",
-   "close": 32.49,
-   "d1": 0.71,
-   "d5": 6.04,
-   "m1": 11.31,
+   "date": "2026-12-21",
+   "close": 32.26,
+   "d1": 0.81,
+   "d5": 4.06,
+   "m1": 7.0,
    "y1": null,
    "hi52": 32.81,
    "lo52": 17.89,
    "spark": [
+    29.8,
     30.01,
     30.64,
     29.69,
@@ -11595,21 +11550,21 @@
     30.37,
     30.85,
     32.0,
-    32.26,
-    32.49
+    32.26
    ],
    "source": "Yahoo"
   },
   "RDWR": {
-   "date": "2026-12-22",
-   "close": 46.79,
-   "d1": -1.29,
-   "d5": 9.32,
-   "m1": 45.22,
+   "date": "2026-12-21",
+   "close": 47.4,
+   "d1": -0.21,
+   "d5": 17.3,
+   "m1": 40.49,
    "y1": null,
    "hi52": 47.5,
    "lo52": 22.35,
    "spark": [
+    32.06,
     32.16,
     32.37,
     31.82,
@@ -11638,21 +11593,21 @@
     44.62,
     44.8,
     47.5,
-    47.4,
-    46.79
+    47.4
    ],
    "source": "Yahoo"
   },
   "OSPN": {
-   "date": "2026-12-22",
-   "close": 26.66,
-   "d1": -0.97,
-   "d5": 9.85,
-   "m1": 21.62,
+   "date": "2026-12-21",
+   "close": 26.92,
+   "d1": 0.07,
+   "d5": 11.38,
+   "m1": 19.27,
    "y1": null,
    "hi52": 26.92,
    "lo52": 10.15,
    "spark": [
+    22.59,
     21.92,
     22.18,
     22.43,
@@ -11681,21 +11636,21 @@
     24.72,
     24.81,
     26.9,
-    26.92,
-    26.66
+    26.92
    ],
    "source": "Yahoo"
   },
   "ESTC": {
-   "date": "2026-12-22",
-   "close": 78.82,
-   "d1": -2.33,
-   "d5": 2.27,
-   "m1": 5.39,
+   "date": "2026-12-21",
+   "close": 80.7,
+   "d1": 1.59,
+   "d5": 5.57,
+   "m1": 5.73,
    "y1": null,
    "hi52": 106.58,
    "lo52": 43.3,
    "spark": [
+    90.26,
     87.25,
     87.31,
     89.06,
@@ -11724,21 +11679,21 @@
     79.61,
     76.61,
     79.44,
-    80.7,
-    78.82
+    80.7
    ],
    "source": "Yahoo"
   },
   "AVGO": {
-   "date": "2026-12-22",
-   "close": 388.94,
-   "d1": -2.71,
-   "d5": 11.14,
-   "m1": 27.77,
+   "date": "2026-12-21",
+   "close": 399.79,
+   "d1": 2.24,
+   "d5": 14.84,
+   "m1": 15.33,
    "y1": null,
    "hi52": 481.57,
    "lo52": 291.53,
    "spark": [
+    319.48,
     331.98,
     345.22,
     364.36,
@@ -11767,21 +11722,21 @@
     360.68,
     389.05,
     391.05,
-    399.79,
-    388.94
+    399.79
    ],
    "source": "Yahoo"
   },
   "IBM": {
-   "date": "2026-12-22",
-   "close": 280.76,
-   "d1": -0.24,
-   "d5": 5.69,
-   "m1": 25.09,
+   "date": "2026-12-21",
+   "close": 281.44,
+   "d1": 1.76,
+   "d5": 3.95,
+   "m1": 25.71,
    "y1": null,
    "hi52": 329.23,
    "lo52": 205.77,
    "spark": [
+    246.11,
     244.53,
     248.22,
     244.67,
@@ -11810,21 +11765,21 @@
     267.77,
     270.82,
     276.58,
-    281.44,
-    280.76
+    281.44
    ],
    "source": "Yahoo"
   },
   "HACK": {
-   "date": "2026-12-22",
-   "close": 149.91,
-   "d1": -0.56,
-   "d5": 9.54,
-   "m1": 30.02,
+   "date": "2026-12-21",
+   "close": 150.75,
+   "d1": 0.98,
+   "d5": 12.31,
+   "m1": 24.34,
    "y1": null,
    "hi52": 150.75,
    "lo52": 70.69,
    "spark": [
+    115.87,
     115.29,
     117.51,
     116.99,
@@ -11853,21 +11808,21 @@
     139.01,
     142.35,
     149.29,
-    150.75,
-    149.91
+    150.75
    ],
    "source": "Yahoo"
   },
   "CIBR": {
-   "date": "2026-12-22",
-   "close": 116.94,
-   "d1": -0.9,
-   "d5": 9.53,
-   "m1": 27.9,
+   "date": "2026-12-21",
+   "close": 118.0,
+   "d1": 1.41,
+   "d5": 12.37,
+   "m1": 22.46,
    "y1": null,
    "hi52": 118.0,
    "lo52": 60.74,
    "spark": [
+    94.68,
     94.63,
     96.25,
     96.46,
@@ -11896,21 +11851,21 @@
     108.51,
     111.6,
     116.36,
-    118.0,
-    116.94
+    118.0
    ],
    "source": "Yahoo"
   },
   "BUG": {
-   "date": "2026-12-22",
-   "close": 60.09,
-   "d1": -0.61,
-   "d5": 10.28,
-   "m1": 33.44,
+   "date": "2026-12-21",
+   "close": 60.46,
+   "d1": 1.15,
+   "d5": 13.88,
+   "m1": 27.47,
    "y1": null,
    "hi52": 60.46,
    "lo52": 23.3,
    "spark": [
+    45.56,
     44.88,
     45.71,
     45.15,
@@ -11939,21 +11894,21 @@
     55.21,
     56.64,
     59.77,
-    60.46,
-    60.09
+    60.46
    ],
    "source": "Yahoo"
   },
   "QQQ": {
-   "date": "2026-12-22",
-   "close": 669.19,
-   "d1": -1.3,
-   "d5": 6.81,
-   "m1": 9.98,
+   "date": "2026-12-21",
+   "close": 677.99,
+   "d1": 0.01,
+   "d5": 7.31,
+   "m1": 5.11,
    "y1": null,
    "hi52": 759.66,
    "lo52": 558.28,
    "spark": [
+    679.35,
     674.76,
     690.38,
     688.17,
@@ -11982,8 +11937,7 @@
     638.94,
     667.39,
     677.9,
-    677.99,
-    669.19
+    677.99
    ],
    "source": "Yahoo"
   }
@@ -12022,42 +11976,42 @@
   "tape": {
    "basket": {
     "tickers": 22,
-    "d1": -0.93,
-    "d5": 9.25,
-    "m1": 31.6,
+    "d1": 0.94,
+    "d5": 13.13,
+    "m1": 26.56,
     "y1": null
    },
    "benchmarks": [
     {
      "ticker": "HACK",
-     "close": 149.91,
-     "d1": -0.56,
-     "d5": 9.54,
-     "m1": 30.02,
+     "close": 150.75,
+     "d1": 0.98,
+     "d5": 12.31,
+     "m1": 24.34,
      "y1": null
     },
     {
      "ticker": "CIBR",
-     "close": 116.94,
-     "d1": -0.9,
-     "d5": 9.53,
-     "m1": 27.9,
+     "close": 118.0,
+     "d1": 1.41,
+     "d5": 12.37,
+     "m1": 22.46,
      "y1": null
     },
     {
      "ticker": "BUG",
-     "close": 60.09,
-     "d1": -0.61,
-     "d5": 10.28,
-     "m1": 33.44,
+     "close": 60.46,
+     "d1": 1.15,
+     "d5": 13.88,
+     "m1": 27.47,
      "y1": null
     },
     {
      "ticker": "QQQ",
-     "close": 669.19,
-     "d1": -1.3,
-     "d5": 6.81,
-     "m1": 9.98,
+     "close": 677.99,
+     "d1": 0.01,
+     "d5": 7.31,
+     "m1": 5.11,
      "y1": null
     }
    ],
@@ -12066,14 +12020,15 @@
      "ticker": "RBRK",
      "name": "Rubrik",
      "segment": "data",
-     "close": 140.37,
-     "d1": 0.7,
-     "d5": 31.46,
-     "m1": 31.52,
+     "close": 139.4,
+     "d1": 6.21,
+     "d5": 40.03,
+     "m1": 21.68,
      "y1": null,
-     "hi52": 140.37,
+     "hi52": 139.4,
      "lo52": 43.81,
      "spark": [
+      111.22,
       109.34,
       109.26,
       110.38,
@@ -12102,8 +12057,7 @@
       113.48,
       119.68,
       131.25,
-      139.4,
-      140.37
+      139.4
      ],
      "catalyst": {
       "headline": "Rubrik, IBD Stock Of The Day, Rides Cybersecurity Rally As Platform Strategy Evolves",
@@ -12113,167 +12067,18 @@
      }
     },
     {
-     "ticker": "FTNT",
-     "name": "Fortinet",
-     "segment": "network",
-     "close": 196.73,
-     "d1": 0.82,
-     "d5": 14.64,
-     "m1": 57.94,
-     "y1": null,
-     "hi52": 196.73,
-     "lo52": 75.23,
-     "spark": [
-      123.57,
-      128.1,
-      129.54,
-      127.22,
-      123.27,
-      124.5,
-      131.81,
-      131.46,
-      124.56,
-      131.1,
-      132.5,
-      134.96,
-      139.48,
-      144.42,
-      145.5,
-      147.84,
-      164.58,
-      178.25,
-      168.39,
-      184.56,
-      175.81,
-      171.39,
-      173.11,
-      168.37,
-      171.6,
-      174.13,
-      179.48,
-      189.82,
-      195.13,
-      196.73
-     ],
-     "catalyst": {
-      "headline": "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
-      "type": "Funding",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUM0M0w3dklDeU01a3FBVlRLNWFjcHpSMFU0Wjl3bF9udjJmQTFjSEtubXUzbmYxTUFEczlSbk9wa0VZMjd2X1dTLUh2MF9mOHZDazN4OU8tRXVHTTZ1bEhEVHVKN2lTTkZaYk5NWGFmX0kwbWpoOTdpUUdZZzRTcHJ0T3FIQmtmZ3RDZDg4bE8wNnJfM3BvdGVPUFk5bGdZZndRRmdnNlpMODBYTXJ5QVVTaTUxbC0wazBCSEgxYUo4R2w0RDFCYU9vSQ?oc=5",
-      "date": "2026-12-18T12:27:00+00:00"
-     }
-    },
-    {
-     "ticker": "NTSK",
-     "name": "Netskope",
-     "segment": "network",
-     "close": 38.89,
-     "d1": 0.41,
-     "d5": 14.21,
-     "m1": 62.52,
-     "y1": null,
-     "hi52": 39.29,
-     "lo52": 7.73,
-     "spark": [
-      21.44,
-      22.37,
-      22.3,
-      21.75,
-      21.86,
-      20.85,
-      23.5,
-      24.8,
-      23.93,
-      25.82,
-      25.53,
-      26.44,
-      28.5,
-      28.64,
-      27.69,
-      28.32,
-      37.03,
-      36.91,
-      34.96,
-      37.21,
-      34.33,
-      34.44,
-      33.51,
-      32.81,
-      34.05,
-      35.68,
-      36.04,
-      39.29,
-      38.73,
-      38.89
-     ],
-     "catalyst": {
-      "headline": "Netskope Stock Jumps 9% as Wells Fargo Raises Target, Adding to a Powerful Post-Earnings Rally This Month",
-      "type": "Earnings",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFhyS0t4aHh4QkwyOWl4S3ppZnVvRFM0ZUY2MmUwZXBWOU8za0N6aXFmNTZzNW5NUUxPOHliMVpVeU1iLTNpdHJXbWFhNXJxMnQ2UmtfXzZnNm1xZWw3Q3h5cWJsOXlyVC1KcVVHLWh0Uzd5M3pYc1pGYUNBTGQ2bTJBc1R6YmM?oc=5",
-      "date": "2026-12-18T17:11:39+00:00"
-     }
-    },
-    {
-     "ticker": "SAIL",
-     "name": "SailPoint",
-     "segment": "identity",
-     "close": 27.64,
-     "d1": -3.79,
-     "d5": 14.12,
-     "m1": 29.64,
-     "y1": null,
-     "hi52": 28.73,
-     "lo52": 10.49,
-     "spark": [
-      19.96,
-      20.79,
-      20.58,
-      20.79,
-      21.07,
-      20.18,
-      22.25,
-      22.04,
-      21.32,
-      22.01,
-      21.98,
-      22.87,
-      23.52,
-      23.91,
-      23.42,
-      23.34,
-      27.46,
-      26.27,
-      23.57,
-      26.19,
-      23.94,
-      23.38,
-      24.61,
-      24.33,
-      24.22,
-      23.87,
-      25.68,
-      27.39,
-      28.73,
-      27.64
-     ],
-     "catalyst": {
-      "headline": "SailPoint launches unified identity security for AI agents",
-      "type": "Product",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZGM4RkhLdDdPWlBBcDlHLUhXWFlqMGpVZDlfcnEtRXpXcUJjajVjR3dxTDA4TFlrRWM5VzNfMGxPY0RlNF80aWlYNklBYVFoVlB2T1JWUW1XRDk0TDdjUW91RTZNOW9oN1k5OWhjTU9TYVZhZUtuWVE2NTV0SE80MnQ2MXdaOWRaUXFTRWlBTUhSTW5HWTFDSDYyS2hZUmFZMUFKclNWa2RGX0ZJcEhpTkxlaThlUjg?oc=5",
-      "date": "2026-12-18T02:50:05+00:00"
-     }
-    },
-    {
      "ticker": "NET",
      "name": "Cloudflare",
      "segment": "network",
-     "close": 388.59,
-     "d1": -2.36,
-     "d5": 13.11,
-     "m1": 41.33,
+     "close": 398.0,
+     "d1": 6.18,
+     "d5": 27.75,
+     "m1": 31.06,
      "y1": null,
      "hi52": 398.0,
      "lo52": 160.19,
      "spark": [
+      293.75,
       305.8,
       315.0,
       318.5,
@@ -12302,8 +12107,7 @@
       348.51,
       366.05,
       374.83,
-      398.0,
-      388.59
+      398.0
      ],
      "catalyst": {
       "headline": "Weekly Recap: Cloudflare signs $8.6 billion AI deal and raises revenue guidance",
@@ -12311,403 +12115,20 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZE4xN3ZWS2tSQVMxMWc5Y0c3b0MxLXZlYW9RbzhQbVZpRW0zdmJzcnc5RG5CS1Y2bHRJdWliV1h4RWt4RnFmcFpScVdzSGFsMENBdHBFVlZUTV9IMmdFbDcxTlUyR05kcnN6TkFQckN5RnI1dnR6TnFFS1NyVnZEc1Vzc0ZnWDdlZjg1NG51QkVIeC1LQTVnWjN4Mmg1UnBaZk5OTU9VUmtqbzF2dkRVSTFFd0t5S09YSWZnT0RkWEhURFpUbVJ1TXR4ZGZ3YTlRWFhzalVR?oc=5",
       "date": "2026-12-21T11:00:00+00:00"
      }
-    }
-   ],
-   "down": [
-    {
-     "ticker": "VRNS",
-     "name": "Varonis",
-     "segment": "data",
-     "close": 49.63,
-     "d1": -0.36,
-     "d5": 0.02,
-     "m1": 0.83,
-     "y1": null,
-     "hi52": 50.12,
-     "lo52": 20.19,
-     "spark": [
-      49.1,
-      49.03,
-      49.07,
-      48.94,
-      49.09,
-      49.02,
-      49.23,
-      49.14,
-      49.22,
-      49.41,
-      49.24,
-      49.42,
-      49.6,
-      49.54,
-      49.66,
-      49.19,
-      50.02,
-      49.78,
-      49.78,
-      49.87,
-      50.0,
-      49.66,
-      49.57,
-      49.7,
-      49.62,
-      49.71,
-      49.78,
-      49.87,
-      49.81,
-      49.63
-     ],
-     "catalyst": null
-    },
-    {
-     "ticker": "QLYS",
-     "name": "Qualys",
-     "segment": "exposure",
-     "close": 232.23,
-     "d1": -0.74,
-     "d5": 0.16,
-     "m1": 24.91,
-     "y1": null,
-     "hi52": 251.35,
-     "lo52": 76.2,
-     "spark": [
-      175.11,
-      182.69,
-      173.09,
-      172.94,
-      182.01,
-      174.67,
-      197.24,
-      192.43,
-      185.92,
-      197.69,
-      192.16,
-      196.38,
-      206.33,
-      210.51,
-      207.39,
-      211.24,
-      243.7,
-      243.81,
-      232.26,
-      251.35,
-      242.1,
-      228.33,
-      232.44,
-      232.44,
-      231.86,
-      224.29,
-      225.8,
-      240.47,
-      233.96,
-      232.23
-     ],
-     "catalyst": null
-    },
-    {
-     "ticker": "ESTC",
-     "name": "Elastic",
-     "segment": "secops",
-     "close": 78.82,
-     "d1": -2.33,
-     "d5": 2.27,
-     "m1": 5.39,
-     "y1": null,
-     "hi52": 106.58,
-     "lo52": 43.3,
-     "spark": [
-      87.25,
-      87.31,
-      89.06,
-      88.15,
-      85.79,
-      80.39,
-      83.01,
-      76.33,
-      74.79,
-      81.45,
-      82.03,
-      82.94,
-      84.28,
-      84.97,
-      83.23,
-      80.47,
-      80.94,
-      80.06,
-      79.6,
-      84.84,
-      83.66,
-      78.86,
-      77.0,
-      76.44,
-      77.07,
-      79.61,
-      76.61,
-      79.44,
-      80.7,
-      78.82
-     ],
-     "catalyst": null
-    },
-    {
-     "ticker": "TENB",
-     "name": "Tenable",
-     "segment": "exposure",
-     "close": 54.62,
-     "d1": -1.83,
-     "d5": 4.26,
-     "m1": 30.08,
-     "y1": null,
-     "hi52": 57.54,
-     "lo52": 16.04,
-     "spark": [
-      41.96,
-      42.93,
-      41.05,
-      40.76,
-      41.03,
-      38.6,
-      44.68,
-      44.09,
-      41.99,
-      45.81,
-      45.23,
-      45.7,
-      47.21,
-      48.89,
-      48.54,
-      49.89,
-      55.97,
-      56.11,
-      54.2,
-      57.54,
-      55.29,
-      53.33,
-      52.83,
-      52.21,
-      52.39,
-      52.13,
-      53.03,
-      57.18,
-      55.64,
-      54.62
-     ],
-     "catalyst": {
-      "headline": "TENB Shares Jump 9% on Tenable One AI Model Choice",
-      "type": "Stock move",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGlkRGpaaUFseXdkUHUydDVPYnNBbnQ5MzZZcWczMUdFTkFPU3otMUdHS3VwT2Y0d0RiM1h4XzNqTENiOHJiYmpmS1Y5VFlia19yWldnSFdRdi1pZ3NuaXNOTUljT2hrdUtlV29tTnFkaGZRMDdpWXJlQWVRSlBtUEt3QXVneElhSGpJazk0UDJ3QQ?oc=5",
-      "date": "2026-12-18T16:08:50+00:00"
-     }
-    },
-    {
-     "ticker": "DDOG",
-     "name": "Datadog",
-     "segment": "cloud",
-     "close": 196.45,
-     "d1": -3.77,
-     "d5": 5.04,
-     "m1": 24.83,
-     "y1": null,
-     "hi52": 293.26,
-     "lo52": 102.61,
-     "spark": [
-      178.4,
-      184.38,
-      184.46,
-      184.16,
-      172.86,
-      165.18,
-      167.11,
-      166.46,
-      157.37,
-      169.02,
-      165.38,
-      158.25,
-      165.75,
-      170.86,
-      184.87,
-      188.0,
-      190.53,
-      186.54,
-      174.64,
-      188.88,
-      184.83,
-      174.41,
-      165.35,
-      176.0,
-      187.03,
-      186.3,
-      201.23,
-      203.12,
-      204.14,
-      196.45
-     ],
-     "catalyst": null
-    }
-   ],
-   "all": [
-    {
-     "ticker": "RBRK",
-     "name": "Rubrik",
-     "segment": "data",
-     "close": 140.37,
-     "d1": 0.7,
-     "d5": 31.46,
-     "m1": 31.52,
-     "y1": null,
-     "hi52": 140.37,
-     "lo52": 43.81,
-     "spark": [
-      109.34,
-      109.26,
-      110.38,
-      109.88,
-      106.03,
-      100.68,
-      110.0,
-      114.56,
-      106.73,
-      113.67,
-      110.63,
-      107.97,
-      112.89,
-      116.73,
-      100.85,
-      102.01,
-      118.74,
-      122.65,
-      110.47,
-      119.79,
-      109.57,
-      105.17,
-      104.25,
-      99.55,
-      106.78,
-      113.48,
-      119.68,
-      131.25,
-      139.4,
-      140.37
-     ],
-     "catalyst": {
-      "headline": "Rubrik, IBD Stock Of The Day, Rides Cybersecurity Rally As Platform Strategy Evolves",
-      "type": "Stock move",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlUtZExaN0hXS295LXVjVXFJa2tTTXN6TjMyUmlER2otVUNNdGU0dTFwMU5mVndWZGQyZWJkOThPQmpxSlJUTmtaWllXNGpkd3p1d0d4UkR6SnRnS040OUVZMzhxMWNXQkl2UlZuZWlHMDBuT0ZORl9CSVVvbWdUUXJ2WERUaEJEaDVOZjFOLUdRNFJyUGJOb0NWZ2JIS21RNUxyNEdHSUhURWMxMUJOSzF0Y2JpcV9LWFhPM0F3?oc=5",
-      "date": "2026-12-21T21:31:00+00:00"
-     }
-    },
-    {
-     "ticker": "FTNT",
-     "name": "Fortinet",
-     "segment": "network",
-     "close": 196.73,
-     "d1": 0.82,
-     "d5": 14.64,
-     "m1": 57.94,
-     "y1": null,
-     "hi52": 196.73,
-     "lo52": 75.23,
-     "spark": [
-      123.57,
-      128.1,
-      129.54,
-      127.22,
-      123.27,
-      124.5,
-      131.81,
-      131.46,
-      124.56,
-      131.1,
-      132.5,
-      134.96,
-      139.48,
-      144.42,
-      145.5,
-      147.84,
-      164.58,
-      178.25,
-      168.39,
-      184.56,
-      175.81,
-      171.39,
-      173.11,
-      168.37,
-      171.6,
-      174.13,
-      179.48,
-      189.82,
-      195.13,
-      196.73
-     ],
-     "catalyst": {
-      "headline": "Okta vs. Fortinet: One AI Gatekeeper Surged 142% While the Other Faces a Valuation Ceiling",
-      "type": "Funding",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLUM0M0w3dklDeU01a3FBVlRLNWFjcHpSMFU0Wjl3bF9udjJmQTFjSEtubXUzbmYxTUFEczlSbk9wa0VZMjd2X1dTLUh2MF9mOHZDazN4OU8tRXVHTTZ1bEhEVHVKN2lTTkZaYk5NWGFmX0kwbWpoOTdpUUdZZzRTcHJ0T3FIQmtmZ3RDZDg4bE8wNnJfM3BvdGVPUFk5bGdZZndRRmdnNlpMODBYTXJ5QVVTaTUxbC0wazBCSEgxYUo4R2w0RDFCYU9vSQ?oc=5",
-      "date": "2026-12-18T12:27:00+00:00"
-     }
-    },
-    {
-     "ticker": "NTSK",
-     "name": "Netskope",
-     "segment": "network",
-     "close": 38.89,
-     "d1": 0.41,
-     "d5": 14.21,
-     "m1": 62.52,
-     "y1": null,
-     "hi52": 39.29,
-     "lo52": 7.73,
-     "spark": [
-      21.44,
-      22.37,
-      22.3,
-      21.75,
-      21.86,
-      20.85,
-      23.5,
-      24.8,
-      23.93,
-      25.82,
-      25.53,
-      26.44,
-      28.5,
-      28.64,
-      27.69,
-      28.32,
-      37.03,
-      36.91,
-      34.96,
-      37.21,
-      34.33,
-      34.44,
-      33.51,
-      32.81,
-      34.05,
-      35.68,
-      36.04,
-      39.29,
-      38.73,
-      38.89
-     ],
-     "catalyst": {
-      "headline": "Netskope Stock Jumps 9% as Wells Fargo Raises Target, Adding to a Powerful Post-Earnings Rally This Month",
-      "type": "Earnings",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFhyS0t4aHh4QkwyOWl4S3ppZnVvRFM0ZUY2MmUwZXBWOU8za0N6aXFmNTZzNW5NUUxPOHliMVpVeU1iLTNpdHJXbWFhNXJxMnQ2UmtfXzZnNm1xZWw3Q3h5cWJsOXlyVC1KcVVHLWh0Uzd5M3pYc1pGYUNBTGQ2bTJBc1R6YmM?oc=5",
-      "date": "2026-12-18T17:11:39+00:00"
-     }
     },
     {
      "ticker": "SAIL",
      "name": "SailPoint",
      "segment": "identity",
-     "close": 27.64,
-     "d1": -3.79,
-     "d5": 14.12,
-     "m1": 29.64,
+     "close": 28.73,
+     "d1": 4.89,
+     "d5": 18.08,
+     "m1": 30.35,
      "y1": null,
      "hi52": 28.73,
      "lo52": 10.49,
      "spark": [
+      20.36,
       19.96,
       20.79,
       20.58,
@@ -12736,8 +12157,7 @@
       23.87,
       25.68,
       27.39,
-      28.73,
-      27.64
+      28.73
      ],
      "catalyst": {
       "headline": "SailPoint launches unified identity security for AI agents",
@@ -12747,287 +12167,68 @@
      }
     },
     {
-     "ticker": "NET",
-     "name": "Cloudflare",
+     "ticker": "NTSK",
+     "name": "Netskope",
      "segment": "network",
-     "close": 388.59,
-     "d1": -2.36,
-     "d5": 13.11,
-     "m1": 41.33,
+     "close": 38.73,
+     "d1": -1.43,
+     "d5": 18.04,
+     "m1": 56.17,
      "y1": null,
-     "hi52": 398.0,
-     "lo52": 160.19,
+     "hi52": 39.29,
+     "lo52": 7.73,
      "spark": [
-      305.8,
-      315.0,
-      318.5,
-      305.81,
-      293.59,
-      284.8,
-      300.91,
-      303.68,
-      274.96,
-      291.13,
-      287.29,
-      283.3,
-      296.79,
-      331.75,
-      332.5,
-      329.98,
-      373.65,
-      384.01,
-      362.3,
-      376.0,
-      349.6,
-      330.87,
-      309.43,
-      311.54,
-      343.54,
-      348.51,
-      366.05,
-      374.83,
-      398.0,
-      388.59
+      22.49,
+      21.44,
+      22.37,
+      22.3,
+      21.75,
+      21.86,
+      20.85,
+      23.5,
+      24.8,
+      23.93,
+      25.82,
+      25.53,
+      26.44,
+      28.5,
+      28.64,
+      27.69,
+      28.32,
+      37.03,
+      36.91,
+      34.96,
+      37.21,
+      34.33,
+      34.44,
+      33.51,
+      32.81,
+      34.05,
+      35.68,
+      36.04,
+      39.29,
+      38.73
      ],
      "catalyst": {
-      "headline": "Weekly Recap: Cloudflare signs $8.6 billion AI deal and raises revenue guidance",
+      "headline": "Netskope Stock Jumps 9% as Wells Fargo Raises Target, Adding to a Powerful Post-Earnings Rally This Month",
       "type": "Earnings",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZE4xN3ZWS2tSQVMxMWc5Y0c3b0MxLXZlYW9RbzhQbVZpRW0zdmJzcnc5RG5CS1Y2bHRJdWliV1h4RWt4RnFmcFpScVdzSGFsMENBdHBFVlZUTV9IMmdFbDcxTlUyR05kcnN6TkFQckN5RnI1dnR6TnFFS1NyVnZEc1Vzc0ZnWDdlZjg1NG51QkVIeC1LQTVnWjN4Mmg1UnBaZk5OTU9VUmtqbzF2dkRVSTFFd0t5S09YSWZnT0RkWEhURFpUbVJ1TXR4ZGZ3YTlRWFhzalVR?oc=5",
-      "date": "2026-12-21T11:00:00+00:00"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFhyS0t4aHh4QkwyOWl4S3ppZnVvRFM0ZUY2MmUwZXBWOU8za0N6aXFmNTZzNW5NUUxPOHliMVpVeU1iLTNpdHJXbWFhNXJxMnQ2UmtfXzZnNm1xZWw3Q3h5cWJsOXlyVC1KcVVHLWh0Uzd5M3pYc1pGYUNBTGQ2bTJBc1R6YmM?oc=5",
+      "date": "2026-12-18T17:11:39+00:00"
      }
-    },
-    {
-     "ticker": "PANW",
-     "name": "Palo Alto Networks",
-     "segment": "network",
-     "close": 492.88,
-     "d1": -0.08,
-     "d5": 12.11,
-     "m1": 43.56,
-     "y1": null,
-     "hi52": 493.26,
-     "lo52": 141.67,
-     "spark": [
-      326.36,
-      334.47,
-      322.66,
-      322.24,
-      316.09,
-      309.29,
-      339.92,
-      361.73,
-      343.32,
-      353.43,
-      352.99,
-      356.14,
-      366.76,
-      403.96,
-      397.57,
-      404.58,
-      461.91,
-      466.61,
-      455.14,
-      471.11,
-      455.87,
-      439.12,
-      439.82,
-      430.13,
-      439.64,
-      455.27,
-      465.99,
-      487.45,
-      493.26,
-      492.88
-     ]
-    },
-    {
-     "ticker": "OSPN",
-     "name": "OneSpan",
-     "segment": "identity",
-     "close": 26.66,
-     "d1": -0.97,
-     "d5": 9.85,
-     "m1": 21.62,
-     "y1": null,
-     "hi52": 26.92,
-     "lo52": 10.15,
-     "spark": [
-      21.92,
-      22.18,
-      22.43,
-      22.31,
-      22.73,
-      22.0,
-      22.87,
-      22.57,
-      21.92,
-      22.91,
-      23.36,
-      23.39,
-      24.17,
-      24.02,
-      23.74,
-      24.13,
-      24.65,
-      25.58,
-      25.25,
-      26.15,
-      24.96,
-      25.15,
-      24.8,
-      24.17,
-      24.27,
-      24.72,
-      24.81,
-      26.9,
-      26.92,
-      26.66
-     ]
-    },
-    {
-     "ticker": "OKTA",
-     "name": "Okta",
-     "segment": "identity",
-     "close": 225.95,
-     "d1": 0.77,
-     "d5": 9.4,
-     "m1": 18.01,
-     "y1": null,
-     "hi52": 232.17,
-     "lo52": 62.93,
-     "spark": [
-      178.36,
-      182.25,
-      182.54,
-      182.87,
-      178.22,
-      174.54,
-      195.61,
-      206.85,
-      191.46,
-      206.28,
-      198.12,
-      201.77,
-      207.46,
-      216.2,
-      206.28,
-      210.34,
-      232.17,
-      228.41,
-      208.74,
-      223.47,
-      208.56,
-      196.28,
-      195.5,
-      196.33,
-      206.54,
-      209.54,
-      212.77,
-      223.88,
-      224.23,
-      225.95
-     ]
-    },
-    {
-     "ticker": "ZS",
-     "name": "Zscaler",
-     "segment": "network",
-     "close": 282.74,
-     "d1": -1.21,
-     "d5": 9.39,
-     "m1": 45.13,
-     "y1": null,
-     "hi52": 302.75,
-     "lo52": 118.05,
-     "spark": [
-      194.92,
-      193.79,
-      193.22,
-      192.47,
-      190.84,
-      185.19,
-      197.83,
-      205.71,
-      194.82,
-      229.24,
-      231.62,
-      230.86,
-      239.49,
-      260.46,
-      257.89,
-      264.94,
-      302.75,
-      296.94,
-      273.85,
-      287.36,
-      275.07,
-      262.33,
-      257.98,
-      253.71,
-      258.48,
-      262.15,
-      268.91,
-      284.45,
-      286.19,
-      282.74
-     ]
-    },
-    {
-     "ticker": "CRWD",
-     "name": "CrowdStrike",
-     "segment": "endpoint",
-     "close": 253.46,
-     "d1": -1.04,
-     "d5": 9.37,
-     "m1": 10.47,
-     "y1": null,
-     "hi52": 278.86,
-     "lo52": 87.56,
-     "spark": [
-      225.76,
-      229.06,
-      229.87,
-      226.61,
-      223.21,
-      219.58,
-      237.03,
-      243.46,
-      229.44,
-      208.97,
-      210.86,
-      209.3,
-      217.2,
-      235.24,
-      232.97,
-      239.25,
-      271.62,
-      267.31,
-      245.47,
-      257.23,
-      246.37,
-      234.57,
-      231.4,
-      227.34,
-      231.75,
-      235.13,
-      241.1,
-      255.14,
-      256.12,
-      253.46
-     ]
     },
     {
      "ticker": "RDWR",
      "name": "Radware",
      "segment": "network",
-     "close": 46.79,
-     "d1": -1.29,
-     "d5": 9.32,
-     "m1": 45.22,
+     "close": 47.4,
+     "d1": -0.21,
+     "d5": 17.3,
+     "m1": 40.49,
      "y1": null,
      "hi52": 47.5,
      "lo52": 22.35,
      "spark": [
+      32.06,
       32.16,
       32.37,
       31.82,
@@ -13056,471 +12257,25 @@
       44.62,
       44.8,
       47.5,
-      47.4,
-      46.79
-     ]
-    },
-    {
-     "ticker": "AKAM",
-     "name": "Akamai",
-     "segment": "network",
-     "close": 118.58,
-     "d1": -0.64,
-     "d5": 8.86,
-     "m1": 39.33,
-     "y1": null,
-     "hi52": 161.14,
-     "lo52": 77.84,
-     "spark": [
-      83.71,
-      86.68,
-      86.56,
-      85.4,
-      84.15,
-      84.64,
-      91.7,
-      91.71,
-      85.11,
-      89.22,
-      89.32,
-      88.66,
-      90.62,
-      94.1,
-      96.5,
-      94.97,
-      101.44,
-      108.82,
-      107.22,
-      113.62,
-      113.8,
-      107.94,
-      109.33,
-      108.72,
-      108.93,
-      110.35,
-      112.42,
-      119.17,
-      119.34,
-      118.58
-     ]
-    },
-    {
-     "ticker": "RPD",
-     "name": "Rapid7",
-     "segment": "exposure",
-     "close": 20.19,
-     "d1": -2.13,
-     "d5": 8.67,
-     "m1": 41.19,
-     "y1": null,
-     "hi52": 20.63,
-     "lo52": 5.05,
-     "spark": [
-      14.49,
-      14.78,
-      14.4,
-      14.41,
-      14.69,
-      13.63,
-      15.34,
-      15.33,
-      14.3,
-      15.38,
-      15.6,
-      15.93,
-      17.07,
-      17.29,
-      17.19,
-      17.63,
-      18.14,
-      18.61,
-      17.48,
-      19.35,
-      16.85,
-      17.03,
-      17.2,
-      18.62,
-      18.58,
-      18.47,
-      18.94,
-      20.34,
-      20.63,
-      20.19
-     ]
-    },
-    {
-     "ticker": "FFIV",
-     "name": "F5",
-     "segment": "network",
-     "close": 444.89,
-     "d1": -1.91,
-     "d5": 8.33,
-     "m1": 46.35,
-     "y1": null,
-     "hi52": 479.83,
-     "lo52": 255.26,
-     "spark": [
-      317.31,
-      320.01,
-      317.64,
-      309.14,
-      304.68,
-      305.15,
-      321.04,
-      318.09,
-      303.99,
-      321.27,
-      316.87,
-      317.05,
-      322.86,
-      328.64,
-      333.29,
-      331.72,
-      391.9,
-      395.9,
-      395.88,
-      412.53,
-      401.31,
-      387.27,
-      398.95,
-      394.22,
-      410.68,
-      436.95,
-      441.85,
-      453.9,
-      453.54,
-      444.89
-     ]
-    },
-    {
-     "ticker": "S",
-     "name": "SentinelOne",
-     "segment": "endpoint",
-     "close": 34.02,
-     "d1": -0.09,
-     "d5": 6.88,
-     "m1": 48.49,
-     "y1": null,
-     "hi52": 34.05,
-     "lo52": 11.94,
-     "spark": [
-      23.43,
-      23.78,
-      22.29,
-      22.2,
-      21.95,
-      21.15,
-      23.34,
-      24.01,
-      22.91,
-      24.49,
-      24.0,
-      24.09,
-      25.29,
-      25.89,
-      25.97,
-      25.63,
-      26.58,
-      31.89,
-      32.22,
-      33.68,
-      32.11,
-      31.92,
-      31.07,
-      30.33,
-      31.83,
-      31.85,
-      32.06,
-      34.01,
-      34.05,
-      34.02
-     ]
-    },
-    {
-     "ticker": "GEN",
-     "name": "Gen Digital",
-     "segment": "consumer",
-     "close": 32.49,
-     "d1": 0.71,
-     "d5": 6.04,
-     "m1": 11.31,
-     "y1": null,
-     "hi52": 32.81,
-     "lo52": 17.89,
-     "spark": [
-      30.01,
-      30.64,
-      29.69,
-      30.4,
-      30.4,
-      29.52,
-      30.47,
-      30.15,
-      29.19,
-      30.04,
-      29.95,
-      30.17,
-      30.47,
-      30.0,
-      30.45,
-      31.45,
-      31.32,
-      32.27,
-      31.55,
-      32.81,
-      32.66,
-      31.83,
-      31.32,
-      31.0,
-      30.64,
-      30.37,
-      30.85,
-      32.0,
-      32.26,
-      32.49
-     ]
-    },
-    {
-     "ticker": "CHKP",
-     "name": "Check Point",
-     "segment": "network",
-     "close": 178.88,
-     "d1": 0.67,
-     "d5": 6.0,
-     "m1": 15.5,
-     "y1": null,
-     "hi52": 192.67,
-     "lo52": 112.47,
-     "spark": [
-      144.57,
-      146.58,
-      147.49,
-      147.18,
-      147.74,
-      148.39,
-      154.03,
-      155.5,
-      154.88,
-      159.25,
-      159.34,
-      163.77,
-      168.57,
-      169.06,
-      165.22,
-      162.77,
-      176.28,
-      181.75,
-      177.84,
-      181.46,
-      175.39,
-      171.15,
-      170.31,
-      169.08,
-      168.75,
-      165.2,
-      166.93,
-      176.25,
-      177.69,
-      178.88
-     ]
-    },
-    {
-     "ticker": "DDOG",
-     "name": "Datadog",
-     "segment": "cloud",
-     "close": 196.45,
-     "d1": -3.77,
-     "d5": 5.04,
-     "m1": 24.83,
-     "y1": null,
-     "hi52": 293.26,
-     "lo52": 102.61,
-     "spark": [
-      178.4,
-      184.38,
-      184.46,
-      184.16,
-      172.86,
-      165.18,
-      167.11,
-      166.46,
-      157.37,
-      169.02,
-      165.38,
-      158.25,
-      165.75,
-      170.86,
-      184.87,
-      188.0,
-      190.53,
-      186.54,
-      174.64,
-      188.88,
-      184.83,
-      174.41,
-      165.35,
-      176.0,
-      187.03,
-      186.3,
-      201.23,
-      203.12,
-      204.14,
-      196.45
+      47.4
      ],
      "catalyst": null
-    },
-    {
-     "ticker": "TENB",
-     "name": "Tenable",
-     "segment": "exposure",
-     "close": 54.62,
-     "d1": -1.83,
-     "d5": 4.26,
-     "m1": 30.08,
-     "y1": null,
-     "hi52": 57.54,
-     "lo52": 16.04,
-     "spark": [
-      41.96,
-      42.93,
-      41.05,
-      40.76,
-      41.03,
-      38.6,
-      44.68,
-      44.09,
-      41.99,
-      45.81,
-      45.23,
-      45.7,
-      47.21,
-      48.89,
-      48.54,
-      49.89,
-      55.97,
-      56.11,
-      54.2,
-      57.54,
-      55.29,
-      53.33,
-      52.83,
-      52.21,
-      52.39,
-      52.13,
-      53.03,
-      57.18,
-      55.64,
-      54.62
-     ],
-     "catalyst": {
-      "headline": "TENB Shares Jump 9% on Tenable One AI Model Choice",
-      "type": "Stock move",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbGlkRGpaaUFseXdkUHUydDVPYnNBbnQ5MzZZcWczMUdFTkFPU3otMUdHS3VwT2Y0d0RiM1h4XzNqTENiOHJiYmpmS1Y5VFlia19yWldnSFdRdi1pZ3NuaXNOTUljT2hrdUtlV29tTnFkaGZRMDdpWXJlQWVRSlBtUEt3QXVneElhSGpJazk0UDJ3QQ?oc=5",
-      "date": "2026-12-18T16:08:50+00:00"
-     }
-    },
-    {
-     "ticker": "ESTC",
-     "name": "Elastic",
-     "segment": "secops",
-     "close": 78.82,
-     "d1": -2.33,
-     "d5": 2.27,
-     "m1": 5.39,
-     "y1": null,
-     "hi52": 106.58,
-     "lo52": 43.3,
-     "spark": [
-      87.25,
-      87.31,
-      89.06,
-      88.15,
-      85.79,
-      80.39,
-      83.01,
-      76.33,
-      74.79,
-      81.45,
-      82.03,
-      82.94,
-      84.28,
-      84.97,
-      83.23,
-      80.47,
-      80.94,
-      80.06,
-      79.6,
-      84.84,
-      83.66,
-      78.86,
-      77.0,
-      76.44,
-      77.07,
-      79.61,
-      76.61,
-      79.44,
-      80.7,
-      78.82
-     ],
-     "catalyst": null
-    },
-    {
-     "ticker": "QLYS",
-     "name": "Qualys",
-     "segment": "exposure",
-     "close": 232.23,
-     "d1": -0.74,
-     "d5": 0.16,
-     "m1": 24.91,
-     "y1": null,
-     "hi52": 251.35,
-     "lo52": 76.2,
-     "spark": [
-      175.11,
-      182.69,
-      173.09,
-      172.94,
-      182.01,
-      174.67,
-      197.24,
-      192.43,
-      185.92,
-      197.69,
-      192.16,
-      196.38,
-      206.33,
-      210.51,
-      207.39,
-      211.24,
-      243.7,
-      243.81,
-      232.26,
-      251.35,
-      242.1,
-      228.33,
-      232.44,
-      232.44,
-      231.86,
-      224.29,
-      225.8,
-      240.47,
-      233.96,
-      232.23
-     ],
-     "catalyst": null
-    },
+    }
+   ],
+   "down": [
     {
      "ticker": "VRNS",
      "name": "Varonis",
      "segment": "data",
-     "close": 49.63,
-     "d1": -0.36,
-     "d5": 0.02,
-     "m1": 0.83,
+     "close": 49.81,
+     "d1": -0.12,
+     "d5": 0.22,
+     "m1": 1.36,
      "y1": null,
      "hi52": 50.12,
      "lo52": 20.19,
      "spark": [
+      48.96,
       49.1,
       49.03,
       49.07,
@@ -13549,8 +12304,1197 @@
       49.71,
       49.78,
       49.87,
-      49.81,
-      49.63
+      49.81
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "QLYS",
+     "name": "Qualys",
+     "segment": "exposure",
+     "close": 233.96,
+     "d1": -2.71,
+     "d5": 0.65,
+     "m1": 21.58,
+     "y1": null,
+     "hi52": 251.35,
+     "lo52": 76.2,
+     "spark": [
+      202.46,
+      175.11,
+      182.69,
+      173.09,
+      172.94,
+      182.01,
+      174.67,
+      197.24,
+      192.43,
+      185.92,
+      197.69,
+      192.16,
+      196.38,
+      206.33,
+      210.51,
+      207.39,
+      211.24,
+      243.7,
+      243.81,
+      232.26,
+      251.35,
+      242.1,
+      228.33,
+      232.44,
+      232.44,
+      231.86,
+      224.29,
+      225.8,
+      240.47,
+      233.96
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "GEN",
+     "name": "Gen Digital",
+     "segment": "consumer",
+     "close": 32.26,
+     "d1": 0.81,
+     "d5": 4.06,
+     "m1": 7.0,
+     "y1": null,
+     "hi52": 32.81,
+     "lo52": 17.89,
+     "spark": [
+      29.8,
+      30.01,
+      30.64,
+      29.69,
+      30.4,
+      30.4,
+      29.52,
+      30.47,
+      30.15,
+      29.19,
+      30.04,
+      29.95,
+      30.17,
+      30.47,
+      30.0,
+      30.45,
+      31.45,
+      31.32,
+      32.27,
+      31.55,
+      32.81,
+      32.66,
+      31.83,
+      31.32,
+      31.0,
+      30.64,
+      30.37,
+      30.85,
+      32.0,
+      32.26
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "CHKP",
+     "name": "Check Point",
+     "segment": "network",
+     "close": 177.69,
+     "d1": 0.82,
+     "d5": 5.09,
+     "m1": 14.27,
+     "y1": null,
+     "hi52": 192.67,
+     "lo52": 112.47,
+     "spark": [
+      143.96,
+      144.57,
+      146.58,
+      147.49,
+      147.18,
+      147.74,
+      148.39,
+      154.03,
+      155.5,
+      154.88,
+      159.25,
+      159.34,
+      163.77,
+      168.57,
+      169.06,
+      165.22,
+      162.77,
+      176.28,
+      181.75,
+      177.84,
+      181.46,
+      175.39,
+      171.15,
+      170.31,
+      169.08,
+      168.75,
+      165.2,
+      166.93,
+      176.25,
+      177.69
+     ],
+     "catalyst": {
+      "headline": "Why Check Point Software Stock Just Got a New Street-High Price Target",
+      "type": "Stock move",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYkd2ZXJUQkZYYjBVc1ZLSzBydElobXdmd19vVTZHNHFWc1lmSi16bnhVX0F1VmMxRUsweDdpLWMtMzR6NW5xaks2UkFDUWVuNE0xdXY5akg?oc=5",
+      "date": "2026-12-16T18:55:22+00:00"
+     }
+    },
+    {
+     "ticker": "ESTC",
+     "name": "Elastic",
+     "segment": "secops",
+     "close": 80.7,
+     "d1": 1.59,
+     "d5": 5.57,
+     "m1": 5.73,
+     "y1": null,
+     "hi52": 106.58,
+     "lo52": 43.3,
+     "spark": [
+      90.26,
+      87.25,
+      87.31,
+      89.06,
+      88.15,
+      85.79,
+      80.39,
+      83.01,
+      76.33,
+      74.79,
+      81.45,
+      82.03,
+      82.94,
+      84.28,
+      84.97,
+      83.23,
+      80.47,
+      80.94,
+      80.06,
+      79.6,
+      84.84,
+      83.66,
+      78.86,
+      77.0,
+      76.44,
+      77.07,
+      79.61,
+      76.61,
+      79.44,
+      80.7
+     ],
+     "catalyst": null
+    }
+   ],
+   "all": [
+    {
+     "ticker": "RBRK",
+     "name": "Rubrik",
+     "segment": "data",
+     "close": 139.4,
+     "d1": 6.21,
+     "d5": 40.03,
+     "m1": 21.68,
+     "y1": null,
+     "hi52": 139.4,
+     "lo52": 43.81,
+     "spark": [
+      111.22,
+      109.34,
+      109.26,
+      110.38,
+      109.88,
+      106.03,
+      100.68,
+      110.0,
+      114.56,
+      106.73,
+      113.67,
+      110.63,
+      107.97,
+      112.89,
+      116.73,
+      100.85,
+      102.01,
+      118.74,
+      122.65,
+      110.47,
+      119.79,
+      109.57,
+      105.17,
+      104.25,
+      99.55,
+      106.78,
+      113.48,
+      119.68,
+      131.25,
+      139.4
+     ],
+     "catalyst": {
+      "headline": "Rubrik, IBD Stock Of The Day, Rides Cybersecurity Rally As Platform Strategy Evolves",
+      "type": "Stock move",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlUtZExaN0hXS295LXVjVXFJa2tTTXN6TjMyUmlER2otVUNNdGU0dTFwMU5mVndWZGQyZWJkOThPQmpxSlJUTmtaWllXNGpkd3p1d0d4UkR6SnRnS040OUVZMzhxMWNXQkl2UlZuZWlHMDBuT0ZORl9CSVVvbWdUUXJ2WERUaEJEaDVOZjFOLUdRNFJyUGJOb0NWZ2JIS21RNUxyNEdHSUhURWMxMUJOSzF0Y2JpcV9LWFhPM0F3?oc=5",
+      "date": "2026-12-21T21:31:00+00:00"
+     }
+    },
+    {
+     "ticker": "NET",
+     "name": "Cloudflare",
+     "segment": "network",
+     "close": 398.0,
+     "d1": 6.18,
+     "d5": 27.75,
+     "m1": 31.06,
+     "y1": null,
+     "hi52": 398.0,
+     "lo52": 160.19,
+     "spark": [
+      293.75,
+      305.8,
+      315.0,
+      318.5,
+      305.81,
+      293.59,
+      284.8,
+      300.91,
+      303.68,
+      274.96,
+      291.13,
+      287.29,
+      283.3,
+      296.79,
+      331.75,
+      332.5,
+      329.98,
+      373.65,
+      384.01,
+      362.3,
+      376.0,
+      349.6,
+      330.87,
+      309.43,
+      311.54,
+      343.54,
+      348.51,
+      366.05,
+      374.83,
+      398.0
+     ],
+     "catalyst": {
+      "headline": "Weekly Recap: Cloudflare signs $8.6 billion AI deal and raises revenue guidance",
+      "type": "Earnings",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZE4xN3ZWS2tSQVMxMWc5Y0c3b0MxLXZlYW9RbzhQbVZpRW0zdmJzcnc5RG5CS1Y2bHRJdWliV1h4RWt4RnFmcFpScVdzSGFsMENBdHBFVlZUTV9IMmdFbDcxTlUyR05kcnN6TkFQckN5RnI1dnR6TnFFS1NyVnZEc1Vzc0ZnWDdlZjg1NG51QkVIeC1LQTVnWjN4Mmg1UnBaZk5OTU9VUmtqbzF2dkRVSTFFd0t5S09YSWZnT0RkWEhURFpUbVJ1TXR4ZGZ3YTlRWFhzalVR?oc=5",
+      "date": "2026-12-21T11:00:00+00:00"
+     }
+    },
+    {
+     "ticker": "SAIL",
+     "name": "SailPoint",
+     "segment": "identity",
+     "close": 28.73,
+     "d1": 4.89,
+     "d5": 18.08,
+     "m1": 30.35,
+     "y1": null,
+     "hi52": 28.73,
+     "lo52": 10.49,
+     "spark": [
+      20.36,
+      19.96,
+      20.79,
+      20.58,
+      20.79,
+      21.07,
+      20.18,
+      22.25,
+      22.04,
+      21.32,
+      22.01,
+      21.98,
+      22.87,
+      23.52,
+      23.91,
+      23.42,
+      23.34,
+      27.46,
+      26.27,
+      23.57,
+      26.19,
+      23.94,
+      23.38,
+      24.61,
+      24.33,
+      24.22,
+      23.87,
+      25.68,
+      27.39,
+      28.73
+     ],
+     "catalyst": {
+      "headline": "SailPoint launches unified identity security for AI agents",
+      "type": "Product",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZGM4RkhLdDdPWlBBcDlHLUhXWFlqMGpVZDlfcnEtRXpXcUJjajVjR3dxTDA4TFlrRWM5VzNfMGxPY0RlNF80aWlYNklBYVFoVlB2T1JWUW1XRDk0TDdjUW91RTZNOW9oN1k5OWhjTU9TYVZhZUtuWVE2NTV0SE80MnQ2MXdaOWRaUXFTRWlBTUhSTW5HWTFDSDYyS2hZUmFZMUFKclNWa2RGX0ZJcEhpTkxlaThlUjg?oc=5",
+      "date": "2026-12-18T02:50:05+00:00"
+     }
+    },
+    {
+     "ticker": "NTSK",
+     "name": "Netskope",
+     "segment": "network",
+     "close": 38.73,
+     "d1": -1.43,
+     "d5": 18.04,
+     "m1": 56.17,
+     "y1": null,
+     "hi52": 39.29,
+     "lo52": 7.73,
+     "spark": [
+      22.49,
+      21.44,
+      22.37,
+      22.3,
+      21.75,
+      21.86,
+      20.85,
+      23.5,
+      24.8,
+      23.93,
+      25.82,
+      25.53,
+      26.44,
+      28.5,
+      28.64,
+      27.69,
+      28.32,
+      37.03,
+      36.91,
+      34.96,
+      37.21,
+      34.33,
+      34.44,
+      33.51,
+      32.81,
+      34.05,
+      35.68,
+      36.04,
+      39.29,
+      38.73
+     ],
+     "catalyst": {
+      "headline": "Netskope Stock Jumps 9% as Wells Fargo Raises Target, Adding to a Powerful Post-Earnings Rally This Month",
+      "type": "Earnings",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFhyS0t4aHh4QkwyOWl4S3ppZnVvRFM0ZUY2MmUwZXBWOU8za0N6aXFmNTZzNW5NUUxPOHliMVpVeU1iLTNpdHJXbWFhNXJxMnQ2UmtfXzZnNm1xZWw3Q3h5cWJsOXlyVC1KcVVHLWh0Uzd5M3pYc1pGYUNBTGQ2bTJBc1R6YmM?oc=5",
+      "date": "2026-12-18T17:11:39+00:00"
+     }
+    },
+    {
+     "ticker": "RDWR",
+     "name": "Radware",
+     "segment": "network",
+     "close": 47.4,
+     "d1": -0.21,
+     "d5": 17.3,
+     "m1": 40.49,
+     "y1": null,
+     "hi52": 47.5,
+     "lo52": 22.35,
+     "spark": [
+      32.06,
+      32.16,
+      32.37,
+      31.82,
+      31.38,
+      31.0,
+      31.0,
+      33.1,
+      33.74,
+      32.22,
+      34.04,
+      35.33,
+      36.22,
+      37.24,
+      37.85,
+      37.75,
+      37.75,
+      40.7,
+      42.65,
+      41.29,
+      43.21,
+      40.93,
+      39.87,
+      40.84,
+      40.41,
+      42.8,
+      44.62,
+      44.8,
+      47.5,
+      47.4
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "DDOG",
+     "name": "Datadog",
+     "segment": "cloud",
+     "close": 204.14,
+     "d1": 0.5,
+     "d5": 15.99,
+     "m1": 22.64,
+     "y1": null,
+     "hi52": 293.26,
+     "lo52": 102.61,
+     "spark": [
+      179.62,
+      178.4,
+      184.38,
+      184.46,
+      184.16,
+      172.86,
+      165.18,
+      167.11,
+      166.46,
+      157.37,
+      169.02,
+      165.38,
+      158.25,
+      165.75,
+      170.86,
+      184.87,
+      188.0,
+      190.53,
+      186.54,
+      174.64,
+      188.88,
+      184.83,
+      174.41,
+      165.35,
+      176.0,
+      187.03,
+      186.3,
+      201.23,
+      203.12,
+      204.14
+     ]
+    },
+    {
+     "ticker": "FTNT",
+     "name": "Fortinet",
+     "segment": "network",
+     "close": 195.13,
+     "d1": 2.8,
+     "d5": 15.89,
+     "m1": 48.43,
+     "y1": null,
+     "hi52": 195.13,
+     "lo52": 75.23,
+     "spark": [
+      122.47,
+      123.57,
+      128.1,
+      129.54,
+      127.22,
+      123.27,
+      124.5,
+      131.81,
+      131.46,
+      124.56,
+      131.1,
+      132.5,
+      134.96,
+      139.48,
+      144.42,
+      145.5,
+      147.84,
+      164.58,
+      178.25,
+      168.39,
+      184.56,
+      175.81,
+      171.39,
+      173.11,
+      168.37,
+      171.6,
+      174.13,
+      179.48,
+      189.82,
+      195.13
+     ]
+    },
+    {
+     "ticker": "FFIV",
+     "name": "F5",
+     "segment": "network",
+     "close": 453.54,
+     "d1": -0.08,
+     "d5": 15.05,
+     "m1": 42.58,
+     "y1": null,
+     "hi52": 479.83,
+     "lo52": 255.26,
+     "spark": [
+      317.75,
+      317.31,
+      320.01,
+      317.64,
+      309.14,
+      304.68,
+      305.15,
+      321.04,
+      318.09,
+      303.99,
+      321.27,
+      316.87,
+      317.05,
+      322.86,
+      328.64,
+      333.29,
+      331.72,
+      391.9,
+      395.9,
+      395.88,
+      412.53,
+      401.31,
+      387.27,
+      398.95,
+      394.22,
+      410.68,
+      436.95,
+      441.85,
+      453.9,
+      453.54
+     ]
+    },
+    {
+     "ticker": "PANW",
+     "name": "Palo Alto Networks",
+     "segment": "network",
+     "close": 493.26,
+     "d1": 1.19,
+     "d5": 14.68,
+     "m1": 36.36,
+     "y1": null,
+     "hi52": 493.26,
+     "lo52": 141.67,
+     "spark": [
+      330.89,
+      326.36,
+      334.47,
+      322.66,
+      322.24,
+      316.09,
+      309.29,
+      339.92,
+      361.73,
+      343.32,
+      353.43,
+      352.99,
+      356.14,
+      366.76,
+      403.96,
+      397.57,
+      404.58,
+      461.91,
+      466.61,
+      455.14,
+      471.11,
+      455.87,
+      439.12,
+      439.82,
+      430.13,
+      439.64,
+      455.27,
+      465.99,
+      487.45,
+      493.26
+     ]
+    },
+    {
+     "ticker": "OKTA",
+     "name": "Okta",
+     "segment": "identity",
+     "close": 224.23,
+     "d1": 0.16,
+     "d5": 14.21,
+     "m1": 8.4,
+     "y1": null,
+     "hi52": 232.17,
+     "lo52": 62.93,
+     "spark": [
+      177.57,
+      178.36,
+      182.25,
+      182.54,
+      182.87,
+      178.22,
+      174.54,
+      195.61,
+      206.85,
+      191.46,
+      206.28,
+      198.12,
+      201.77,
+      207.46,
+      216.2,
+      206.28,
+      210.34,
+      232.17,
+      228.41,
+      208.74,
+      223.47,
+      208.56,
+      196.28,
+      195.5,
+      196.33,
+      206.54,
+      209.54,
+      212.77,
+      223.88,
+      224.23
+     ]
+    },
+    {
+     "ticker": "ZS",
+     "name": "Zscaler",
+     "segment": "network",
+     "close": 286.19,
+     "d1": 0.61,
+     "d5": 12.8,
+     "m1": 39.12,
+     "y1": null,
+     "hi52": 302.75,
+     "lo52": 118.05,
+     "spark": [
+      199.04,
+      194.92,
+      193.79,
+      193.22,
+      192.47,
+      190.84,
+      185.19,
+      197.83,
+      205.71,
+      194.82,
+      229.24,
+      231.62,
+      230.86,
+      239.49,
+      260.46,
+      257.89,
+      264.94,
+      302.75,
+      296.94,
+      273.85,
+      287.36,
+      275.07,
+      262.33,
+      257.98,
+      253.71,
+      258.48,
+      262.15,
+      268.91,
+      284.45,
+      286.19
+     ]
+    },
+    {
+     "ticker": "CRWD",
+     "name": "CrowdStrike",
+     "segment": "endpoint",
+     "close": 256.12,
+     "d1": 0.38,
+     "d5": 12.66,
+     "m1": 5.2,
+     "y1": null,
+     "hi52": 278.86,
+     "lo52": 87.56,
+     "spark": [
+      228.58,
+      225.76,
+      229.06,
+      229.87,
+      226.61,
+      223.21,
+      219.58,
+      237.03,
+      243.46,
+      229.44,
+      208.97,
+      210.86,
+      209.3,
+      217.2,
+      235.24,
+      232.97,
+      239.25,
+      271.62,
+      267.31,
+      245.47,
+      257.23,
+      246.37,
+      234.57,
+      231.4,
+      227.34,
+      231.75,
+      235.13,
+      241.1,
+      255.14,
+      256.12
+     ]
+    },
+    {
+     "ticker": "S",
+     "name": "SentinelOne",
+     "segment": "endpoint",
+     "close": 34.05,
+     "d1": 0.12,
+     "d5": 12.27,
+     "m1": 41.82,
+     "y1": null,
+     "hi52": 34.05,
+     "lo52": 11.94,
+     "spark": [
+      23.52,
+      23.43,
+      23.78,
+      22.29,
+      22.2,
+      21.95,
+      21.15,
+      23.34,
+      24.01,
+      22.91,
+      24.49,
+      24.0,
+      24.09,
+      25.29,
+      25.89,
+      25.97,
+      25.63,
+      26.58,
+      31.89,
+      32.22,
+      33.68,
+      32.11,
+      31.92,
+      31.07,
+      30.33,
+      31.83,
+      31.85,
+      32.06,
+      34.01,
+      34.05
+     ]
+    },
+    {
+     "ticker": "OSPN",
+     "name": "OneSpan",
+     "segment": "identity",
+     "close": 26.92,
+     "d1": 0.07,
+     "d5": 11.38,
+     "m1": 19.27,
+     "y1": null,
+     "hi52": 26.92,
+     "lo52": 10.15,
+     "spark": [
+      22.59,
+      21.92,
+      22.18,
+      22.43,
+      22.31,
+      22.73,
+      22.0,
+      22.87,
+      22.57,
+      21.92,
+      22.91,
+      23.36,
+      23.39,
+      24.17,
+      24.02,
+      23.74,
+      24.13,
+      24.65,
+      25.58,
+      25.25,
+      26.15,
+      24.96,
+      25.15,
+      24.8,
+      24.17,
+      24.27,
+      24.72,
+      24.81,
+      26.9,
+      26.92
+     ]
+    },
+    {
+     "ticker": "RPD",
+     "name": "Rapid7",
+     "segment": "exposure",
+     "close": 20.63,
+     "d1": 1.43,
+     "d5": 10.79,
+     "m1": 34.57,
+     "y1": null,
+     "hi52": 20.63,
+     "lo52": 5.05,
+     "spark": [
+      14.97,
+      14.49,
+      14.78,
+      14.4,
+      14.41,
+      14.69,
+      13.63,
+      15.34,
+      15.33,
+      14.3,
+      15.38,
+      15.6,
+      15.93,
+      17.07,
+      17.29,
+      17.19,
+      17.63,
+      18.14,
+      18.61,
+      17.48,
+      19.35,
+      16.85,
+      17.03,
+      17.2,
+      18.62,
+      18.58,
+      18.47,
+      18.94,
+      20.34,
+      20.63
+     ]
+    },
+    {
+     "ticker": "AKAM",
+     "name": "Akamai",
+     "segment": "network",
+     "close": 119.34,
+     "d1": 0.14,
+     "d5": 9.77,
+     "m1": 30.13,
+     "y1": null,
+     "hi52": 161.14,
+     "lo52": 77.84,
+     "spark": [
+      80.29,
+      83.71,
+      86.68,
+      86.56,
+      85.4,
+      84.15,
+      84.64,
+      91.7,
+      91.71,
+      85.11,
+      89.22,
+      89.32,
+      88.66,
+      90.62,
+      94.1,
+      96.5,
+      94.97,
+      101.44,
+      108.82,
+      107.22,
+      113.62,
+      113.8,
+      107.94,
+      109.33,
+      108.72,
+      108.93,
+      110.35,
+      112.42,
+      119.17,
+      119.34
+     ]
+    },
+    {
+     "ticker": "TENB",
+     "name": "Tenable",
+     "segment": "exposure",
+     "close": 55.64,
+     "d1": -2.69,
+     "d5": 6.57,
+     "m1": 26.2,
+     "y1": null,
+     "hi52": 57.54,
+     "lo52": 16.04,
+     "spark": [
+      43.67,
+      41.96,
+      42.93,
+      41.05,
+      40.76,
+      41.03,
+      38.6,
+      44.68,
+      44.09,
+      41.99,
+      45.81,
+      45.23,
+      45.7,
+      47.21,
+      48.89,
+      48.54,
+      49.89,
+      55.97,
+      56.11,
+      54.2,
+      57.54,
+      55.29,
+      53.33,
+      52.83,
+      52.21,
+      52.39,
+      52.13,
+      53.03,
+      57.18,
+      55.64
+     ]
+    },
+    {
+     "ticker": "ESTC",
+     "name": "Elastic",
+     "segment": "secops",
+     "close": 80.7,
+     "d1": 1.59,
+     "d5": 5.57,
+     "m1": 5.73,
+     "y1": null,
+     "hi52": 106.58,
+     "lo52": 43.3,
+     "spark": [
+      90.26,
+      87.25,
+      87.31,
+      89.06,
+      88.15,
+      85.79,
+      80.39,
+      83.01,
+      76.33,
+      74.79,
+      81.45,
+      82.03,
+      82.94,
+      84.28,
+      84.97,
+      83.23,
+      80.47,
+      80.94,
+      80.06,
+      79.6,
+      84.84,
+      83.66,
+      78.86,
+      77.0,
+      76.44,
+      77.07,
+      79.61,
+      76.61,
+      79.44,
+      80.7
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "CHKP",
+     "name": "Check Point",
+     "segment": "network",
+     "close": 177.69,
+     "d1": 0.82,
+     "d5": 5.09,
+     "m1": 14.27,
+     "y1": null,
+     "hi52": 192.67,
+     "lo52": 112.47,
+     "spark": [
+      143.96,
+      144.57,
+      146.58,
+      147.49,
+      147.18,
+      147.74,
+      148.39,
+      154.03,
+      155.5,
+      154.88,
+      159.25,
+      159.34,
+      163.77,
+      168.57,
+      169.06,
+      165.22,
+      162.77,
+      176.28,
+      181.75,
+      177.84,
+      181.46,
+      175.39,
+      171.15,
+      170.31,
+      169.08,
+      168.75,
+      165.2,
+      166.93,
+      176.25,
+      177.69
+     ],
+     "catalyst": {
+      "headline": "Why Check Point Software Stock Just Got a New Street-High Price Target",
+      "type": "Stock move",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tYkd2ZXJUQkZYYjBVc1ZLSzBydElobXdmd19vVTZHNHFWc1lmSi16bnhVX0F1VmMxRUsweDdpLWMtMzR6NW5xaks2UkFDUWVuNE0xdXY5akg?oc=5",
+      "date": "2026-12-16T18:55:22+00:00"
+     }
+    },
+    {
+     "ticker": "GEN",
+     "name": "Gen Digital",
+     "segment": "consumer",
+     "close": 32.26,
+     "d1": 0.81,
+     "d5": 4.06,
+     "m1": 7.0,
+     "y1": null,
+     "hi52": 32.81,
+     "lo52": 17.89,
+     "spark": [
+      29.8,
+      30.01,
+      30.64,
+      29.69,
+      30.4,
+      30.4,
+      29.52,
+      30.47,
+      30.15,
+      29.19,
+      30.04,
+      29.95,
+      30.17,
+      30.47,
+      30.0,
+      30.45,
+      31.45,
+      31.32,
+      32.27,
+      31.55,
+      32.81,
+      32.66,
+      31.83,
+      31.32,
+      31.0,
+      30.64,
+      30.37,
+      30.85,
+      32.0,
+      32.26
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "QLYS",
+     "name": "Qualys",
+     "segment": "exposure",
+     "close": 233.96,
+     "d1": -2.71,
+     "d5": 0.65,
+     "m1": 21.58,
+     "y1": null,
+     "hi52": 251.35,
+     "lo52": 76.2,
+     "spark": [
+      202.46,
+      175.11,
+      182.69,
+      173.09,
+      172.94,
+      182.01,
+      174.67,
+      197.24,
+      192.43,
+      185.92,
+      197.69,
+      192.16,
+      196.38,
+      206.33,
+      210.51,
+      207.39,
+      211.24,
+      243.7,
+      243.81,
+      232.26,
+      251.35,
+      242.1,
+      228.33,
+      232.44,
+      232.44,
+      231.86,
+      224.29,
+      225.8,
+      240.47,
+      233.96
+     ],
+     "catalyst": null
+    },
+    {
+     "ticker": "VRNS",
+     "name": "Varonis",
+     "segment": "data",
+     "close": 49.81,
+     "d1": -0.12,
+     "d5": 0.22,
+     "m1": 1.36,
+     "y1": null,
+     "hi52": 50.12,
+     "lo52": 20.19,
+     "spark": [
+      48.96,
+      49.1,
+      49.03,
+      49.07,
+      48.94,
+      49.09,
+      49.02,
+      49.23,
+      49.14,
+      49.22,
+      49.41,
+      49.24,
+      49.42,
+      49.6,
+      49.54,
+      49.66,
+      49.19,
+      50.02,
+      49.78,
+      49.78,
+      49.87,
+      50.0,
+      49.66,
+      49.57,
+      49.7,
+      49.62,
+      49.71,
+      49.78,
+      49.87,
+      49.81
      ],
      "catalyst": null
     }
@@ -13561,7 +13505,7 @@
     "key": "deals",
     "label": "M&A deals",
     "now": 16,
-    "prev": 16,
+    "prev": 15,
     "money": false,
     "refs_now": [
      {
@@ -13784,16 +13728,6 @@
       "amount": null,
       "valuation": null,
       "outlets": 1,
-      "status": null
-     },
-     {
-      "title": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
-      "source": "The Times of Israel",
-      "date": "2026-12-10T08:00:00+00:00",
-      "amount": null,
-      "valuation": null,
-      "outlets": 2,
       "status": null
      },
      {
@@ -15255,7 +15189,7 @@
       "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
       "source": "Yahoo Tech",
-      "date": "2026-12-22T19:19:48+00:00",
+      "date": "2026-12-22T13:11:18+00:00",
       "amount": null,
       "valuation": null,
       "outlets": 1,
@@ -15369,6 +15303,15 @@
      ]
     },
     {
+     "name": "Securonix",
+     "deals": 2,
+     "value": 800.0,
+     "targets": [
+      "OpenText Cybersecurity Businesses",
+      "SMB Cybersecurity Customers"
+     ]
+    },
+    {
      "name": "SailPoint",
      "deals": 2,
      "value": 400.0,
@@ -15407,14 +15350,6 @@
      "value": 2400.0,
      "targets": [
       "BioCatch"
-     ]
-    },
-    {
-     "name": "Salesforce",
-     "deals": 1,
-     "value": 1700.0,
-     "targets": [
-      "Noma"
      ]
     }
    ],
@@ -15728,7 +15663,7 @@
      "target": "OpenText Cybersecurity Businesses",
      "amount": 800.0,
      "announced": "2026-12-06T23:00:00+00:00",
-     "days": 15,
+     "days": 16,
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeXVKLXJRb003U3RnQmNnMVdoTFpkSzhhMjdSVVpFTjhoZEVFMVdvNURWYUFWRXh6XzhXQWVCRWhJZWcwQVh3VlFyaGNZV0VOWlJfdnRxZkpCbTlJZTBscFJMWGNybWw2WjdBLUd5TGgxRnk2X3I2S3M2VXI2UHcySVVhNEJ0LTRCUWQ4YlhfeW1DSlVycjZuU3dndEVESWRYZXVuMWs5elh0RGF1dThCbmI1Uzk3U0xzUS1ib3ByYXpmS2RmLXVtelYyU09tRFZJd0V6bTdOWGttLV9MVnhfQXRBSnA?oc=5",
      "headline": "Securonix, Inc. agreed to acquire Cybersecurity SMB/C Business of Open Text Corporation from Open Text Corporation for $800 million.",
      "followups": 0
@@ -15738,7 +15673,7 @@
      "target": "businesses",
      "amount": 800.0,
      "announced": "2026-12-06T23:00:00+00:00",
-     "days": 15,
+     "days": 16,
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0pYbS1zOUJrdE05T21WRFVWNHZKblNfekdyZlY4NVJ0MDhvY1g0M0tRSUl0Vjg2TDVkSG8zNXpMUURvNWo2MUpIYlk1VWlENjlXQ2lVSW5pUnRac3RxSExaV1c3YWVVa1YwS1FTUHUtbzJ3dDFwMUpnSl9SS0p2Ml8xR1pLVEF1REFteDVNUGhNVElTcXpPbm9CSkFERWdRcE9Zd0lzaWplc1NDem51M21UX3lONmE3ckVUM09BVWR6dw?oc=5",
      "headline": "Plano-based Securonix agrees to acquire cybersecurity businesses from Canada\u2019s OpenText for $800M",
      "followups": 0
@@ -15826,7 +15761,93 @@
   },
   "momentum_days": 7,
   "lookback_days": 30,
-  "breakouts": []
+  "breakouts": [
+   {
+    "key": "secops",
+    "label": "SecOps, SIEM & MDR",
+    "this_week": 11,
+    "prior_week": 5,
+    "framing": "The SOC is being rebuilt around automation; the question is whether AI SOC tools replace headcount or just triage.",
+    "money_musd": 0,
+    "drivers": [
+     {
+      "label": "Policy and standards push",
+      "count": 1,
+      "items": [
+       {
+        "title": "Opsin expands channel strategy with GuidePoint Security partnership",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdmtCNmI4TmEyZVVqVGhlVlladk9McGVjOXBOVUtURnZDZHNsUmNWbTB3enF5U2NIZkJTeHJRR1lPSEQ0Zno3MFpuY1d2VnZFSzdxc3czWTNXWGxQUVZIU2tYTE1CTmprSGE3YVBnamwtN2tWTHItZzZWRzJEbTZsYkZUdXdSX2JJajBTVWh5ekNJYTlLSUMtU0hDTzFUN3BY?oc=5",
+        "source": "MSSP Alert",
+        "date": "2026-12-16T14:54:43+00:00",
+        "amount": null,
+        "outlets": 1
+       }
+      ]
+     },
+     {
+      "label": "Launches",
+      "count": 8,
+      "items": [
+       {
+        "title": "Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeDk1NFV3dlRYaDJRdHZHTi1jT0VRd1FUVkQ0eFlxZzJWa1pWNEpvSFB5RU5BT3hZOGpTaHJQTlVCYXd0T2JXa2ltWndvVUJXd2xVYnNiLTA5MjgxeFBxdG15eS1ENnBIR1czc1BrX3ZOa2hBMTB1N29fWlc3ekJrUlY5ZFF6NVAtVUZvcVcxdUZHb183OEl0TEpobDdPQnNTSERoMWM2al9XMW94dlpzdnZkd1NpNHFVd2JWNWp3eUVLVUFvQlF3S0RYbmJlYVhfMHgzVWg0X1V5U2JGZkNsWVhpU2JfLWRySGFaZmE5LVV4ODF6V2NCRmZZSnlZdGs?oc=5",
+        "source": "GlobeNewswire",
+        "date": "2026-12-17T14:00:00+00:00",
+        "amount": null,
+        "outlets": 3
+       },
+       {
+        "title": "Abstract Security launches Agentic Detection and Response to stop cyberattacks run by AI agents",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUzF1ZFFUbDZ2TlU0MloxaGVBbjdJbzdxWldzUEwzYm5aT0xUU1lRMTN2WFJfZk5qMTdXNFNETnR2NWlwV283MWxRTGs0OWM2WVh5N1ozOG1QaldaZkphT09JcmRMVmdsN3NLT0FIN25rN3lLZmtTUnVJQjY3eWZoVi1lTjBpMUswY2NVQU10aU5sQzAtSzk4by1DU05kTW1sZ3hwTXIxOEFuNkw2d252UkdteWg5Y2Q3ZGdCWlVlamdlNnNoa1lBN1pESWY?oc=5",
+        "source": "SiliconANGLE",
+        "date": "2026-12-22T13:55:00+00:00",
+        "amount": null,
+        "outlets": 2
+       },
+       {
+        "title": "Abstract Launches Agentic AI Platform to Thwart Security Threats at Machine Speed",
+        "link": "https://securityboulevard.com/2026/12/abstract-launches-agentic-ai-platform-to-thwart-security-threats-at-machine-speed/",
+        "source": "Security Boulevard",
+        "date": "2026-12-22T20:01:06+00:00",
+        "amount": null,
+        "outlets": 2
+       },
+       {
+        "title": "Bitdefender launches unified security platform for MSPs",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNm01MXVkVWJRTTFaMDdzZ0xLdGYtdWtZd3FnWEJQOFAyRldLTkdMMDlUUDBZUW9yVXloelhlVGJDbHZxSlVtaTZkamZab0x3SGh1dkRyVU00TDRxMGlCajlLRWw2ZXZaWUx6Qnc1cHZkN3R0Ym1lT21VV09aQzNOeERjYXVNeW9uSEZwT2Y3TEpqZmtL?oc=5",
+        "source": "SecurityBrief Australia",
+        "date": "2026-12-16T04:13:53+00:00",
+        "amount": null,
+        "outlets": 1
+       }
+      ]
+     },
+     {
+      "label": "Money",
+      "count": 2,
+      "items": [
+       {
+        "title": "Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1FTdHRGVHhDa1VZTFd3UWg4R01jZFRDSFBWTjRNRnppakI4SXcyTmlpZ1pVSHo5RmotNzdaMERUMFd3MnBRd3NTLWhuYVRqTGNCX1lrdjViLXJGTEpiTHNtSXN1aV83em1LRUpzQlo5U3JoTU05R2tGc2xFQkpwOERFc3IwWE1kcjZ0YjUzQkdweWpQRnlYZm5JTFhGcUlOYnhSZDlvQmZfMVRnYTBUZ2xXRGZWVUw4WE5RVEFURDZPSXJMQ1dYaE5ncHBia1VDNjlISWVPQkpCWHlNOWRUVll6eFhsT21UT1I5VU9ENWtsSHBaUlZ3?oc=5",
+        "source": "GlobeNewswire",
+        "date": "2026-12-21T13:55:00+00:00",
+        "amount": null,
+        "outlets": 4
+       },
+       {
+        "title": "Naitiv acquires MavenNext to expand ServiceNow consulting capabilities",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFlCME1qMGlrRm95Sl9mdE9oYkJPYVNxNHV5T3BmaG9aQWVwNHF4OUFRWnpLRDI3VHpfSU1GMEtMS2U2SlJVRU1mNHczbXBVbmtYaUFmMThXY0p5dFlRNHJnUlpqNjFKZ3VaUU1wZzA2Y2t6ajN4SVJZLXJuUmt3aXp2ZXEtVjlPWGYzcEFqWmZvaTdCeXJsZW9qWXFnYzlSMHl0emY4QlRaNVUwQVNMYU9wMXBpSjRoU0pqUEpn?oc=5",
+        "source": "CRN",
+        "date": "2026-12-17T17:55:00+00:00",
+        "amount": null,
+        "outlets": 2
+       }
+      ]
+     }
+    ],
+    "movers": []
+   }
+  ]
  },
  "compete": {
   "bench": [
@@ -15836,14 +15857,15 @@
     "ticker": "AMZN",
     "segment": "platform",
     "home": false,
-    "moves": 72,
-    "moves_7d": 12,
+    "moves": 73,
+    "moves_7d": 13,
     "moves_prev_7d": 8,
     "plays": {
      "Restructuring": 4,
      "Tuck-in acquisition": 2,
      "Partnership": 12,
      "Being acquired": 1,
+     "Channel & MSSP": 1,
      "Leadership change": 1,
      "Partner program": 7,
      "Partner-delivered service": 2,
@@ -15859,7 +15881,7 @@
      "Reported marketplace sales": 1
     },
     "groups": {
-     "news": 17,
+     "news": 18,
      "deal": 3,
      "sell": 9,
      "switch": 6,
@@ -15987,18 +16009,19 @@
     "research": 40,
     "research_7d": 22,
     "voice_pct": 11,
-    "risk": 24,
+    "risk": 25,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 272.83,
-     "d1": 1.19,
-     "d5": 8.75,
-     "m1": 10.54,
+     "date": "2026-12-21",
+     "close": 269.62,
+     "d1": 1.98,
+     "d5": 6.45,
+     "m1": 4.76,
      "y1": null,
      "hi52": 284.02,
      "lo52": 198.79,
      "spark": [
+      266.93,
       270.87,
       266.17,
       267.44,
@@ -16027,8 +16050,7 @@
       250.29,
       259.43,
       264.38,
-      269.62,
-      272.83
+      269.62
      ],
      "source": "Yahoo"
     },
@@ -16049,6 +16071,12 @@
       "title": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
       "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
       "source": "AWS Security Bulletins",
+      "urgent": false
+     },
+     {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "source": "Simon Willison",
       "urgent": false
      },
      {
@@ -16074,12 +16102,6 @@
       "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-235-aws/",
       "source": "AWS Security Bulletins",
       "urgent": false
-     },
-     {
-      "title": "Issue with AWS Lambda Deploy GitHub Action - Credential disclosure issues in deployment package creation (CVE-2026-155687, CVE-2026-155688)",
-      "link": "https://aws.amazon.com/security/security-bulletins/rss/2026-234-aws/",
-      "source": "AWS Security Bulletins",
-      "urgent": false
      }
     ]
    },
@@ -16090,7 +16112,7 @@
     "segment": "platform",
     "home": false,
     "moves": 50,
-    "moves_7d": 25,
+    "moves_7d": 24,
     "moves_prev_7d": 14,
     "plays": {
      "Launch": 26,
@@ -16230,15 +16252,16 @@
     "risk": 110,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 289.92,
-     "d1": -0.08,
-     "d5": 10.42,
-     "m1": 9.28,
+     "date": "2026-12-21",
+     "close": 290.16,
+     "d1": 2.72,
+     "d5": 8.84,
+     "m1": 6.42,
      "y1": null,
      "hi52": 402.62,
      "lo52": 262.57,
      "spark": [
+      288.15,
       287.38,
       293.45,
       298.7,
@@ -16267,8 +16290,7 @@
       266.0,
       279.92,
       282.49,
-      290.16,
-      289.92
+      290.16
      ],
      "source": "Yahoo"
     },
@@ -16331,7 +16353,7 @@
     "home": false,
     "moves": 47,
     "moves_7d": 15,
-    "moves_prev_7d": 11,
+    "moves_prev_7d": 10,
     "plays": {
      "Now generally available": 11,
      "Strong quarter": 2,
@@ -16479,15 +16501,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 388.59,
-     "d1": -2.36,
-     "d5": 13.11,
-     "m1": 41.33,
+     "date": "2026-12-21",
+     "close": 398.0,
+     "d1": 6.18,
+     "d5": 27.75,
+     "m1": 31.06,
      "y1": null,
      "hi52": 398.0,
      "lo52": 160.19,
      "spark": [
+      293.75,
       305.8,
       315.0,
       318.5,
@@ -16516,8 +16539,7 @@
       348.51,
       366.05,
       374.83,
-      398.0,
-      388.59
+      398.0
      ],
      "source": "Yahoo"
     },
@@ -16669,15 +16691,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 253.46,
-     "d1": -1.04,
-     "d5": 9.37,
-     "m1": 10.47,
+     "date": "2026-12-21",
+     "close": 256.12,
+     "d1": 0.38,
+     "d5": 12.66,
+     "m1": 5.2,
      "y1": null,
      "hi52": 278.86,
      "lo52": 87.56,
      "spark": [
+      228.58,
       225.76,
       229.06,
       229.87,
@@ -16706,8 +16729,7 @@
       235.13,
       241.1,
       255.14,
-      256.12,
-      253.46
+      256.12
      ],
      "source": "Yahoo"
     },
@@ -16720,8 +16742,8 @@
     "segment": "network",
     "home": false,
     "moves": 15,
-    "moves_7d": 3,
-    "moves_prev_7d": 7,
+    "moves_7d": 2,
+    "moves_prev_7d": 8,
     "plays": {
      "Financial signal": 3,
      "Launch": 7,
@@ -16827,20 +16849,21 @@
      }
     ],
     "research": 44,
-    "research_7d": 12,
+    "research_7d": 11,
     "voice_pct": 12,
-    "risk": 2,
+    "risk": 1,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 282.74,
-     "d1": -1.21,
-     "d5": 9.39,
-     "m1": 45.13,
+     "date": "2026-12-21",
+     "close": 286.19,
+     "d1": 0.61,
+     "d5": 12.8,
+     "m1": 39.12,
      "y1": null,
      "hi52": 302.75,
      "lo52": 118.05,
      "spark": [
+      199.04,
       194.92,
       193.79,
       193.22,
@@ -16869,8 +16892,7 @@
       262.15,
       268.91,
       284.45,
-      286.19,
-      282.74
+      286.19
      ],
      "source": "Yahoo"
     },
@@ -16878,12 +16900,6 @@
      {
       "title": "Zscaler brings AI guardrails to Amazon Bedrock AgentCore",
       "link": "https://www.zscaler.com/blogs/product-insights/zscaler-brings-ai-guardrails-amazon-bedrock-agentcore",
-      "source": "Zscaler Blog",
-      "urgent": false
-     },
-     {
-      "title": "What\u2019s New in Zscaler Digital Experience: See SIPA Paths, Remediate macOS Devices, and Monitor AI and Collaboration Apps",
-      "link": "https://www.zscaler.com/blogs/product-insights/what-s-new-zscaler-digital-experience-see-sipa-paths-remediate-macos-devices",
       "source": "Zscaler Blog",
       "urgent": false
      }
@@ -16897,7 +16913,7 @@
     "home": false,
     "moves": 12,
     "moves_7d": 2,
-    "moves_prev_7d": 3,
+    "moves_prev_7d": 2,
     "plays": {
      "Partnership": 1,
      "Strong quarter": 2,
@@ -16978,27 +16994,27 @@
      },
      {
       "vendor": "Palo Alto Networks",
-      "story_id": "e04d0de394",
+      "story_id": "eac6a84f4a",
       "play": "tuck_in",
       "play_label": "Tuck-in acquisition",
       "type_label": "M&A",
       "group": "deal",
-      "headline": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
-      "source": "The Times of Israel",
-      "date": "2026-12-10T08:00:00+00:00",
-      "theme": "AI & agent security",
+      "headline": "Palo Alto Networks acquires bootstrapped Israeli R&D firm Botanica in deal worth tens of millions of dollars",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wbjVKNlBuUHozME1OaEdmY25qb0N1QnlGWVNvQUdPWkVHQXpLOFRrV1pwVmt2ZlQxZDZHc0RCSkNicVYxQlZpVlE3V0c3NEV1MTJPQXkxSEt2NUNIZFphM05WWHZQb2hH?oc=5",
+      "source": "CTech",
+      "date": "2026-12-10T06:39:00+00:00",
+      "theme": "Network, SASE & zero trust",
       "amount": null,
       "lens": {
-       "seller": "Palo Alto Networks is filling a gap in AI & agent security. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
+       "seller": "Palo Alto Networks is filling a gap in Network, SASE & zero trust. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
        "customer": "A tuck-in usually takes 2\u20134 quarters to integrate. Do not let it delay a decision you need today.",
-       "marketing": "Expect Palo Alto Networks launch messaging around AI & agent security within a quarter. Get comparison content out first.",
-       "partner": "Partners selling AI & agent security should ask whether Palo Alto Networks will route the new product through existing partners or sell it direct."
+       "marketing": "Expect Palo Alto Networks launch messaging around Network, SASE & zero trust within a quarter. Get comparison content out first.",
+       "partner": "Partners selling Network, SASE & zero trust should ask whether Palo Alto Networks will route the new product through existing partners or sell it direct."
       },
       "first_party": false,
       "weight": 2.0,
       "answers": {
-       "changed": "Palo Alto Networks agreed to buy 3 Israeli startups.",
+       "changed": "Palo Alto Networks agreed to buy bootstrapped Israeli R&D firm Botanica.",
        "who": null,
        "buy": null,
        "next": "Track regulatory review and the close date, and map the target's customers in your accounts."
@@ -17008,18 +17024,19 @@
     "research": 32,
     "research_7d": 7,
     "voice_pct": 8,
-    "risk": 5,
+    "risk": 4,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 492.88,
-     "d1": -0.08,
-     "d5": 12.11,
-     "m1": 43.56,
+     "date": "2026-12-21",
+     "close": 493.26,
+     "d1": 1.19,
+     "d5": 14.68,
+     "m1": 36.36,
      "y1": null,
      "hi52": 493.26,
      "lo52": 141.67,
      "spark": [
+      330.89,
       326.36,
       334.47,
       322.66,
@@ -17048,8 +17065,7 @@
       455.27,
       465.99,
       487.45,
-      493.26,
-      492.88
+      493.26
      ],
      "source": "Yahoo"
     },
@@ -17077,12 +17093,6 @@
       "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/#new_tab",
       "source": "Security Risk Advisors",
       "urgent": false
-     },
-     {
-      "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-0337",
-      "source": "Palo Alto Networks Security Advisories",
-      "urgent": false
      }
     ]
    },
@@ -17096,9 +17106,8 @@
     "moves_7d": 2,
     "moves_prev_7d": 1,
     "plays": {
-     "Tuck-in acquisition": 1,
+     "Tuck-in acquisition": 2,
      "Partner program": 1,
-     "Buys into a new segment": 1,
      "Funding": 1,
      "Launch": 5,
      "Restructuring": 2,
@@ -17183,8 +17192,8 @@
      {
       "vendor": "Cisco",
       "story_id": "362ee943b9",
-      "play": "expand",
-      "play_label": "Buys into a new segment",
+      "play": "tuck_in",
+      "play_label": "Tuck-in acquisition",
       "type_label": "M&A",
       "group": "deal",
       "headline": "Cisco Quietly Acquires AI Security Startup Crimson Ray in Fourth Deal Of 2026",
@@ -17194,10 +17203,10 @@
       "theme": "AI & agent security",
       "amount": null,
       "lens": {
-       "seller": "Cisco now sells AI & agent security too. Expect it bundled into renewals. Lead with integration time, roadmap risk, and what happens to Crimson Ray customers' contracts.",
-       "customer": "If you run Crimson Ray, ask for its roadmap and support terms in writing. If you run Cisco, ask whether AI & agent security will be included or charged as an add-on.",
-       "marketing": "Cisco will tell a platform story about AI & agent security. Counter with proof of depth: outcomes, benchmarks and time-to-value, not feature lists.",
-       "partner": "Partners of Crimson Ray need to know where they stand under Cisco: program terms, margins and deal registration can change at close."
+       "seller": "Cisco is filling a gap in AI & agent security. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
+       "customer": "A tuck-in usually takes 2\u20134 quarters to integrate. Do not let it delay a decision you need today.",
+       "marketing": "Expect Cisco launch messaging around AI & agent security within a quarter. Get comparison content out first.",
+       "partner": "Partners selling AI & agent security should ask whether Cisco will route the new product through existing partners or sell it direct."
       },
       "first_party": false,
       "weight": 2.0,
@@ -17215,15 +17224,16 @@
     "risk": 11,
     "risk_urgent": 1,
     "quote": {
-     "date": "2026-12-22",
-     "close": 130.62,
-     "d1": -0.67,
-     "d5": 10.28,
-     "m1": 44.11,
+     "date": "2026-12-21",
+     "close": 131.5,
+     "d1": 0.4,
+     "d5": 10.49,
+     "m1": 38.86,
      "y1": null,
      "hi52": 131.5,
      "lo52": 73.35,
      "spark": [
+      98.65,
       98.15,
       100.76,
       102.01,
@@ -17252,8 +17262,7 @@
       120.15,
       125.22,
       130.97,
-      131.5,
-      130.62
+      131.5
      ],
      "source": "Yahoo"
     },
@@ -17449,15 +17458,16 @@
     "risk": 4,
     "risk_urgent": 1,
     "quote": {
-     "date": "2026-12-22",
-     "close": 196.73,
-     "d1": 0.82,
-     "d5": 14.64,
-     "m1": 57.94,
+     "date": "2026-12-21",
+     "close": 195.13,
+     "d1": 2.8,
+     "d5": 15.89,
+     "m1": 48.43,
      "y1": null,
-     "hi52": 196.73,
+     "hi52": 195.13,
      "lo52": 75.23,
      "spark": [
+      122.47,
       123.57,
       128.1,
       129.54,
@@ -17486,8 +17496,7 @@
       174.13,
       179.48,
       189.82,
-      195.13,
-      196.73
+      195.13
      ],
      "source": "Yahoo"
     },
@@ -17499,7 +17508,7 @@
       "urgent": true
      },
      {
-      "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
+      "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
       "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
       "source": "South China Morning Post",
       "urgent": false
@@ -17656,18 +17665,19 @@
     "research": 117,
     "research_7d": 104,
     "voice_pct": 31,
-    "risk": 14,
+    "risk": 13,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 458.91,
-     "d1": 0.03,
-     "d5": 8.67,
-     "m1": -5.29,
+     "date": "2026-12-21",
+     "close": 458.76,
+     "d1": 1.46,
+     "d5": 7.14,
+     "m1": -7.93,
      "y1": null,
      "hi52": 555.8,
      "lo52": 352.83,
      "spark": [
+      545.18,
       533.16,
       521.13,
       523.0,
@@ -17696,8 +17706,7 @@
       422.29,
       439.2,
       452.15,
-      458.76,
-      458.91
+      458.76
      ],
      "source": "Yahoo"
     },
@@ -17869,15 +17878,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 34.02,
-     "d1": -0.09,
-     "d5": 6.88,
-     "m1": 48.49,
+     "date": "2026-12-21",
+     "close": 34.05,
+     "d1": 0.12,
+     "d5": 12.27,
+     "m1": 41.82,
      "y1": null,
      "hi52": 34.05,
      "lo52": 11.94,
      "spark": [
+      23.52,
       23.43,
       23.78,
       22.29,
@@ -17906,8 +17916,7 @@
       31.85,
       32.06,
       34.01,
-      34.05,
-      34.02
+      34.05
      ],
      "source": "Yahoo"
     },
@@ -18177,15 +18186,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 178.88,
-     "d1": 0.67,
-     "d5": 6.0,
-     "m1": 15.5,
+     "date": "2026-12-21",
+     "close": 177.69,
+     "d1": 0.82,
+     "d5": 5.09,
+     "m1": 14.27,
      "y1": null,
      "hi52": 192.67,
      "lo52": 112.47,
      "spark": [
+      143.96,
       144.57,
       146.58,
       147.49,
@@ -18214,8 +18224,7 @@
       165.2,
       166.93,
       176.25,
-      177.69,
-      178.88
+      177.69
      ],
      "source": "Yahoo"
     },
@@ -18346,15 +18355,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 225.95,
-     "d1": 0.77,
-     "d5": 9.4,
-     "m1": 18.01,
+     "date": "2026-12-21",
+     "close": 224.23,
+     "d1": 0.16,
+     "d5": 14.21,
+     "m1": 8.4,
      "y1": null,
      "hi52": 232.17,
      "lo52": 62.93,
      "spark": [
+      177.57,
       178.36,
       182.25,
       182.54,
@@ -18383,8 +18393,7 @@
       209.54,
       212.77,
       223.88,
-      224.23,
-      225.95
+      224.23
      ],
      "source": "Yahoo"
     },
@@ -18398,7 +18407,7 @@
     "home": false,
     "moves": 7,
     "moves_7d": 3,
-    "moves_prev_7d": 1,
+    "moves_prev_7d": 0,
     "plays": {
      "Financial signal": 2,
      "Launch": 3,
@@ -18505,15 +18514,16 @@
     "risk": 0,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 118.58,
-     "d1": -0.64,
-     "d5": 8.86,
-     "m1": 39.33,
+     "date": "2026-12-21",
+     "close": 119.34,
+     "d1": 0.14,
+     "d5": 9.77,
+     "m1": 30.13,
      "y1": null,
      "hi52": 161.14,
      "lo52": 77.84,
      "spark": [
+      80.29,
       83.71,
       86.68,
       86.56,
@@ -18542,8 +18552,7 @@
       110.35,
       112.42,
       119.17,
-      119.34,
-      118.58
+      119.34
      ],
      "source": "Yahoo"
     },
@@ -18664,15 +18673,16 @@
     "risk": 2,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 444.89,
-     "d1": -1.91,
-     "d5": 8.33,
-     "m1": 46.35,
+     "date": "2026-12-21",
+     "close": 453.54,
+     "d1": -0.08,
+     "d5": 15.05,
+     "m1": 42.58,
      "y1": null,
      "hi52": 479.83,
      "lo52": 255.26,
      "spark": [
+      317.75,
       317.31,
       320.01,
       317.64,
@@ -18701,8 +18711,7 @@
       436.95,
       441.85,
       453.9,
-      453.54,
-      444.89
+      453.54
      ],
      "source": "Yahoo"
     },
@@ -18804,18 +18813,19 @@
     "research": 19,
     "research_7d": 7,
     "voice_pct": 5,
-    "risk": 0,
+    "risk": 1,
     "risk_urgent": 0,
     "quote": {
-     "date": "2026-12-22",
-     "close": 20.19,
-     "d1": -2.13,
-     "d5": 8.67,
-     "m1": 41.19,
+     "date": "2026-12-21",
+     "close": 20.63,
+     "d1": 1.43,
+     "d5": 10.79,
+     "m1": 34.57,
      "y1": null,
      "hi52": 20.63,
      "lo52": 5.05,
      "spark": [
+      14.97,
       14.49,
       14.78,
       14.4,
@@ -18844,12 +18854,18 @@
       18.47,
       18.94,
       20.34,
-      20.63,
-      20.19
+      20.63
      ],
      "source": "Yahoo"
     },
-    "risk_items": []
+    "risk_items": [
+     {
+      "title": "Rapid7 Discloses Three ScanWorkX Flaws Affecting Windows Listeners",
+      "link": "https://brandefense.io/blog/scanworkx-remote-code-execution/",
+      "source": "Brandefense",
+      "urgent": false
+     }
+    ]
    },
    {
     "name": "Proofpoint",
@@ -19024,12 +19040,12 @@
      "label": "Identity"
     },
     {
-     "key": "secops",
-     "label": "SecOps, SIEM & MDR"
-    },
-    {
      "key": "cloud",
      "label": "Cloud security"
+    },
+    {
+     "key": "secops",
+     "label": "SecOps, SIEM & MDR"
     },
     {
      "key": "data",
@@ -19049,12 +19065,12 @@
      "name": "Amazon",
      "home": false,
      "cells": {
-      "ai": 23,
+      "ai": 24,
       "network": 5,
       "endpoint": 1,
       "identity": 1,
-      "secops": 1,
       "cloud": 0,
+      "secops": 1,
       "data": 0,
       "quantum": 1,
       "email": 0
@@ -19068,8 +19084,8 @@
       "network": 0,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 1,
+      "secops": 0,
       "data": 1,
       "quantum": 1,
       "email": 0
@@ -19083,8 +19099,8 @@
       "network": 10,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 1,
       "quantum": 1,
       "email": 0
@@ -19098,8 +19114,8 @@
       "network": 5,
       "endpoint": 11,
       "identity": 0,
-      "secops": 0,
       "cloud": 1,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19113,8 +19129,8 @@
       "network": 15,
       "endpoint": 2,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 2,
       "quantum": 1,
       "email": 0
@@ -19128,8 +19144,8 @@
       "network": 12,
       "endpoint": 2,
       "identity": 1,
-      "secops": 2,
       "cloud": 0,
+      "secops": 2,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19143,8 +19159,8 @@
       "network": 11,
       "endpoint": 0,
       "identity": 0,
-      "secops": 3,
       "cloud": 0,
+      "secops": 2,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19158,8 +19174,8 @@
       "network": 9,
       "endpoint": 0,
       "identity": 0,
-      "secops": 1,
       "cloud": 0,
+      "secops": 1,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19173,8 +19189,8 @@
       "network": 0,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19188,8 +19204,8 @@
       "network": 0,
       "endpoint": 8,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19203,8 +19219,8 @@
       "network": 0,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 4,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19218,8 +19234,8 @@
       "network": 7,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19233,8 +19249,8 @@
       "network": 1,
       "endpoint": 0,
       "identity": 6,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19248,8 +19264,8 @@
       "network": 7,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19263,8 +19279,8 @@
       "network": 4,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 1,
       "quantum": 0,
       "email": 0
@@ -19278,8 +19294,8 @@
       "network": 0,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -19293,8 +19309,8 @@
       "network": 0,
       "endpoint": 0,
       "identity": 0,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 1,
       "quantum": 0,
       "email": 2
@@ -19308,8 +19324,8 @@
       "network": 1,
       "endpoint": 0,
       "identity": 1,
-      "secops": 0,
       "cloud": 0,
+      "secops": 0,
       "data": 0,
       "quantum": 0,
       "email": 0
@@ -20274,7 +20290,7 @@
     "headline": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
     "source": "Yahoo Tech",
-    "date": "2026-12-22T19:19:48+00:00",
+    "date": "2026-12-22T13:11:18+00:00",
     "theme": "",
     "amount": null,
     "lens": {
@@ -21261,6 +21277,34 @@
      "next": "Check what the tooling actually migrates (rules, playbooks, data) and what's left to rebuild by hand."
     },
     "weight": 3.4
+   },
+   {
+    "vendor": "Amazon",
+    "story_id": "5a1ce8720f",
+    "play": "channel",
+    "play_label": "Channel & MSSP",
+    "type_label": "Product",
+    "group": "news",
+    "headline": "Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkFsS1dTb1ZQeFo1MkFYQ05UTjhVTUFMUUQ3MkRFMDByek5vc0hwX1BnMDRDTFNwRURIZlhpWmdWUEJNME9iYUYzWmwxY2xvN1NFVml2SWhsTHc1ZEJ5SnpYOVpNT1NkODBoMXFGZEU1LUd4LVRzRVFlaDFad09MUHI3ajBoNkRfNW1IQ0VyTW9QTGZOMG0yVHZXZ19WS0E3cWg4OTlTTTEzZjg?oc=5",
+    "source": "CRN",
+    "date": "2026-12-18T13:00:00+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Amazon is courting partners. Check which MSSPs and resellers in your territory now carry it.",
+     "customer": "If you buy through a provider, ask which vendors they recommend and why.",
+     "marketing": "Partner marketing is now a front. Arm your partners with co-branded content and incentives.",
+     "partner": "Amazon is recruiting partners in your space. Compare its terms with your current programs."
+    },
+    "first_party": false,
+    "weight": 2.0,
+    "answers": {
+     "changed": null,
+     "who": null,
+     "buy": null,
+     "next": "Check the primary source for dates, packaging and who it applies to."
+    }
    },
    {
     "vendor": "Cloudflare",
@@ -22276,40 +22320,6 @@
    },
    {
     "vendor": "Alphabet",
-    "story_id": "262aee9248",
-    "play": "launch",
-    "play_label": "Launch",
-    "type_label": "Product",
-    "group": "product",
-    "headline": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE96ZlFmV1c2R0NlWGZmdlR2X1dvUUtWanVmbklFa0hZb0R2dmRtZWpCd1NPZnV4WjNwV0Y2NFRnVWUtcVdzWl9IODIxSldGVUdkSDhnVXNLMlVmVkV2QmFYN002ZVgtemJqdnVpVUl0ZjVBS2lWSjNtUkJEcnV0RWNmWVZCWjU3MU1hMXNLb3NEREhhRDNzeF9EZ0p1eGVMXzNJ?oc=5",
-    "source": "PrimeXBT",
-    "date": "2026-12-16T17:02:19+00:00",
-    "theme": "AI & agent security",
-    "amount": null,
-    "lens": {
-     "seller": "Google will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
-     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
-     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
-     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
-    },
-    "first_party": false,
-    "weight": 1.2,
-    "stage": null,
-    "effective_date": null,
-    "effective_label": null,
-    "pair": null,
-    "rival_product": null,
-    "tags": [],
-    "answers": {
-     "changed": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range.",
-     "who": null,
-     "buy": null,
-     "next": "Check whether it's generally available, and which SKU includes it."
-    }
-   },
-   {
-    "vendor": "Alphabet",
     "signal_id": "0ae0949ac34f",
     "play": "ga",
     "play_label": "Now generally available",
@@ -22709,6 +22719,40 @@
      "next": "In a bakeoff, ask which features work in the customer's cloud, and which SKU includes them."
     },
     "weight": 2.6
+   },
+   {
+    "vendor": "Alphabet",
+    "story_id": "262aee9248",
+    "play": "launch",
+    "play_label": "Launch",
+    "type_label": "Product",
+    "group": "product",
+    "headline": "Google launches Gemini Titanium cybersecurity model and two new Gemini Live voice models",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE96ZlFmV1c2R0NlWGZmdlR2X1dvUUtWanVmbklFa0hZb0R2dmRtZWpCd1NPZnV4WjNwV0Y2NFRnVWUtcVdzWl9IODIxSldGVUdkSDhnVXNLMlVmVkV2QmFYN002ZVgtemJqdnVpVUl0ZjVBS2lWSjNtUkJEcnV0RWNmWVZCWjU3MU1hMXNLb3NEREhhRDNzeF9EZ0p1eGVMXzNJ?oc=5",
+    "source": "PrimeXBT",
+    "date": "2026-12-16T08:00:00+00:00",
+    "theme": "AI & agent security",
+    "amount": null,
+    "lens": {
+     "seller": "Google will demo AI. Ask the buyer what it does in production, what it costs and who checks its output.",
+     "customer": "Ask whether it's generally available, included in your current license, and supported in your region.",
+     "marketing": "Map it against your messaging. If it overlaps, publish an honest comparison before the analysts do.",
+     "partner": "Check whether partners can resell and deliver it now, and whether it counts toward partner incentives."
+    },
+    "first_party": false,
+    "weight": 1.2,
+    "stage": null,
+    "effective_date": null,
+    "effective_label": null,
+    "pair": null,
+    "rival_product": null,
+    "tags": [],
+    "answers": {
+     "changed": "Google LLC today launched Gemini Titanium, an artificial intelligence model built for cybersecurity work that is being offered only to vetted partners, alongside two new voice models in its Gemini Live range.",
+     "who": null,
+     "buy": null,
+     "next": "Check whether it's generally available, and which SKU includes it."
+    }
    },
    {
     "vendor": "Alphabet",
@@ -23681,8 +23725,8 @@
    {
     "vendor": "Cisco",
     "story_id": "362ee943b9",
-    "play": "expand",
-    "play_label": "Buys into a new segment",
+    "play": "tuck_in",
+    "play_label": "Tuck-in acquisition",
     "type_label": "M&A",
     "group": "deal",
     "headline": "Cisco Quietly Acquires AI Security Startup Crimson Ray in Fourth Deal Of 2026",
@@ -23692,10 +23736,10 @@
     "theme": "AI & agent security",
     "amount": null,
     "lens": {
-     "seller": "Cisco now sells AI & agent security too. Expect it bundled into renewals. Lead with integration time, roadmap risk, and what happens to Crimson Ray customers' contracts.",
-     "customer": "If you run Crimson Ray, ask for its roadmap and support terms in writing. If you run Cisco, ask whether AI & agent security will be included or charged as an add-on.",
-     "marketing": "Cisco will tell a platform story about AI & agent security. Counter with proof of depth: outcomes, benchmarks and time-to-value, not feature lists.",
-     "partner": "Partners of Crimson Ray need to know where they stand under Cisco: program terms, margins and deal registration can change at close."
+     "seller": "Cisco is filling a gap in AI & agent security. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
+     "customer": "A tuck-in usually takes 2\u20134 quarters to integrate. Do not let it delay a decision you need today.",
+     "marketing": "Expect Cisco launch messaging around AI & agent security within a quarter. Get comparison content out first.",
+     "partner": "Partners selling AI & agent security should ask whether Cisco will route the new product through existing partners or sell it direct."
     },
     "first_party": false,
     "weight": 2.0,
@@ -24062,34 +24106,6 @@
      "who": null,
      "buy": null,
      "next": "Check the primary source for dates, packaging and who it applies to."
-    }
-   },
-   {
-    "vendor": "Palo Alto Networks",
-    "story_id": "e04d0de394",
-    "play": "tuck_in",
-    "play_label": "Tuck-in acquisition",
-    "type_label": "M&A",
-    "group": "deal",
-    "headline": "Palo Alto Networks buys 3 Israeli startups to bolster its AI cybersecurity platform",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR21HWE1GaFZ0a2trOUlta2dNZDdOZnlra2wtak1FS0dPQjh3cUxZSGo0enVURHg2RlVlR3lJVV9qaVlyQmNvNHE2U2ZsblY1dGR5VGxKcnFiQjVvX0I5QjJfZkxoa0NodDFjT19meW9HODJNM01KbUtCcWxONWQ2VUxjMnpHSEhuNEhFQWNvTS0ya2ZMYW1kbFR6Y3lCTjVTOWx4RGVRQjg0N3VJa0plWDhCQ1HSAboBQVVfeXFMTlVYRzQ5SjEteFFyb01PbUZjR1owUEo1WjZweVVRTVN4c29vT1Bzd0JNNFVqNzdwWXVYcUFuTnRrUDYzclRpaDBlOUQ2dGJ6YnpLNm02UW03aC1jNENpV3hnd01kUzd2X3l5MThaY0Z4UXZ3VzVwWDkwYmFsMVRYRXV0RzdlaFliYV84V2JQRkExYjRrajZ3Q2JFaEU1Z1dENFNGbWNQSXo5blFfWmNMbk5vckJUVklzdk1B?oc=5",
-    "source": "The Times of Israel",
-    "date": "2026-12-10T08:00:00+00:00",
-    "theme": "AI & agent security",
-    "amount": null,
-    "lens": {
-     "seller": "Palo Alto Networks is filling a gap in AI & agent security. Find out whether it is shipping or still on the roadmap before it shows up in a bake-off.",
-     "customer": "A tuck-in usually takes 2\u20134 quarters to integrate. Do not let it delay a decision you need today.",
-     "marketing": "Expect Palo Alto Networks launch messaging around AI & agent security within a quarter. Get comparison content out first.",
-     "partner": "Partners selling AI & agent security should ask whether Palo Alto Networks will route the new product through existing partners or sell it direct."
-    },
-    "first_party": false,
-    "weight": 2.0,
-    "answers": {
-     "changed": "Palo Alto Networks agreed to buy 3 Israeli startups.",
-     "who": null,
-     "buy": null,
-     "next": "Track regulatory review and the close date, and map the target's customers in your accounts."
     }
    },
    {
@@ -26943,14 +26959,14 @@
     ]
    },
    {
-    "id": "f3c03d824619",
-    "vendor": "Alphabet",
+    "id": "0acd9fb45801",
+    "vendor": "Amazon",
     "product": null,
-    "title": "OpenAI, Google and Microsoft issue joint statement on AI data risk",
-    "summary": "OpenAI, Google and Microsoft issue joint statement on AI data risk KOHA.net",
-    "date": "2026-12-03T08:47:45+00:00",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXUzcmNmSGQ5UUFFU2gzNG5mZEdpdjhaUGhOc1FiS2VmV1ZRUTFGQVJuRVVZaGJGYzlTUktzbTFTdXBkTjRkRXNwb29TdUVjWjhsMGsyZnNnUy1DaEpLMTE3TmRNaFpCV3ItTDhweUxGLUMzSDlDcHJ6Tm9RUUhsMUs3eGMxYXR1UHl4bVlVaDdxclp5WHJHNVdpTmM3OWh2Z1VkLWdScW1YX3BKOVdUZmMxaw?oc=5",
-    "source": "KOHA.net",
+    "title": "Amazon, Google, Microsoft and AI Firms Issue Joint Statement Backing Post-Quantum Encryption",
+    "summary": "Amazon, Google, Microsoft and AI Firms Issue Joint Statement Backing Post-Quantum Encryption International Business Times UK",
+    "date": "2026-12-04T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHFZSXZPMnp0MVhPZXIwdDNhOGF6R01TRUNYbDhjUDc3RVhvVFpSVWlYeFFHUUdQYnk0TV91ZFhQS3VmLThKRnpnX2tXZ3E2MnRCT0p6MzJadWhGTTNyN1dMYV80YVpUQUJiT0FsdGR3V3daWGlxMmtENkV2LXVPbnU4Nm1CLWM?oc=5",
+    "source": "International Business Times UK",
     "first_party": false,
     "source_kind": "news",
     "subtype": "catalyst",
@@ -26966,7 +26982,7 @@
      "changed": null,
      "who": null,
      "buy": null,
-     "next": "Watch which products turn it on by default, which services expose it to customers, and which partners start selling assessments around it."
+     "next": "Watch which products turn post-quantum support on by default, which services expose it to customers, and which partners start selling assessments around it."
     },
     "lens": {
      "seller": "When the biggest vendors back a change publicly, customers ask about it. Have your answer and timeline ready.",
@@ -26975,10 +26991,12 @@
      "partner": "Assessment and migration services sell early in a shift like this. Package one now."
     },
     "vendors": [
+     "Amazon",
      "Alphabet",
      "Microsoft"
     ],
     "vendors_display": [
+     "AWS",
      "Google",
      "Microsoft"
     ]
@@ -27115,19 +27133,19 @@
    "name": "GN: to acquire security",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22to+acquire%22+%28security+OR+cyber+OR+identity%29+startup+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 73
+   "items": 74
   },
   {
    "name": "GN: completes acquisition",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22completes+acquisition%22+%28security+OR+cybersecurity%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 63
+   "items": 64
   },
   {
    "name": "GN: private equity cyber",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28%22Thoma+Bravo%22+OR+%22Vista+Equity%22+OR+%22Francisco+Partners%22+OR+Permira+OR+%22private+equity%22%29+cybersecurity+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 69
+   "items": 67
   },
   {
    "name": "GN: cyber raises",
@@ -27139,13 +27157,13 @@
    "name": "GN: security series rounds",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=security+%28%22series+a%22+OR+%22series+b%22+OR+%22series+c%22+OR+%22series+d%22+OR+%22seed+round%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 86
+   "items": 88
   },
   {
    "name": "GN: emerges from stealth",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22emerges+from+stealth%22+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 44
+   "items": 43
   },
   {
    "name": "GN: AI security funding",
@@ -27157,7 +27175,7 @@
    "name": "GN: cyber valuation",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+%28unicorn+OR+%22billion+valuation%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 65
+   "items": 64
   },
   {
    "name": "GN: cyber IPO",
@@ -27197,33 +27215,33 @@
   },
   {
    "name": "GN: AI agent security launches",
-   "status": "ok",
+   "status": "parse_error",
    "url": "https://news.google.com/rss/search?q=%28launches+OR+unveils+OR+introduces%29+%28%22AI+agent%22+OR+agentic%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 75
+   "items": 0
   },
   {
    "name": "GN: generally available",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%22generally+available%22+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 70
+   "items": 69
   },
   {
    "name": "GN: cyber partnerships",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+%28%22partners+with%22+OR+partnership+OR+alliance+OR+%22strategic+investment%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 86
+   "items": 88
   },
   {
    "name": "GN: cyber leadership",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+company+%28appoints+OR+names%29+%28CEO+OR+CFO+OR+president+OR+%22chief+executive%22%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 65
+   "items": 66
   },
   {
    "name": "GN: cyber layoffs",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=cybersecurity+%28layoffs+OR+%22cuts+jobs%22+OR+restructuring%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 74
+   "items": 73
   },
   {
    "name": "GN: Business Wire",
@@ -27265,7 +27283,7 @@
    "name": "GN: Axios",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=site%3Aaxios.com+cybersecurity+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 75
+   "items": 74
   },
   {
    "name": "GN: CRN",
@@ -27283,7 +27301,7 @@
    "name": "GN: MSSP Alert",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=site%3Amsspalert.com+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 81
+   "items": 0
   },
   {
    "name": "GN: Calcalist cyber",
@@ -27707,7 +27725,7 @@
    "name": "Compete: AWS What's New",
    "status": "ok",
    "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
-   "items": 16
+   "items": 15
   },
   {
    "name": "Compete: Wiz blog",
@@ -27719,7 +27737,7 @@
    "name": "Compete: Cloudflare changelog",
    "status": "ok",
    "url": "https://developers.cloudflare.com/changelog/rss/index.xml",
-   "items": 66
+   "items": 65
   },
   {
    "name": "Compete: Cloudflare blog",
@@ -27729,15 +27747,15 @@
   },
   {
    "name": "Compete: Marketplace sales news",
-   "status": "ok",
+   "status": "parse_error",
    "url": "https://news.google.com/rss/search?q=%22Marketplace%22+%28sales+OR+%22private+offer%22+OR+transactable%29+%28CrowdStrike+OR+%22Palo+Alto+Networks%22+OR+Zscaler+OR+Okta+OR+Wiz+OR+SentinelOne+OR+Fortinet+OR+Cloudflare%29+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 39
+   "items": 0
   },
   {
    "name": "Compete: Partner program news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28%22partner+program%22+OR+%22co-sell%22+OR+MSSP+OR+%22market+development+funds%22%29+%28Microsoft+OR+AWS+OR+Google+OR+CrowdStrike+OR+%22Palo+Alto+Networks%22+OR+Zscaler+OR+Fortinet%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 62
+   "items": 61
   },
   {
    "name": "Compete: Public-sector authorization news",
@@ -27755,19 +27773,19 @@
    "name": "Compete: Industry catalyst news",
    "status": "ok",
    "url": "https://news.google.com/rss/search?q=%28%22joint+statement%22+OR+%22industry+coalition%22+OR+%22publicly+back%22%29+%28Microsoft+OR+Google+OR+Amazon+OR+Cloudflare%29+security+when%3A30d&hl=en-US&gl=US&ceid=US:en",
-   "items": 74
+   "items": 73
   }
  ],
  "inputs": {
-  "rss_items": 2816,
+  "rss_items": 2660,
   "edgar_items": 2,
-  "cti_items_scanned": 4001,
+  "cti_items_scanned": 4000,
   "seed_items": 0,
-  "pool": 4048,
-  "stories_this_run": 498,
-  "ledger_stories": 1028,
-  "compete_items": 3203,
-  "compete_signals_this_run": 78,
+  "pool": 3900,
+  "stories_this_run": 435,
+  "ledger_stories": 1032,
+  "compete_items": 3004,
+  "compete_signals_this_run": 74,
   "compete_signals_ledger": 144
  }
 }
