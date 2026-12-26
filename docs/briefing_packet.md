@@ -1,15 +1,15 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-26T00:09:06.365094+00:00
+- Generated: 2026-12-26T06:02:02.310671+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
 - Feeds OK: 160
-- Total items in window: 456
-- Total clusters raw: 229
+- Total items in window: 451
+- Total clusters raw: 225
 - Total clusters in packet: 80
-- Dropped low score: 98
-- Dropped overflow: 51
+- Dropped low score: 96
+- Dropped overflow: 49
 
 ## Cohort metadata
 
@@ -85,55 +85,75 @@
 
 ## Feed status
 
-- **CrowdStrike** (threat_research_primary)
-  - URL: https://www.crowdstrike.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Unit 42** (threat_research_primary)
   - URL: https://unit42.paloaltonetworks.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **Sekoia** (threat_research_primary)
-  - URL: https://blog.sekoia.io/feed/
-  - Status: fetch_error
-  - Item count: 0
-  - In window count: 0
 - **Microsoft Security Blog** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 5
-- **Trend Micro Research** (threat_research_primary)
-  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
+- **CrowdStrike** (threat_research_primary)
+  - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
-  - Item count: 25
+  - Item count: 10
   - In window count: 0
+- **Microsoft Threat Intelligence** (threat_research_primary)
+  - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **SentinelOne Labs** (threat_research_primary)
   - URL: https://www.sentinelone.com/labs/feed/
   - Status: ok
   - Item count: 10
+  - In window count: 0
+- **Sekoia** (threat_research_primary)
+  - URL: https://blog.sekoia.io/feed/
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
+- **Trend Micro Research** (threat_research_primary)
+  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
+  - Status: ok
+  - Item count: 25
   - In window count: 0
 - **Citizen Lab** (threat_research_primary)
   - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Microsoft Threat Intelligence** (threat_research_primary)
-  - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
 - **Kaspersky Securelist** (threat_research_primary)
   - URL: https://securelist.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 0
+- **Check Point Research** (threat_research_primary)
+  - URL: https://research.checkpoint.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **Cisco Talos** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/feedburner/Talos
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **ClearSky CyberSecurity** (threat_research_primary)
   - URL: https://www.clearskysec.com/feed/
   - Status: ok
   - Item count: 9
+  - In window count: 0
+- **Nettitude Labs** (threat_research_primary)
+  - URL: http://feeds.feedburner.com/NettitudeLabs
+  - Status: ok
+  - Item count: 10
   - In window count: 0
 - **Forcepoint X-Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/forcepoint/YTuM
@@ -142,26 +162,6 @@
   - In window count: 0
 - **Volexity** (threat_research_primary)
   - URL: https://www.volexity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Cisco Talos** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/feedburner/Talos
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **Check Point Research** (threat_research_primary)
-  - URL: https://research.checkpoint.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
-- **Nettitude Labs** (threat_research_primary)
-  - URL: http://feeds.feedburner.com/NettitudeLabs
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -175,11 +175,6 @@
   - Status: ok
   - Item count: 50
   - In window count: 2
-- **Intezer** (threat_research_primary)
-  - URL: https://www.intezer.com/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **LevelBlue** (threat_research_primary)
   - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
   - Status: ok
@@ -190,43 +185,48 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Cofense Blog** (threat_research_primary)
-  - URL: https://cofense.com/feed/
-  - Status: ok
-  - Item count: 12
-  - In window count: 1
 - **Gen Digital** (threat_research_primary)
   - URL: https://www.gendigital.com/blog/rss/v1/blogs/rss.xml
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Epic Turla - The Lost Reports** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
-  - Status: ok
-  - Item count: 4
-  - In window count: 0
 - **Malwarebytes Blog** (threat_research_primary)
   - URL: https://blog.malwarebytes.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 9
+- **Intezer** (threat_research_primary)
+  - URL: https://www.intezer.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Cofense Blog** (threat_research_primary)
+  - URL: https://cofense.com/feed/
+  - Status: ok
+  - Item count: 12
+  - In window count: 1
 - **F5 Labs Threats** (threat_research_primary)
   - URL: https://www.f5.com/labs/rss-feeds/threats.xml
   - Status: parse_error
   - Item count: 0
+  - In window count: 0
+- **Epic Turla - The Lost Reports** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+  - Status: ok
+  - Item count: 4
   - In window count: 0
 - **Lab52** (threat_research_primary)
   - URL: https://feeds.feedburner.com/Lab52?format=xml
   - Status: ok
   - Item count: 6
   - In window count: 0
-- **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
-  - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
+- **G Data SecurityBlog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **G Data SecurityBlog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/GDataSecurityblogEnglish?format=xml
+- **Symantec Threat Intelligence (Broadcom)** (threat_research_primary)
+  - URL: https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml/221
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -234,11 +234,6 @@
   - URL: https://feeds.feedburner.com/akamai/sitr
   - Status: ok
   - Item count: 21
-  - In window count: 0
-- **Infoblox** (threat_research_primary)
-  - URL: https://blogs.infoblox.com/feed/
-  - Status: parse_error
-  - Item count: 0
   - In window count: 0
 - **EclecticIQ** (threat_research_primary)
   - URL: https://blog.eclecticiq.com/rss.xml
@@ -250,44 +245,59 @@
   - Status: ok
   - Item count: 100
   - In window count: 0
+- **Infoblox** (threat_research_primary)
+  - URL: https://blogs.infoblox.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Bitdefender Labs** (threat_research_primary)
   - URL: https://www.bitdefender.com/nuxt/api/en-us/rss/labs/
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **NCSC UK** (government_authoritative)
-  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Silent Push** (threat_research_primary)
-  - URL: https://www.silentpush.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **ASEC Blog - AhnLab** (threat_research_primary)
   - URL: https://asec.ahnlab.com/en/feed/
   - Status: ok
   - Item count: 30
   - In window count: 2
-- **Okta - Threat Intelligence** (threat_research_primary)
-  - URL: https://www.okta.com/blog/threat-intelligence.rss
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **SANS Internet Storm Center** (government_authoritative)
-  - URL: https://isc.sans.edu/rssfeed_full.xml
+- **Silent Push** (threat_research_primary)
+  - URL: https://www.silentpush.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 7
+  - In window count: 1
+- **NCSC UK** (government_authoritative)
+  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **Canadian Centre for Cyber Security** (government_authoritative)
   - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
   - Status: ok
   - Item count: 50
   - In window count: 15
-- **McAfee Securing Tomorrow** (threat_research_primary)
-  - URL: https://www.mcafee.com/blogs/feed
-  - Status: fetch_error
+- **SANS Internet Storm Center** (government_authoritative)
+  - URL: https://isc.sans.edu/rssfeed_full.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 7
+- **Okta - Threat Intelligence** (threat_research_primary)
+  - URL: https://www.okta.com/blog/threat-intelligence.rss
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
+- **BAE Systems Threat Research** (threat_research_primary)
+  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
+- **ANY.RUN** (threat_research_primary)
+  - URL: https://any.run/cybersecurity-blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
+- **German BfV (Verfassungsschutz)** (government_authoritative)
+  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
+  - Status: parse_error
   - Item count: 0
   - In window count: 0
 - **FBI IC3 Industry Alerts** (government_authoritative)
@@ -295,30 +305,20 @@
   - Status: ok
   - Item count: 5
   - In window count: 0
-- **German BfV (Verfassungsschutz)** (government_authoritative)
-  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **CERT-UA** (government_authoritative)
-  - URL: https://cert.gov.ua/api/articles/rss
-  - Status: ok
-  - Item count: 9
-  - In window count: 0
-- **ANY.RUN** (threat_research_primary)
-  - URL: https://any.run/cybersecurity-blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
 - **JPCERT/CC Blog** (government_authoritative)
   - URL: https://blogs.jpcert.or.jp/en/atom.xml
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **BAE Systems Threat Research** (threat_research_primary)
-  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
+- **Group-IB Blog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
   - Status: ok
-  - Item count: 15
+  - Item count: 100
+  - In window count: 0
+- **CERT-UA** (government_authoritative)
+  - URL: https://cert.gov.ua/api/articles/rss
+  - Status: ok
+  - Item count: 9
   - In window count: 0
 - **Rockwell Security Advisories** (vendor_security_advisories)
   - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
@@ -329,16 +329,16 @@
   - URL: https://security.paloaltonetworks.com/rss.xml
   - Status: ok
   - Item count: 25
-  - In window count: 6
+  - In window count: 3
 - **Dr.Web** (threat_research_primary)
   - URL: https://news.drweb.com/rss/get/?c=23
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Group-IB Blog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
-  - Status: ok
-  - Item count: 100
+- **McAfee Securing Tomorrow** (threat_research_primary)
+  - URL: https://www.mcafee.com/blogs/feed
+  - Status: fetch_error
+  - Item count: 0
   - In window count: 0
 - **CERT Poland** (government_authoritative)
   - URL: https://www.cert.pl/en/feed/
@@ -350,21 +350,26 @@
   - Status: ok
   - Item count: 40
   - In window count: 1
-- **AWS Security Bulletins** (vendor_security_advisories)
-  - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
-  - Status: ok
-  - Item count: 26
-  - In window count: 2
-- **Horizon3 Attack Research** (offensive_vulnerability_research)
-  - URL: https://horizon3.ai/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - URL: https://github.blog/category/security/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
+- **Horizon3 Attack Research** (offensive_vulnerability_research)
+  - URL: https://horizon3.ai/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **AWS Security Bulletins** (vendor_security_advisories)
+  - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
+  - Status: ok
+  - Item count: 26
+  - In window count: 2
+- **Assetnote** (offensive_vulnerability_research)
+  - URL: https://www.assetnote.io/resources/research/rss.xml
+  - Status: ok
+  - Item count: 78
+  - In window count: 0
 - **Fortinet PSIRT** (vendor_security_advisories)
   - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
   - Status: ok
@@ -375,15 +380,10 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **watchTowr Labs** (offensive_vulnerability_research)
-  - URL: https://labs.watchtowr.com/rss/
+- **Google Cloud Threat Intelligence** (threat_research_primary)
+  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
   - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **Assetnote** (offensive_vulnerability_research)
-  - URL: https://www.assetnote.io/resources/research/rss.xml
-  - Status: ok
-  - Item count: 78
+  - Item count: 20
   - In window count: 0
 - **Red Canary** (detection_response_operations)
   - URL: https://redcanary.com/feed/
@@ -395,13 +395,23 @@
   - Status: ok
   - Item count: 50
   - In window count: 0
-- **Google Cloud Threat Intelligence** (threat_research_primary)
-  - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+- **watchTowr Labs** (offensive_vulnerability_research)
+  - URL: https://labs.watchtowr.com/rss/
   - Status: ok
-  - Item count: 20
+  - Item count: 15
   - In window count: 0
 - **The DFIR Report** (detection_response_operations)
   - URL: https://thedfirreport.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Black Hills Information Security** (detection_response_operations)
+  - URL: https://www.blackhillsinfosec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Active Countermeasures** (detection_response_operations)
+  - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -415,18 +425,8 @@
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Black Hills Information Security** (detection_response_operations)
-  - URL: https://www.blackhillsinfosec.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **Proofpoint Threat Insight** (detection_response_operations)
   - URL: https://www.proofpoint.com/us/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Active Countermeasures** (detection_response_operations)
-  - URL: https://www.activecountermeasures.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -435,6 +435,11 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Rapid7** (offensive_vulnerability_research)
+  - URL: https://www.rapid7.com/blog/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 2
 - **Sophos X-Ops** (detection_response_operations)
   - URL: https://news.sophos.com/en-us/category/threat-research/feed/
   - Status: ok
@@ -445,51 +450,51 @@
   - Status: ok
   - Item count: 50
   - In window count: 1
-- **Rapid7** (offensive_vulnerability_research)
-  - URL: https://www.rapid7.com/blog/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 2
 - **Sucuri Blog** (detection_response_operations)
   - URL: https://blog.sucuri.net/feed
   - Status: ok
   - Item count: 11
   - In window count: 1
-- **Security Risk Advisors** (detection_response_operations)
-  - URL: https://sra.io/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
 - **Expel** (detection_response_operations)
   - URL: https://expel.com/blog/rss.xml/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Sysdig** (detection_response_operations)
-  - URL: https://sysdig.com/feed/
+- **Trail of Bits** (offensive_vulnerability_research)
+  - URL: https://blog.trailofbits.com/feed/
   - Status: ok
-  - Item count: 100
+  - Item count: 20
   - In window count: 2
 - **Arctic Wolf** (detection_response_operations)
   - URL: https://arcticwolf.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Trail of Bits** (offensive_vulnerability_research)
-  - URL: https://blog.trailofbits.com/feed/
+- **Security Risk Advisors** (detection_response_operations)
+  - URL: https://sra.io/feed/
   - Status: ok
-  - Item count: 20
+  - Item count: 10
+  - In window count: 3
+- **Sysdig** (detection_response_operations)
+  - URL: https://sysdig.com/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 2
+- **Huntress** (detection_response_operations)
+  - URL: https://www.huntress.com/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 6
+- **CISA Advisories** (government_authoritative)
+  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - Status: ok
+  - Item count: 30
   - In window count: 2
 - **Orca Security Research** (cloud_identity_infrastructure)
   - URL: https://orca.security/resources/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Huntress** (detection_response_operations)
-  - URL: https://www.huntress.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 6
 - **Datadog Security Labs** (cloud_identity_infrastructure)
   - URL: https://securitylabs.datadoghq.com/rss/feed.xml
   - Status: ok
@@ -514,57 +519,62 @@
   - URL: https://aws.amazon.com/blogs/security/feed/
   - Status: ok
   - Item count: 20
-  - In window count: 6
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 3
-- **Protect AI** (ai_security_agentic_risk)
-  - URL: https://protectai.com/blog/rss.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
+  - In window count: 4
 - **Vectra** (detection_response_operations)
   - URL: https://www.vectra.ai/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 3
 - **Cloudflare Radar** (cloud_identity_infrastructure)
   - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **CISA Advisories** (government_authoritative)
-  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 2
-- **Coveware** (ransomware_ecrime_financial_crime)
-  - URL: https://www.coveware.com/blog?format=rss
+- **Protect AI** (ai_security_agentic_risk)
+  - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
+  - Status: ok
+  - Item count: 100
+  - In window count: 45
 - **Google DeepMind Blog** (ai_security_agentic_risk)
   - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
   - Item count: 100
+  - In window count: 1
+- **Simon Willison** (ai_security_agentic_risk)
+  - URL: https://simonwillison.net/atom/everything/
+  - Status: ok
+  - Item count: 30
+  - In window count: 17
+- **Chainalysis** (ransomware_ecrime_financial_crime)
+  - URL: https://www.chainalysis.com/blog/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 1
 - **Wiz Research** (cloud_identity_infrastructure)
   - URL: https://www.wiz.io/feed/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 2
+- **Coveware** (ransomware_ecrime_financial_crime)
+  - URL: https://www.coveware.com/blog?format=rss
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **OpenSSF Blog** (ai_security_agentic_risk)
   - URL: https://openssf.org/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Chainalysis** (ransomware_ecrime_financial_crime)
-  - URL: https://www.chainalysis.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
@@ -575,16 +585,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **Simon Willison** (ai_security_agentic_risk)
-  - URL: https://simonwillison.net/atom/everything/
+- **BleepingComputer** (cyber_news_breach_reporting)
+  - URL: https://www.bleepingcomputer.com/feed/
   - Status: ok
-  - Item count: 30
-  - In window count: 16
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
-  - Status: ok
-  - Item count: 100
-  - In window count: 46
+  - Item count: 15
+  - In window count: 15
 - **BankInfoSecurity** (ransomware_ecrime_financial_crime)
   - URL: https://www.bankinfosecurity.com/rss-feeds
   - Status: ok
@@ -595,20 +600,10 @@
   - Status: ok
   - Item count: 5
   - In window count: 5
-- **BleepingComputer** (cyber_news_breach_reporting)
-  - URL: https://www.bleepingcomputer.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 15
 - **Intel 471** (ransomware_ecrime_financial_crime)
   - URL: https://intel471.com/blog/feed
   - Status: ok
   - Item count: 50
-  - In window count: 2
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
-  - Status: ok
-  - Item count: 20
   - In window count: 2
 - **SecurityWeek** (cyber_news_breach_reporting)
   - URL: https://www.securityweek.com/feed/
@@ -620,6 +615,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 2
 - **CyberScoop** (cyber_news_breach_reporting)
   - URL: https://cyberscoop.com/feed/
   - Status: ok
@@ -630,44 +630,39 @@
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **Cyble** (ransomware_ecrime_financial_crime)
-  - URL: https://cyble.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
-  - URL: https://www.infostealers.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Cyber Security News** (cyber_news_breach_reporting)
-  - URL: https://cybersecuritynews.com/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Ars Technica - Security** (cyber_news_breach_reporting)
-  - URL: https://arstechnica.com/tag/security/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **GBHackers** (cyber_news_breach_reporting)
-  - URL: https://gbhackers.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **Dark Reading** (cyber_news_breach_reporting)
   - URL: https://www.darkreading.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 18
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
+- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
+  - URL: https://www.infostealers.com/feed/
   - Status: ok
+  - Item count: 10
+  - In window count: 4
+- **Cyble** (ransomware_ecrime_financial_crime)
+  - URL: https://cyble.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 2
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Flashpoint** (ransomware_ecrime_financial_crime)
+  - URL: https://flashpoint.io/blog/feed/
+  - Status: ok
+  - Item count: 29
+  - In window count: 3
+- **Ars Technica - Security** (cyber_news_breach_reporting)
+  - URL: https://arstechnica.com/tag/security/feed/
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
+- **Cyber Security News** (cyber_news_breach_reporting)
+  - URL: https://cybersecuritynews.com/feed/
+  - Status: parse_error
   - Item count: 0
   - In window count: 0
 - **WIRED - Security** (cyber_news_breach_reporting)
@@ -675,18 +670,23 @@
   - Status: ok
   - Item count: 20
   - In window count: 6
-- **Flashpoint** (ransomware_ecrime_financial_crime)
-  - URL: https://flashpoint.io/blog/feed/
+- **GBHackers** (cyber_news_breach_reporting)
+  - URL: https://gbhackers.com/feed/
   - Status: ok
-  - Item count: 29
-  - In window count: 3
+  - Item count: 10
+  - In window count: 10
 - **RealClearWorld** (policy_strategy_geopolitics)
   - URL: https://www.realclearworld.com/index.xml
   - Status: ok
   - Item count: 1
   - In window count: 1
-- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Deutsche Telekom** (cyber_news_breach_reporting)
+  - URL: https://www.telekom.com/service/rss/1714/feed.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -695,6 +695,11 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **United Nations News** (policy_strategy_geopolitics)
   - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
   - Status: ok
@@ -703,10 +708,15 @@
 - **Morning Brew** (cyber_news_breach_reporting)
   - URL: https://www.morningbrew.com/feed
   - Status: ok
-  - Item count: 1
-  - In window count: 0
-- **Deutsche Telekom** (cyber_news_breach_reporting)
-  - URL: https://www.telekom.com/service/rss/1714/feed.rss
+  - Item count: 2
+  - In window count: 1
+- **The Hacker News** (cyber_news_breach_reporting)
+  - URL: https://feeds.feedburner.com/TheHackersNews
+  - Status: ok
+  - Item count: 50
+  - In window count: 50
+- **Al Jazeera English** (policy_strategy_geopolitics)
+  - URL: https://www.aljazeera.com/xml/rss/all.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -715,38 +725,28 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Geopolitical Futures** (policy_strategy_geopolitics)
-  - URL: https://geopoliticalfutures.com/feed/
-  - Status: ok
-  - Item count: 1
-  - In window count: 1
 - **The New York Times - World** (policy_strategy_geopolitics)
   - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Al Jazeera English** (policy_strategy_geopolitics)
-  - URL: https://www.aljazeera.com/xml/rss/all.xml
+- **Geopolitical Futures** (policy_strategy_geopolitics)
+  - URL: https://geopoliticalfutures.com/feed/
   - Status: ok
   - Item count: 1
   - In window count: 1
-- **The Hacker News** (cyber_news_breach_reporting)
-  - URL: https://feeds.feedburner.com/TheHackersNews
+- **Embrace the Red** (ai_security_agentic_risk)
+  - URL: https://embracethered.com/blog/index.xml
   - Status: ok
-  - Item count: 50
-  - In window count: 50
-- **ReliefWeb** (policy_strategy_geopolitics)
-  - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
-  - Status: ok
-  - Item count: 0
+  - Item count: 100
   - In window count: 0
 - **Infosecurity Magazine** (cyber_news_breach_reporting)
   - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
   - In window count: 17
-- **South China Morning Post** (policy_strategy_geopolitics)
-  - URL: https://www.scmp.com/rss/91/feed/
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
   - Status: ok
   - Item count: 2
   - In window count: 2
@@ -755,36 +755,41 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
+- **South China Morning Post** (policy_strategy_geopolitics)
+  - URL: https://www.scmp.com/rss/91/feed/
   - Status: ok
   - Item count: 2
   - In window count: 2
-- **NK PRO** (policy_strategy_geopolitics)
-  - URL: https://www.nknews.org/pro/feed/
+- **ReliefWeb** (policy_strategy_geopolitics)
+  - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
   - Status: ok
-  - Item count: 10
-  - In window count: 6
-- **Embrace the Red** (ai_security_agentic_risk)
-  - URL: https://embracethered.com/blog/index.xml
-  - Status: ok
-  - Item count: 100
+  - Item count: 0
   - In window count: 0
-- **Just Security** (policy_strategy_geopolitics)
-  - URL: https://www.justsecurity.org/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **US Congressional Hearings** (policy_strategy_geopolitics)
   - URL: https://www.govinfo.gov/rss/chrg.xml
   - Status: ok
   - Item count: 5
   - In window count: 4
+- **Just Security** (policy_strategy_geopolitics)
+  - URL: https://www.justsecurity.org/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **NK PRO** (policy_strategy_geopolitics)
+  - URL: https://www.nknews.org/pro/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **Reddit r/cybersecurity** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **Reddit r/netsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsec/.rss
   - Status: ok
@@ -800,16 +805,16 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
 - **Reddit r/sysadmin** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/sysadmin/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
 - **Reddit r/netsecstudents** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsecstudents/.rss
   - Status: ok
@@ -820,31 +825,26 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
+- **Graham Cluley** (practitioner_analysis)
+  - URL: https://grahamcluley.com/feed/
   - Status: ok
-  - Item count: 15
-  - In window count: 1
+  - Item count: 20
+  - In window count: 4
 - **SupplyChainAttack** (software_supply_chain)
   - URL: https://supplychainattack.org/feed.xml
   - Status: parse_error
   - Item count: 0
+  - In window count: 0
+- **Virus Bulletin** (practitioner_analysis)
+  - URL: https://www.virusbulletin.com/rss
+  - Status: ok
+  - Item count: 10
   - In window count: 0
 - **Krebs on Security** (practitioner_analysis)
   - URL: https://krebsonsecurity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **Virus Bulletin** (practitioner_analysis)
-  - URL: https://www.virusbulletin.com/rss
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Graham Cluley** (practitioner_analysis)
-  - URL: https://grahamcluley.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 4
 - **Aryaka** (vendor_research_secondary)
   - URL: https://www.aryaka.com/blog/feed/
   - Status: parse_error
@@ -860,66 +860,66 @@
   - Status: ok
   - Item count: 9
   - In window count: 3
-- **Barracuda** (vendor_research_secondary)
-  - URL: https://blog.barracuda.com/feed
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
 - **Socket** (software_supply_chain)
   - URL: https://socket.dev/api/blog/feed.atom
   - Status: ok
   - Item count: 10
   - In window count: 4
+- **Barracuda** (vendor_research_secondary)
+  - URL: https://blog.barracuda.com/feed
+  - Status: ok
+  - Item count: 10
+  - In window count: 3
 - **Brandefense** (vendor_research_secondary)
   - URL: https://brandefense.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **BforeAI** (vendor_research_secondary)
-  - URL: https://bfore.ai/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
 - **tl;dr sec** (practitioner_analysis)
   - URL: https://tldrsec.com/feed.xml
   - Status: ok
   - Item count: 20
+  - In window count: 0
+- **BforeAI** (vendor_research_secondary)
+  - URL: https://bfore.ai/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 0
 - **SecurityScorecard** (vendor_research_secondary)
   - URL: https://securityscorecard.com/feed/
   - Status: ok
   - Item count: 1
   - In window count: 0
-- **Mimecast** (vendor_research_secondary)
-  - URL: https://www.mimecast.com/blog/rss/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Aikido Security** (software_supply_chain)
   - URL: https://www.aikido.dev/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 4
+- **Risky Business News** (practitioner_analysis)
+  - URL: https://risky.biz/feeds/risky-business-news/
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
+- **Mimecast** (vendor_research_secondary)
+  - URL: https://www.mimecast.com/blog/rss/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **StepSecurity** (software_supply_chain)
   - URL: https://www.stepsecurity.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 6
-- **Risky Business News** (practitioner_analysis)
-  - URL: https://risky.biz/feeds/risky-business-news/
+- **BushidoToken** (practitioner_analysis)
+  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
   - Status: ok
-  - Item count: 100
+  - Item count: 25
   - In window count: 0
 - **Netskope** (vendor_research_secondary)
   - URL: https://www.netskope.com/feed
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **BushidoToken** (practitioner_analysis)
-  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 25
-  - In window count: 0
 - **ThreatMon** (vendor_research_secondary)
   - URL: https://threatmon.io/feed/
   - Status: ok
@@ -935,11 +935,6 @@
   - Status: ok
   - Item count: 100
   - In window count: 1
-- **Elastic Security Labs** (detection_response_operations)
-  - URL: https://www.elastic.co/security-labs/rss/feed.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
 - **IRONSCALES** (vendor_research_secondary)
   - URL: https://ironscales.com/threat-intelligence/rss.xml
   - Status: ok
@@ -950,6 +945,11 @@
   - Status: ok
   - Item count: 50
   - In window count: 6
+- **Elastic Security Labs** (detection_response_operations)
+  - URL: https://www.elastic.co/security-labs/rss/feed.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
 - **WatchGuard - Secplicity** (vendor_research_secondary)
   - URL: https://www.watchguard.com/wgrd-security-hub/secplicity-blog/feed
   - Status: ok
@@ -962,28 +962,6 @@
   - In window count: 0
 
 ## Affinity groups (themes)
-
-### vulnerability disclosure targeting Palo Alto Networks
-- Anchor signal: Palo Alto Networks
-- Theme key: palo-alto-networks
-- Cluster count: 4
-- Article count: 7
-- Cohesion: 0.329
-- Shared strong signals: Palo Alto Networks
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - threat_categories: vulnerability_disclosure
-  - affected_products: Palo Alto Networks
-  - urgency_signals: preauth_unauth
-- Cluster IDs: 2f127518b9, 9925bbbce7, e69003c12a, 542ad08de6
-- Links:
-  - https://security.paloaltonetworks.com/CVE-2026-0340
-  - https://security.paloaltonetworks.com/CVE-2026-111497
-  - https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
-  - https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/
-  - https://security.paloaltonetworks.com/CVE-2026-0332
-  - https://security.paloaltonetworks.com/CVE-2026-0339
 
 ### Microsoft Defender vulnerability activity
 - Anchor signal: Microsoft Defender
@@ -1007,7 +985,7 @@
 - Anchor signal: AWS
 - Theme key: aws
 - Cluster count: 3
-- Article count: 7
+- Article count: 6
 - Cohesion: 0.414
 - Shared strong signals: AWS
 - Member CVEs: (none)
@@ -1017,7 +995,6 @@
 - Cluster IDs: c4721883fb, c348400915, 2be89f6355
 - Links:
   - https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/
-  - https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/
   - https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/
   - https://gbhackers.com/truckers-phone-calls-hijacking/
   - https://cyber.gc.ca/en/alerts-advisories/red-hat-security-advisory-av26-1291
@@ -1044,6 +1021,23 @@
   - https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
   - https://cyber.gc.ca/en/alerts-advisories/servicenow-security-advisory-av26-1285
 
+### Docker vulnerability activity
+- Anchor signal: Docker
+- Theme key: docker
+- Cluster count: 2
+- Article count: 2
+- Cohesion: 1.0
+- Shared strong signals: Docker
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - affected_products: Docker
+  - urgency_signals: preauth_unauth
+- Cluster IDs: 9b9e225f01, 3bc71dd2c3
+- Links:
+  - https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+  - https://brandefense.io/security-news/adminer-6-3-4-rce-fix/
+
 ### CVE-2026-145459 exploitation activity
 - Anchor signal: CVE-2026-145459
 - Theme key: cve-2026-145459
@@ -1060,6 +1054,25 @@
   - https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
   - https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
   - https://cyber.gc.ca/en/alerts-advisories/apple-security-advisory-av26-1294
+
+### Android vulnerability activity
+- Anchor signal: Android
+- Theme key: android
+- Cluster count: 2
+- Article count: 5
+- Cohesion: 0.5
+- Shared strong signals: Android
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - affected_products: Android
+- Cluster IDs: 05dc0d9a60, 6a17166b4b
+- Links:
+  - https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+  - https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
+  - https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/
+  - https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/
+  - https://citizenlab.ca/eu-plenary-debate-on-adfection/
 
 ## Forward signals
 
@@ -1082,12 +1095,12 @@
 - Pair: CVE-2026-155803 + GitHub (cluster c4721883fb, first observation: True)
 - Pair: CVE-2026-158040 + AWS (cluster c4721883fb, first observation: True)
 - Pair: CVE-2026-158040 + GitHub (cluster c4721883fb, first observation: True)
-- Pair: CVE-2026-0340 + Palo Alto Networks (cluster 2f127518b9, first observation: True)
 - Pair: CVE-2026-111497 + Fortinet (cluster 9925bbbce7, first observation: True)
 - Pair: CVE-2026-111497 + Palo Alto Networks (cluster 9925bbbce7, first observation: True)
 - Pair: CVE-2026-81578 + Anthropic/Claude (cluster 1762208305, first observation: True)
 - Pair: CVE-2026-82078 + Anthropic/Claude (cluster 1762208305, first observation: True)
-- Pair: CVE-2026-0332 + Palo Alto Networks (cluster e69003c12a, first observation: True)
+- Pair: CVE-2026-107101 + Linux kernel (cluster 714ee08086, first observation: True)
+- Pair: CVE-2026-107105 + Linux kernel (cluster 714ee08086, first observation: True)
 
 ### Drift (0)
 
@@ -1108,10 +1121,6 @@
   - Cluster: c4721883fb
   - Primary source: AWS Security Bulletins
   - Strong signals: CVE-2026-155803, CVE-2026-158040
-- **CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)**
-  - Cluster: 2f127518b9
-  - Primary source: Palo Alto Networks Security Advisories
-  - Strong signals: CVE-2026-0340
 - **CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)**
   - Cluster: 9925bbbce7
   - Primary source: Palo Alto Networks Security Advisories
@@ -1120,18 +1129,6 @@
   - Cluster: 0e3e0b936d
   - Primary source: Microsoft Security Update Guide
   - Strong signals: CVE-2026-126983
-- **Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host**
-  - Cluster: 25f6cbe200
-  - Primary source: StepSecurity
-  - Strong signals: CVE-2026-157312
-- **CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)**
-  - Cluster: e69003c12a
-  - Primary source: Palo Alto Networks Security Advisories
-  - Strong signals: CVE-2026-0332
-- **CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)**
-  - Cluster: 542ad08de6
-  - Primary source: Palo Alto Networks Security Advisories
-  - Strong signals: CVE-2026-0339
 - **CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability**
   - Cluster: 1ec39c0e3f
   - Primary source: Microsoft Security Update Guide
@@ -1143,7 +1140,23 @@
 - **Chromium CVE-2026-141687: Use after free in SVG in Google Chrome**
   - Cluster: 0159692207
   - Primary source: Microsoft Security Update Guide
-  - Strong signals: CVE-2026-141687, CVE-2026-141701, CVE-2026-141714, CVE-2026-141751, CVE-2026-141766, CVE-2026-141774, CVE-2026-141782, CVE-2026-141823, CVE-2026-141843, CVE-2026-141858, CVE-2026-141859, CVE-2026-141879, CVE-2026-141881, CVE-2026-141882, CVE-2026-141884, CVE-2026-141889, CVE-2026-153233
+  - Strong signals: CVE-2026-141687, CVE-2026-141701, CVE-2026-141714, CVE-2026-141751, CVE-2026-141766, CVE-2026-141774, CVE-2026-141782, CVE-2026-141823, CVE-2026-141843, CVE-2026-141858, CVE-2026-141859, CVE-2026-141879, CVE-2026-141881, CVE-2026-141882, CVE-2026-141884, CVE-2026-141889
+- **Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome**
+  - Cluster: 0059bc572f
+  - Primary source: Microsoft Security Update Guide
+  - Strong signals: CVE-2026-141726, CVE-2026-141760, CVE-2026-141900, CVE-2026-141906
+- **Chromium CVE-2026-141849: Uninitialized resource in GPU in Google Chrome on on Windows**
+  - Cluster: 23afc70880
+  - Primary source: Microsoft Security Update Guide
+  - Strong signals: CVE-2026-141849
+- **Chromium CVE-2026-141891: Information leak in Input in Google Chrome**
+  - Cluster: 18b9e3fc65
+  - Primary source: Microsoft Security Update Guide
+  - Strong signals: CVE-2026-134401, CVE-2026-141891
+- **Chromium CVE-2026-141872: Buffer overflow in V8 in Google Chrome**
+  - Cluster: 513d494b0b
+  - Primary source: Microsoft Security Update Guide
+  - Strong signals: CVE-2026-141872
 
 ## Clusters
 
@@ -1511,13 +1524,12 @@ Alert CISA Adds Two Known Exploited Vulnerabilities to Catalog Release Date Dece
 - Published: 2026-12-21T19:35:43+00:00
 - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/
 - Fetch status: ok
-- Member count: 5
-- Corroborating source count: 4
+- Member count: 4
+- Corroborating source count: 3
 - Strong signals: AWS, CVE-2026-155803
 
 #### Cluster taxonomy (union across members)
 - threat_categories: phishing_social_eng, vulnerability_disclosure
-- affected_industries: government
 - affected_products: AWS, GitHub
 - cve_ids: CVE-2026-155803, CVE-2026-158040
 - content_type: news_report, vulnerability_disclosure
@@ -1542,18 +1554,13 @@ Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description:
 CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server Bulletin ID: 2026-237-AWS Scope: AWS Content Type: Important (requires attention) Publication Date: 12/21/2026 11:30 AM PST Last Updated Date: 12/24/2026 11:15 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803 , an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5. This issue might allow an actor who controls content the agent processes to create resources, including IAM roles, in the user's AWS account. The actor might also be able to change the CloudFront Function that serves the deployed website. This issue affects servers started with the --allow-write option, which the README's recommended configuration enables. Impacted versions: < 0.2.5 Resolution: This issue has been addressed in awslabs.aws-serverless-mcp-server version 0.2.5 . We recommend upgrading to the latest version and ensuring any forked or derivative code is patched to incorporate the new fixes. Upgrading does not change resources that were already deployed. We recommend reviewing CloudFormation stacks deployed with the web application deployment tool for unexpected resources, particularly IAM roles. Workarounds: If you cannot upgrade immediately, start AWS Serverless MCP Server without the --allow-write option. This disables the web application deployment tool, along with the server's other tools that make changes to your AWS account References: CVE-2026-155803 GHSA-55vw-9v3p-3p7g Acknowledgement: We would like to thank Asish Agarwalla for collaborating on this issue through the coordinated vulnerability disclosure process. We would also like to thank Chowdhury Faizal Ahammed (@rajchowdhury240) and Sunny Raghvendra Singh (GitHub: beartester34), who independently reported this issue. Please email aws-security@amazon.com with any security questions or concerns.
 ```
 
-#### Corroborating sources (4)
+#### Corroborating sources (3)
 
 - **AWS Security Bulletins** (vendor_security_advisories)
   - Title: CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server
   - Published: 2026-12-21T19:35:43+00:00
   - Link: https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/
   - Summary: Bulletin ID: 2026-237-AWS Publication Date: 12/21/2026 11:30 AM PST Description: AWS Serverless MCP Server is an open-source Model Context Protocol (MCP) server that AI agents use to build and deploy serverless applications on AWS. We identified CVE-2026-155803, an issue in the web application deployment tool in AWS Serverless MCP Server before 0.2.5. This issue might allow an actor who controls content the agent processes to create resources, including IAM roles, in the user's AWS account. The actor might also be able to change the CloudFront Function that serves the deployed website. This issue affects servers started with the --allow-write option, which the README's recommended configuration enables. Impacted versions: < 0.2.5 Refer to the article for the most up-to-date and complete information.
-- **AWS Security Blog** (cloud_identity_infrastructure)
-  - Title: Managing vulnerabilities across the software lifecycle on AWS
-  - Published: 2026-12-19T00:55:40+00:00
-  - Link: https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/
-  - Summary: On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), which directs federal civilian agencies to inventory their internet-facing systems, remove exposure they do not need, and use advanced AI and super intelligence (SI) models and tools to find, validate, and rank vulnerabilities. CISA’s June 2026 Binding Operational Directive (BOD) 26-04 […]
 - **Simon Willison** (ai_security_agentic_risk)
   - Title: Fetching and streaming user-provided URLs with safehttpx
   - Published: 2026-12-21T04:55:00+00:00
@@ -1612,7 +1619,7 @@ ServiceNow warns of AI Platform zero-day exploited in attacks By Sergiu Gatlan D
   - Link: https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
   - Summary: ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]
 
-### Cluster 9b9e225f01 — score 17
+### Cluster 9b9e225f01 — score 16
 
 - Title: Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
 - Source: The Hacker News (cyber_news_breach_reporting)
@@ -1654,44 +1661,6 @@ Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships 
   - Published: 2026-12-25T15:53:47+00:00
   - Link: https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
   - Summary: Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual
-
-### Cluster 2f127518b9 — score 16
-
-- Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-19T00:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0340
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0340
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0340
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0340
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0340 CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution Urgency HIGHEST 0 4 7 9 10 Severity 6.3 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-19 Discovered internally Description A deserialization of untrusted data vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to execute arbitrary code on the Vault server. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.5 >= 15.2.5 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.10 >= 14.6.10 Idira PAM Self-Hosted - Digital Vault 14.2 < 14.2.12 >= 14.2.12 Idira PAM Self-Hosted - Digital Vault 14.0 < 14.0.13 >= 14.0.13 Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: MEDIUM, Suggested Urgency: HIGHEST CVSS-BT: 6.3 / CVSS-B: 8.7 ( CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:C/RE:M/U:Red ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-502 Deserialization of Untrusted Data CAPEC-248 Command Injection Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.4 Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.9 Upgrade to 14.6.10 or later. Idira PAM Self-Hosted - Digital Vault 14.2 14.2.0 through 14.2.11 Upgrade to 14.2.12 or later. Idira PAM Self-Hosted - Digital Vault 14.0 14.0.0 through 14.0.12 Upgrade to 14.0.13 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations No known workarounds exist for this issue. Acknowledgments Palo Alto Networks thanks David Carliez (DC CyberSecurity) for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.5 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.10 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.2.0 and up to (excluding)14.2.12 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.0.0 and up to (excluding)14.0.13 Timeline 2026-12-19 Added Credits 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)
-  - Published: 2026-12-19T00:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0340
 
 ### Cluster 9925bbbce7 — score 16
 
@@ -1742,52 +1711,6 @@ Palo Alto Networks Security Advisories / CVE-2026-111497 CVE-2026-111497 Portfol
   - Published: 2026-12-23T16:55:31+00:00
   - Link: https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/
   - Summary: The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .
-
-### Cluster 0e3e0b936d — score 16
-
-- Title: ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
-- Source: Microsoft Security Update Guide (vendor_security_advisories)
-- Published: 2026-12-23T16:00:00+00:00
-- Link: https://msrc.microsoft.com/update-guide/vulnerability/ADV260003
-- Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
-- Strong signals: CVE-2026-126983
-
-#### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-126983
-- content_type: news_report, vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- cve_ids: CVE-2026-126983
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue. Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems us
-```
-
-#### Full body
-
-```
-You need to enable JavaScript to run this app.
-```
-
-#### Corroborating sources (2)
-
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - Title: ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
-  - Published: 2026-12-23T16:00:00+00:00
-  - Link: https://msrc.microsoft.com/update-guide/vulnerability/ADV260003
-  - Summary: Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue. Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems us
-- **Brandefense** (vendor_research_secondary)
-  - Title: SMB Signature Forgery Reaches Windows: A Mitigation Guide
-  - Published: 2026-12-25T10:19:15+00:00
-  - Link: https://brandefense.io/security-news/smb-signature-forgery-windows-mitigations/
-  - Summary: Samba has fixed CVE-2026-126983, while Microsoft advises Windows mitigations as it develops an update. Compare exposure conditions and RDMA trade-offs.
 
 ### Cluster 1762208305 — score 16
 
@@ -1850,129 +1773,6 @@ PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Fa
   - Published: 2026-12-23T21:37:58+00:00
   - Link: https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html
   - Summary: Anthropic says its AI scanner helped open-source maintainers fix 21,337 vulnerabilities in two months, while human review remains essential. Anthropic says maintainers patched 21,337 vulnerabilities its OSS Scanner reported in about two months. The company launched the free, opt-in tool in October to find flaws in open-source projects and suggest fixes. The scanner exists because […]
-
-### Cluster 25f6cbe200 — score 15
-
-- Title: Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host
-- Source: StepSecurity (software_supply_chain)
-- Published: 2026-12-25T17:52:36+00:00
-- Link: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-157312
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-157312
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-157312
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.
-```
-
-#### Full body
-
-```
-Back to Blog Threat Intel Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it. Owais Shaikh View LinkedIn December 24, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host. John Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution. At a glance CVE: CVE-2026-157312, one of five fixed by Proxmox advisory PSA-2026-00144-1 Severity: CVSS 3.1 9.9, Critical (CVSS 4.0: 9.4, Critical). Both scores come from VulnCheck, which assigned the CVE. Proxmox's advisory gives no score. Component: spiceterm , which serves the SPICE console of containers and of the node shell Impact: code execution as root on the Proxmox VE host, from an account that can open one container's console Affected: spiceterm before 3.4.3 Fixed: spiceterm 3.4.3, for Proxmox VE 9. Proxmox VE 8 reached end of support in August 2026, and we found no fixed package for it in the pve-no-subscription repository as of December 24, 2026. What the attacker needs: an account with VM.Console on a container, a shell in that container, and network access to the Proxmox VE API (port 8006) and the SPICE proxy (port 3128) Exploited in the wild: We found no reports as of December 25, 2026. CVE-2026-157312 is not in CISA's Known Exploited Vulnerabilities catalog. How the Bug Works Containers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console. The attack path. Steps 2 and 3 are the ones that corrupt memory in spiceterm . View full size . A SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places: void spiceterm_resize(spiceTerm *vt, uint32_t width, uint32_t height) { width = (width / 8) * 8; height = (height / 16) * 16; ... spice_screen_resize(vt->screen, width, height); init_spiceterm(vt, width, height); The screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm() , does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it: vt->width = width / 8; vt->height = height / 16; vt->total_height = vt->height * 20; ... vt->cells = (TextCell *)calloc(sizeof(TextCell), vt->width * vt->total_height); vt->width and vt->total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels: The terminal becomes 70,464,309 columns wide and 1,280 lines long. That is 90,194,315,520 cells, a number that needs 37 bits. Cut to 32 bits, it becomes 2,304. calloc() allocates 2,304 cells, but the terminal still believes it has 70 million columns. Every later bounds check compares against
-```
-
-#### Corroborating sources (1)
-
-- **StepSecurity** (software_supply_chain)
-  - Title: Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host
-  - Published: 2026-12-25T17:52:36+00:00
-  - Link: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
-  - Summary: spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.
-
-### Cluster e69003c12a — score 14
-
-- Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-19T00:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0332
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0332
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0332
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0332
-- urgency_signals: preauth_unauth
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0332 CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login Urgency MODERATE 0 4 7 9 10 Severity 5.2 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery AUTOMATIC Value Density CONCENTRATED Attack Vector NETWORK Attack Complexity LOW Attack Requirements PRESENT Automatable NO User Interaction PASSIVE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-19 Discovered internally Description When configured using SAML, a session fixation vulnerability in Idira PAM Self-Hosted Password Vault Web Access (PVWA) enables an unauthenticated attacker to impersonate a legitimate authorized user and perform actions as that user. This requires the legitimate user to first click on a malicious link provided by the attacker. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.2 < 15.2.4 >= 15.2.4 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 15.0 All None Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.6 < 14.6.7 >= 14.6.7 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.2 < 14.2.9 >= 14.2.9 Idira PAM Self-Hosted - Password Vault Web Access (PVWA) 14.0 < 14.0.11 >= 14.0.11 Required Configuration for Exposure Customers are only impacted if PVWA is configured to use SAML authentication. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:A/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-384 Session Fixation CAPEC-115 Authentication Bypass Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Password Vault Web Access 15.2 15.2.0 through 15.2.3 Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 15.0 All Upgrade to 15.2.4 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.6 14.6.0 through 14.6.6 Upgrade to 14.6.7 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.2 14.2.0 through 14.2.8 Upgrade to 14.2.9 or later. Idira PAM Self-Hosted - Password Vault Web Access 14.0 14.0.0 through 14.0.10 Upgrade to 14.0.11 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by restricting SAML authentication to the modern API assertion consumer (/PasswordVault/api/auth/saml/logon). Acknowledgments Palo Alto Networks thanks David Carliez (DC CyberSecurity) for discovering and reporting this issue. Timeline 2026-12-19 Added Credits 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)
-  - Published: 2026-12-19T00:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0332
-
-### Cluster 542ad08de6 — score 14
-
-- Title: CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)
-- Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
-- Published: 2026-12-19T00:20:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-0339
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-0339
-
-#### Cluster taxonomy (union across members)
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0339
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: vulnerability_disclosure
-- affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-0339
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_5_chatter
-
-#### Full body
-
-```
-Palo Alto Networks Security Advisories / CVE-2026-0339 CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Urgency MODERATE 0 4 7 9 10 Severity 6.1 · MEDIUM Exploit Maturity UNREPORTED Response Effort MODERATE Recovery USER Value Density CONCENTRATED Attack Vector ADJACENT Attack Complexity LOW Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required LOW Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-12-09 Updated 2026-12-19 Discovered internally Description An improper authorization vulnerability in the Idira PAM Self-Hosted Digital Vault enables an authenticated user with low privileges to sign in with elevated privileges. Product Status Versions Affected Unaffected Idira PAM Self-Hosted - Digital Vault 15.2 < 15.2.5 >= 15.2.5 Idira PAM Self-Hosted - Digital Vault 15.0 All None Idira PAM Self-Hosted - Digital Vault 14.6 < 14.6.10 >= 14.6.10 Required Configuration for Exposure Customers are only impacted if FIDO authentication is enabled on PVWA. Severity: MEDIUM, Suggested Urgency: MODERATE CVSS-BT: 6.1 / CVSS-B: 8.6 ( CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:C/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-862 Missing Authorization CAPEC-122 Privilege Abuse Solution Version Minor Version Suggested Solution Idira PAM Self-Hosted - Digital Vault 15.2 15.2.0 through 15.2.4 Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 15.0 All Upgrade to 15.2.5 or later. Idira PAM Self-Hosted - Digital Vault 14.6 14.6.0 through 14.6.9 Upgrade to 14.6.10 or later. All older unsupported versions Upgrade to a supported fixed version. Workarounds and Mitigations Customers can mitigate this issue by: Replacing FIDO authentication on PVWA with one of the other supported methods of authentication . Restricting network access to the Digital Vault service port to only authorized PVWA server IP addresses. Acknowledgments Palo Alto Networks thanks David Carliez (DC CyberSecurity) for discovering and reporting this issue. CPE Applicability cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.2.0 and up to (excluding)15.2.5 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)15.0.0 OR cpe:2.3:a:palo_alto_networks:idira_pam_self-hosted:*:*:*:*:*:*:*:* is vulnerable from (including)14.6.0 and up to (excluding)14.6.10 Timeline 2026-12-19 Added Credits 2026-12-09 Initial Publication Terms of use Privacy Product Security Assurance and Vulnerability Disclosure Policy Report vulnerabilities Manage subscriptions © 2026 Palo Alto Networks, Inc. All rights reserved.
-```
-
-#### Corroborating sources (1)
-
-- **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)
-  - Published: 2026-12-19T00:20:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-0339
 
 ### Cluster 1c24e87cf1 — score 14
 
@@ -2107,6 +1907,47 @@ Vulnerabilities in qcadoo MES software 21 December 2026 | CERT Polska | #vulnera
   - Link: https://cert.pl/en/posts/2026/12/CVE-2026-141174/
   - Summary: CERT Polska has received a report about 7 vulnerabilities (from CVE-2026-141174 to CVE-2026-141179 and CVE-2026-148632) found in qcadoo MES software.
 
+### Cluster 0e3e0b936d — score 14
+
+- Title: ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
+- Source: Microsoft Security Update Guide (vendor_security_advisories)
+- Published: 2026-12-23T16:00:00+00:00
+- Link: https://msrc.microsoft.com/update-guide/vulnerability/ADV260003
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-126983
+
+#### Cluster taxonomy (union across members)
+- cve_ids: CVE-2026-126983
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- cve_ids: CVE-2026-126983
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue. Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems us
+```
+
+#### Full body
+
+```
+You need to enable JavaScript to run this app.
+```
+
+#### Corroborating sources (1)
+
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - Title: ADV260003 SMB AES-GMAC Signing Nonce Reuse (CVE-2026-126983)
+  - Published: 2026-12-23T16:00:00+00:00
+  - Link: https://msrc.microsoft.com/update-guide/vulnerability/ADV260003
+  - Summary: Microsoft is aware of [CVE-2026-126983](https://www.cve.org/CVERecord?id=CVE-2026-126983), a nonce reuse weakness in SMB 3.1.1 that impacts many SMB implementations including Windows. An attacker who can intercept a victim's SMB traffic, on a session that negotiated the AES-GMAC signing algorithm, could forge validly signed SMB requests and responses for that session. The attacker could then read, modify or delete any files the signed-in user can access. No account on the server is required. Systems that do not negotiate AES-GMAC signing are not exposed to this issue. Microsoft is developing a security update. Until it is released, administrators can apply one of the three mitigations described in this advisory: enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. Each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems us
+
 ### Cluster 1ec39c0e3f — score 14
 
 - Title: CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability
@@ -2196,12 +2037,12 @@ You need to enable JavaScript to run this app.
 - Published: 2026-12-22T08:28:00+00:00
 - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687
 - Fetch status: ok
-- Member count: 17
+- Member count: 16
 - Corroborating source count: 1
 - Strong signals: CVE-2026-141687
 
 #### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-141687, CVE-2026-141701, CVE-2026-141714, CVE-2026-141751, CVE-2026-141766, CVE-2026-141774, CVE-2026-141782, CVE-2026-141823, CVE-2026-141843, CVE-2026-141858, CVE-2026-141859, CVE-2026-141879, CVE-2026-141881, CVE-2026-141882, CVE-2026-141884, CVE-2026-141889, CVE-2026-153233
+- cve_ids: CVE-2026-141687, CVE-2026-141701, CVE-2026-141714, CVE-2026-141751, CVE-2026-141766, CVE-2026-141774, CVE-2026-141782, CVE-2026-141823, CVE-2026-141843, CVE-2026-141858, CVE-2026-141859, CVE-2026-141879, CVE-2026-141881, CVE-2026-141882, CVE-2026-141884, CVE-2026-141889
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
@@ -2476,110 +2317,50 @@ You need to enable JavaScript to run this app.
   - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908
   - Summary: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.
 
-### Cluster e37e833ed6 — score 14
+### Cluster 25f6cbe200 — score 14
 
-- Title: NEC UC Suite Authentication Bypass: Exposure Checks for CVE-2026-113346
-- Source: Brandefense (vendor_research_secondary)
-- Published: 2026-12-25T09:06:06+00:00
-- Link: https://brandefense.io/security-news/nec-uc-suite-authentication-bypass-exposure-review/
+- Title: Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host
+- Source: StepSecurity (software_supply_chain)
+- Published: 2026-12-25T17:52:36+00:00
+- Link: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
-- Strong signals: CVE-2026-113346
+- Strong signals: CVE-2026-157312
 
 #### Cluster taxonomy (union across members)
-- cve_ids: CVE-2026-113346
-- urgency_signals: preauth_unauth
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-157312
+- urgency_signals: actively_exploited
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Primary article taxonomy
-- cve_ids: CVE-2026-113346
-- urgency_signals: preauth_unauth
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-157312
+- urgency_signals: actively_exploited
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Summary
 
 ```
-NEC says CVE-2026-113346 affects UC Suite V7.7.3 and earlier. Use product, version, reachability, and activity checks to review exposure.
+spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.
 ```
 
 #### Full body
 
 ```
-Security News Vulnerability Advisory NEC UC Suite Authentication Bypass: Exposure Checks for CVE-2026-113346 NEC UC Suite authentication bypass affects V7.7.3 and earlier. Review Contact Center and InControl exposure, preserve records, and confirm a fix. By Brandefense Research Team Reviewed by Brandefense Analyst Team Published 25 December 2026 Reading time 5 min read NEC UC Suite authentication bypass , tracked as CVE-2026-113346, is a missing critical authentication step in UNIVERGE SV9100 UC Suite V7.7.3 and earlier. NEC’s December 25, 2026 CVE record says an unauthenticated third party may gain unauthorized access to server information and execute arbitrary programs. The immediate task is to identify affected installations and determine which paths can reach their server components. NEC lists UC Suite Contact Center and UC Suite InControl as affected products. Its record does not identify a fixed version, the specific exposed interface, or installation conditions. Use the record to start an exposure review, then confirm a supported remedy with NEC through your normal support channel. A vulnerability intelligence platform can help teams keep the CVE, affected assets, and their review status together. NEC UC Suite Authentication Bypass: What Does the Record Establish? The CVE classifies the weakness as CWE-304, a missing critical step in authentication. In plain terms, a security decision that should depend on successful authentication can be reached without that required check. The public record gives the outcome, but not the implementation mistake or the exact sequence of requests. This distinction matters when planning checks: do not assume one named screen or protocol contains the entire exposure. NEC’s CVSS 4.0 base score is 9.3, Critical. The opened NEC and NVD records provide no CVSS 3.1 score. The vector specifies a network attack, low complexity, no additional attack requirement, no privileges, and no user interaction. It also scores confidentiality, integrity, and availability impacts on the vulnerable system as high. These are severity assumptions in the CVE record, not proof that a particular deployment is reachable or compromised. What the NEC record supports 1 Network access The CVSS vector describes a network attack surface 2 Authentication gap NEC classifies the flaw as a missing critical step 3 Server impact Unauthorized information access and program execution may follow The flow above is our plain-language reading of NEC’s CVE record. It describes the reported outcome without proposing an exploit route. Treat each arrow as a question for the asset owner: which component is present, who can reach it, and which records would show unusual access? Which NEC Installations Need an Exposure Review? Start with systems running UC Suite Contact Center or UC Suite InControl and record their installed build. NEC marks V7.7.3 and earlier as affected. The description uses the broader UNIVERGE SV9100 UC Suite name, while the affected-product list names the two components. Check both the product name and installed version instead of matching the suite name alone. Build an inventory row for each deployment: product, version, host, owner, network segment, and authorized access paths. These fields are our recommended review method, not prerequisites stated by NEC. Record internet access, partner access, VPN access, and internal reachability separately. A system without direct internet exposure can still be reachable from an internal or remote-access path. Where inventory is incomplete, confirm the version from the installed product or vendor support record. Do not infer the running version from a procurement record or a server’s operating-system version. Mark each unverified installation as needing review until the product and build are confirmed. If multiple servers support one deployment, check each server rather than assuming their builds match. Use your network architecture and access-control records to identify where t
+Back to Blog Threat Intel Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it. Owais Shaikh View LinkedIn December 24, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On December 22, 2026, Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs behind the SPICE and noVNC consoles of Proxmox VE. This post covers CVE-2026-157312 , an integer overflow in spiceterm , the terminal emulator that the host starts for a SPICE console. spiceterm runs as root on the host. A user who can open the console of a single container can send it an oversized screen size, corrupt its memory, and run commands as root on the host. John Jean of Wargan found the flaw and reported it to Proxmox on December 17. The advisory describes running a command as root on two Proxmox VE 9.3 hosts, from an account limited to the console of one container. The researcher has not published the exploit. We compiled the spiceterm source from before and after the fix, reproduced the memory corruption, and confirmed that the fix stops it. We did not attempt code execution. At a glance CVE: CVE-2026-157312, one of five fixed by Proxmox advisory PSA-2026-00144-1 Severity: CVSS 3.1 9.9, Critical (CVSS 4.0: 9.4, Critical). Both scores come from VulnCheck, which assigned the CVE. Proxmox's advisory gives no score. Component: spiceterm , which serves the SPICE console of containers and of the node shell Impact: code execution as root on the Proxmox VE host, from an account that can open one container's console Affected: spiceterm before 3.4.3 Fixed: spiceterm 3.4.3, for Proxmox VE 9. Proxmox VE 8 reached end of support in August 2026, and we found no fixed package for it in the pve-no-subscription repository as of December 24, 2026. What the attacker needs: an account with VM.Console on a container, a shell in that container, and network access to the Proxmox VE API (port 8006) and the SPICE proxy (port 3128) Exploited in the wild: We found no reports as of December 25, 2026. CVE-2026-157312 is not in CISA's Known Exploited Vulnerabilities catalog. How the Bug Works Containers and the node shell have no graphical screen. When a user opens one of them over SPICE, the host starts spiceterm to draw the terminal, with one root process per console. The attack path. Steps 2 and 3 are the ones that corrupt memory in spiceterm . View full size . A SPICE client tells the server how large its window is with a VD_AGENT_MONITORS_CONFIG message. spiceterm passes the width and height from that message to spiceterm_resize() without checking them. That function rounds the values and hands them to two places: void spiceterm_resize(spiceTerm *vt, uint32_t width, uint32_t height) { width = (width / 8) * 8; height = (height / 16) * 16; ... spice_screen_resize(vt->screen, width, height); init_spiceterm(vt, width, height); The screen code limits the size to 2560 by 1440 pixels. The terminal code, init_spiceterm() , does not. It converts pixels to character cells, keeps 20 screens of scrollback, and allocates a buffer for all of it: vt->width = width / 8; vt->height = height / 16; vt->total_height = vt->height * 20; ... vt->cells = (TextCell *)calloc(sizeof(TextCell), vt->width * vt->total_height); vt->width and vt->total_height are 32-bit integers, so a large enough size makes their product wrap around. The advisory's example is 563714472 by 1024 pixels: The terminal becomes 70,464,309 columns wide and 1,280 lines long. That is 90,194,315,520 cells, a number that needs 37 bits. Cut to 32 bits, it becomes 2,304. calloc() allocates 2,304 cells, but the terminal still believes it has 70 million columns. Every later bounds check compares against
 ```
 
 #### Corroborating sources (1)
 
-- **Brandefense** (vendor_research_secondary)
-  - Title: NEC UC Suite Authentication Bypass: Exposure Checks for CVE-2026-113346
-  - Published: 2026-12-25T09:06:06+00:00
-  - Link: https://brandefense.io/security-news/nec-uc-suite-authentication-bypass-exposure-review/
-  - Summary: NEC says CVE-2026-113346 affects UC Suite V7.7.3 and earlier. Use product, version, reachability, and activity checks to review exposure.
-
-### Cluster 05dc0d9a60 — score 14
-
-- Title: In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
-- Source: SecurityWeek (cyber_news_breach_reporting)
-- Published: 2026-12-25T12:33:46+00:00
-- Link: https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
-- Fetch status: ok
-- Member count: 4
-- Corroborating source count: 4
-- Strong signals: Android
-
-#### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, data_breach, ddos, phishing_social_eng, ransomware_extortion, web_shell_backdoor
-- affected_industries: critical_infrastructure, government
-- affected_products: Android
-- urgency_signals: no_patch_yet
-- content_type: news_report
-- confidence_tier: tier_4_news, tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: ransomware_extortion, phishing_social_eng, data_breach, apt_espionage, web_shell_backdoor
-- affected_industries: government, critical_infrastructure
-- affected_products: Android
-- urgency_signals: no_patch_yet
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
-```
-
-#### Full body
-
-```
-Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders. This week’s edition covers encryption research, data breaches, new malware, espionage, energy sector attacks, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape. Here are this week’s highlights: Research reduces quantum resources needed to break RSA-2048 Quantum computing firm Alice & Bob has published research that trims the theoretical resources needed to break RSA-2048 encryption using Shor’s algorithm. Its main design requires 1,388 logical (error-corrected) qubits, down from 1,432 in a leading 2025 design, and roughly 16% fewer key quantum operations. A more compact version uses 1,200 qubits but requires far more computation. The work poses no immediate threat to RSA, as no existing quantum computer comes close to being able to run such an attack. Advertisement. Scroll to continue reading. Possible breach prompts State Department system shutdowns The US State Department has taken some systems offline while investigating a possible cybersecurity incident, Reuters reports . The department acknowledged taking protective measures in response to the disclosure of the critical NemesIIS vulnerability, but has not confirmed a connection to the incident. An official told ABC News that there had been no major operational disruptions and that data did not appear to have been compromised. Phishing campaign targets LastPass master passwords LastPass has detailed a phishing campaign named LimoLane in which fraudulent account security alerts direct users to a counterfeit login page designed to intercept master passwords and MFA codes in real time. The attackers use anti-bot mechanisms to hinder detection, and LastPass suspects they are using an evolved version of the phishing kit associated with the DontCallMeBaby campaign observed earlier this year. USPS contains cyber incident amid data theft claims The US Postal Service (USPS) says it has contained a cybersecurity incident following claims of data theft by an extortion group named The Cabal. The hackers allegedly obtained customer and employee information, transaction records, and user credentials, including thousands of plaintext passwords. USPS has not confirmed the data theft and says its systems remain operational. Polish energy giants hit by cyberattacks Polish energy companies Orlen and Tauron disclosed cyberattacks on December 17. Ransomware disrupted Orlen’s gas trading and petrol station operations in Poland, Lithuania and the Czech Republic, but its refineries and energy plants continued operating. Tauron reported a potential customer data breach. Orlen suspects Russian involvement in its attack, and the Polish government has since instructed state-controlled companies to increase cybersecurity spending. Chinese espionage suspected in Signal tip line hijacking An investigation by the Hewa Network points to suspected Chinese state-affiliated hackers in the hijacking of the Signal username used by US news outlet The Intercept for confidential tips. Investigators traced the operation to infrastructure connected to China and individuals in London, after posing as a source offering US intelligence documents. The Intercept says it replaced its tip line in June and has not independently verified Hewa’s findings. New SUOMIRAT backdoor packs worm module Elastic Security Labs has analyzed SUOMIRAT , a Rust-based backdoor delivered through ClickFix attacks involving the KongTuke traffic distribution system. The malware supports remote command execution and operator-initiated propagation across networks. Elastic believes the backdoor could be useful to initial access brokers and has identified functionality apparently intended to monitor implants linked to Interlock ransomware. Yodeck cloud abused for malware distribution Hackers breached the cloud sy
-```
-
-#### Corroborating sources (4)
-
-- **SecurityWeek** (cyber_news_breach_reporting)
-  - Title: In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
-  - Published: 2026-12-25T12:33:46+00:00
-  - Link: https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
-  - Summary: Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
-- **CloudSEK** (vendor_research_secondary)
-  - Title: MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations
-  - Published: 2026-12-22T00:00:00+00:00
-  - Link: https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
-  - Summary: How are exposed Android devices and TV boxes being weaponized for cyberattacks? CloudSEK’s investigation into the MOTT.ADB botnet uncovered 2,720 unique IP addresses across 83 countries and territories, revealing a sophisticated operation designed to compromise devices, deploy DDoS-capable malware and eliminate competing botnets. Authors : Lakshya Dubey
-- **Help Net Security** (cyber_news_breach_reporting)
-  - Title: Cybercriminals find new ways to weaponize AI in Android malware
-  - Published: 2026-12-24T06:00:09+00:00
-  - Link: https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/
-  - Summary: Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More → The post Cybercriminals find new ways to weaponize AI in Android malware appeared first on Help Net Security .
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - Title: MOTT Botnet Targets Exposed Android Devices in 83 Countries
-  - Published: 2026-12-23T15:00:00+00:00
-  - Link: https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/
-  - Summary: An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed
+- **StepSecurity** (software_supply_chain)
+  - Title: Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host
+  - Published: 2026-12-25T17:52:36+00:00
+  - Link: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
+  - Summary: spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.
 
 ### Cluster 963a7a36d6 — score 13
 
@@ -3132,60 +2913,67 @@ Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Exe
   - Link: https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
   - Summary: Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
 
-### Cluster 28f407dc04 — score 13
+### Cluster 05dc0d9a60 — score 13
 
-- Title: AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import
-- Source: StepSecurity (software_supply_chain)
-- Published: 2026-12-25T00:26:55+00:00
-- Link: https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
+- Title: In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+- Source: SecurityWeek (cyber_news_breach_reporting)
+- Published: 2026-12-25T12:33:46+00:00
+- Link: https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
 - Fetch status: ok
 - Member count: 4
-- Corroborating source count: 3
-- Strong signals: PyPI
+- Corroborating source count: 4
+- Strong signals: Android
 
 #### Cluster taxonomy (union across members)
-- threat_categories: supply_chain, web_shell_backdoor
-- affected_industries: financial_services
-- affected_products: GitHub, Kubernetes, PyPI
-- content_type: incident_report, news_report
-- confidence_tier: tier_5_chatter
+- threat_categories: apt_espionage, data_breach, ddos, phishing_social_eng, ransomware_extortion, web_shell_backdoor
+- affected_industries: critical_infrastructure, government
+- affected_products: Android
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news, tier_5_chatter
 
 #### Primary article taxonomy
-- threat_categories: web_shell_backdoor
-- affected_industries: financial_services
-- affected_products: PyPI, GitHub
-- content_type: incident_report
-- confidence_tier: tier_5_chatter
+- threat_categories: ransomware_extortion, phishing_social_eng, data_breach, apt_espionage, web_shell_backdoor
+- affected_industries: government, critical_infrastructure
+- affected_products: Android
+- urgency_signals: no_patch_yet
+- content_type: news_report
+- confidence_tier: tier_4_news
 
 #### Summary
 
 ```
-StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.
+Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
 ```
 
 #### Full body
 
 ```
-Back to Blog Threat Intel AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release. Ashish Kurmi View LinkedIn December 24, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On December 24, 2026, StepSecurity AI Package Analyst detected a malicious release of AdalFlow (version 1.1.5) on PyPI within minutes of its publication. StepSecurity was the first to notify the AdalFlow maintainers of the compromise. Our research team independently verified the backdoor, recovered the second-stage credential stealer, and opened GitHub issue #532 10 minutes after version 1.1.5 appeared on PyPI. We also contacted the maintainers through their security disclosure program. Overview The attacker did not stop at 1.1.5. Nine malicious versions of adalflow were published to PyPI in under two hours. adalflow is a Python framework for building LLM applications, so the environments that install it often hold model provider and cloud keys. The malicious code starts on import adalflow . It downloads a second-stage Python payload and executes it inside the importing process. The payload collects environment variables, cloud, Git, SSH and package registry credentials, browser data, and crypto wallets, and sends them to attacker-controlled servers. It can also run commands sent by the attacker and installs persistence that survives uninstalling the package. None of the nine versions exist in the AdalFlow GitHub repository . They were uploaded directly to PyPI. How the attacker obtained publishing access is not known. Update, December 25: PyPI removed adalflow , adalflow-runtime and adalflow-common at about 00:00 UTC on December 25. Removed packages can remain in package caches, internal mirrors, container images and lockfiles, so the steps below still apply. We also ran the malicious package under Harden-Runner and added the results in Runtime Analysis with Harden-Runner . Action Required If adalflow 1.1.5 to 1.1.13 was imported in any environment, treat that environment as compromised. Isolate the host and disable the persistence before running Python or pip on it. Rotate every credential the host or job could reach from a clean machine, rebuild the host, and pin adalflow==1.1.4 . Uninstalling the package does not remove the persistence. The Compromised Package Package Version and Artifact Status adalflow (PyPI) 1.1.5 , 1.1.6 , 1.1.7 , 1.1.8 , 1.1.9 , 1.1.10 , 1.1.11 , 1.1.12 , 1.1.13 , wheel and sdist Compromised. Removed from PyPI. adalflow-runtime (PyPI) All versions: 0.499485.0 , 0.499486.0 , 0.1798150875.0 , 0.1798153140.0 , 0.1798153224.0 , 0.1798153762.0 , 0.1798154024.0 Attacker-owned. Stores the payload for 1.1.5 to 1.1.12. Removed from PyPI. adalflow-common (PyPI) 0.1798155361.0 Attacker-owned. Stores the payload for 1.1.13. Removed from PyPI. adalflow (PyPI) 1.1.4 Clean. Last release that matches the repository. How we confirmed it The wheels differ from 1.1.4 only by the backdoor. We downloaded every wheel and sdist and compared them with 1.1.4 . Apart from the version number, the only changes are the loader file and the lines that call it. The wheel and the sdist of each version contain the same code. There is no matching source. The newest tag in the repository is v1.1.4 and the last commit is from November 1, 2026. The loader files are not in the repository. The build tool changed. The malicious wheels were built with poetry-core 2.5.0 . 1.1.4 was built with poetry-core 2.1.3 . We decoded the second stage. We recovered it from the attacker's
+Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders. This week’s edition covers encryption research, data breaches, new malware, espionage, energy sector attacks, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape. Here are this week’s highlights: Research reduces quantum resources needed to break RSA-2048 Quantum computing firm Alice & Bob has published research that trims the theoretical resources needed to break RSA-2048 encryption using Shor’s algorithm. Its main design requires 1,388 logical (error-corrected) qubits, down from 1,432 in a leading 2025 design, and roughly 16% fewer key quantum operations. A more compact version uses 1,200 qubits but requires far more computation. The work poses no immediate threat to RSA, as no existing quantum computer comes close to being able to run such an attack. Advertisement. Scroll to continue reading. Possible breach prompts State Department system shutdowns The US State Department has taken some systems offline while investigating a possible cybersecurity incident, Reuters reports . The department acknowledged taking protective measures in response to the disclosure of the critical NemesIIS vulnerability, but has not confirmed a connection to the incident. An official told ABC News that there had been no major operational disruptions and that data did not appear to have been compromised. Phishing campaign targets LastPass master passwords LastPass has detailed a phishing campaign named LimoLane in which fraudulent account security alerts direct users to a counterfeit login page designed to intercept master passwords and MFA codes in real time. The attackers use anti-bot mechanisms to hinder detection, and LastPass suspects they are using an evolved version of the phishing kit associated with the DontCallMeBaby campaign observed earlier this year. USPS contains cyber incident amid data theft claims The US Postal Service (USPS) says it has contained a cybersecurity incident following claims of data theft by an extortion group named The Cabal. The hackers allegedly obtained customer and employee information, transaction records, and user credentials, including thousands of plaintext passwords. USPS has not confirmed the data theft and says its systems remain operational. Polish energy giants hit by cyberattacks Polish energy companies Orlen and Tauron disclosed cyberattacks on December 17. Ransomware disrupted Orlen’s gas trading and petrol station operations in Poland, Lithuania and the Czech Republic, but its refineries and energy plants continued operating. Tauron reported a potential customer data breach. Orlen suspects Russian involvement in its attack, and the Polish government has since instructed state-controlled companies to increase cybersecurity spending. Chinese espionage suspected in Signal tip line hijacking An investigation by the Hewa Network points to suspected Chinese state-affiliated hackers in the hijacking of the Signal username used by US news outlet The Intercept for confidential tips. Investigators traced the operation to infrastructure connected to China and individuals in London, after posing as a source offering US intelligence documents. The Intercept says it replaced its tip line in June and has not independently verified Hewa’s findings. New SUOMIRAT backdoor packs worm module Elastic Security Labs has analyzed SUOMIRAT , a Rust-based backdoor delivered through ClickFix attacks involving the KongTuke traffic distribution system. The malware supports remote command execution and operator-initiated propagation across networks. Elastic believes the backdoor could be useful to initial access brokers and has identified functionality apparently intended to monitor implants linked to Interlock ransomware. Yodeck cloud abused for malware distribution Hackers breached the cloud sy
 ```
 
-#### Corroborating sources (3)
+#### Corroborating sources (4)
 
-- **StepSecurity** (software_supply_chain)
-  - Title: AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import
-  - Published: 2026-12-25T00:26:55+00:00
-  - Link: https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
-  - Summary: StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.
-- **Socket** (software_supply_chain)
-  - Title: pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub
-  - Published: 2026-12-23T21:14:55+00:00
-  - Link: https://socket.dev/blog/pyxcp-compromise?utm_medium=feed
-  - Summary: Compromised GitHub repositories were used to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader.
-- **JFrog** (software_supply_chain)
-  - Title: That's Awkward - Official Milvus SDK on PyPI Hijacked, delivers a Credential Stealer that doesn't actually work
+- **SecurityWeek** (cyber_news_breach_reporting)
+  - Title: In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw
+  - Published: 2026-12-25T12:33:46+00:00
+  - Link: https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+  - Summary: Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek .
+- **CloudSEK** (vendor_research_secondary)
+  - Title: MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations
   - Published: 2026-12-22T00:00:00+00:00
-  - Link: https://research.jfrog.com/post/pymilvus-pypi-compromise/
-  - Summary: The official Milvus Python SDK, pymilvus, was hijacked and version 3.0.6 was published to PyPI with an import-time credential stealer that targets cloud, Git, Kubernetes and AI coding tool secrets. A bug stops it before it sends anything.
+  - Link: https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
+  - Summary: How are exposed Android devices and TV boxes being weaponized for cyberattacks? CloudSEK’s investigation into the MOTT.ADB botnet uncovered 2,720 unique IP addresses across 83 countries and territories, revealing a sophisticated operation designed to compromise devices, deploy DDoS-capable malware and eliminate competing botnets. Authors : Lakshya Dubey
+- **Help Net Security** (cyber_news_breach_reporting)
+  - Title: Cybercriminals find new ways to weaponize AI in Android malware
+  - Published: 2026-12-24T06:00:09+00:00
+  - Link: https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/
+  - Summary: Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infrastructure between September 2025 and August 2026. From fixed instructions to AI-driven actions PromptSpy, an Android malware family previously documented by ESET researchers, uses generative AI to determine how to interact with an infected device. … More → The post Cybercriminals find new ways to weaponize AI in Android malware appeared first on Help Net Security .
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - Title: MOTT Botnet Targets Exposed Android Devices in 83 Countries
+  - Published: 2026-12-23T15:00:00+00:00
+  - Link: https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/
+  - Summary: An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed
 
 ### Cluster ae6142e0e9 — score 12
 
@@ -3272,6 +3060,100 @@ n0n Ransomware Dec 23, 2026 Threat Overview - n0n Ransomware n0n Ransomware is a
   - Published: 2026-12-23T17:15:42+00:00
   - Link: https://www.intel471.com/blog/emerging-threat-n0n-ransomware
   - Summary: n0n Ransomware is a financially motivated ransomware and data extortion operation that first emerged in September 2026. It primarily relies on compromised credentials, cloud infrastructure abuse, and third-party supply chain compromises to facilitate data theft and extortion.
+
+### Cluster 33f94d24f3 — score 12
+
+- Title: Threat Intelligence vs Vulnerability Management: Which Team Makes the Next Decision?
+- Source: Brandefense (vendor_research_secondary)
+- Published: 2026-12-26T05:34:30+00:00
+- Link: https://brandefense.io/blog/threat-intelligence-vs-vulnerability-management/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+A practical CTI and vulnerability management handoff for a hypothetical affected asset.
+```
+
+#### Full body
+
+```
+Threat Intelligence Researches Threat Research Threat Intelligence vs Vulnerability Management: Which Team Makes the Next Decision? Threat intelligence vs vulnerability management: see who verifies threat evidence, local exposure, treatment, and the next decision in a shared handoff. By Brandefense Research Team Reviewed by Brandefense Analyst Team Published 26 December 2026 Reading time 7 min read Threat intelligence vs vulnerability management is a question of who can make the next sound decision. CTI tests what a threat signal means beyond the organization, while vulnerability management checks the affected technology and its owner inside the organization. The two teams must join their evidence before a patch date, exception, or incident response is justified. Consider a hypothetical internet-facing application server with a newly reported software flaw. A report of exploitation elsewhere raises urgency, but it does not show that this server is vulnerable or compromised. The table separates each team’s decision before the evidence crosses the handoff. Decision point CTI owner Vulnerability management owner Question Is the threat credible and relevant? Is the asset affected and who can fix it? Core evidence Source, date, exploitation claim, confidence. Inventory, version, configuration, exposure, owner. Output Threat assessment with limits. Priority, treatment path, due date, verification. Escalation Refer possible local activity to incident response. Ask service owner to mitigate and verify. This split is a working model for a joint security process. NIST defines cyber threat information broadly, including actor methods, indicators, suggested defensive actions, and incident findings. NIST describes patch management as identifying, prioritizing, acquiring, installing, and verifying updates. Neither publication says one team alone can establish every fact in the table. Threat Intelligence vs Vulnerability Management: What Does CTI Answer? CTI asks what has happened or may happen in the wider threat environment. A useful assessment names the source, publication date, affected product, reported behavior, and confidence in the claim. It also says which facts remain unverified. A list of vulnerabilities without context cannot answer those questions. NIST SP 800-150 says threat information can help teams identify, assess, monitor, and respond to threats. It includes actor tactics, techniques, and procedures , plus suggested actions and incident analysis. CTI can therefore explain why a reported flaw deserves attention now. It cannot infer that an asset in your network runs the affected build. The threat intelligence guide explains the broader intelligence cycle. Here, the useful CTI output is narrower: a dated assessment that the vulnerability team can test against its own systems. For teams choosing a service, the cyber threat intelligence platform is the relevant product context. The decision still depends on verified evidence from both teams. Brandefense Blackhole recorded 1,220 dark-chat posts and 38 Tor posts tagged to threat intelligence from 27 September to 26 December 2026. It also recorded 17 dark-chat posts tagged to vulnerability intelligence in that period. These are counts of source posts, not unique incidents or verified exploits. The source sets can overlap, so they should never be added into one total. What Does the Vulnerability Team Verify Before It Assigns a Fix? The vulnerability team starts with a local asset, not a global alert. It confirms the service owner, product, installed version, relevant configuration, and whether the vulnerable component is reachable. If one fact is missing, the team records the gap and assigns someone to resolve it. A scanner finding is a lead to verify against the deployed system. This is where vulnerability intelligence meets an actual asset record. The term page explains information about a flaw; the local workflow tests whether that information applies. The vulnerability managem
+```
+
+#### Corroborating sources (1)
+
+- **Brandefense** (vendor_research_secondary)
+  - Title: Threat Intelligence vs Vulnerability Management: Which Team Makes the Next Decision?
+  - Published: 2026-12-26T05:34:30+00:00
+  - Link: https://brandefense.io/blog/threat-intelligence-vs-vulnerability-management/
+  - Summary: A practical CTI and vulnerability management handoff for a hypothetical affected asset.
+
+### Cluster 28f407dc04 — score 12
+
+- Title: AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import
+- Source: StepSecurity (software_supply_chain)
+- Published: 2026-12-25T00:26:55+00:00
+- Link: https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
+- Fetch status: ok
+- Member count: 4
+- Corroborating source count: 3
+- Strong signals: PyPI
+
+#### Cluster taxonomy (union across members)
+- threat_categories: supply_chain, web_shell_backdoor
+- affected_industries: financial_services
+- affected_products: GitHub, Kubernetes, PyPI
+- content_type: incident_report, news_report
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- threat_categories: web_shell_backdoor
+- affected_industries: financial_services
+- affected_products: PyPI, GitHub
+- content_type: incident_report
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.
+```
+
+#### Full body
+
+```
+Back to Blog Threat Intel AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release. Ashish Kurmi View LinkedIn December 24, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On December 24, 2026, StepSecurity AI Package Analyst detected a malicious release of AdalFlow (version 1.1.5) on PyPI within minutes of its publication. StepSecurity was the first to notify the AdalFlow maintainers of the compromise. Our research team independently verified the backdoor, recovered the second-stage credential stealer, and opened GitHub issue #532 10 minutes after version 1.1.5 appeared on PyPI. We also contacted the maintainers through their security disclosure program. Overview The attacker did not stop at 1.1.5. Nine malicious versions of adalflow were published to PyPI in under two hours. adalflow is a Python framework for building LLM applications, so the environments that install it often hold model provider and cloud keys. The malicious code starts on import adalflow . It downloads a second-stage Python payload and executes it inside the importing process. The payload collects environment variables, cloud, Git, SSH and package registry credentials, browser data, and crypto wallets, and sends them to attacker-controlled servers. It can also run commands sent by the attacker and installs persistence that survives uninstalling the package. None of the nine versions exist in the AdalFlow GitHub repository . They were uploaded directly to PyPI. How the attacker obtained publishing access is not known. Update, December 25: PyPI removed adalflow , adalflow-runtime and adalflow-common at about 00:00 UTC on December 25. Removed packages can remain in package caches, internal mirrors, container images and lockfiles, so the steps below still apply. We also ran the malicious package under Harden-Runner and added the results in Runtime Analysis with Harden-Runner . Action Required If adalflow 1.1.5 to 1.1.13 was imported in any environment, treat that environment as compromised. Isolate the host and disable the persistence before running Python or pip on it. Rotate every credential the host or job could reach from a clean machine, rebuild the host, and pin adalflow==1.1.4 . Uninstalling the package does not remove the persistence. The Compromised Package Package Version and Artifact Status adalflow (PyPI) 1.1.5 , 1.1.6 , 1.1.7 , 1.1.8 , 1.1.9 , 1.1.10 , 1.1.11 , 1.1.12 , 1.1.13 , wheel and sdist Compromised. Removed from PyPI. adalflow-runtime (PyPI) All versions: 0.499485.0 , 0.499486.0 , 0.1798150875.0 , 0.1798153140.0 , 0.1798153224.0 , 0.1798153762.0 , 0.1798154024.0 Attacker-owned. Stores the payload for 1.1.5 to 1.1.12. Removed from PyPI. adalflow-common (PyPI) 0.1798155361.0 Attacker-owned. Stores the payload for 1.1.13. Removed from PyPI. adalflow (PyPI) 1.1.4 Clean. Last release that matches the repository. How we confirmed it The wheels differ from 1.1.4 only by the backdoor. We downloaded every wheel and sdist and compared them with 1.1.4 . Apart from the version number, the only changes are the loader file and the lines that call it. The wheel and the sdist of each version contain the same code. There is no matching source. The newest tag in the repository is v1.1.4 and the last commit is from November 1, 2026. The loader files are not in the repository. The build tool changed. The malicious wheels were built with poetry-core 2.5.0 . 1.1.4 was built with poetry-core 2.1.3 . We decoded the second stage. We recovered it from the attacker's
+```
+
+#### Corroborating sources (3)
+
+- **StepSecurity** (software_supply_chain)
+  - Title: AdalFlow Compromised on PyPI: Versions 1.1.5 to 1.1.13 Ship a Credential Stealer That Runs on Import
+  - Published: 2026-12-25T00:26:55+00:00
+  - Link: https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack
+  - Summary: StepSecurity detected a malicious release of AdalFlow, a Python framework for building LLM applications, within minutes of publication. The attacker went on to publish nine backdoored versions, 1.1.5 to 1.1.13. Importing any of them downloads and runs a credential stealer that targets AI API keys, cloud credentials, SSH keys and other developer secrets. Version 1.1.4 is the last clean release.
+- **Socket** (software_supply_chain)
+  - Title: pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub
+  - Published: 2026-12-23T21:14:55+00:00
+  - Link: https://socket.dev/blog/pyxcp-compromise?utm_medium=feed
+  - Summary: Compromised GitHub repositories were used to harvest CI/CD credentials, publish malicious PyPI packages, and distribute a custom Windows malware loader.
+- **JFrog** (software_supply_chain)
+  - Title: That's Awkward - Official Milvus SDK on PyPI Hijacked, delivers a Credential Stealer that doesn't actually work
+  - Published: 2026-12-22T00:00:00+00:00
+  - Link: https://research.jfrog.com/post/pymilvus-pypi-compromise/
+  - Summary: The official Milvus Python SDK, pymilvus, was hijacked and version 3.0.6 was published to PyPI with an import-time credential stealer that targets cloud, Git, Kubernetes and AI coding tool secrets. A bug stops it before it sends anything.
 
 ### Cluster b4ca44875d — score 12
 
@@ -3446,6 +3328,49 @@ CRIL uncovers an active campaign targeting European freight firms with call-dive
   - Published: 2026-12-23T04:10:19+00:00
   - Link: https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/
   - Summary: CRIL uncovers an active campaign targeting European freight firms with call-diverting Android spyware, a Windows loader, and live MFA phishing. Executive Summary Cyble Research & Intelligence Labs (CRIL) identified an active campaign targeting the European freight and logistics sector through three parallel attack paths spanning Android, Windows, and the web, all sharing a single operator infrastructure. A logistics-themed website distributed a new build of the CorpMDM Android spyware, a fake fleet-tracking site delivered a Windows payload consistent with PavinLoader, and a cluster of carrier- and registration-themed domains hosted GGOL. This operator-driven phishing console intercepts credentials and multi-factor authentication (MFA) codes in real time. CorpMDM can remotely enable unconditional call forwarding at the carrier level, silently diverting a victim's incoming calls, including voice one-time passcodes and the call-back checks brokers use to verify a carrier, to an attacker-c
+
+### Cluster 3bc71dd2c3 — score 11
+
+- Title: Adminer 6.3.4 Closes Login-Page Code Execution
+- Source: Brandefense (vendor_research_secondary)
+- Published: 2026-12-26T00:11:24+00:00
+- Link: https://brandefense.io/security-news/adminer-6-3-4-rce-fix/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_products: Docker
+- urgency_signals: preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- affected_products: Docker
+- urgency_signals: preauth_unauth
+- content_type: news_report
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+Adminer 6.3.4 fixes a critical unauthenticated login-page RCE affecting 6.3.3 and earlier. Inventory the served build and verify patch completion.
+```
+
+#### Full body
+
+```
+Security News News Explainer Adminer 6.3.4 Closes Login-Page Code Execution Adminer 6.3.4 RCE fix closes an unauthenticated login-page path. Check affected versions, update running copies, and verify container deployments. By Brandefense Research Team Reviewed by Brandefense Analyst Team Published 26 December 2026 Reading time 3 min read The Adminer 6.3.4 RCE fix closes an unauthenticated code execution path through the database login page. Adminer lists versions 6.3.3 and earlier as affected and 6.3.4 as patched. Teams running an exposed login page should identify the deployed Adminer version and update to 6.3.4. The Adminer security advisory , published December 25, 2026, rates GHSA-ppcf-545x-q33p critical at CVSS 3.1 9.8. It identifies no CVE for this issue and gives no CVSS 4.0 score. A vulnerability intelligence platform can help teams organize advisory review, while the deployed build remains the test for patch completion. Adminer 6.3.4 RCE: Which Versions Need the Fix? The advisory gives one version boundary for the Composer package. Check the Adminer file or package actually served by each deployment, including containers and copied single-file installations. An image tag alone does not confirm the Adminer version inside a running container. Adminer version Advisory status Action 6.3.3 and earlier Affected Replace with 6.3.4 6.3.4 Patched Verify the running deployment The researcher reproduced the issue in the official Docker image available when the advisory was published. Container operators should inspect their running image and the Adminer application inside it before treating a tag change as remediation. The advisory also reports successful tests under Apache and nginx with PHP-FPM, so the review is broader than one container setup. Why Can the Login Page Reach Code Execution? Adminer connects to a visitor-selected PostgreSQL server before checking the login. In the PDO PostgreSQL path, a NUL character in the database name can truncate the connection string. The following username text can then be interpreted as connection options rather than a username. According to the advisory, a resulting OpenSSL option can cause attacker-supplied content to load as a library and run code as the web server user. This chain requires the PDO PostgreSQL driver, outbound access to an attacker-controlled host, a writable executable temporary directory, and OpenSSL engine support. The fix rejects NUL characters in PDO connection strings. Brandefense Blackhole counted 242,925 dark-chat posts matching “Adminer” from September 27 through December 26, 2026. The unit is a keyword-matched post; the count does not establish exploitation of this flaw or identify affected installations. The vulnerability intelligence glossary provides context for weighing a broad signal against a specific advisory. Do This Now: Patch and Check the Running Build Start with Adminer login pages reachable from untrusted networks and identify every installed copy. Prioritize instances meeting the advisory’s runtime conditions, especially those with the PDO PostgreSQL driver and outbound network access. Record both the packaged version and the version that the web server actually serves. Adminer patch and verification steps Inventory reachable Adminer login pages and their running application versions. Update affected Adminer copies to version 6.3.4. Rebuild and redeploy containers when their running application remains affected. Verify the served application is 6.3.4 and review access logs for suspicious login activity. Until an update is deployed, the advisory suggests HTTP authentication in front of Adminer or filtering NUL-bearing requests, but says these measures were not tested. Its test found the login-ip plugin did not prevent the code execution path. Restricting network reachability can reduce exposure, but it does not replace the version check. This is separate from the Adminer SQLite file URI flaw covered earlier. That issue involves a different mechani
+```
+
+#### Corroborating sources (1)
+
+- **Brandefense** (vendor_research_secondary)
+  - Title: Adminer 6.3.4 Closes Login-Page Code Execution
+  - Published: 2026-12-26T00:11:24+00:00
+  - Link: https://brandefense.io/security-news/adminer-6-3-4-rce-fix/
+  - Summary: Adminer 6.3.4 fixes a critical unauthenticated login-page RCE affecting 6.3.3 and earlier. Inventory the served build and verify patch completion.
 
 ### Cluster cf0a79b1c7 — score 11
 
@@ -3719,16 +3644,18 @@ Share Link copied to clipboard! Tags AOF CyberStrike Threats intelligence AI thr
 - Source: Citizen Lab (threat_research_primary)
 - Published: 2026-12-22T19:29:21+00:00
 - Link: https://citizenlab.ca/eu-plenary-debate-on-adfection/
-- Fetch status: not_attempted
+- Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
+- affected_products: Android
 - content_type: news_report
 - confidence_tier: tier_1_primary_research
 
 #### Primary article taxonomy
+- affected_products: Android
 - content_type: news_report
 - confidence_tier: tier_1_primary_research
 
@@ -3736,6 +3663,12 @@ Share Link copied to clipboard! Tags AOF CyberStrike Threats intelligence AI thr
 
 ```
 The European Parliament held a debate on the findings from our October report on zero-click mercenary spyware attacks delivered via targeted advertising. The post EU Plenary Debate on AdFection appeared first on The Citizen Lab .
+```
+
+#### Full body
+
+```
+Date Published December 22, 2026 Topics Targeted Surveillance spyware Share The European Parliament held a debate on the findings from our October report that detailed zero-click mercenary spyware attacks delivered via targeted advertising. Several members of European Parliament (MEPs) called upon the European Union to act on recommendations to regulate the spyware market. Many called for accountability for spyware companies and customers who use mercenary spyware to silence opponents under the guise of minimizing security threats. MEPs also spoke about the privileged access that Israeli companies have to European data through the 2011 EU data protection adequacy decision, calling for the decision to be reconsidered. Watch here More in: Targeted Surveillance LATEST This report documents how the spyware company Candiru appears to have produced a zero-click exploit for WeChat’s Android app. The exploit leverages WeChat’s friend-request flow to gain access to the full privileges of the app. The only action required from the victim was opening WeChat. December 17, 2026 Targeted Surveillance News + Updates → Expert Insights John Scott-Railton Testifies Before the European Parliament DECEMBER 14, 2026 event Swantje Lange Presenting at 40C3 DECEMBER 10, 2026 event Swantje Lange at Black Hat Europe 2026 NOVEMBER 26, 2026
 ```
 
 #### Corroborating sources (1)
@@ -3752,7 +3685,7 @@ The European Parliament held a debate on the findings from our October report on
 - Source: Kaspersky Securelist (threat_research_primary)
 - Published: 2026-12-24T08:00:08+00:00
 - Link: https://securelist.com/operation-system-vulnerability-management/122477/
-- Fetch status: not_attempted
+- Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
@@ -3769,6 +3702,12 @@ The European Parliament held a debate on the findings from our October report on
 
 ```
 Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.
+```
+
+#### Full body
+
+```
+Content menu Close Subscribe Threat Response Table of Contents Detecting Windows vulnerabilities: a model that was almost simple Where Windows keeps track of installed KB updates A single KB isn’t enough Additional remediation steps Incomplete or inaccurate MSRC data How Microsoft names its products How Kaspersky Vulnerability Management detects Windows vulnerabilities today Detecting vulnerabilities in Linux Why we didn’t use BDU data for Linux What we count as a Linux vulnerability OVAL: ready-to-use detection logic from vendors One standard, many implementations Main problem: OVAL is designed to be executed Debian-based systems: where things got even more complicated Package not listed in OVAL Statuses hidden in comments RPM-based systems can hold surprises too How we detect vulnerabilities on Linux today Conclusion Authors Igor Andreev Ilya Denisenko In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we’ll focus on operating systems. The operating system is the foundation of a host’s software stack, so it’s the logical place to start. At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. For each vulnerability (or group of vulnerabilities covered by a single advisory), you need to: Pull the vendor’s security advisory Identify the affected OS version Retrieve the version installed on the host Compare the two List the vulnerabilities that affect the software on the host In the case of Windows, this model nearly worked. But with minimal detection logic, we suddenly got a suspiciously huge number of identified vulnerabilities. On closer inspection, many turned out to be false positives, some came with no clear remediation guidance, and others had little to do with the host’s actual state. Clearly, just parsing advisories and comparing versions wasn’t enough. Detecting Windows vulnerabilities: a model that was almost simple To detect Windows vulnerabilities, we relied mainly on two data points: The product version The installed KB updates The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable. Our main data source was the Microsoft Security Response Center (MSRC). On paper, it all made sense. The advisory lists the product, the range of affected versions, and the update that fixes the issue. All that’s left is to collect data from the host and check it against the source. But even this fairly straightforward model soon revealed quirks we had to deal with separately. Where Windows keeps track of installed KB updates The first challenge was inventorying the updates installed on the system. As it turned out, Windows has no single location that holds a complete list of updates. Depending on the update type, installation method, and system state, the information could be stored in different places. We ended up pulling data on installed KB updates from just about everywhere we could: The registry The various sources WMI draws on, such as system APIs and third-party applications The local update database and connected servers, accessed through Windows Update API COM objects Event logs and ETL files Each source only gave part of the picture. Even after combining everything, we still couldn’t be sure we’d caught every update on the system. Nevertheless, the combined results were good enough for real-world detection. Tracking down update data gets to the heart of a major vulnerability management problem: even accurate vulnerability data is useless if your inventory doesn’t give you a precise enough picture of the system. A single KB isn’t enough Cumulative updates were the next hurdle. If a vendor advisory lists a specific KB as the fix, a system missing that KB isn’t necessarily vulnerable. A newer update can incor
 ```
 
 #### Corroborating sources (1)
@@ -3980,41 +3919,6 @@ In the first two installments of our 2027 predictions series ( part 1 , part 2 )
   - Published: 2026-12-22T15:00:02+00:00
   - Link: https://www.levelblue.com/blogs/levelblue-blog/cyber-resilience-becomes-the-key-measure-of-success-2027-predictions-part-3
   - Summary: In the first two installments of our 2027 predictions series ( part 1 , part 2 ), our experts examined how AI is reshaping cybersecurity and how the threat landscape is evolving in response. One theme surfaced repeatedly across those predictions: attacks are accelerating, trust is becoming harder to verify, and operational disruption is emerging as a primary business risk.
-
-### Cluster 889251ec9a — score 10
-
-- Title: 5 Questions That Catch an AI-Written Phishing Email
-- Source: Cofense Blog (threat_research_primary)
-- Published: 2026-12-22T06:00:00+00:00
-- Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
-```
-
-#### Corroborating sources (1)
-
-- **Cofense Blog** (threat_research_primary)
-  - Title: 5 Questions That Catch an AI-Written Phishing Email
-  - Published: 2026-12-22T06:00:00+00:00
-  - Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
-  - Summary: AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
 
 ### Cluster 9f20250e33 — score 10
 
@@ -4249,6 +4153,74 @@ Last week on Malwarebytes Labs: Stay safe!
   - Link: https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2
   - Summary: Last week on Malwarebytes Labs: Stay safe!
 
+### Cluster 889251ec9a — score 10
+
+- Title: 5 Questions That Catch an AI-Written Phishing Email
+- Source: Cofense Blog (threat_research_primary)
+- Published: 2026-12-22T06:00:00+00:00
+- Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: phishing_social_eng
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: phishing_social_eng
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
+```
+
+#### Corroborating sources (1)
+
+- **Cofense Blog** (threat_research_primary)
+  - Title: 5 Questions That Catch an AI-Written Phishing Email
+  - Published: 2026-12-22T06:00:00+00:00
+  - Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
+  - Summary: AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
+
+### Cluster dd60b5b9a6 — score 10
+
+- Title: “Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release
+- Source: ASEC Blog - AhnLab (threat_research_primary)
+- Published: 2026-12-21T15:00:00+00:00
+- Link: https://asec.ahnlab.com/en/97277/
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs. Of these, the five with a GHSA severity rating of “Critical” consist of two character set bypass vulnerabilities, two mod_php memory corruption vulnerabilities, and one involving […]
+```
+
+#### Corroborating sources (1)
+
+- **ASEC Blog - AhnLab** (threat_research_primary)
+  - Title: “Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release
+  - Published: 2026-12-21T15:00:00+00:00
+  - Link: https://asec.ahnlab.com/en/97277/
+  - Summary: A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs. Of these, the five with a GHSA severity rating of “Critical” consist of two character set bypass vulnerabilities, two mod_php memory corruption vulnerabilities, and one involving […]
+
 ### Cluster f5e6fb4040 — score 10
 
 - Title: 72 Exposed Servers, AI Attack Frameworks and a Focus on Southeast Asian Finance
@@ -4283,39 +4255,6 @@ Key takeaways Organizations in these sectors should review web and API logs for 
   - Published: 2026-12-23T18:20:54+00:00
   - Link: https://www.silentpush.com/blog/ai-offensive-frameworks-southeast-asia-payments-recon/
   - Summary: Key takeaways Organizations in these sectors should review web and API logs for methodical per-host … The post 72 Exposed Servers, AI Attack Frameworks and a Focus on Southeast Asian Finance appeared first on Silent Push .
-
-### Cluster dd60b5b9a6 — score 10
-
-- Title: “Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release
-- Source: ASEC Blog - AhnLab (threat_research_primary)
-- Published: 2026-12-21T15:00:00+00:00
-- Link: https://asec.ahnlab.com/en/97277/
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs. Of these, the five with a GHSA severity rating of “Critical” consist of two character set bypass vulnerabilities, two mod_php memory corruption vulnerabilities, and one involving […]
-```
-
-#### Corroborating sources (1)
-
-- **ASEC Blog - AhnLab** (threat_research_primary)
-  - Title: “Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release
-  - Published: 2026-12-21T15:00:00+00:00
-  - Link: https://asec.ahnlab.com/en/97277/
-  - Summary: A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs. Of these, the five with a GHSA severity rating of “Critical” consist of two character set bypass vulnerabilities, two mod_php memory corruption vulnerabilities, and one involving […]
 
 ### Cluster ae523c65cb — score 10
 
@@ -4384,3 +4323,73 @@ Your SOC may enter 2027 with broader detection capabilities, more advanced secur
   - Published: 2026-12-22T10:48:31+00:00
   - Link: https://any.run/cybersecurity-blog/5-cybersecurity-challenges-2027/
   - Summary: Your SOC may enter 2027 with broader detection capabilities, more advanced security tools, and greater access to threat intelligence. But will your team actually be able to handle more threats? As AI accelerates malicious operations and malware and phishing campaigns grow more complex, existing operational limitations could become increasingly costly. Slow investigations, unnecessary escalations, and […] The post 5 Cybersecurity Challenges That Could Hold Your SOC Back in 2027 appeared first on ANY.RUN's Cybersecurity Blog .
+
+### Cluster 1c7b1c1378 — score 10
+
+- Title: Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access
+- Source: Rapid7 (offensive_vulnerability_research)
+- Published: 2026-12-21T15:32:08+00:00
+- Link: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: credential_theft
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research
+
+#### Primary article taxonomy
+- threat_categories: credential_theft
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research
+
+#### Summary
+
+```
+Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers. We recommend reading both reports together. Thanks to Ido Naor and the Security Joes team for reaching out. An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials had been collected, and when the platform had last performed an action, while other scripts adjusted task concurrency and worker counts or loaded hund
+```
+
+#### Corroborating sources (1)
+
+- **Rapid7** (offensive_vulnerability_research)
+  - Title: Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access
+  - Published: 2026-12-21T15:32:08+00:00
+  - Link: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access
+  - Summary: Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers. We recommend reading both reports together. Thanks to Ido Naor and the Security Joes team for reaching out. An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials had been collected, and when the platform had last performed an action, while other scripts adjusted task concurrency and worker counts or loaded hund
+
+### Cluster 93e1ac1465 — score 10
+
+- Title: Escaping the Lean web editor's sandbox
+- Source: Trail of Bits (offensive_vulnerability_research)
+- Published: 2026-12-22T12:00:00+00:00
+- Link: https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: OpenAI/ChatGPT
+
+#### Cluster taxonomy (union across members)
+- affected_products: OpenAI/ChatGPT
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research
+
+#### Primary article taxonomy
+- affected_products: OpenAI/ChatGPT
+- content_type: news_report
+- confidence_tier: tier_1_offensive_research
+
+#### Summary
+
+```
+We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration, giving each sandbox its own IPC namespace. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions are allowed to share and test whether they can access private resources. We discovered this bug during a one-week Patch the Planet campaign for the Lean Focused Research Organization (FRO), using OpenAI’s GPT-5.6 Sol (via Daybreak Blue) and GPT-5.6 Cyber (via Daybreak Red) to find bugs in Lean 4 and its associated infrastructure. The campaign yielded other bugs, too, including some affecting Lean’
+```
+
+#### Corroborating sources (1)
+
+- **Trail of Bits** (offensive_vulnerability_research)
+  - Title: Escaping the Lean web editor's sandbox
+  - Published: 2026-12-22T12:00:00+00:00
+  - Link: https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
+  - Summary: We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration, giving each sandbox its own IPC namespace. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions are allowed to share and test whether they can access private resources. We discovered this bug during a one-week Patch the Planet campaign for the Lean Focused Research Organization (FRO), using OpenAI’s GPT-5.6 Sol (via Daybreak Blue) and GPT-5.6 Cyber (via Daybreak Red) to find bugs in Lean 4 and its associated infrastructure. The campaign yielded other bugs, too, including some affecting Lean’
