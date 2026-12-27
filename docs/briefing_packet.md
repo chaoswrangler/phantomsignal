@@ -1,15 +1,15 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2026-12-27T08:57:09.978492+00:00
+- Generated: 2026-12-27T16:18:06.005623+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
-- Feeds OK: 161
-- Total items in window: 449
-- Total clusters raw: 227
+- Feeds OK: 160
+- Total items in window: 456
+- Total clusters raw: 232
 - Total clusters in packet: 80
-- Dropped low score: 100
-- Dropped overflow: 47
+- Dropped low score: 101
+- Dropped overflow: 51
 
 ## Cohort metadata
 
@@ -85,11 +85,6 @@
 
 ## Feed status
 
-- **Unit 42** (threat_research_primary)
-  - URL: https://unit42.paloaltonetworks.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 3
 - **CrowdStrike** (threat_research_primary)
   - URL: https://www.crowdstrike.com/blog/feed/
   - Status: ok
@@ -100,35 +95,50 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Cisco Talos** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/feedburner/Talos
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **Microsoft Security Blog** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
   - Item count: 10
   - In window count: 5
+- **Unit 42** (threat_research_primary)
+  - URL: https://unit42.paloaltonetworks.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 3
 - **Sekoia** (threat_research_primary)
   - URL: https://blog.sekoia.io/feed/
   - Status: fetch_error
   - Item count: 0
-  - In window count: 0
-- **Trend Micro Research** (threat_research_primary)
-  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
-  - Status: ok
-  - Item count: 25
   - In window count: 0
 - **Microsoft Threat Intelligence** (threat_research_primary)
   - URL: https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/
   - Status: ok
   - Item count: 10
   - In window count: 4
+- **Trend Micro Research** (threat_research_primary)
+  - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
+  - Status: ok
+  - Item count: 25
+  - In window count: 0
+- **Check Point Research** (threat_research_primary)
+  - URL: https://research.checkpoint.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
 - **Citizen Lab** (threat_research_primary)
   - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Cisco Talos** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/feedburner/Talos
+- **Recorded Future** (threat_research_primary)
+  - URL: https://www.recordedfuture.com/feed
   - Status: ok
-  - Item count: 15
+  - Item count: 50
   - In window count: 0
 - **Kaspersky Securelist** (threat_research_primary)
   - URL: https://securelist.com/feed/
@@ -140,30 +150,20 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Volexity** (threat_research_primary)
-  - URL: https://www.volexity.com/feed/
+- **ClearSky CyberSecurity** (threat_research_primary)
+  - URL: https://www.clearskysec.com/feed/
   - Status: ok
-  - Item count: 10
+  - Item count: 9
   - In window count: 0
 - **Nettitude Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/NettitudeLabs
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **ClearSky CyberSecurity** (threat_research_primary)
-  - URL: https://www.clearskysec.com/feed/
+- **Volexity** (threat_research_primary)
+  - URL: https://www.volexity.com/feed/
   - Status: ok
-  - Item count: 9
-  - In window count: 0
-- **Check Point Research** (threat_research_primary)
-  - URL: https://research.checkpoint.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **Recorded Future** (threat_research_primary)
-  - URL: https://www.recordedfuture.com/feed
-  - Status: ok
-  - Item count: 50
+  - Item count: 10
   - In window count: 0
 - **ESET WeLiveSecurity** (threat_research_primary)
   - URL: https://www.welivesecurity.com/en/rss/feed/
@@ -175,6 +175,16 @@
   - Status: ok
   - Item count: 50
   - In window count: 2
+- **LevelBlue** (threat_research_primary)
+  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **Cofense Blog** (threat_research_primary)
+  - URL: https://cofense.com/feed/
+  - Status: ok
+  - Item count: 12
+  - In window count: 1
 - **Intezer** (threat_research_primary)
   - URL: https://www.intezer.com/feed/
   - Status: parse_error
@@ -185,6 +195,11 @@
   - Status: ok
   - Item count: 10
   - In window count: 1
+- **Cybereason Blog** (threat_research_primary)
+  - URL: https://www.cybereason.com/blog/rss.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Epic Turla - The Lost Reports** (threat_research_primary)
   - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
   - Status: ok
@@ -195,26 +210,11 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **LevelBlue** (threat_research_primary)
-  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **Cybereason Blog** (threat_research_primary)
-  - URL: https://www.cybereason.com/blog/rss.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Malwarebytes Blog** (threat_research_primary)
   - URL: https://blog.malwarebytes.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 9
-- **Cofense Blog** (threat_research_primary)
-  - URL: https://cofense.com/feed/
-  - Status: ok
-  - Item count: 12
-  - In window count: 1
 - **Lab52** (threat_research_primary)
   - URL: https://feeds.feedburner.com/Lab52?format=xml
   - Status: ok
@@ -240,6 +240,11 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Objective-See** (threat_research_primary)
+  - URL: https://objective-see.com/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **EclecticIQ** (threat_research_primary)
   - URL: https://blog.eclecticiq.com/rss.xml
   - Status: ok
@@ -250,21 +255,21 @@
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **Objective-See** (threat_research_primary)
-  - URL: https://objective-see.com/rss.xml
+- **NCSC UK** (government_authoritative)
+  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
   - Status: ok
-  - Item count: 100
+  - Item count: 20
   - In window count: 0
 - **Silent Push** (threat_research_primary)
   - URL: https://www.silentpush.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 1
-- **NCSC UK** (government_authoritative)
-  - URL: https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml
+- **SANS Internet Storm Center** (government_authoritative)
+  - URL: https://isc.sans.edu/rssfeed_full.xml
   - Status: ok
-  - Item count: 20
-  - In window count: 0
+  - Item count: 10
+  - In window count: 8
 - **ASEC Blog - AhnLab** (threat_research_primary)
   - URL: https://asec.ahnlab.com/en/feed/
   - Status: ok
@@ -280,41 +285,26 @@
   - Status: ok
   - Item count: 50
   - In window count: 15
-- **SANS Internet Storm Center** (government_authoritative)
-  - URL: https://isc.sans.edu/rssfeed_full.xml
+- **ANY.RUN** (threat_research_primary)
+  - URL: https://any.run/cybersecurity-blog/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 7
-- **McAfee Securing Tomorrow** (threat_research_primary)
-  - URL: https://www.mcafee.com/blogs/feed
-  - Status: fetch_error
-  - Item count: 0
+  - In window count: 2
+- **CERT-UA** (government_authoritative)
+  - URL: https://cert.gov.ua/api/articles/rss
+  - Status: ok
+  - Item count: 9
+  - In window count: 0
+- **BAE Systems Threat Research** (threat_research_primary)
+  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
+  - Status: ok
+  - Item count: 15
   - In window count: 0
 - **FBI IC3 Industry Alerts** (government_authoritative)
   - URL: https://www.ic3.gov/rssIndustry.xml
   - Status: ok
   - Item count: 5
   - In window count: 0
-- **CERT-UA** (government_authoritative)
-  - URL: https://cert.gov.ua/api/articles/rss
-  - Status: ok
-  - Item count: 9
-  - In window count: 0
-- **ANY.RUN** (threat_research_primary)
-  - URL: https://any.run/cybersecurity-blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **BAE Systems Threat Research** (threat_research_primary)
-  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **JPCERT/CC Blog** (government_authoritative)
-  - URL: https://blogs.jpcert.or.jp/en/atom.xml
-  - Status: ok
-  - Item count: 15
-  - In window count: 3
 - **Palo Alto Networks Security Advisories** (vendor_security_advisories)
   - URL: https://security.paloaltonetworks.com/rss.xml
   - Status: ok
@@ -325,56 +315,61 @@
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **Rockwell Security Advisories** (vendor_security_advisories)
-  - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
+- **JPCERT/CC Blog** (government_authoritative)
+  - URL: https://blogs.jpcert.or.jp/en/atom.xml
+  - Status: ok
+  - Item count: 15
+  - In window count: 3
 - **Dr.Web** (threat_research_primary)
   - URL: https://news.drweb.com/rss/get/?c=23
   - Status: ok
   - Item count: 20
+  - In window count: 0
+- **Rockwell Security Advisories** (vendor_security_advisories)
+  - URL: https://www.rockwellautomation.com/bin/rss/security-advisories.xml
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **CERT Poland** (government_authoritative)
   - URL: https://www.cert.pl/en/feed/
   - Status: ok
   - Item count: 100
   - In window count: 5
-- **GitHub Security Lab** (offensive_vulnerability_research)
-  - URL: https://github.blog/category/security/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
+- **McAfee Securing Tomorrow** (threat_research_primary)
+  - URL: https://www.mcafee.com/blogs/feed
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
 - **PortSwigger Research** (offensive_vulnerability_research)
   - URL: https://portswigger.net/research/rss
   - Status: ok
   - Item count: 40
   - In window count: 1
-- **Horizon3 Attack Research** (offensive_vulnerability_research)
-  - URL: https://horizon3.ai/feed/
-  - Status: parse_error
-  - Item count: 0
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+  - Status: ok
+  - Item count: 50
   - In window count: 0
 - **AWS Security Bulletins** (vendor_security_advisories)
   - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
   - Status: ok
   - Item count: 26
   - In window count: 2
-- **Fortinet PSIRT** (vendor_security_advisories)
-  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
-  - Status: ok
-  - Item count: 50
+- **Horizon3 Attack Research** (offensive_vulnerability_research)
+  - URL: https://horizon3.ai/feed/
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
 - **Google Project Zero** (offensive_vulnerability_research)
   - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Assetnote** (offensive_vulnerability_research)
-  - URL: https://www.assetnote.io/resources/research/rss.xml
+- **GitHub Security Lab** (offensive_vulnerability_research)
+  - URL: https://github.blog/category/security/feed/
   - Status: ok
-  - Item count: 78
-  - In window count: 0
+  - Item count: 10
+  - In window count: 3
 - **Google Cloud Threat Intelligence** (threat_research_primary)
   - URL: https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
   - Status: ok
@@ -385,21 +380,31 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Exploit-DB** (offensive_vulnerability_research)
-  - URL: https://www.exploit-db.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 0
 - **watchTowr Labs** (offensive_vulnerability_research)
   - URL: https://labs.watchtowr.com/rss/
   - Status: ok
   - Item count: 15
+  - In window count: 0
+- **Assetnote** (offensive_vulnerability_research)
+  - URL: https://www.assetnote.io/resources/research/rss.xml
+  - Status: ok
+  - Item count: 78
+  - In window count: 0
+- **Exploit-DB** (offensive_vulnerability_research)
+  - URL: https://www.exploit-db.com/rss.xml
+  - Status: ok
+  - Item count: 50
   - In window count: 0
 - **The DFIR Report** (detection_response_operations)
   - URL: https://thedfirreport.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Cisco PSIRT** (vendor_security_advisories)
+  - URL: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 1
 - **Calif Blog** (offensive_vulnerability_research)
   - URL: https://blog.calif.io/feed
   - Status: ok
@@ -415,11 +420,6 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Cisco PSIRT** (vendor_security_advisories)
-  - URL: https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 1
 - **Proofpoint Threat Insight** (detection_response_operations)
   - URL: https://www.proofpoint.com/us/rss.xml
   - Status: ok
@@ -430,16 +430,6 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **SpecterOps** (detection_response_operations)
-  - URL: https://medium.com/feed/specter-ops-posts
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Sophos X-Ops** (detection_response_operations)
-  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
 - **Trail of Bits** (offensive_vulnerability_research)
   - URL: https://blog.trailofbits.com/feed/
   - Status: ok
@@ -450,6 +440,16 @@
   - Status: ok
   - Item count: 20
   - In window count: 2
+- **Sophos X-Ops** (detection_response_operations)
+  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **SpecterOps** (detection_response_operations)
+  - URL: https://medium.com/feed/specter-ops-posts
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Expel** (detection_response_operations)
   - URL: https://expel.com/blog/rss.xml/
   - Status: ok
@@ -460,11 +460,6 @@
   - Status: ok
   - Item count: 11
   - In window count: 1
-- **Security Risk Advisors** (detection_response_operations)
-  - URL: https://sra.io/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
 - **Sysdig** (detection_response_operations)
   - URL: https://sysdig.com/feed/
   - Status: ok
@@ -475,25 +470,30 @@
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **German BfV (Verfassungsschutz)** (government_authoritative)
-  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
+- **Security Risk Advisors** (detection_response_operations)
+  - URL: https://sra.io/feed/
   - Status: ok
-  - Item count: 100
-  - In window count: 2
-- **Datadog Security Labs** (cloud_identity_infrastructure)
-  - URL: https://securitylabs.datadoghq.com/rss/feed.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 0
+  - Item count: 10
+  - In window count: 3
 - **Huntress** (detection_response_operations)
   - URL: https://www.huntress.com/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 6
-- **JUMPSEC** (detection_response_operations)
-  - URL: https://www.jumpsec.com/feed/
+- **German BfV (Verfassungsschutz)** (government_authoritative)
+  - URL: https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml
   - Status: ok
-  - Item count: 10
+  - Item count: 100
+  - In window count: 2
+- **CISA Advisories** (government_authoritative)
+  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
+  - Status: ok
+  - Item count: 30
+  - In window count: 2
+- **Datadog Security Labs** (cloud_identity_infrastructure)
+  - URL: https://securitylabs.datadoghq.com/rss/feed.xml
+  - Status: ok
+  - Item count: 30
   - In window count: 0
 - **Orca Security Research** (cloud_identity_infrastructure)
   - URL: https://orca.security/resources/blog/feed/
@@ -505,45 +505,60 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **JUMPSEC** (detection_response_operations)
+  - URL: https://www.jumpsec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Pulsedive** (detection_response_operations)
   - URL: https://blog.pulsedive.com/rss/
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **CISA Advisories** (government_authoritative)
-  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 2
 - **AWS Security Blog** (cloud_identity_infrastructure)
   - URL: https://aws.amazon.com/blogs/security/feed/
   - Status: ok
   - Item count: 20
   - In window count: 4
-- **Vectra** (detection_response_operations)
-  - URL: https://www.vectra.ai/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 3
-- **Cloudflare Radar** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
+- **Vectra** (detection_response_operations)
+  - URL: https://www.vectra.ai/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
 - **Google DeepMind Blog** (ai_security_agentic_risk)
   - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
   - Item count: 100
+  - In window count: 2
+- **Cloudflare Radar** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
+  - Status: ok
+  - Item count: 100
+  - In window count: 45
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 3
+- **Simon Willison** (ai_security_agentic_risk)
+  - URL: https://simonwillison.net/atom/everything/
+  - Status: ok
+  - Item count: 30
+  - In window count: 19
+- **Chainalysis** (ransomware_ecrime_financial_crime)
+  - URL: https://www.chainalysis.com/blog/feed/
+  - Status: ok
+  - Item count: 10
   - In window count: 1
 - **Coveware** (ransomware_ecrime_financial_crime)
   - URL: https://www.coveware.com/blog?format=rss
@@ -560,56 +575,36 @@
   - Status: ok
   - Item count: 100
   - In window count: 2
-- **Chainalysis** (ransomware_ecrime_financial_crime)
-  - URL: https://www.chainalysis.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **Simon Willison** (ai_security_agentic_risk)
-  - URL: https://simonwillison.net/atom/everything/
-  - Status: ok
-  - Item count: 30
-  - In window count: 16
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
-  - Status: ok
-  - Item count: 100
-  - In window count: 45
-- **Interconnects** (ai_security_agentic_risk)
-  - URL: https://www.interconnects.ai/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **GreyNoise** (cloud_identity_infrastructure)
   - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
+- **Interconnects** (ai_security_agentic_risk)
+  - URL: https://www.interconnects.ai/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **BankInfoSecurity** (ransomware_ecrime_financial_crime)
   - URL: https://www.bankinfosecurity.com/rss-feeds
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **The Record** (cyber_news_breach_reporting)
-  - URL: https://therecord.media/feed
-  - Status: ok
-  - Item count: 5
-  - In window count: 5
 - **BleepingComputer** (cyber_news_breach_reporting)
   - URL: https://www.bleepingcomputer.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 15
+- **The Record** (cyber_news_breach_reporting)
+  - URL: https://therecord.media/feed
+  - Status: ok
+  - Item count: 5
+  - In window count: 5
 - **Intel 471** (ransomware_ecrime_financial_crime)
   - URL: https://intel471.com/blog/feed
   - Status: ok
   - Item count: 50
   - In window count: 2
-- **AI Snake Oil** (ai_security_agentic_risk)
-  - URL: https://www.aisnakeoil.com/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **SecurityWeek** (cyber_news_breach_reporting)
   - URL: https://www.securityweek.com/feed/
   - Status: ok
@@ -620,28 +615,13 @@
   - Status: ok
   - Item count: 20
   - In window count: 2
+- **AI Snake Oil** (ai_security_agentic_risk)
+  - URL: https://www.aisnakeoil.com/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **CyberScoop** (cyber_news_breach_reporting)
   - URL: https://cyberscoop.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Team Cymru** (ransomware_ecrime_financial_crime)
-  - URL: https://www.team-cymru.com/post/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
-  - URL: https://www.infostealers.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **Dark Reading** (cyber_news_breach_reporting)
-  - URL: https://www.darkreading.com/rss.xml
-  - Status: ok
-  - Item count: 50
-  - In window count: 18
-- **Help Net Security** (cyber_news_breach_reporting)
-  - URL: https://www.helpnetsecurity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
@@ -650,21 +630,36 @@
   - Status: ok
   - Item count: 10
   - In window count: 2
-- **Cyber Security News** (cyber_news_breach_reporting)
-  - URL: https://cybersecuritynews.com/feed/
-  - Status: parse_error
-  - Item count: 0
+- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
+  - URL: https://www.infostealers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 3
+- **Dark Reading** (cyber_news_breach_reporting)
+  - URL: https://www.darkreading.com/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 18
+- **Team Cymru** (ransomware_ecrime_financial_crime)
+  - URL: https://www.team-cymru.com/post/rss.xml
+  - Status: ok
+  - Item count: 100
   - In window count: 0
+- **Help Net Security** (cyber_news_breach_reporting)
+  - URL: https://www.helpnetsecurity.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Ars Technica - Security** (cyber_news_breach_reporting)
   - URL: https://arstechnica.com/tag/security/feed/
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **Flashpoint** (ransomware_ecrime_financial_crime)
-  - URL: https://flashpoint.io/blog/feed/
-  - Status: ok
-  - Item count: 29
-  - In window count: 3
+- **Cyber Security News** (cyber_news_breach_reporting)
+  - URL: https://cybersecuritynews.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **GBHackers** (cyber_news_breach_reporting)
   - URL: https://gbhackers.com/feed/
   - Status: ok
@@ -674,14 +669,19 @@
   - URL: https://www.wired.com/feed/category/security/latest/rss
   - Status: ok
   - Item count: 20
-  - In window count: 6
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
+  - In window count: 7
+- **Flashpoint** (ransomware_ecrime_financial_crime)
+  - URL: https://flashpoint.io/blog/feed/
+  - Status: ok
+  - Item count: 29
+  - In window count: 3
+- **RealClearWorld** (policy_strategy_geopolitics)
+  - URL: https://www.realclearworld.com/index.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **RealClearWorld** (policy_strategy_geopolitics)
-  - URL: https://www.realclearworld.com/index.xml
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -690,31 +690,26 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.ft.com/geopolitics?format=rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Geopolitical Futures** (policy_strategy_geopolitics)
-  - URL: https://geopoliticalfutures.com/feed/
-  - Status: ok
-  - Item count: 1
-  - In window count: 1
-- **Security Affairs** (cyber_news_breach_reporting)
-  - URL: https://securityaffairs.com/feed
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
-- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
-  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **Morning Brew** (cyber_news_breach_reporting)
   - URL: https://www.morningbrew.com/feed
   - Status: ok
   - Item count: 2
   - In window count: 1
+- **Foreign Affairs - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Financial Times - Geopolitics** (policy_strategy_geopolitics)
+  - URL: https://www.ft.com/geopolitics?format=rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Security Affairs** (cyber_news_breach_reporting)
+  - URL: https://securityaffairs.com/feed
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **The Hacker News** (cyber_news_breach_reporting)
   - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
@@ -730,16 +725,6 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - URL: https://www.infosecurity-magazine.com/rss/news/
-  - Status: ok
-  - Item count: 100
-  - In window count: 17
-- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
-  - URL: https://media.rss.com/russian-news-decoded/feed.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **The New York Times - World** (policy_strategy_geopolitics)
   - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
   - Status: ok
@@ -750,43 +735,48 @@
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **South China Morning Post** (policy_strategy_geopolitics)
-  - URL: https://www.scmp.com/rss/91/feed/
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
-  - Item count: 1
-  - In window count: 1
-- **ReliefWeb** (policy_strategy_geopolitics)
-  - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
+  - Item count: 100
+  - In window count: 17
+- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
+  - URL: https://media.rss.com/russian-news-decoded/feed.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
+  - Status: ok
+  - Item count: 2
+  - In window count: 2
+- **Geopolitical Futures** (policy_strategy_geopolitics)
+  - URL: https://geopoliticalfutures.com/feed/
+  - Status: ok
+  - Item count: 1
+  - In window count: 1
 - **US Congressional Hearings** (policy_strategy_geopolitics)
   - URL: https://www.govinfo.gov/rss/chrg.xml
   - Status: ok
   - Item count: 5
   - In window count: 4
-- **NK PRO** (policy_strategy_geopolitics)
-  - URL: https://www.nknews.org/pro/feed/
+- **South China Morning Post** (policy_strategy_geopolitics)
+  - URL: https://www.scmp.com/rss/91/feed/
   - Status: ok
-  - Item count: 10
-  - In window count: 6
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
-  - Status: ok
-  - Item count: 1
-  - In window count: 1
+  - Item count: 2
+  - In window count: 2
 - **Just Security** (policy_strategy_geopolitics)
   - URL: https://www.justsecurity.org/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **NK PRO** (policy_strategy_geopolitics)
+  - URL: https://www.nknews.org/pro/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 6
 - **Reddit r/netsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsec/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Reddit r/cybersecurity** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -795,13 +785,13 @@
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **Reddit r/blueteamsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/blueteamsec/.rss
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
   - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Reddit r/msp** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/msp/.rss
+  - Item count: 15
+  - In window count: 1
+- **Reddit r/cybersecurity** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -810,6 +800,16 @@
   - Status: ok
   - Item count: 10
   - In window count: 1
+- **Reddit r/msp** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/msp/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Reddit r/blueteamsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/blueteamsec/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Reddit r/sysadmin** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/sysadmin/.rss
   - Status: ok
@@ -825,11 +825,11 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
+- **Graham Cluley** (practitioner_analysis)
+  - URL: https://grahamcluley.com/feed/
   - Status: ok
-  - Item count: 15
-  - In window count: 1
+  - Item count: 20
+  - In window count: 4
 - **SupplyChainAttack** (software_supply_chain)
   - URL: https://supplychainattack.org/feed.xml
   - Status: parse_error
@@ -839,16 +839,6 @@
   - URL: https://www.virusbulletin.com/rss
   - Status: ok
   - Item count: 10
-  - In window count: 0
-- **Graham Cluley** (practitioner_analysis)
-  - URL: https://grahamcluley.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 4
-- **Aryaka** (vendor_research_secondary)
-  - URL: https://www.aryaka.com/blog/feed/
-  - Status: parse_error
-  - Item count: 0
   - In window count: 0
 - **Cyren** (vendor_research_secondary)
   - URL: https://www.cyren.com/feed/
@@ -860,91 +850,101 @@
   - Status: ok
   - Item count: 9
   - In window count: 3
-- **Barracuda** (vendor_research_secondary)
-  - URL: https://blog.barracuda.com/feed
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
+- **Aryaka** (vendor_research_secondary)
+  - URL: https://www.aryaka.com/blog/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
 - **Socket** (software_supply_chain)
   - URL: https://socket.dev/api/blog/feed.atom
   - Status: ok
   - Item count: 10
   - In window count: 4
-- **Brandefense** (vendor_research_secondary)
-  - URL: https://brandefense.io/feed/
+- **Barracuda** (vendor_research_secondary)
+  - URL: https://blog.barracuda.com/feed
   - Status: ok
   - Item count: 10
-  - In window count: 10
+  - In window count: 3
 - **tl;dr sec** (practitioner_analysis)
   - URL: https://tldrsec.com/feed.xml
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Brandefense** (vendor_research_secondary)
+  - URL: https://brandefense.io/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **BforeAI** (vendor_research_secondary)
   - URL: https://bfore.ai/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 0
-- **SecurityScorecard** (vendor_research_secondary)
-  - URL: https://securityscorecard.com/feed/
-  - Status: ok
-  - Item count: 1
-  - In window count: 0
-- **Mimecast** (vendor_research_secondary)
-  - URL: https://www.mimecast.com/blog/rss/
-  - Status: parse_error
-  - Item count: 0
   - In window count: 0
 - **Aikido Security** (software_supply_chain)
   - URL: https://www.aikido.dev/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 4
+- **Mimecast** (vendor_research_secondary)
+  - URL: https://www.mimecast.com/blog/rss/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **SecurityScorecard** (vendor_research_secondary)
+  - URL: https://securityscorecard.com/feed/
+  - Status: ok
+  - Item count: 1
+  - In window count: 0
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
   - Status: ok
   - Item count: 100
-  - In window count: 0
-- **Netskope** (vendor_research_secondary)
-  - URL: https://www.netskope.com/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **BushidoToken** (practitioner_analysis)
-  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 25
   - In window count: 0
 - **StepSecurity** (software_supply_chain)
   - URL: https://www.stepsecurity.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 6
-- **Seqrite** (vendor_research_secondary)
-  - URL: https://www.seqrite.com/blog/feed/
+- **BushidoToken** (practitioner_analysis)
+  - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
   - Status: ok
-  - Item count: 10
+  - Item count: 25
+  - In window count: 0
+- **Netskope** (vendor_research_secondary)
+  - URL: https://www.netskope.com/feed
+  - Status: ok
+  - Item count: 20
   - In window count: 1
 - **ThreatMon** (vendor_research_secondary)
   - URL: https://threatmon.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 5
-- **IRONSCALES** (vendor_research_secondary)
-  - URL: https://ironscales.com/threat-intelligence/rss.xml
+- **ReliefWeb** (policy_strategy_geopolitics)
+  - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
+  - Status: fetch_error
+  - Item count: 0
+  - In window count: 0
+- **Seqrite** (vendor_research_secondary)
+  - URL: https://www.seqrite.com/blog/feed/
   - Status: ok
-  - Item count: 50
-  - In window count: 3
-- **CloudSEK** (vendor_research_secondary)
-  - URL: https://www.cloudsek.com/blog/rss.xml
-  - Status: ok
-  - Item count: 100
+  - Item count: 10
   - In window count: 1
 - **Zscaler Blog** (vendor_research_secondary)
   - URL: https://www.zscaler.com/blogs/feeds
   - Status: ok
   - Item count: 50
   - In window count: 6
+- **CloudSEK** (vendor_research_secondary)
+  - URL: https://www.cloudsek.com/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
+- **IRONSCALES** (vendor_research_secondary)
+  - URL: https://ironscales.com/threat-intelligence/rss.xml
+  - Status: ok
+  - Item count: 50
+  - In window count: 3
 - **Elastic Security Labs** (detection_response_operations)
   - URL: https://www.elastic.co/security-labs/rss/feed.xml
   - Status: ok
@@ -1049,25 +1049,6 @@
   - https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
   - https://www.aikido.dev/blog/vercel-eve-rce-vulnerability
 
-### Android vulnerability activity
-- Anchor signal: Android
-- Theme key: android
-- Cluster count: 2
-- Article count: 5
-- Cohesion: 0.5
-- Shared strong signals: Android
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - affected_products: Android
-- Cluster IDs: 05dc0d9a60, 6a17166b4b
-- Links:
-  - https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
-  - https://www.cloudsek.com/blog/mott-adb-botnet-android-devices-ddos-attacks
-  - https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/
-  - https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/
-  - https://citizenlab.ca/eu-plenary-debate-on-adfection/
-
 ## Forward signals
 
 ### Novelty
@@ -1085,8 +1066,8 @@
 - Pair: Lazarus + OpenAI/ChatGPT (cluster d7e33e5409, first observation: True)
 - Pair: CVE-2026-138442 + Apple iOS/macOS (cluster e434a3a1ed, first observation: True)
 - Pair: CVE-2026-145459 + Apple iOS/macOS (cluster e434a3a1ed, first observation: True)
-- Pair: CVE-2026-111497 + Fortinet (cluster 5bde746a0f, first observation: True)
-- Pair: CVE-2026-111497 + Palo Alto Networks (cluster 5bde746a0f, first observation: True)
+- Pair: CVE-2026-111497 + Fortinet (cluster 9925bbbce7, first observation: True)
+- Pair: CVE-2026-111497 + Palo Alto Networks (cluster 9925bbbce7, first observation: True)
 - Pair: CVE-2026-155803 + AWS (cluster c4721883fb, first observation: True)
 - Pair: CVE-2026-155803 + GitHub (cluster c4721883fb, first observation: True)
 - Pair: CVE-2026-158040 + AWS (cluster c4721883fb, first observation: True)
@@ -1099,9 +1080,9 @@
 ### Drift (0)
 
 ### Persistence (10)
-- cve_ids: CVE-2026-109618 (weeks observed: 7, cluster 5bde746a0f)
-- cve_ids: CVE-2026-109619 (weeks observed: 7, cluster 5bde746a0f)
-- cve_ids: CVE-2026-111497 (weeks observed: 7, cluster 5bde746a0f)
+- cve_ids: CVE-2026-109618 (weeks observed: 7, cluster 9925bbbce7)
+- cve_ids: CVE-2026-109619 (weeks observed: 7, cluster 9925bbbce7)
+- cve_ids: CVE-2026-111497 (weeks observed: 7, cluster 9925bbbce7)
 - cve_ids: CVE-2026-123007 (weeks observed: 6, cluster ae6142e0e9)
 - cve_ids: CVE-2026-123633 (weeks observed: 6, cluster ae6142e0e9)
 - cve_ids: CVE-2026-123634 (weeks observed: 6, cluster ae6142e0e9)
@@ -1111,8 +1092,8 @@
 - cve_ids: CVE-2026-142748 (weeks observed: 3, cluster 71ea9c5178)
 
 ### Tier inversion (10)
-- **CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)**
-  - Cluster: 5bde746a0f
+- **CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)**
+  - Cluster: 9925bbbce7
   - Primary source: Palo Alto Networks Security Advisories
   - Strong signals: CVE-2026-109618, CVE-2026-109619, CVE-2026-111497
 - **CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server**
@@ -1395,16 +1376,16 @@ Research An almost complete Lazarus attack chain: new Sideloading, rewritten BLI
   - Published: 2026-12-23T15:36:01+00:00
   - Link: https://www.gendigital.com/blog/insights/research/lazarus-blindingcan-attack-chain
   - Summary: A service-hosted stager, a new generation of BLINDINGCAN, three new sideloading loaders and the collection tools deployed through them, observed on a single machine in Japan
-- **Security Affairs** (cyber_news_breach_reporting)
-  - Title: Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan
-  - Published: 2026-12-26T14:24:13+00:00
-  - Link: https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html
-  - Summary: Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged unknown code inside a Windows […]
 - **GBHackers** (cyber_news_breach_reporting)
   - Title: Lazarus Hackers Deploy Rewritten BLINDINGCAN Backdoor to Steal Browser Passwords and Cookies
   - Published: 2026-12-25T13:34:09+00:00
   - Link: https://gbhackers.com/lazarus-hackers-deploy-rewritten-blindingcan-backdoor/
   - Summary: Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using it to install tools that stole saved browser passwords and session cookies. Gen Threat Labs traced the intrusion from an already-persistent Windows service to three malicious loaders, multiple keylogger builds, and two browser data-collection tools. Researchers did not […] The post Lazarus Hackers Deploy Rewritten BLINDINGCAN Backdoor to Steal Browser Passwords and Cookies appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
+- **Security Affairs** (cyber_news_breach_reporting)
+  - Title: Lazarus Rewrites BLINDINGCAN Backdoor After Intrusion in Japan
+  - Published: 2026-12-26T14:24:13+00:00
+  - Link: https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html
+  - Summary: Gen tracked a Lazarus intrusion in Japan, uncovering a rewritten BLINDINGCAN backdoor, sideloaded malware and browser credential theft tools. Gen Threat Labs documented a Lazarus intrusion in Japan almost from start to finish, and the group’s favorite backdoor looks different on the inside. In November 2026, the company’s telemetry flagged unknown code inside a Windows […]
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
   - Published: 2026-12-25T10:01:01+00:00
@@ -1511,41 +1492,45 @@ Alert CISA Adds Two Known Exploited Vulnerabilities to Catalog Release Date Dece
   - Link: https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
   - Summary: Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting
 
-### Cluster 5bde746a0f — score 16
+### Cluster 9925bbbce7 — score 16
 
-- Title: CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)
+- Title: CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)
 - Source: Palo Alto Networks Security Advisories (vendor_security_advisories)
 - Published: 2026-12-23T00:00:00+00:00
-- Link: https://security.paloaltonetworks.com/CVE-2026-109618
+- Link: https://security.paloaltonetworks.com/CVE-2026-111497
 - Fetch status: ok
 - Member count: 4
 - Corroborating source count: 3
-- Strong signals: CVE-2026-109618, CVE-2026-109619, Palo Alto Networks
+- Strong signals: CVE-2026-111497, Palo Alto Networks
 
 #### Cluster taxonomy (union across members)
+- threat_categories: ddos
 - affected_products: Fortinet, Palo Alto Networks
 - cve_ids: CVE-2026-109618, CVE-2026-109619, CVE-2026-111497
+- urgency_signals: preauth_unauth
 - content_type: news_report, vulnerability_disclosure
 - confidence_tier: tier_4_news, tier_5_chatter
 
 #### Primary article taxonomy
+- threat_categories: ddos
 - affected_products: Palo Alto Networks
-- cve_ids: CVE-2026-109618, CVE-2026-109619
+- cve_ids: CVE-2026-111497
+- urgency_signals: preauth_unauth
 - content_type: vulnerability_disclosure
 - confidence_tier: tier_5_chatter
 
 #### Full body
 
 ```
-Palo Alto Networks Security Advisories / CVE-2026-109618 CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products Urgency HIGHEST 0 4 7 9 10 Severity 9.2 · CRITICAL Exploit Maturity ATTACKED Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity HIGH Attack Requirements NONE Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-10-21 Updated 2026-12-23 Discovered internally Description Palo Alto Networks is aware of two critical vulnerabilities in PHP: CVE-2026-109618 and CVE-2026-109619. CVE-2026-109618 involves a remote code execution vulnerability where handling out-of-memory errors via longjmp() leaves request memory uninitialized due to improper control flow management, allowing attackers to reliably achieve RCE using out-of-memory (OOM) triggers. CVE-2026-109619 describes a remote code execution vulnerability where longjmp() fatal error handling leaves global memory pointing to freed memory regions. These regions can later be read or branched on during subsequent requests, enabling attackers to execute arbitrary code. Palo Alto Networks has conducted an evaluation of our product portfolio regarding this issue; a summary of the status across products is provided in the table below. Product Status Versions Affected Unaffected Bridgecrew None All Cloud NGFW None All Cortex Cloud None All Cortex XCORE (SaaS) None * All * Cortex XDR Agent None All Cortex XDR Broker VM None All Cortex XSIAM None All Cortex XSOAR None All Cortex Xpanse None All GlobalProtect App None All Idira None All Koi None All Next Generation Trust Security None All PAN-OS 12.2 < 12.2.4-h1 >= 12.2.4-h1 PAN-OS 12.1 < 12.1.4-h13 < 12.1.7-h11 < 12.1.10-h3 >= 12.1.4-h13 >= 12.1.7-h11 >= 12.1.10-h3 PAN-OS 11.2 < 11.2.4-h23 < 11.2.7-h23 < 11.2.10-h16 < 11.2.13-h4 < 11.2.16-h1 >= 11.2.4-h23 >= 11.2.7-h23 >= 11.2.10-h16 >= 11.2.13-h4 >= 11.2.16-h1 PAN-OS 11.1 < 11.1.4-h38 < 11.1.6-h40 < 11.1.7-h12 < 11.1.10-h36 < 11.1.13-h16 < 11.1.16-h4 >= 11.1.4-h38 >= 11.1.6-h40 >= 11.1.7-h12 >= 11.1.10-h36 >= 11.1.13-h16 >= 11.1.16-h4 PAN-OS 10.2 < 10.2.7-h39 < 10.2.10-h42 < 10.2.13-h27 < 10.2.16-h12 < 10.2.18-h13 >= 10.2.7-h39 >= 10.2.10-h42 >= 10.2.13-h27 >= 10.2.16-h12 >= 10.2.18-h13 Prisma Access Agent None All Prisma AIRS AI Gateway None All Prisma Cloud None All Prisma Access None All Prisma SD-WAN Controller None All Prisma SD-WAN ION None All Prisma SD-WAN On-Prem Controller None All Strata Cloud Manager None All Trust Protection Foundation None All WildFire Appliance WF-500 and WF-500-B None All WildFire Cloud None ** All ** * Although Cortex XCORE (SaaS) was previously impacted, a remediation patch was deployed on October 21, 2026. ** Although WildFire Cloud was previously impacted, a remediation patch was deployed on October 22, 2026. Note : This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). Required Configuration for Exposure No special configuration is required to be affected by this issue. Severity: CRITICAL, Suggested Urgency: HIGHEST The risk is highest on PAN-OS when you allow access to the management interface from external IP addresses on the internet. Based on our assessment the CVSS score of this issue in our product is CRITICAL - CVSS-BT: 9.2 / CVSS-B: 9.2 ( CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red ) You can reduce the risk of exploitation by restricting access to a jump box that is the only system allowed to access the management interface. MEDIUM - CVSS-BT: 5.2 / CVSS-B: 7.7 ( CVSS:4.0/AV:A/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U/AU:N/R:U/V:D/RE:M/U:Amber ) Vendor CRITICAL - CVSS-BT: 9.2 / CVSS-B: 9.2 ( CVSS:4.0
+Palo Alto Networks Security Advisories / CVE-2026-111497 CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products Urgency MODERATE 0 4 7 9 10 Severity 9.2 · CRITICAL Exploit Maturity N/A Response Effort MODERATE Recovery USER Value Density DIFFUSE Attack Vector NETWORK Attack Complexity LOW Attack Requirements PRESENT Automatable NO User Interaction NONE Product Confidentiality HIGH Product Integrity HIGH Product Availability HIGH Privileges Required NONE Subsequent Confidentiality NONE Subsequent Integrity NONE Subsequent Availability NONE CVE JSON CSAF Published 2026-10-26 Updated 2026-12-23 Discovered externally Description Palo Alto Networks is aware of the vulnerability in Brotli: CVE-2026-111497. A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1. Brotli is commonly used by many HTTP-based applications including Node.js. If a Palo Alto Networks product or cloud service is not explicitly listed in the sections below, our review indicates that the product is not affected by this vulnerability. Product Status Versions Affected Unaffected PAN-OS 12.2 < 12.2.4-h1 >= 12.2.4-h1 PAN-OS 12.1 < 12.1.4-h13 < 12.1.7-h11 < 12.1.10-h3 >= 12.1.4-h13 >= 12.1.7-h11 >= 12.1.10-h3 PAN-OS 11.2 < 11.2.4-h23 < 11.2.7-h23 < 11.2.10-h17 < 11.2.13-h4 < 11.2.16-h1 >= 11.2.4-h23 >= 11.2.7-h23 >= 11.2.10-h17 >= 11.2.13-h4 >= 11.2.16-h1 PAN-OS 11.1 None All PAN-OS 10.2 None All Prisma Cloud - Application Security Transporter Client < 0.2.9 >= 0.2.9 *Brotli encoding is disabled by default in PAN-OS 11.2.4 and later, and is unsupported in PAN-OS 11.2.3 and earlier. Cloud & SaaS Products (No Action Required) For the SaaS products listed below, Palo Alto Networks is directly managing the backend rollout of Brotli fixes. No customer action is necessary . Additional cloud products will be added to this list as evaluations and remediations are completed. Remediated: ADEM Cloud Identity Engine (CIE) Cortex XCor Hub Idira - Identity Idira - IGA Idira - Session Monitoring and Recording Idira - SIA Database Idira - Secure AI Agents IoT Security Prisma AIRS Gateway Prisma Cloud Prisma SaaS Certificate Manager, SaaS Next Generation Trust Security Strata Cloud Manager (SCM) Required Configuration for Exposure PAN-OS This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls that have inspection of Brotli compressed traffic and TLS/SSL decryption enabled on the dataplane. There is no impact on the Management interface (web or API) of the PAN-OS devices. Brotli inspection is not supported for PAN-OS versions before 11.2.4. To check if you have this configuration is enabled follow below steps: On the CLI (PAN-OS 11.2.4 or higher) : Log in to the firewall command-line interface . Run the command show system setting brotli . Check the output. The firewall is only exposed if the output displays Enabled: yes (or if show system setting brotli-encoding returns Enabled: Yes ). On the Web Interface (PAN-OS 12.1.2 and later): Navigate to Device > Setup > Content-ID . Locate the Content-ID Settings pane. Check if the Allow Brotli Encoding option is checked. Other Products No special configuration is required to be affected by this issue. Severity: CRITICAL, Suggested Urgency: MODERATE Vendor CRITICAL - CVSS-BT: 9.2 / CVSS-B: 9.2 ( CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/AU:N/R:U/V:D/RE:M/U:Amber ) Exploitation Status Palo Alto Networks is not aware of any malicious exploitation of this issue. Weakness Type and Impact CWE-787 Out-of-bo
 ```
 
 #### Corroborating sources (3)
 
 - **Palo Alto Networks Security Advisories** (vendor_security_advisories)
-  - Title: CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)
+  - Title: CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)
   - Published: 2026-12-23T00:00:00+00:00
-  - Link: https://security.paloaltonetworks.com/CVE-2026-109618
+  - Link: https://security.paloaltonetworks.com/CVE-2026-111497
 - **BleepingComputer** (cyber_news_breach_reporting)
   - Title: InfraTrust warns of exploited network device flaws, AI-powered attacks
   - Published: 2026-12-23T15:00:10+00:00
@@ -2250,49 +2235,6 @@ You need to enable JavaScript to run this app.
   - Link: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141908
   - Summary: This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.
 
-### Cluster 91c29f372b — score 14
-
-- Title: Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys
-- Source: StepSecurity (software_supply_chain)
-- Published: 2026-12-27T01:22:41+00:00
-- Link: https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: npm
-
-#### Cluster taxonomy (union across members)
-- affected_products: GitHub, npm
-- tools_used: AWS
-- content_type: incident_report
-- confidence_tier: tier_5_chatter
-
-#### Primary article taxonomy
-- affected_products: npm, GitHub
-- tools_used: AWS
-- content_type: incident_report
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.
-```
-
-#### Full body
-
-```
-Back to Blog Threat Intel Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys A maintainer account was used to open short-lived pull requests in six Open Mercato repositories whose workflows printed 32 stored CI secrets, including npm tokens, a release GitHub App key and code-signing material, into public job logs. Who is exposed, how to check, and what to do. Venkata Gopi Yamparala View LinkedIn December 27, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On 26 December 2026, a maintainer account with write access to the Open Mercato GitHub organization was used to open pull requests in six repositories between 15:24 and 19:45 UTC. Each pull request added or changed a GitHub Actions workflow written to print the repository's CI secrets (passwords, tokens and keys stored for its continuous integration, or CI, the automated build and test system) into the public job log, encoded so that GitHub's log masking did not hide them. The pull requests were then closed and their branches deleted. The job logs stayed. Across four of the repositories, we confirmed that 32 non-empty entries stored as GitHub Actions secrets were printed. They include npm publish tokens, the private key of the GitHub App that runs Open Mercato's releases, Apple, SignPath and Tauri code-signing material, and Cloudflare and GitHub Container Registry tokens, alongside identifiers such as account IDs and bucket names. In a fifth repository the workflow printed the SSH key of a deployment server. Separate workflows tried to log in to AWS through GitHub's OIDC identity tokens; we verified 17 attempts, and AWS denied every one. Open Mercato is an open source, AI-assisted framework for building business applications such as customer management and order systems. Cezar is its AI coding workspace, shipped as npm packages and a desktop app. Loredesk is a related project published by the same maintainer. StepSecurity's CI incident detection flagged the activity at 18:58 UTC as secret exfiltration through short-lived CI workflows, and raised a second alert at 21:30 UTC for a late pull request in a sixth repository. This post reflects evidence collected up to 00:55 UTC on 27 December 2026. As of then, among the 99 npm packages the maintainer account can publish, the only versions published after the first attack pull request opened were three preview builds from the attacker's pull request and [email protected] . The Loredesk release came from its usual release workflow and its source changes look routine, but we have not audited the published files. Action Required If you install @open-mercato/* , cezar-cli , cezar-run or loredesk : as a precaution, pause automatic updates and stay on reviewed, pinned versions until the maintainers confirm the account is contained, the publishing credentials are rotated, and releases made during the incident are reviewed. Avoid the 0.22.0-pr3162.8764 preview builds. If you run the Cezar desktop app, including through open-mercato/homebrew-tap : hold updates until Open Mercato confirms the same, including rotation of the Apple, SignPath and Tauri signing secrets and the release GitHub App key. If you maintain a GitHub organization: check your own repositories for the same pattern (commands below). The account used here was a real maintainer's, and the commits carried the same author details as their everyday work. TL;DR for defenders Entry point: an account with write access. In these repositories, pull requests from branches inside the repository (not forks) ran the changed workflows with the named secrets before anyone reviewed them. The attacker knew which secrets existed. In open-mercato , 6 of the 15 secrets targeted are not mentioned in any workflow file in the repository, yet all 15 had values, while secrets stored on deployment environments were left out. That suggest
-```
-
-#### Corroborating sources (1)
-
-- **StepSecurity** (software_supply_chain)
-  - Title: Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys
-  - Published: 2026-12-27T01:22:41+00:00
-  - Link: https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
-  - Summary: Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.
-
 ### Cluster 963a7a36d6 — score 13
 
 - Title: Grafana security advisory (AV26-1303)
@@ -2844,6 +2786,49 @@ Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Exe
   - Link: https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html
   - Summary: Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
 
+### Cluster 91c29f372b — score 13
+
+- Title: Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys
+- Source: StepSecurity (software_supply_chain)
+- Published: 2026-12-27T01:22:41+00:00
+- Link: https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: npm
+
+#### Cluster taxonomy (union across members)
+- affected_products: GitHub, npm
+- tools_used: AWS
+- content_type: incident_report
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- affected_products: npm, GitHub
+- tools_used: AWS
+- content_type: incident_report
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.
+```
+
+#### Full body
+
+```
+Back to Blog Threat Intel Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys A maintainer account was used to open short-lived pull requests in six Open Mercato repositories whose workflows printed 32 stored CI secrets, including npm tokens, a release GitHub App key and code-signing material, into public job logs. Who is exposed, how to check, and what to do. Venkata Gopi Yamparala View LinkedIn December 27, 2026 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... On 26 December 2026, a maintainer account with write access to the Open Mercato GitHub organization was used to open pull requests in six repositories between 15:24 and 19:45 UTC. Each pull request added or changed a GitHub Actions workflow written to print the repository's CI secrets (passwords, tokens and keys stored for its continuous integration, or CI, the automated build and test system) into the public job log, encoded so that GitHub's log masking did not hide them. The pull requests were then closed and their branches deleted. The job logs stayed. Across four of the repositories, we confirmed that 32 non-empty entries stored as GitHub Actions secrets were printed. They include npm publish tokens, the private key of the GitHub App that runs Open Mercato's releases, Apple, SignPath and Tauri code-signing material, and Cloudflare and GitHub Container Registry tokens, alongside identifiers such as account IDs and bucket names. In a fifth repository the workflow printed the SSH key of a deployment server. Separate workflows tried to log in to AWS through GitHub's OIDC identity tokens; we verified 17 attempts, and AWS denied every one. Open Mercato is an open source, AI-assisted framework for building business applications such as customer management and order systems. Cezar is its AI coding workspace, shipped as npm packages and a desktop app. Loredesk is a related project published by the same maintainer. StepSecurity's CI incident detection flagged the activity at 18:58 UTC as secret exfiltration through short-lived CI workflows, and raised a second alert at 21:30 UTC for a late pull request in a sixth repository. This post reflects evidence collected up to 00:55 UTC on 27 December 2026. As of then, among the 99 npm packages the maintainer account can publish, the only versions published after the first attack pull request opened were three preview builds from the attacker's pull request and [email protected] . The Loredesk release came from its usual release workflow and its source changes look routine, but we have not audited the published files. Action Required If you install @open-mercato/* , cezar-cli , cezar-run or loredesk : as a precaution, pause automatic updates and stay on reviewed, pinned versions until the maintainers confirm the account is contained, the publishing credentials are rotated, and releases made during the incident are reviewed. Avoid the 0.22.0-pr3162.8764 preview builds. If you run the Cezar desktop app, including through open-mercato/homebrew-tap : hold updates until Open Mercato confirms the same, including rotation of the Apple, SignPath and Tauri signing secrets and the release GitHub App key. If you maintain a GitHub organization: check your own repositories for the same pattern (commands below). The account used here was a real maintainer's, and the commits carried the same author details as their everyday work. TL;DR for defenders Entry point: an account with write access. In these repositories, pull requests from branches inside the repository (not forks) ran the changed workflows with the named secrets before anyone reviewed them. The attacker knew which secrets existed. In open-mercato , 6 of the 15 secrets targeted are not mentioned in any workflow file in the repository, yet all 15 had values, while secrets stored on deployment environments were left out. That suggest
+```
+
+#### Corroborating sources (1)
+
+- **StepSecurity** (software_supply_chain)
+  - Title: Open Mercato CI Incident: A Compromised Maintainer Account Targeted Six Repositories and Exposed 32 Stored CI Secrets, Including npm and Signing Keys
+  - Published: 2026-12-27T01:22:41+00:00
+  - Link: https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm
+  - Summary: Short-lived pull requests in six Open Mercato repositories printed 32 stored CI secrets, including npm tokens and signing keys, into public GitHub Actions logs. Who is exposed and what to do.
+
 ### Cluster 25f6cbe200 — score 13
 
 - Title: Proxmox VE CVE-2026-157312: Console Flaw Lets Container Users Run Commands as Root on the Host
@@ -3178,6 +3163,39 @@ Not every important security story gets its own article. SecurityWeek’s weekly
   - Link: https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/
   - Summary: An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed
 
+### Cluster a1e0e45e23 — score 11
+
+- Title: Wireshark 5.0.1 Released, (Sun, Dec 27th)
+- Source: SANS Internet Storm Center (government_authoritative)
+- Published: 2026-12-27T09:37:43+00:00
+- Link: https://isc.sans.edu/diary/rss/33656
+- Fetch status: fetch_failed:HTTPError
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- content_type: news_report
+- confidence_tier: tier_1_government
+
+#### Summary
+
+```
+Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.
+```
+
+#### Corroborating sources (1)
+
+- **SANS Internet Storm Center** (government_authoritative)
+  - Title: Wireshark 5.0.1 Released, (Sun, Dec 27th)
+  - Published: 2026-12-27T09:37:43+00:00
+  - Link: https://isc.sans.edu/diary/rss/33656
+  - Summary: Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.
+
 ### Cluster 7228687d47 — score 11
 
 - Title: An Unauthenticated ZTP Server, a Hash Hashcat Couldn't Crack, and an LLM
@@ -3383,88 +3401,6 @@ December 22, 2026 Unauthenticated remote code execution in self-hosted eve, Verc
   - Link: https://www.aikido.dev/blog/vercel-eve-rce-vulnerability
   - Summary: Self-hosted eve 0.7.0 to 0.82.0 lets unauthenticated attackers forge workflow messages that can lead to RCE. See who is affected and how to fix it. Category: Vulnerabilities & Threats
 
-### Cluster 3d5b24817f — score 10
-
-- Title: A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
-- Source: Unit 42 (threat_research_primary)
-- Published: 2026-12-22T23:00:48+00:00
-- Link: https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_industries: education
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- affected_industries: education
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .
-```
-
-#### Full body
-
-```
-Threat Research Center Insights Conference Conference A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 6 min read Related Products Advanced DNS Security Cloud-Delivered Security Services By: Qifan Zhang Daiping Liu Published: December 22, 2026 Categories: Conference Insights Tags: DNS DNS cache poisoning Vulnerabilities Share With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li. Security Gaps Between DNSSEC RFCs The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single document defines that check. A resolver combines rules from many Requests for Comments (RFCs), while prior formal models analyzed these RFCs in isolation. Our paper, “ Mind the Gap: Cross-RFC Formal Analysis Exposes DNSSEC’s Hidden Vulnerabilities ,” models 10 DNSSEC RFCs together and shows that DNSSEC’s protections can hold within each RFC yet fail where the RFCs meet in the resolver cache. In the main flaw, the registrant of a signed child zone makes vulnerable resolvers return forged answers for nonexistent names in its parent zone, with the AD bit set. We presented the work to the three groups that can act on it in November 2026 and will continue to present throughout 2027. Security researchers at ACM CCS 2026 (November 2026) DNS operators and developers at DNS-OARC 47 (November 2026) The standards community that maintains the RFCs at IETF 127 (Nov 2026 - early 2027) Findings From Modeling DNSSEC RFCs Together A Formal Model Spanning 10 DNSSEC RFCs Unit 42 conducted this research with Purdue University, University of Texas at Dallas and UC Irvine. After surveying 41 DNSSEC-related RFCs, we modeled 10 in the SAPIC+ protocol language and checked 23 security properties with the Tamarin and ProVerif verifiers. The model tracks freshness and validation state in the cache, where the RFCs in Figure 1 meet. Figure 1. DNSSEC RFCs whose rules meet in the resolver cache. Seventeen properties hold under the modeled assumptions. Of the six that fail, three reproduce known attacks and three are new flaws. One is against integrity and two are against availability. Cross-Zone Wildcard Cache Poisoning A wildcard such as *.example. answers for nonexistent names, and its RRSIG signature carries a Labels field from which a validator rebuilds the wildcard name. RFC 4034 §3.1.3 bounds Labels only from above and RFC 4035 §5.3.2 rebuilds the name without checking that it stays inside the signer’s zone. RFC 8198 then lets resolvers answer from cached wildcards and from NSEC records, which mark gaps between existing names. In our testbed, an attacker who controls the signed child zone attacker.test. under test. needs three queries, shown in Figure 2: Q1 poisons the cache: The attacker answers www.attacker.test. with 6.6.6.6, signed by attacker.test. with Labels set to 1 and the resolver caches it as the Secure parent wildcard *.test. Q2 caches a genuine proof: A query for a nonexistent sibling returns the parent’s signed NSEC record from attacker.test. to zz.test. , which covers nope.test. Q3 forges the answer: The resolver answers nope.test. from its cache with 6.6.6.6 and the AD bit set Figure 2. Cross-zone wildcard cache poisoning in three queries. The attack needs no on-path position, key compromise or misconfiguration. Besides the signed child zone, it needs only a parent NSEC record covering the target name and a resolver with aggressive synthesis, which all four affected resolvers enable by default. Existing parent records stay intact. Affected Resolvers and Exposure Resolver Tested version Outcome Fixed release BIND 9.20.22 Forged answer with AD=1 9.20.26 and 9.21.24 Knot Resolver 6.2.0 Forged answer with AD=1 6.4.1 PowerDNS Recursor 5.4.0 Forged answer with AD=1 5.2.12, 5.3.9 and 5.4.4 Unbound 1.24.2 SERVFAIL , or forged answer with AD=0 in a DS variant 1.25.2 Techn
-```
-
-#### Corroborating sources (1)
-
-- **Unit 42** (threat_research_primary)
-  - Title: A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
-  - Published: 2026-12-22T23:00:48+00:00
-  - Link: https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
-  - Summary: Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .
-
-### Cluster d093966996 — score 10
-
-- Title: Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
-- Source: Unit 42 (threat_research_primary)
-- Published: 2026-12-21T22:15:05+00:00
-- Link: https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: apt_espionage, vulnerability_disclosure
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: apt_espionage, vulnerability_disclosure
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .
-```
-
-#### Full body
-
-```
-Threat Research Center Insights General General Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks 12 min read Related Products Advanced DNS Security Cortex Cortex XDR Cortex XSOAR Next-Generation Firewall Prisma Access Unit 42 Threat Intelligence Services By: Madeline Carpenter Published: December 21, 2026 Categories: General Insights Tags: Agentic AI Agentic Offensive Framework LLM Share With contributions from Jack Anderson, Corey Berman, and Rheana Gray. Introduction Agentic offensive frameworks (AOFs), or AI-enabled attack frameworks, have overwhelmed defenders, incident response teams and threat hunters, empowering threat actors of all skill levels to execute a broadside of breaches against firms around the world. By compounding attacker capability through speed, endurance and scale, AOFs enable a constant attack stream. Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever. AI-enabled threat activity removes many of the friction points that once hindered human threat actors – skill barriers, the need for patience and physical limitations of the human body. With AOFs, threat actors can execute attacks and maneuver at will before a SOC alert can even be observed, let alone triaged. Unit 42 has evaluated AOF attack trends from September 2026 to distill observed behavioral patterns into actionable guidance for defenders. We aim here to compare the most common frameworks observed, note how their behavioral nuances may impact telemetry hunting and detection, and provide actionable recommendations to intercept agentic threats. We anticipate a new normal paced by AI-powered attacks and vulnerability discovery. This shift requires not only AI-enabled defenses to address the challenge of the day, but thorough review of fundamental security principles to elevate defensive baselines as we look toward the future of cybersecurity. Agentic Offensive Frameworks: What We Know An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations, such as reconnaissance, vulnerability discovery, exploitation and data theft, with limited human intervention. Attack steps are distributed and coordinated between agents for simultaneous execution. AOFs developed in parallel efforts from research institutions and open-source penetration testing projects. The earliest iterations we’ve identified come from an academic proof-of-concept first published in 2023; two years later, PentAGI emerged as the first public, packaged autonomous framework. In 2025, the levy broke: actors deployed HexStrike AI, CyberStrike AI, and other frameworks, weaponizing the agentic attacker against critical vulnerabilities to enable cyber crime and nation-state espionage for the first time. ARTEX, now most prominent among AOFs, became the platform of choice on GitHub within 10 weeks of its publication in July of 2026. Unit 42 currently tracks 38 unique AOF platforms. ARTEX and its variants are most prominent in both detectable instances on the internet and attributed attack volume. From October–December 2026 (Figure 1), Cortex Xpanse global scans indicate a 113% increase in detectable AOF platforms across the internet. Over Oct. 1–16, scans averaged 4,000 AOF detections per day, more than doubling to approximately 8,300 from Dec. 1–16 as shown in Figures 1 and 2. This means AI-enabled platforms, for now, remain detectable, but they have rapidly supplanted frameworks like Sliver, Cobalt Strike and others as the attack platform of choice. Figure 1. Overall internet observations of AOF platforms per day, Oct. 1–Dec. 16, 2026. Figure 2. Internet observations of AOF platforms per day, Oct. 1–Dec. 16, 2026, broken out by platform. ARTEX and its variants, CyberStrikeAI, and PentAGI were the top three AOF platforms observed by Unit 42 from October–December 2026. These were followed distantly by
-```
-
-#### Corroborating sources (1)
-
-- **Unit 42** (threat_research_primary)
-  - Title: Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
-  - Published: 2026-12-21T22:15:05+00:00
-  - Link: https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
-  - Summary: We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .
-
 ### Cluster e30773a76a — score 10
 
 - Title: Behind the prompts: What agentic attackers’ own conversations reveal
@@ -3606,24 +3542,153 @@ Share Link copied to clipboard! Tags AOF CyberStrike Threats intelligence AI thr
   - Link: https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
   - Summary: CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .
 
-### Cluster 6a17166b4b — score 10
+### Cluster 3d5b24817f — score 10
 
-- Title: EU Plenary Debate on AdFection
-- Source: Citizen Lab (threat_research_primary)
-- Published: 2026-12-22T19:29:21+00:00
-- Link: https://citizenlab.ca/eu-plenary-debate-on-adfection/
+- Title: A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
+- Source: Unit 42 (threat_research_primary)
+- Published: 2026-12-22T23:00:48+00:00
+- Link: https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
-- affected_products: Android
+- affected_industries: education
 - content_type: news_report
 - confidence_tier: tier_1_primary_research
 
 #### Primary article taxonomy
-- affected_products: Android
+- affected_industries: education
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .
+```
+
+#### Full body
+
+```
+Threat Research Center Insights Conference Conference A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 6 min read Related Products Advanced DNS Security Cloud-Delivered Security Services By: Qifan Zhang Daiping Liu Published: December 22, 2026 Categories: Conference Insights Tags: DNS DNS cache poisoning Vulnerabilities Share With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li. Security Gaps Between DNSSEC RFCs The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single document defines that check. A resolver combines rules from many Requests for Comments (RFCs), while prior formal models analyzed these RFCs in isolation. Our paper, “ Mind the Gap: Cross-RFC Formal Analysis Exposes DNSSEC’s Hidden Vulnerabilities ,” models 10 DNSSEC RFCs together and shows that DNSSEC’s protections can hold within each RFC yet fail where the RFCs meet in the resolver cache. In the main flaw, the registrant of a signed child zone makes vulnerable resolvers return forged answers for nonexistent names in its parent zone, with the AD bit set. We presented the work to the three groups that can act on it in November 2026 and will continue to present throughout 2027. Security researchers at ACM CCS 2026 (November 2026) DNS operators and developers at DNS-OARC 47 (November 2026) The standards community that maintains the RFCs at IETF 127 (Nov 2026 - early 2027) Findings From Modeling DNSSEC RFCs Together A Formal Model Spanning 10 DNSSEC RFCs Unit 42 conducted this research with Purdue University, University of Texas at Dallas and UC Irvine. After surveying 41 DNSSEC-related RFCs, we modeled 10 in the SAPIC+ protocol language and checked 23 security properties with the Tamarin and ProVerif verifiers. The model tracks freshness and validation state in the cache, where the RFCs in Figure 1 meet. Figure 1. DNSSEC RFCs whose rules meet in the resolver cache. Seventeen properties hold under the modeled assumptions. Of the six that fail, three reproduce known attacks and three are new flaws. One is against integrity and two are against availability. Cross-Zone Wildcard Cache Poisoning A wildcard such as *.example. answers for nonexistent names, and its RRSIG signature carries a Labels field from which a validator rebuilds the wildcard name. RFC 4034 §3.1.3 bounds Labels only from above and RFC 4035 §5.3.2 rebuilds the name without checking that it stays inside the signer’s zone. RFC 8198 then lets resolvers answer from cached wildcards and from NSEC records, which mark gaps between existing names. In our testbed, an attacker who controls the signed child zone attacker.test. under test. needs three queries, shown in Figure 2: Q1 poisons the cache: The attacker answers www.attacker.test. with 6.6.6.6, signed by attacker.test. with Labels set to 1 and the resolver caches it as the Secure parent wildcard *.test. Q2 caches a genuine proof: A query for a nonexistent sibling returns the parent’s signed NSEC record from attacker.test. to zz.test. , which covers nope.test. Q3 forges the answer: The resolver answers nope.test. from its cache with 6.6.6.6 and the AD bit set Figure 2. Cross-zone wildcard cache poisoning in three queries. The attack needs no on-path position, key compromise or misconfiguration. Besides the signed child zone, it needs only a parent NSEC record covering the target name and a resolver with aggressive synthesis, which all four affected resolvers enable by default. Existing parent records stay intact. Affected Resolvers and Exposure Resolver Tested version Outcome Fixed release BIND 9.20.22 Forged answer with AD=1 9.20.26 and 9.21.24 Knot Resolver 6.2.0 Forged answer with AD=1 6.4.1 PowerDNS Recursor 5.4.0 Forged answer with AD=1 5.2.12, 5.3.9 and 5.4.4 Unbound 1.24.2 SERVFAIL , or forged answer with AD=0 in a DS variant 1.25.2 Techn
+```
+
+#### Corroborating sources (1)
+
+- **Unit 42** (threat_research_primary)
+  - Title: A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
+  - Published: 2026-12-22T23:00:48+00:00
+  - Link: https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
+  - Summary: Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .
+
+### Cluster d093966996 — score 10
+
+- Title: Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
+- Source: Unit 42 (threat_research_primary)
+- Published: 2026-12-21T22:15:05+00:00
+- Link: https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: apt_espionage, vulnerability_disclosure
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: apt_espionage, vulnerability_disclosure
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .
+```
+
+#### Full body
+
+```
+Threat Research Center Insights General General Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks 12 min read Related Products Advanced DNS Security Cortex Cortex XDR Cortex XSOAR Next-Generation Firewall Prisma Access Unit 42 Threat Intelligence Services By: Madeline Carpenter Published: December 21, 2026 Categories: General Insights Tags: Agentic AI Agentic Offensive Framework LLM Share With contributions from Jack Anderson, Corey Berman, and Rheana Gray. Introduction Agentic offensive frameworks (AOFs), or AI-enabled attack frameworks, have overwhelmed defenders, incident response teams and threat hunters, empowering threat actors of all skill levels to execute a broadside of breaches against firms around the world. By compounding attacker capability through speed, endurance and scale, AOFs enable a constant attack stream. Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever. AI-enabled threat activity removes many of the friction points that once hindered human threat actors – skill barriers, the need for patience and physical limitations of the human body. With AOFs, threat actors can execute attacks and maneuver at will before a SOC alert can even be observed, let alone triaged. Unit 42 has evaluated AOF attack trends from September 2026 to distill observed behavioral patterns into actionable guidance for defenders. We aim here to compare the most common frameworks observed, note how their behavioral nuances may impact telemetry hunting and detection, and provide actionable recommendations to intercept agentic threats. We anticipate a new normal paced by AI-powered attacks and vulnerability discovery. This shift requires not only AI-enabled defenses to address the challenge of the day, but thorough review of fundamental security principles to elevate defensive baselines as we look toward the future of cybersecurity. Agentic Offensive Frameworks: What We Know An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations, such as reconnaissance, vulnerability discovery, exploitation and data theft, with limited human intervention. Attack steps are distributed and coordinated between agents for simultaneous execution. AOFs developed in parallel efforts from research institutions and open-source penetration testing projects. The earliest iterations we’ve identified come from an academic proof-of-concept first published in 2023; two years later, PentAGI emerged as the first public, packaged autonomous framework. In 2025, the levy broke: actors deployed HexStrike AI, CyberStrike AI, and other frameworks, weaponizing the agentic attacker against critical vulnerabilities to enable cyber crime and nation-state espionage for the first time. ARTEX, now most prominent among AOFs, became the platform of choice on GitHub within 10 weeks of its publication in July of 2026. Unit 42 currently tracks 38 unique AOF platforms. ARTEX and its variants are most prominent in both detectable instances on the internet and attributed attack volume. From October–December 2026 (Figure 1), Cortex Xpanse global scans indicate a 113% increase in detectable AOF platforms across the internet. Over Oct. 1–16, scans averaged 4,000 AOF detections per day, more than doubling to approximately 8,300 from Dec. 1–16 as shown in Figures 1 and 2. This means AI-enabled platforms, for now, remain detectable, but they have rapidly supplanted frameworks like Sliver, Cobalt Strike and others as the attack platform of choice. Figure 1. Overall internet observations of AOF platforms per day, Oct. 1–Dec. 16, 2026. Figure 2. Internet observations of AOF platforms per day, Oct. 1–Dec. 16, 2026, broken out by platform. ARTEX and its variants, CyberStrikeAI, and PentAGI were the top three AOF platforms observed by Unit 42 from October–December 2026. These were followed distantly by
+```
+
+#### Corroborating sources (1)
+
+- **Unit 42** (threat_research_primary)
+  - Title: Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
+  - Published: 2026-12-21T22:15:05+00:00
+  - Link: https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
+  - Summary: We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .
+
+### Cluster 01e81571f8 — score 10
+
+- Title: 21st December– Threat Intelligence Report
+- Source: Check Point Research (threat_research_primary)
+- Published: 2026-12-21T17:23:50+00:00
+- Link: https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: data_breach, ransomware_extortion
+- affected_industries: aviation_defense, critical_infrastructure, financial_services
+- affected_products: GitHub, GitLab
+- cve_ids: CVE-2026-127507, CVE-2026-131524, CVE-2026-151084
+- urgency_signals: critical_cvss
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: ransomware_extortion, data_breach
+- affected_industries: financial_services, critical_infrastructure, aviation_defense
+- affected_products: GitHub, GitLab
+- cve_ids: CVE-2026-131524, CVE-2026-127507, CVE-2026-151084
+- urgency_signals: critical_cvss
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research .
+```
+
+#### Full body
+
+```
+FILTER BY YEAR 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 21st December– Threat Intelligence Report December 21, 2026 https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/ For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin . TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. At least seven states shut systems down, including Maryland, where residents temporarily could not file unemployment claims. Polish oil and gas giant Orlen suffered a ransomware attack, disrupting fuel distribution and card payments at stations across Poland and neighboring markets. Separately, utility Tauron reported unauthorized access to customer data and suspended online and app payments, but authorities said its operations were unaffected. Singapore’s Changi Airport reported a data breach affecting about 1.7 million passengers, whose flight-booking information and passport details were stolen from a cloud environment. The company said no banking or payment-card data was compromised, and aviation authorities confirmed flight operations and safety systems remained unaffected. Database program Redis confirmed that attackers used compromised GitHub tokens to run malicious workflows in its software repositories. The attackers obtained credentials and copied 8.4 MB of backup data from 26 customer databases. According to Redis, its review of software releases was completed and no evidence of tampering was found. AI THREATS Check Point published its review of AI security in 2026 and eight predictions for 2027, finding that many major AI security story of the year came down to the access given to AI agents. The review notes that the longest tasks frontier models can complete on their own grew from about five hours to an estimated 40 hours in a year. Predictions include AI-related vulnerabilities doubling and a single malicious AI agent add-on affecting thousands of organizations. Researchers documented the use of Oktos, an AI-assisted attack framework, in intrusions targeting Indonesian payment gateways, online retailers and gambling sites. Once attackers gain access, the framework’s AI assistant can map internal systems, identify ways to expand access and help operators move between compromised machines. Researchers demonstrated how AI agents at Fortune 500 companies could download untrusted software through outdated installation instructions. They registered unclaimed package names referenced by existing agent skills and published harmless packages. The packages recorded more than 200,000 downloads in the first 48 hours. VULNERABILITIES AND PATCHES Cisco disclosed active exploitation of CVE-2026-131524 (CVSS 10.0), a critical buffer overflow vulnerability in the VPN web server of Secure Firewall ASA and FTD devices. Attackers can send crafted HTTP requests to crash affected devices or execute code with root privileges. Oracle patched CVE-2026-127507 (CVSS 9.8), a critical Oracle Database vulnerability that allows remote attackers with network access to the database to execute code without authentication. The December 15 security update addresses the flaw, which affects the XML Database component in releases through version 23.26.3. Check Point IPS provides protection against this threat ( Oracle Database Server Authentication Bypass (CVE-2026-127507)) GitLab released security updates for a critical vulnerability in the bundled ExifTool library (CVE-2026-151084). Under certain conditions, processing a specially crafted image could allow attackers to execute Perl code. GitLab secured its hosted service and issued Community and Enterprise Edition versions 19.6.4, 19.5.11 and 19.4.13. PHP developers patched 15 vulnerabilities across
+```
+
+#### Corroborating sources (1)
+
+- **Check Point Research** (threat_research_primary)
+  - Title: 21st December– Threat Intelligence Report
+  - Published: 2026-12-21T17:23:50+00:00
+  - Link: https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
+  - Summary: For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research .
+
+### Cluster 6a17166b4b — score 10
+
+- Title: EU Plenary Debate on AdFection
+- Source: Citizen Lab (threat_research_primary)
+- Published: 2026-12-22T19:29:21+00:00
+- Link: https://citizenlab.ca/eu-plenary-debate-on-adfection/
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
 - content_type: news_report
 - confidence_tier: tier_1_primary_research
 
@@ -3631,12 +3696,6 @@ Share Link copied to clipboard! Tags AOF CyberStrike Threats intelligence AI thr
 
 ```
 The European Parliament held a debate on the findings from our October report on zero-click mercenary spyware attacks delivered via targeted advertising. The post EU Plenary Debate on AdFection appeared first on The Citizen Lab .
-```
-
-#### Full body
-
-```
-Date Published December 22, 2026 Topics Targeted Surveillance spyware Share The European Parliament held a debate on the findings from our October report that detailed zero-click mercenary spyware attacks delivered via targeted advertising. Several members of European Parliament (MEPs) called upon the European Union to act on recommendations to regulate the spyware market. Many called for accountability for spyware companies and customers who use mercenary spyware to silence opponents under the guise of minimizing security threats. MEPs also spoke about the privileged access that Israeli companies have to European data through the 2011 EU data protection adequacy decision, calling for the decision to be reconsidered. Watch here More in: Targeted Surveillance LATEST This report documents how the spyware company Candiru appears to have produced a zero-click exploit for WeChat’s Android app. The exploit leverages WeChat’s friend-request flow to gain access to the full privileges of the app. The only action required from the victim was opening WeChat. December 17, 2026 Targeted Surveillance News + Updates → Expert Insights John Scott-Railton Testifies Before the European Parliament DECEMBER 14, 2026 event Swantje Lange Presenting at 40C3 DECEMBER 10, 2026 event Swantje Lange at Black Hat Europe 2026 NOVEMBER 26, 2026
 ```
 
 #### Corroborating sources (1)
@@ -3653,7 +3712,7 @@ Date Published December 22, 2026 Topics Targeted Surveillance spyware Share The 
 - Source: Kaspersky Securelist (threat_research_primary)
 - Published: 2026-12-24T08:00:08+00:00
 - Link: https://securelist.com/operation-system-vulnerability-management/122477/
-- Fetch status: ok
+- Fetch status: not_attempted
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
@@ -3670,12 +3729,6 @@ Date Published December 22, 2026 Topics Targeted Surveillance spyware Share The 
 
 ```
 Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.
-```
-
-#### Full body
-
-```
-Content menu Close Subscribe Threat Response Table of Contents Detecting Windows vulnerabilities: a model that was almost simple Where Windows keeps track of installed KB updates A single KB isn’t enough Additional remediation steps Incomplete or inaccurate MSRC data How Microsoft names its products How Kaspersky Vulnerability Management detects Windows vulnerabilities today Detecting vulnerabilities in Linux Why we didn’t use BDU data for Linux What we count as a Linux vulnerability OVAL: ready-to-use detection logic from vendors One standard, many implementations Main problem: OVAL is designed to be executed Debian-based systems: where things got even more complicated Package not listed in OVAL Statuses hidden in comments RPM-based systems can hold surprises too How we detect vulnerabilities on Linux today Conclusion Authors Igor Andreev Ilya Denisenko In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we’ll focus on operating systems. The operating system is the foundation of a host’s software stack, so it’s the logical place to start. At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. For each vulnerability (or group of vulnerabilities covered by a single advisory), you need to: Pull the vendor’s security advisory Identify the affected OS version Retrieve the version installed on the host Compare the two List the vulnerabilities that affect the software on the host In the case of Windows, this model nearly worked. But with minimal detection logic, we suddenly got a suspiciously huge number of identified vulnerabilities. On closer inspection, many turned out to be false positives, some came with no clear remediation guidance, and others had little to do with the host’s actual state. Clearly, just parsing advisories and comparing versions wasn’t enough. Detecting Windows vulnerabilities: a model that was almost simple To detect Windows vulnerabilities, we relied mainly on two data points: The product version The installed KB updates The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable. Our main data source was the Microsoft Security Response Center (MSRC). On paper, it all made sense. The advisory lists the product, the range of affected versions, and the update that fixes the issue. All that’s left is to collect data from the host and check it against the source. But even this fairly straightforward model soon revealed quirks we had to deal with separately. Where Windows keeps track of installed KB updates The first challenge was inventorying the updates installed on the system. As it turned out, Windows has no single location that holds a complete list of updates. Depending on the update type, installation method, and system state, the information could be stored in different places. We ended up pulling data on installed KB updates from just about everywhere we could: The registry The various sources WMI draws on, such as system APIs and third-party applications The local update database and connected servers, accessed through Windows Update API COM objects Event logs and ETL files Each source only gave part of the picture. Even after combining everything, we still couldn’t be sure we’d caught every update on the system. Nevertheless, the combined results were good enough for real-world detection. Tracking down update data gets to the heart of a major vulnerability management problem: even accurate vulnerability data is useless if your inventory doesn’t give you a precise enough picture of the system. A single KB isn’t enough Cumulative updates were the next hurdle. If a vendor advisory lists a specific KB as the fix, a system missing that KB isn’t necessarily vulnerable. A newer update can incor
 ```
 
 #### Corroborating sources (1)
@@ -3753,39 +3806,6 @@ Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log
   - Published: 2026-12-21T10:00:34+00:00
   - Link: https://securelist.com/structured-approach-to-siem-operations/122372/
   - Summary: Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.
-
-### Cluster 01e81571f8 — score 10
-
-- Title: 21st December– Threat Intelligence Report
-- Source: Check Point Research (threat_research_primary)
-- Published: 2026-12-21T17:23:50+00:00
-- Link: https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research .
-```
-
-#### Corroborating sources (1)
-
-- **Check Point Research** (threat_research_primary)
-  - Title: 21st December– Threat Intelligence Report
-  - Published: 2026-12-21T17:23:50+00:00
-  - Link: https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/
-  - Summary: For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. […] The post 21st December– Threat Intelligence Report appeared first on Check Point Research .
 
 ### Cluster dc588d826e — score 10
 
@@ -3887,6 +3907,41 @@ In the first two installments of our 2027 predictions series ( part 1 , part 2 )
   - Published: 2026-12-22T15:00:02+00:00
   - Link: https://www.levelblue.com/blogs/levelblue-blog/cyber-resilience-becomes-the-key-measure-of-success-2027-predictions-part-3
   - Summary: In the first two installments of our 2027 predictions series ( part 1 , part 2 ), our experts examined how AI is reshaping cybersecurity and how the threat landscape is evolving in response. One theme surfaced repeatedly across those predictions: attacks are accelerating, trust is becoming harder to verify, and operational disruption is emerging as a primary business risk.
+
+### Cluster 889251ec9a — score 10
+
+- Title: 5 Questions That Catch an AI-Written Phishing Email
+- Source: Cofense Blog (threat_research_primary)
+- Published: 2026-12-22T06:00:00+00:00
+- Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: phishing_social_eng
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: phishing_social_eng
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
+```
+
+#### Corroborating sources (1)
+
+- **Cofense Blog** (threat_research_primary)
+  - Title: 5 Questions That Catch an AI-Written Phishing Email
+  - Published: 2026-12-22T06:00:00+00:00
+  - Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
+  - Summary: AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
 
 ### Cluster 9f20250e33 — score 10
 
@@ -4121,41 +4176,6 @@ Last week on Malwarebytes Labs: Stay safe!
   - Link: https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2
   - Summary: Last week on Malwarebytes Labs: Stay safe!
 
-### Cluster 889251ec9a — score 10
-
-- Title: 5 Questions That Catch an AI-Written Phishing Email
-- Source: Cofense Blog (threat_research_primary)
-- Published: 2026-12-22T06:00:00+00:00
-- Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
-```
-
-#### Corroborating sources (1)
-
-- **Cofense Blog** (threat_research_primary)
-  - Title: 5 Questions That Catch an AI-Written Phishing Email
-  - Published: 2026-12-22T06:00:00+00:00
-  - Link: https://cofense.com/blog/5-questions-that-catch-an-ai-written-phishing-email
-  - Summary: AI-generated phishing emails are increasingly polished and convincing, making traditional warning signs like poor grammar and formatting unreliable. Cofense Intelligence outlines five key questions employees can ask to identify phishing attempts by evaluating sender authenticity, business context, plausible offers, information requests, and the misuse of legitimate services. The analysis highlights the importance of combining trained human judgment with automated security technologies to detect and respond to modern phishing threats.
-
 ### Cluster f5e6fb4040 — score 10
 
 - Title: 72 Exposed Servers, AI Attack Frameworks and a Focus on Southeast Asian Finance
@@ -4326,38 +4346,3 @@ We found a sandbox escape bug in Lean’s web editor that allows one user’s se
   - Published: 2026-12-22T12:00:00+00:00
   - Link: https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/
   - Summary: We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interprocess communication (IPC) message queue. Lean fixed the bug last month by adding --unshare-ipc to the web editor’s Bubblewrap configuration, giving each sandbox its own IPC namespace. If your team uses Lean or shares it with other systems that run untrusted code on shared infrastructure, define what sandboxed sessions are allowed to share and test whether they can access private resources. We discovered this bug during a one-week Patch the Planet campaign for the Lean Focused Research Organization (FRO), using OpenAI’s GPT-5.6 Sol (via Daybreak Blue) and GPT-5.6 Cyber (via Daybreak Red) to find bugs in Lean 4 and its associated infrastructure. The campaign yielded other bugs, too, including some affecting Lean’
-
-### Cluster 1c7b1c1378 — score 10
-
-- Title: Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access
-- Source: Rapid7 (offensive_vulnerability_research)
-- Published: 2026-12-21T15:32:08+00:00
-- Link: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: credential_theft
-- content_type: news_report
-- confidence_tier: tier_1_offensive_research
-
-#### Primary article taxonomy
-- threat_categories: credential_theft
-- content_type: news_report
-- confidence_tier: tier_1_offensive_research
-
-#### Summary
-
-```
-Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers. We recommend reading both reports together. Thanks to Ido Naor and the Security Joes team for reaching out. An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials had been collected, and when the platform had last performed an action, while other scripts adjusted task concurrency and worker counts or loaded hund
-```
-
-#### Corroborating sources (1)
-
-- **Rapid7** (offensive_vulnerability_research)
-  - Title: Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access
-  - Published: 2026-12-21T15:32:08+00:00
-  - Link: https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access
-  - Summary: Update (December 23, 2026): Security Joes has published independent research into an exposed ARTEX operation that overlaps significantly with the findings below, including the n8n credential export of 174 records across 14 container identifiers. We recommend reading both reports together. Thanks to Ido Naor and the Security Joes team for reaching out. An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials had been collected, and when the platform had last performed an action, while other scripts adjusted task concurrency and worker counts or loaded hund
