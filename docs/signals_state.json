@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-28T20:07:26.744153+00:00",
+  "last_run": "2026-12-29T03:01:31.719319+00:00",
   "observations": {
     "cve_ids": {
       "CVE-2026-0257": [
@@ -10008,6 +10008,17 @@
             "Google/Gemini",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-24T16:02:30+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "CVE-2026-82078": [
@@ -10500,6 +10511,17 @@
           "industries": [],
           "products": [
             "Anthropic/Claude"
+          ]
+        },
+        {
+          "ts": "2026-12-24T16:02:30+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "OpenAI/ChatGPT"
           ]
         },
         {
@@ -22600,25 +22622,19 @@
       ],
       "CVE-2026-86950": [
         {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
+          "ts": "2026-10-05T13:57:30+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
           "industries": [
+            "aviation_defense",
+            "education",
+            "financial_services",
             "government"
           ],
           "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
+            "Azure",
+            "Citrix",
+            "OpenAI/ChatGPT"
           ]
         },
         {
@@ -22638,17 +22654,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
           "ts": "2026-10-05T13:57:30+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -22665,17 +22670,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
           "ts": "2026-10-05T13:57:30+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -22689,44 +22683,6 @@
             "Azure",
             "Citrix",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-10-05T13:57:30+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [
-            "aviation_defense",
-            "education",
-            "financial_services",
-            "government"
-          ],
-          "products": [
-            "Azure",
-            "Citrix",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
           ]
         },
         {
@@ -34226,142 +34182,6 @@
           "industries": [],
           "products": [
             "Citrix"
-          ]
-        }
-      ],
-      "CVE-2025-43300": [
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        }
-      ],
-      "CVE-2025-55177": [
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
           ]
         }
       ],
@@ -79306,6 +79126,15 @@
           "products": [
             "Palo Alto Networks"
           ]
+        },
+        {
+          "ts": "2026-12-23T00:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
         }
       ],
       "CVE-2026-46633": [
@@ -86858,6 +86687,15 @@
           "industries": [],
           "products": [
             "Fortinet",
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-23T00:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
             "Palo Alto Networks"
           ]
         },
@@ -95061,6 +94899,15 @@
           "industries": [],
           "products": [
             "Fortinet",
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-23T00:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
             "Palo Alto Networks"
           ]
         },
@@ -125225,6 +125072,16 @@
             "Anthropic/Claude",
             "Linux kernel",
             "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-29T00:49:07+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Atlassian Confluence",
+            "GitHub"
           ]
         }
       ],
@@ -173902,6 +173759,13 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-22T06:57:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         },
         {
           "ts": "2026-12-22T06:57:00+00:00",
@@ -225065,6 +224929,15 @@
           "products": [
             "Microsoft Defender"
           ]
+        },
+        {
+          "ts": "2026-12-23T02:43:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender"
+          ]
         }
       ],
       "CVE-2026-155310": [
@@ -226433,6 +226306,17 @@
           "products": [
             "Anthropic/Claude",
             "Linux kernel",
+            "SonicWall"
+          ]
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
             "SonicWall"
           ]
         }
@@ -231355,6 +231239,24 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T19:30:48+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-22T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Apple iOS/macOS"
+          ]
         },
         {
           "ts": "2026-12-22T19:30:48+00:00",
@@ -252592,6 +252494,13 @@
           "tier": "tier_2_operator",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T05:36:13+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-145459": [
@@ -253055,6 +252964,38 @@
           "products": [
             "Ivanti"
           ]
+        },
+        {
+          "ts": "2026-12-22T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Apple iOS/macOS"
+          ]
+        },
+        {
+          "ts": "2026-12-22T18:40:46+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T14:50:18+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "aviation_defense",
+            "financial_services",
+            "government",
+            "healthcare"
+          ],
+          "products": [
+            "Ivanti"
+          ]
         }
       ],
       "CVE-2026-144751": [
@@ -253232,6 +253173,13 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-151211": [
@@ -253398,6 +253346,13 @@
         },
         {
           "ts": "2026-12-23T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
           "industries": [],
@@ -253646,9 +253601,23 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-150101": [
+        {
+          "ts": "2026-12-22T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T10:55:00+00:00",
           "cohort": "government_authoritative",
@@ -254000,9 +253969,23 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-151466": [
+        {
+          "ts": "2026-12-22T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T10:55:00+00:00",
           "cohort": "government_authoritative",
@@ -254354,6 +254337,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141701": [
@@ -254531,6 +254521,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141714": [
@@ -254557,6 +254554,13 @@
         },
         {
           "ts": "2026-12-22T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -255055,6 +255059,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141774": [
@@ -255232,6 +255243,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141782": [
@@ -255258,6 +255276,13 @@
         },
         {
           "ts": "2026-12-22T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -255756,6 +255781,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141858": [
@@ -256103,6 +256135,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141879": [
@@ -256129,6 +256168,13 @@
         },
         {
           "ts": "2026-12-22T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -256457,6 +256503,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141882": [
@@ -256483,6 +256536,13 @@
         },
         {
           "ts": "2026-12-22T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -256811,6 +256871,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141889": [
@@ -256988,9 +257055,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141726": [
+        {
+          "ts": "2026-12-22T08:28:19+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T08:28:19+00:00",
           "cohort": "vendor_security_advisories",
@@ -257342,9 +257423,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:19+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141900": [
+        {
+          "ts": "2026-12-22T08:28:19+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T08:28:19+00:00",
           "cohort": "vendor_security_advisories",
@@ -257696,9 +257791,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:28:19+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141849": [
+        {
+          "ts": "2026-12-22T08:28:58+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T08:28:58+00:00",
           "cohort": "vendor_security_advisories",
@@ -258050,9 +258159,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T08:29:46+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-141872": [
+        {
+          "ts": "2026-12-22T08:29:10+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T08:29:10+00:00",
           "cohort": "vendor_security_advisories",
@@ -261273,6 +261396,13 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T16:30:17+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2010-1802": [
@@ -261336,6 +261466,13 @@
         }
       ],
       "CVE-2026-113805": [
+        {
+          "ts": "2026-12-22T17:17:56+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T17:17:56+00:00",
           "cohort": "offensive_vulnerability_research",
@@ -261673,9 +261810,23 @@
           "tier": "tier_1_offensive_research",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-22T17:17:56+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-113807": [
+        {
+          "ts": "2026-12-22T17:17:56+00:00",
+          "cohort": "offensive_vulnerability_research",
+          "tier": "tier_1_offensive_research",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-22T17:17:56+00:00",
           "cohort": "offensive_vulnerability_research",
@@ -262115,6 +262266,15 @@
           "products": [
             "AWS"
           ]
+        },
+        {
+          "ts": "2026-12-22T20:08:42+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
         }
       ],
       "CVE-2026-96321": [
@@ -262285,6 +262445,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-105537": [
@@ -262444,6 +262611,13 @@
         },
         {
           "ts": "2026-12-22T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
           "tier": "tier_5_chatter",
           "industries": [],
@@ -263044,6 +263218,13 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-123822": [
@@ -263335,6 +263516,13 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-125615": [
@@ -263517,6 +263705,17 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
         }
       ],
       "CVE-2026-144980": [
@@ -263699,6 +263898,17 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
         }
       ],
       "CVE-2026-156441": [
@@ -263881,6 +264091,17 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
         }
       ],
       "CVE-2026-156442": [
@@ -264063,9 +264284,27 @@
             "government"
           ],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
         }
       ],
       "CVE-2026-126983": [
+        {
+          "ts": "2026-12-23T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-23T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -264347,9 +264586,27 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-23T19:33:12+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-107101": [
+        {
+          "ts": "2026-12-24T09:24:16+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Linux kernel"
+          ]
+        },
         {
           "ts": "2026-12-24T09:24:16+00:00",
           "cohort": "cyber_news_breach_reporting",
@@ -264747,9 +265004,31 @@
           "products": [
             "Linux kernel"
           ]
+        },
+        {
+          "ts": "2026-12-24T09:24:16+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Linux kernel"
+          ]
         }
       ],
       "CVE-2026-13403": [
+        {
+          "ts": "2026-12-24T09:24:16+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Linux kernel"
+          ]
+        },
         {
           "ts": "2026-12-24T09:24:16+00:00",
           "cohort": "cyber_news_breach_reporting",
@@ -265072,6 +265351,13 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-25T17:52:36+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-159651": [
@@ -265102,6 +265388,17 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-29T02:05:38+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Apple iOS/macOS",
+            "GitHub",
+            "Linux kernel"
+          ]
         }
       ],
       "CVE-2026-160189": [
@@ -265207,6 +265504,20 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-29T02:07:34+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T04:16:20+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-149118": [
@@ -265223,6 +265534,20 @@
           "tier": "tier_4_news",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-29T02:07:34+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T04:16:20+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-149146": [
@@ -265230,6 +265555,20 @@
           "ts": "2026-12-28T04:16:20+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-28T04:16:20+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": []
+        },
+        {
+          "ts": "2026-12-29T02:07:34+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
           "industries": [],
           "products": []
         },
@@ -265277,9 +265616,25 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T10:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-111294": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265299,9 +265654,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69510": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265321,9 +265694,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-70127": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265343,9 +265734,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-71336": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265365,9 +265774,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-72940": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265387,9 +265814,27 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-85809": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265409,6 +265854,15 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-88115": [
@@ -265420,9 +265874,28 @@
           "products": [
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-108403": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265444,9 +265917,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-122920": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265468,9 +265961,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-50451": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265492,9 +266005,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-56172": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265516,9 +266049,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-61359": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265540,9 +266093,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-62688": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265564,9 +266137,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-62748": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265588,9 +266181,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-65787": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265612,9 +266225,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69283": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265636,9 +266269,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69314": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265660,9 +266313,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69368": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265684,9 +266357,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69470": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265708,9 +266401,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69582": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265732,9 +266445,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69625": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265756,9 +266489,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69875": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265780,9 +266533,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-69918": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265804,9 +266577,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-70583": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265828,9 +266621,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-71334": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265852,9 +266665,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-83634": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265876,9 +266709,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-83895": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265900,9 +266753,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-85318": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265924,9 +266797,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-85829": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265948,9 +266841,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-88134": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265972,9 +266885,29 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "CVE-2026-96912": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -265993,9 +266926,23 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-153757": [
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T13:55:00+00:00",
           "cohort": "government_authoritative",
@@ -266011,9 +266958,23 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T13:55:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-70252": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266029,9 +266990,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-69591": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266047,9 +267022,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-69675": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266065,9 +267054,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-96921": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266085,9 +267088,25 @@
           "products": [
             "Azure"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Azure"
+          ]
         }
       ],
       "CVE-2026-69342": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266103,9 +267122,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-119825": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266121,9 +267154,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-62801": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266139,9 +267186,23 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-69372": [
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
+        },
         {
           "ts": "2026-12-28T16:00:00+00:00",
           "cohort": "vendor_security_advisories",
@@ -266157,9 +267218,30 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": []
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": []
         }
       ],
       "CVE-2026-121278": [
+        {
+          "ts": "2026-12-28T14:50:18+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "aviation_defense",
+            "financial_services",
+            "government",
+            "healthcare"
+          ],
+          "products": [
+            "Ivanti"
+          ]
+        },
         {
           "ts": "2026-12-28T14:50:18+00:00",
           "cohort": "threat_research_primary",
@@ -266189,6 +267271,20 @@
           "products": [
             "Ivanti"
           ]
+        },
+        {
+          "ts": "2026-12-28T14:50:18+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "aviation_defense",
+            "financial_services",
+            "government",
+            "healthcare"
+          ],
+          "products": [
+            "Ivanti"
+          ]
         }
       ],
       "CVE-2026-149407": [
@@ -266204,6 +267300,46 @@
           ],
           "products": [
             "Ivanti"
+          ]
+        },
+        {
+          "ts": "2026-12-28T14:50:18+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "aviation_defense",
+            "financial_services",
+            "government",
+            "healthcare"
+          ],
+          "products": [
+            "Ivanti"
+          ]
+        }
+      ],
+      "CVE-2026-139968": [
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
+        }
+      ],
+      "CVE-2026-155261": [
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
           ]
         }
       ]
@@ -285618,6 +286754,15 @@
           "products": [
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-23T15:36:01+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "APT28": [
@@ -295109,72 +296254,6 @@
     "affected_products": {
       "Apple iOS/macOS": [
         {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:31:29+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Apple iOS/macOS"
-          ]
-        },
-        {
           "ts": "2026-10-01T05:54:41+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -299915,6 +300994,28 @@
           ],
           "products": [
             "Apple iOS/macOS"
+          ]
+        },
+        {
+          "ts": "2026-12-22T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Apple iOS/macOS"
+          ]
+        },
+        {
+          "ts": "2026-12-29T02:05:38+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Apple iOS/macOS",
+            "GitHub",
+            "Linux kernel"
           ]
         },
         {
@@ -309875,27 +310976,30 @@
             "Palo Alto Networks",
             "ScreenConnect"
           ]
+        },
+        {
+          "ts": "2026-12-23T00:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Palo Alto Networks"
+          ]
+        },
+        {
+          "ts": "2026-12-28T15:00:14+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Palo Alto Networks",
+            "ScreenConnect"
+          ]
         }
       ],
       "Anthropic/Claude": [
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
         {
           "ts": "2026-09-30T13:16:56+00:00",
           "cohort": "cyber_news_breach_reporting",
@@ -310554,15 +311658,38 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
+          "ts": "2026-10-02T16:00:00+00:00",
+          "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
           "industries": [
-            "education",
-            "legal_professional"
+            "financial_services",
+            "retail_ecommerce"
           ],
           "products": [
-            "Anthropic/Claude"
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-30T17:30:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-09-30T04:00:00+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Anthropic/Claude",
+            "OpenAI/ChatGPT"
           ]
         },
         {
@@ -310601,18 +311728,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
-        {
           "ts": "2026-10-02T16:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
@@ -310648,18 +311763,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
-        {
           "ts": "2026-10-02T16:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
@@ -310692,65 +311795,6 @@
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
-        {
-          "ts": "2026-10-02T16:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [
-            "financial_services",
-            "retail_ecommerce"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-30T17:30:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-30T04:00:00+00:00",
-          "cohort": "detection_response_operations",
-          "tier": "tier_2_operator",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude"
           ]
         },
         {
@@ -310799,18 +311843,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude"
-          ]
-        },
-        {
           "ts": "2026-10-05T14:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
@@ -310818,20 +311850,6 @@
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
           ]
         },
         {
@@ -310867,20 +311885,6 @@
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
           ]
         },
         {
@@ -310929,20 +311933,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
-          ]
-        },
-        {
           "ts": "2026-10-05T14:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
@@ -310988,20 +311978,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
-          ]
-        },
-        {
           "ts": "2026-10-05T14:00:00+00:00",
           "cohort": "detection_response_operations",
           "tier": "tier_2_operator",
@@ -311044,20 +312020,6 @@
           "products": [
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
           ]
         },
         {
@@ -327501,6 +328463,17 @@
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-24T16:02:30+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "Microsoft Windows": [
@@ -331017,6 +331990,36 @@
           "tier": "tier_1_government",
           "industries": [],
           "products": [
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
+        },
+        {
+          "ts": "2026-12-28T18:03:10+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "GitHub",
+            "Microsoft 365",
             "Microsoft Windows"
           ]
         },
@@ -340992,34 +341995,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
-          ]
-        },
-        {
           "ts": "2026-10-05T10:30:00+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -341030,20 +342005,6 @@
             "GitHub",
             "Google Cloud",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
           ]
         },
         {
@@ -341070,39 +342031,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
-            "Google Cloud"
-          ]
-        },
-        {
           "ts": "2026-10-06T09:21:47+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
           "industries": [],
           "products": [
-            "Google Cloud"
-          ]
-        },
-        {
-          "ts": "2026-09-29T22:20:28+00:00",
-          "cohort": "ai_security_agentic_risk",
-          "tier": "tier_2_operator",
-          "industries": [
-            "education",
-            "government",
-            "legal_professional"
-          ],
-          "products": [
-            "Anthropic/Claude",
             "Google Cloud"
           ]
         },
@@ -369923,6 +370856,62 @@
           "products": [
             "GitHub"
           ]
+        },
+        {
+          "ts": "2026-12-29T02:05:38+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Apple iOS/macOS",
+            "GitHub",
+            "Linux kernel"
+          ]
+        },
+        {
+          "ts": "2026-12-28T00:30:42+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS",
+            "GitHub",
+            "PyPI",
+            "npm"
+          ]
+        },
+        {
+          "ts": "2026-12-25T00:26:55+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "GitHub",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-29T00:49:07+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Atlassian Confluence",
+            "GitHub"
+          ]
+        },
+        {
+          "ts": "2026-12-28T18:03:10+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "GitHub",
+            "Microsoft 365",
+            "Microsoft Windows"
+          ]
         }
       ],
       "OpenAI/ChatGPT": [
@@ -392195,6 +393184,26 @@
             "Anthropic/Claude",
             "OpenAI/ChatGPT"
           ]
+        },
+        {
+          "ts": "2026-12-23T15:36:01+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "OpenAI/ChatGPT"
+          ]
+        },
+        {
+          "ts": "2026-12-24T16:02:30+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "OpenAI/ChatGPT"
+          ]
         }
       ],
       "npm": [
@@ -395706,6 +396715,18 @@
           "tier": "tier_5_chatter",
           "industries": [],
           "products": [
+            "npm"
+          ]
+        },
+        {
+          "ts": "2026-12-28T00:30:42+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS",
+            "GitHub",
+            "PyPI",
             "npm"
           ]
         },
@@ -408074,36 +409095,12 @@
       ],
       "Microsoft Defender": [
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408116,14 +409113,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408136,14 +409131,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408156,14 +409149,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408176,14 +409167,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408196,14 +409185,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408216,14 +409203,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408236,14 +409221,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408256,14 +409239,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408276,14 +409257,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408296,14 +409275,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408316,14 +409293,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408336,14 +409311,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
+          "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "Microsoft Defender"
           ]
         },
         {
@@ -408356,17 +409329,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
@@ -408376,294 +409338,12 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-09-30T14:00:00+00:00",
           "cohort": "threat_research_primary",
           "tier": "tier_1_primary_research",
           "industries": [],
           "products": [
             "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-30T14:00:00+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "Microsoft Defender"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
           ]
         },
         {
@@ -415623,6 +416303,15 @@
           "products": [
             "Microsoft Defender"
           ]
+        },
+        {
+          "ts": "2026-12-23T02:43:08+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [],
+          "products": [
+            "Microsoft Defender"
+          ]
         }
       ],
       "Docker": [
@@ -418824,6 +419513,15 @@
           "ts": "2026-12-26T00:11:24+00:00",
           "cohort": "vendor_research_secondary",
           "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Docker"
+          ]
+        },
+        {
+          "ts": "2026-12-25T15:53:47+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
           "industries": [],
           "products": [
             "Docker"
@@ -429641,6 +430339,28 @@
           "products": [
             "Linux kernel"
           ]
+        },
+        {
+          "ts": "2026-12-29T02:05:38+00:00",
+          "cohort": "detection_response_operations",
+          "tier": "tier_2_operator",
+          "industries": [],
+          "products": [
+            "Apple iOS/macOS",
+            "GitHub",
+            "Linux kernel"
+          ]
+        },
+        {
+          "ts": "2026-12-24T09:24:16+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "Linux kernel"
+          ]
         }
       ],
       "PyPI": [
@@ -433041,6 +433761,30 @@
           "products": [
             "GitHub",
             "Kubernetes",
+            "PyPI"
+          ]
+        },
+        {
+          "ts": "2026-12-28T00:30:42+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS",
+            "GitHub",
+            "PyPI",
+            "npm"
+          ]
+        },
+        {
+          "ts": "2026-12-25T00:26:55+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [
+            "financial_services"
+          ],
+          "products": [
+            "GitHub",
             "PyPI"
           ]
         }
@@ -442759,6 +443503,27 @@
             "PyPI",
             "npm"
           ]
+        },
+        {
+          "ts": "2026-12-22T20:08:42+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS"
+          ]
+        },
+        {
+          "ts": "2026-12-28T00:30:42+00:00",
+          "cohort": "software_supply_chain",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "AWS",
+            "GitHub",
+            "PyPI",
+            "npm"
+          ]
         }
       ],
       "Azure": [
@@ -447707,6 +448472,15 @@
           "products": [
             "Azure"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Azure"
+          ]
         }
       ],
       "Google/Gemini": [
@@ -452478,6 +453252,17 @@
           "products": [
             "Google Cloud",
             "Google/Gemini"
+          ]
+        },
+        {
+          "ts": "2026-12-24T16:02:30+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Anthropic/Claude",
+            "Google/Gemini",
+            "OpenAI/ChatGPT"
           ]
         },
         {
@@ -464811,6 +465596,26 @@
             "Microsoft 365",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T19:59:35+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [],
+          "products": [
+            "Microsoft 365"
+          ]
+        },
+        {
+          "ts": "2026-12-28T18:03:10+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "GitHub",
+            "Microsoft 365",
+            "Microsoft Windows"
+          ]
         }
       ],
       "Okta": [
@@ -468325,68 +469130,11 @@
       ],
       "ScreenConnect": [
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468400,13 +469148,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468420,24 +469166,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468451,13 +469184,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468471,13 +469202,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468491,13 +469220,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468511,13 +469238,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468531,13 +469256,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468551,13 +469274,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468571,13 +469292,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
+          "ts": "2026-10-01T05:32:13+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468591,233 +469310,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-01T05:32:13+00:00",
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T05:32:13+00:00",
-          "cohort": "government_authoritative",
-          "tier": "tier_1_government",
-          "industries": [],
-          "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -468840,17 +469337,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-06T13:16:02+00:00",
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
@@ -468860,33 +469346,11 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-06T13:16:02+00:00",
           "cohort": "government_authoritative",
           "tier": "tier_1_government",
           "industries": [],
           "products": [
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
             "ScreenConnect"
           ]
         },
@@ -470888,6 +471352,18 @@
           ],
           "products": [
             "OpenAI/ChatGPT",
+            "ScreenConnect"
+          ]
+        },
+        {
+          "ts": "2026-12-28T15:00:14+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "Palo Alto Networks",
             "ScreenConnect"
           ]
         },
@@ -476843,6 +477319,20 @@
           "products": [
             "Ivanti"
           ]
+        },
+        {
+          "ts": "2026-12-28T14:50:18+00:00",
+          "cohort": "threat_research_primary",
+          "tier": "tier_1_primary_research",
+          "industries": [
+            "aviation_defense",
+            "financial_services",
+            "government",
+            "healthcare"
+          ],
+          "products": [
+            "Ivanti"
+          ]
         }
       ],
       "Microsoft BitLocker": [
@@ -477221,142 +477711,20 @@
             "Microsoft BitLocker",
             "Microsoft Windows"
           ]
+        },
+        {
+          "ts": "2026-12-28T16:00:00+00:00",
+          "cohort": "vendor_security_advisories",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Microsoft BitLocker",
+            "Microsoft Windows"
+          ]
         }
       ],
       "GitLab": [
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-02T16:20:05+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -477365,17 +477733,6 @@
           ],
           "products": [
             "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
           ]
         },
         {
@@ -477402,14 +477759,26 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
+          "ts": "2026-10-01T13:51:08+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education",
+            "government"
+          ],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "GitLab"
+          ]
+        },
+        {
+          "ts": "2026-10-02T16:20:05+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitLab"
           ]
         },
         {
@@ -477436,14 +477805,26 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
+          "ts": "2026-10-01T13:51:08+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "education",
+            "government"
+          ],
           "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
+            "GitLab"
+          ]
+        },
+        {
+          "ts": "2026-10-02T16:20:05+00:00",
+          "cohort": "cyber_news_breach_reporting",
+          "tier": "tier_4_news",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "GitLab"
           ]
         },
         {
@@ -477470,17 +477851,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-01T13:51:08+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -477504,22 +477874,10 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T13:51:08+00:00",
+          "ts": "2026-10-02T16:20:05+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
           "industries": [
-            "education",
             "government"
           ],
           "products": [
@@ -477538,22 +477896,10 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-01T13:51:08+00:00",
+          "ts": "2026-10-02T16:20:05+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
           "industries": [
-            "education",
             "government"
           ],
           "products": [
@@ -477572,17 +477918,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-02T16:20:05+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -477594,17 +477929,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-02T16:20:05+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -477613,138 +477937,6 @@
           ],
           "products": [
             "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-02T16:20:05+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-02T16:20:05+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-02T16:20:05+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-10-02T16:20:05+00:00",
-          "cohort": "cyber_news_breach_reporting",
-          "tier": "tier_4_news",
-          "industries": [
-            "government"
-          ],
-          "products": [
-            "GitLab"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
           ]
         },
         {
@@ -477761,17 +477953,6 @@
           ]
         },
         {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
-          ]
-        },
-        {
           "ts": "2026-10-06T06:56:57+00:00",
           "cohort": "cyber_news_breach_reporting",
           "tier": "tier_4_news",
@@ -477783,17 +477964,6 @@
             "Android",
             "GitLab",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
           ]
         },
         {
@@ -477819,17 +477989,6 @@
             "Android",
             "GitLab",
             "OpenAI/ChatGPT"
-          ]
-        },
-        {
-          "ts": "2026-09-29T21:39:27+00:00",
-          "cohort": "threat_research_primary",
-          "tier": "tier_1_primary_research",
-          "industries": [],
-          "products": [
-            "GitLab",
-            "Microsoft Defender",
-            "ScreenConnect"
           ]
         },
         {
@@ -493781,6 +493940,17 @@
           "products": [
             "SonicWall"
           ]
+        },
+        {
+          "ts": "2026-12-28T12:00:00+00:00",
+          "cohort": "government_authoritative",
+          "tier": "tier_1_government",
+          "industries": [
+            "government"
+          ],
+          "products": [
+            "SonicWall"
+          ]
         }
       ],
       "Salesforce": [
@@ -508222,6 +508392,16 @@
             "Atlassian Confluence",
             "Atlassian Jira"
           ]
+        },
+        {
+          "ts": "2026-12-29T00:49:07+00:00",
+          "cohort": "vendor_research_secondary",
+          "tier": "tier_5_chatter",
+          "industries": [],
+          "products": [
+            "Atlassian Confluence",
+            "GitHub"
+          ]
         }
       ],
       "Microsoft/Copilot": [
@@ -511582,12 +511762,6 @@
       "2026-11-27T11:06:57+00:00"
     ],
     "cve_ids:CVE-2026-86950|affected_products:Apple iOS/macOS": [
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
       "2026-10-01T05:54:41+00:00",
       "2026-10-01T05:54:41+00:00",
       "2026-10-01T05:54:41+00:00",
@@ -512724,22 +512898,6 @@
       "2026-10-19T15:11:57+00:00",
       "2026-10-19T15:11:57+00:00",
       "2026-10-19T15:11:57+00:00"
-    ],
-    "cve_ids:CVE-2025-43300|affected_products:Apple iOS/macOS": [
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00"
-    ],
-    "cve_ids:CVE-2025-55177|affected_products:Apple iOS/macOS": [
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00",
-      "2026-09-29T21:31:29+00:00"
     ],
     "cve_ids:CVE-2026-12627|affected_products:Citrix": [
       "2026-10-03T11:34:00+00:00",
@@ -525554,6 +525712,7 @@
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
+      "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00"
     ],
     "cve_ids:CVE-2026-109619|affected_products:Palo Alto Networks": [
@@ -525620,6 +525779,7 @@
       "2026-11-25T06:37:06+00:00",
       "2026-11-25T15:00:00+00:00",
       "2026-11-25T15:00:00+00:00",
+      "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
@@ -531648,7 +531808,8 @@
       "2026-11-13T07:20:50+00:00",
       "2026-11-17T12:28:45+00:00",
       "2026-11-17T12:28:45+00:00",
-      "2026-11-17T12:28:45+00:00"
+      "2026-11-17T12:28:45+00:00",
+      "2026-12-29T00:49:07+00:00"
     ],
     "cve_ids:CVE-2026-90436|affected_products:ScreenConnect": [
       "2026-11-13T07:20:50+00:00",
@@ -531870,7 +532031,8 @@
       "2026-11-16T18:14:14+00:00",
       "2026-11-16T18:14:14+00:00",
       "2026-11-16T18:14:14+00:00",
-      "2026-11-16T18:14:14+00:00"
+      "2026-11-16T18:14:14+00:00",
+      "2026-12-29T00:49:07+00:00"
     ],
     "cve_ids:CVE-2026-116928|affected_products:Apple iOS/macOS": [
       "2026-11-16T14:44:36+00:00",
@@ -542855,7 +543017,8 @@
       "2026-12-18T05:21:26+00:00",
       "2026-12-18T05:21:26+00:00",
       "2026-12-18T05:21:26+00:00",
-      "2026-12-18T05:21:26+00:00"
+      "2026-12-18T05:21:26+00:00",
+      "2026-12-28T12:00:00+00:00"
     ],
     "cve_ids:CVE-2026-143945|affected_products:npm": [
       "2026-12-17T23:34:57+00:00",
@@ -544777,9 +544940,11 @@
       "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00",
+      "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00"
     ],
     "cve_ids:CVE-2026-138442|affected_products:Apple iOS/macOS": [
+      "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00",
       "2026-12-22T12:00:00+00:00",
@@ -544833,6 +544998,7 @@
       "2026-12-21T19:35:43+00:00",
       "2026-12-21T19:35:43+00:00",
       "2026-12-21T19:35:43+00:00",
+      "2026-12-22T20:08:42+00:00",
       "2026-12-22T20:08:42+00:00"
     ],
     "cve_ids:CVE-2026-158040|affected_products:GitHub": [
@@ -544917,6 +545083,7 @@
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00",
+      "2026-12-23T00:00:00+00:00",
       "2026-12-23T00:00:00+00:00"
     ],
     "cve_ids:CVE-2026-111497|affected_products:Fortinet": [
@@ -544939,6 +545106,7 @@
       "2026-12-23T00:00:00+00:00"
     ],
     "actor_attribution:Lazarus|affected_products:OpenAI/ChatGPT": [
+      "2026-12-23T15:36:01+00:00",
       "2026-12-23T15:36:01+00:00",
       "2026-12-23T15:36:01+00:00",
       "2026-12-23T15:36:01+00:00",
@@ -545126,9 +545294,11 @@
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
+      "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00"
     ],
     "cve_ids:CVE-2026-107105|affected_products:Linux kernel": [
+      "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
@@ -545166,9 +545336,11 @@
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00",
+      "2026-12-24T09:24:16+00:00",
       "2026-12-24T09:24:16+00:00"
     ],
     "cve_ids:CVE-2026-81578|affected_products:Anthropic/Claude": [
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
@@ -545191,9 +545363,11 @@
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00"
     ],
     "cve_ids:CVE-2026-82078|affected_products:Anthropic/Claude": [
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
@@ -545216,9 +545390,11 @@
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00",
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00"
     ],
     "cve_ids:CVE-2026-143945|affected_products:Microsoft Defender": [
+      "2026-12-23T02:43:08+00:00",
       "2026-12-23T02:43:08+00:00",
       "2026-12-23T02:43:08+00:00",
       "2026-12-23T02:43:08+00:00",
@@ -545252,346 +545428,487 @@
       "2026-12-28T03:10:07+00:00"
     ],
     "cve_ids:CVE-2026-111294|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69266|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69510|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69620|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70127|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70167|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-71336|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-71352|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-72940|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-72982|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85809|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85814|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-88115|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-108403|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-108403|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-119829|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-119829|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-122920|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-122920|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-50333|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-50333|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-50451|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-50451|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-54115|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-54115|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-56172|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-56172|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-59127|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-59127|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-61359|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-61359|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-61939|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-61939|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62688|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62688|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62695|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62695|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62748|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62748|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62783|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-62783|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-65787|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-65787|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69270|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69270|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69283|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69283|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69301|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69301|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69314|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69314|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69331|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69331|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69368|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69368|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69447|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69447|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69470|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69470|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69532|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69532|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69582|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69582|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69619|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69619|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69625|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69625|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69841|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69841|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69875|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69875|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69896|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69896|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69918|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69918|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70054|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70054|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70583|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70583|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70584|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-70584|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-71334|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-71334|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-72934|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-72934|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83634|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83634|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83650|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83650|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83895|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-83895|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-84018|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-84018|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85318|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85318|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85365|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85365|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85829|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85829|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85834|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-85834|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-88134|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-88134|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-96016|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-96016|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-96912|affected_products:Microsoft BitLocker": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-96912|affected_products:Microsoft Windows": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-69577|affected_products:Azure": [
+      "2026-12-28T16:00:00+00:00",
       "2026-12-28T16:00:00+00:00"
     ],
     "cve_ids:CVE-2026-81578|affected_products:Google/Gemini": [
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00"
     ],
     "cve_ids:CVE-2026-82078|affected_products:Google/Gemini": [
+      "2026-12-24T16:02:30+00:00",
       "2026-12-24T16:02:30+00:00"
     ],
     "cve_ids:CVE-2026-121278|affected_products:Ivanti": [
+      "2026-12-28T14:50:18+00:00",
       "2026-12-28T14:50:18+00:00"
     ],
     "cve_ids:CVE-2026-125351|affected_products:Ivanti": [
+      "2026-12-28T14:50:18+00:00",
       "2026-12-28T14:50:18+00:00"
     ],
     "cve_ids:CVE-2026-145459|affected_products:Ivanti": [
+      "2026-12-28T14:50:18+00:00",
       "2026-12-28T14:50:18+00:00"
     ],
     "cve_ids:CVE-2026-149407|affected_products:Ivanti": [
+      "2026-12-28T14:50:18+00:00",
       "2026-12-28T14:50:18+00:00"
+    ],
+    "cve_ids:CVE-2026-125615|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-139968|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-144980|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-155261|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-156441|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-156442|affected_products:SonicWall": [
+      "2026-12-28T12:00:00+00:00"
+    ],
+    "cve_ids:CVE-2026-159651|affected_products:Apple iOS/macOS": [
+      "2026-12-29T02:05:38+00:00"
+    ],
+    "cve_ids:CVE-2026-159651|affected_products:GitHub": [
+      "2026-12-29T02:05:38+00:00"
+    ],
+    "cve_ids:CVE-2026-159651|affected_products:Linux kernel": [
+      "2026-12-29T02:05:38+00:00"
     ]
   }
 }
