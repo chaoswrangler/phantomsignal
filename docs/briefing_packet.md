@@ -1,15 +1,15 @@
 # PHANTOMSignal Briefing Packet
 
-- Generated: 2027-01-01T17:31:42.571629+00:00
+- Generated: 2027-01-01T23:47:41.710911+00:00
 - Lookback hours: 168
 - Lookback human: 7 days
 - Total feeds: 175
-- Feeds OK: 160
-- Total items in window: 402
-- Total clusters raw: 181
+- Feeds OK: 159
+- Total items in window: 398
+- Total clusters raw: 175
 - Total clusters in packet: 80
-- Dropped low score: 84
-- Dropped overflow: 17
+- Dropped low score: 80
+- Dropped overflow: 15
 
 ## Cohort metadata
 
@@ -85,43 +85,33 @@
 
 ## Feed status
 
+- **CrowdStrike** (threat_research_primary)
+  - URL: https://www.crowdstrike.com/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **Unit 42** (threat_research_primary)
   - URL: https://unit42.paloaltonetworks.com/feed/
   - Status: ok
   - Item count: 15
   - In window count: 3
-- **SentinelOne Labs** (threat_research_primary)
-  - URL: https://www.sentinelone.com/labs/feed/
+- **Microsoft Security Blog** (threat_research_primary)
+  - URL: https://www.microsoft.com/en-us/security/blog/feed/
   - Status: ok
   - Item count: 10
+  - In window count: 2
+- **Sekoia** (threat_research_primary)
+  - URL: https://blog.sekoia.io/feed/
+  - Status: fetch_error
+  - Item count: 0
   - In window count: 0
 - **Trend Micro Research** (threat_research_primary)
   - URL: https://newsroom.trendmicro.com/news-releases?pagetemplate=rss&category=787
   - Status: ok
   - Item count: 25
   - In window count: 0
-- **Microsoft Security Blog** (threat_research_primary)
-  - URL: https://www.microsoft.com/en-us/security/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **CrowdStrike** (threat_research_primary)
-  - URL: https://www.crowdstrike.com/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Sekoia** (threat_research_primary)
-  - URL: https://blog.sekoia.io/feed/
-  - Status: fetch_error
-  - Item count: 0
-  - In window count: 0
-- **Cisco Talos** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/feedburner/Talos
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
-- **Citizen Lab** (threat_research_primary)
-  - URL: https://citizenlab.ca/feed/
+- **SentinelOne Labs** (threat_research_primary)
+  - URL: https://www.sentinelone.com/labs/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -130,28 +120,8 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **ClearSky CyberSecurity** (threat_research_primary)
-  - URL: https://www.clearskysec.com/feed/
-  - Status: ok
-  - Item count: 9
-  - In window count: 1
-- **Kaspersky Securelist** (threat_research_primary)
-  - URL: https://securelist.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **Check Point Research** (threat_research_primary)
-  - URL: https://research.checkpoint.com/feed/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **ESET WeLiveSecurity** (threat_research_primary)
-  - URL: https://www.welivesecurity.com/en/rss/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 2
-- **Forcepoint X-Labs** (threat_research_primary)
-  - URL: http://feeds.feedburner.com/forcepoint/YTuM
+- **Citizen Lab** (threat_research_primary)
+  - URL: https://citizenlab.ca/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -160,11 +130,41 @@
   - Status: ok
   - Item count: 50
   - In window count: 1
+- **Kaspersky Securelist** (threat_research_primary)
+  - URL: https://securelist.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **ClearSky CyberSecurity** (threat_research_primary)
+  - URL: https://www.clearskysec.com/feed/
+  - Status: ok
+  - Item count: 9
+  - In window count: 1
+- **Check Point Research** (threat_research_primary)
+  - URL: https://research.checkpoint.com/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **Cisco Talos** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/feedburner/Talos
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **Volexity** (threat_research_primary)
   - URL: https://www.volexity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Forcepoint X-Labs** (threat_research_primary)
+  - URL: http://feeds.feedburner.com/forcepoint/YTuM
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **ESET WeLiveSecurity** (threat_research_primary)
+  - URL: https://www.welivesecurity.com/en/rss/feed/
+  - Status: ok
+  - Item count: 100
+  - In window count: 2
 - **Nettitude Labs** (threat_research_primary)
   - URL: http://feeds.feedburner.com/NettitudeLabs
   - Status: ok
@@ -175,33 +175,18 @@
   - Status: ok
   - Item count: 50
   - In window count: 2
-- **Intezer** (threat_research_primary)
-  - URL: https://www.intezer.com/feed/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
-- **Cofense Blog** (threat_research_primary)
-  - URL: https://cofense.com/feed/
-  - Status: ok
-  - Item count: 12
-  - In window count: 1
-- **LevelBlue** (threat_research_primary)
-  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
 - **Cybereason Blog** (threat_research_primary)
   - URL: https://www.cybereason.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Epic Turla - The Lost Reports** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+- **LevelBlue** (threat_research_primary)
+  - URL: https://www.levelblue.com/blogs/levelblue-blog/rss.xml
   - Status: ok
-  - Item count: 4
-  - In window count: 0
-- **F5 Labs Threats** (threat_research_primary)
-  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
+  - Item count: 10
+  - In window count: 2
+- **Intezer** (threat_research_primary)
+  - URL: https://www.intezer.com/feed/
   - Status: parse_error
   - Item count: 0
   - In window count: 0
@@ -210,6 +195,21 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **F5 Labs Threats** (threat_research_primary)
+  - URL: https://www.f5.com/labs/rss-feeds/threats.xml
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Epic Turla - The Lost Reports** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/EpicTurla-TheLostReports?format=xml
+  - Status: ok
+  - Item count: 4
+  - In window count: 0
+- **Cofense Blog** (threat_research_primary)
+  - URL: https://cofense.com/feed/
+  - Status: ok
+  - Item count: 12
+  - In window count: 1
 - **Malwarebytes Blog** (threat_research_primary)
   - URL: https://blog.malwarebytes.com/feed/
   - Status: ok
@@ -235,11 +235,6 @@
   - Status: ok
   - Item count: 21
   - In window count: 0
-- **Objective-See** (threat_research_primary)
-  - URL: https://objective-see.com/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
 - **Infoblox** (threat_research_primary)
   - URL: https://blogs.infoblox.com/feed/
   - Status: parse_error
@@ -260,31 +255,41 @@
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **SANS Internet Storm Center** (government_authoritative)
-  - URL: https://isc.sans.edu/rssfeed_full.xml
+- **Objective-See** (threat_research_primary)
+  - URL: https://objective-see.com/rss.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 6
+  - Item count: 100
+  - In window count: 1
 - **Silent Push** (threat_research_primary)
   - URL: https://www.silentpush.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Okta - Threat Intelligence** (threat_research_primary)
-  - URL: https://www.okta.com/blog/threat-intelligence.rss
+- **SANS Internet Storm Center** (government_authoritative)
+  - URL: https://isc.sans.edu/rssfeed_full.xml
   - Status: ok
-  - Item count: 15
-  - In window count: 0
+  - Item count: 10
+  - In window count: 6
 - **ASEC Blog - AhnLab** (threat_research_primary)
   - URL: https://asec.ahnlab.com/en/feed/
   - Status: ok
   - Item count: 30
   - In window count: 3
+- **Okta - Threat Intelligence** (threat_research_primary)
+  - URL: https://www.okta.com/blog/threat-intelligence.rss
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
 - **Canadian Centre for Cyber Security** (government_authoritative)
   - URL: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
   - Status: ok
   - Item count: 50
   - In window count: 9
+- **ANY.RUN** (threat_research_primary)
+  - URL: https://any.run/cybersecurity-blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
 - **FBI IC3 Industry Alerts** (government_authoritative)
   - URL: https://www.ic3.gov/rssIndustry.xml
   - Status: ok
@@ -295,25 +300,20 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **ANY.RUN** (threat_research_primary)
-  - URL: https://any.run/cybersecurity-blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **BAE Systems Threat Research** (threat_research_primary)
-  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
-  - Status: ok
-  - Item count: 15
-  - In window count: 0
 - **CERT-UA** (government_authoritative)
   - URL: https://cert.gov.ua/api/articles/rss
   - Status: ok
   - Item count: 9
   - In window count: 0
-- **Group-IB Blog** (threat_research_primary)
-  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
+- **BAE Systems Threat Research** (threat_research_primary)
+  - URL: http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss
   - Status: ok
-  - Item count: 100
+  - Item count: 15
+  - In window count: 0
+- **JPCERT/CC Blog** (government_authoritative)
+  - URL: https://blogs.jpcert.or.jp/en/atom.xml
+  - Status: ok
+  - Item count: 15
   - In window count: 0
 - **Palo Alto Networks Security Advisories** (vendor_security_advisories)
   - URL: https://security.paloaltonetworks.com/rss.xml
@@ -325,26 +325,26 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **JPCERT/CC Blog** (government_authoritative)
-  - URL: https://blogs.jpcert.or.jp/en/atom.xml
-  - Status: ok
-  - Item count: 15
+- **McAfee Securing Tomorrow** (threat_research_primary)
+  - URL: https://www.mcafee.com/blogs/feed
+  - Status: fetch_error
+  - Item count: 0
   - In window count: 0
 - **Dr.Web** (threat_research_primary)
   - URL: https://news.drweb.com/rss/get/?c=23
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Group-IB Blog** (threat_research_primary)
+  - URL: https://feeds.feedburner.com/group-ib/gZDC?format=xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 0
 - **CERT Poland** (government_authoritative)
   - URL: https://www.cert.pl/en/feed/
   - Status: ok
   - Item count: 100
   - In window count: 7
-- **McAfee Securing Tomorrow** (threat_research_primary)
-  - URL: https://www.mcafee.com/blogs/feed
-  - Status: fetch_error
-  - Item count: 0
-  - In window count: 0
 - **AWS Security Bulletins** (vendor_security_advisories)
   - URL: https://aws.amazon.com/security/security-bulletins/rss/feed/
   - Status: ok
@@ -360,28 +360,13 @@
   - Status: ok
   - Item count: 40
   - In window count: 0
-- **Assetnote** (offensive_vulnerability_research)
-  - URL: https://www.assetnote.io/resources/research/rss.xml
-  - Status: ok
-  - Item count: 78
-  - In window count: 0
 - **GitHub Security Lab** (offensive_vulnerability_research)
   - URL: https://github.blog/category/security/feed/
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **Google Project Zero** (offensive_vulnerability_research)
-  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Red Canary** (detection_response_operations)
-  - URL: https://redcanary.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Exploit-DB** (offensive_vulnerability_research)
-  - URL: https://www.exploit-db.com/rss.xml
+- **Fortinet PSIRT** (vendor_security_advisories)
+  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
   - Status: ok
   - Item count: 50
   - In window count: 0
@@ -390,8 +375,23 @@
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **Fortinet PSIRT** (vendor_security_advisories)
-  - URL: https://filestore.fortinet.com/fortiguard/rss/ir.xml
+- **Google Project Zero** (offensive_vulnerability_research)
+  - URL: https://googleprojectzero.blogspot.com/feeds/posts/default
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Assetnote** (offensive_vulnerability_research)
+  - URL: https://www.assetnote.io/resources/research/rss.xml
+  - Status: ok
+  - Item count: 78
+  - In window count: 0
+- **Red Canary** (detection_response_operations)
+  - URL: https://redcanary.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Exploit-DB** (offensive_vulnerability_research)
+  - URL: https://www.exploit-db.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 0
@@ -405,13 +405,53 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
+- **Calif Blog** (offensive_vulnerability_research)
+  - URL: https://blog.calif.io/feed
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **Black Hills Information Security** (detection_response_operations)
+  - URL: https://www.blackhillsinfosec.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
 - **TrustedSec** (detection_response_operations)
   - URL: https://www.trustedsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Black Hills Information Security** (detection_response_operations)
-  - URL: https://www.blackhillsinfosec.com/feed/
+- **Active Countermeasures** (detection_response_operations)
+  - URL: https://www.activecountermeasures.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Proofpoint Threat Insight** (detection_response_operations)
+  - URL: https://www.proofpoint.com/us/rss.xml
+  - Status: ok
+  - Item count: 10
+  - In window count: 1
+- **SpecterOps** (detection_response_operations)
+  - URL: https://medium.com/feed/specter-ops-posts
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **Sophos X-Ops** (detection_response_operations)
+  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
+  - Status: ok
+  - Item count: 15
+  - In window count: 0
+- **Rapid7** (offensive_vulnerability_research)
+  - URL: https://www.rapid7.com/blog/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
+- **Sucuri Blog** (detection_response_operations)
+  - URL: https://blog.sucuri.net/feed
+  - Status: ok
+  - Item count: 11
+  - In window count: 0
+- **Expel** (detection_response_operations)
+  - URL: https://expel.com/blog/rss.xml/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -420,63 +460,28 @@
   - Status: ok
   - Item count: 50
   - In window count: 0
-- **Calif Blog** (offensive_vulnerability_research)
-  - URL: https://blog.calif.io/feed
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Proofpoint Threat Insight** (detection_response_operations)
-  - URL: https://www.proofpoint.com/us/rss.xml
+- **Security Risk Advisors** (detection_response_operations)
+  - URL: https://sra.io/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 1
-- **Active Countermeasures** (detection_response_operations)
-  - URL: https://www.activecountermeasures.com/feed/
+  - In window count: 3
+- **Arctic Wolf** (detection_response_operations)
+  - URL: https://arcticwolf.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 0
-- **Rapid7** (offensive_vulnerability_research)
-  - URL: https://www.rapid7.com/blog/rss/
+  - In window count: 5
+- **Sysdig** (detection_response_operations)
+  - URL: https://sysdig.com/feed/
   - Status: ok
-  - Item count: 20
-  - In window count: 0
-- **Sophos X-Ops** (detection_response_operations)
-  - URL: https://news.sophos.com/en-us/category/threat-research/feed/
-  - Status: ok
-  - Item count: 15
+  - Item count: 100
   - In window count: 0
 - **Trail of Bits** (offensive_vulnerability_research)
   - URL: https://blog.trailofbits.com/feed/
   - Status: ok
   - Item count: 20
   - In window count: 0
-- **Expel** (detection_response_operations)
-  - URL: https://expel.com/blog/rss.xml/
-  - Status: ok
-  - Item count: 10
-  - In window count: 0
-- **Sucuri Blog** (detection_response_operations)
-  - URL: https://blog.sucuri.net/feed
-  - Status: ok
-  - Item count: 11
-  - In window count: 0
-- **Arctic Wolf** (detection_response_operations)
-  - URL: https://arcticwolf.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **Security Risk Advisors** (detection_response_operations)
-  - URL: https://sra.io/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 3
-- **Sysdig** (detection_response_operations)
-  - URL: https://sysdig.com/feed/
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **SpecterOps** (detection_response_operations)
-  - URL: https://medium.com/feed/specter-ops-posts
+- **JUMPSEC** (detection_response_operations)
+  - URL: https://www.jumpsec.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 0
@@ -485,31 +490,21 @@
   - Status: ok
   - Item count: 100
   - In window count: 5
-- **Orca Security Research** (cloud_identity_infrastructure)
-  - URL: https://orca.security/resources/blog/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 2
-- **CISA Advisories** (government_authoritative)
-  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
-  - Status: ok
-  - Item count: 30
-  - In window count: 4
 - **Datadog Security Labs** (cloud_identity_infrastructure)
   - URL: https://securitylabs.datadoghq.com/rss/feed.xml
   - Status: ok
   - Item count: 30
   - In window count: 0
-- **JUMPSEC** (detection_response_operations)
-  - URL: https://www.jumpsec.com/feed/
-  - Status: ok
-  - Item count: 10
+- **Orca Security Research** (cloud_identity_infrastructure)
+  - URL: https://orca.security/resources/blog/feed/
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
-- **Microsoft Security Update Guide** (vendor_security_advisories)
-  - URL: https://api.msrc.microsoft.com/update-guide/rss
+- **AWS Security Blog** (cloud_identity_infrastructure)
+  - URL: https://aws.amazon.com/blogs/security/feed/
   - Status: ok
-  - Item count: 100
-  - In window count: 91
+  - Item count: 20
+  - In window count: 0
 - **Permiso Security** (cloud_identity_infrastructure)
   - URL: https://permiso.io/blog/rss.xml
   - Status: ok
@@ -520,36 +515,46 @@
   - Status: ok
   - Item count: 15
   - In window count: 0
-- **AWS Security Blog** (cloud_identity_infrastructure)
-  - URL: https://aws.amazon.com/blogs/security/feed/
+- **CISA Advisories** (government_authoritative)
+  - URL: https://www.cisa.gov/cybersecurity-advisories/all.xml
   - Status: ok
-  - Item count: 20
+  - Item count: 30
+  - In window count: 4
+- **Vectra** (detection_response_operations)
+  - URL: https://www.vectra.ai/blog/rss.xml
+  - Status: ok
+  - Item count: 100
   - In window count: 0
 - **Protect AI** (ai_security_agentic_risk)
   - URL: https://protectai.com/blog/rss.xml
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Vectra** (detection_response_operations)
-  - URL: https://www.vectra.ai/blog/rss.xml
+- **Cloudflare Security** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/security/rss/
   - Status: ok
-  - Item count: 100
+  - Item count: 20
+  - In window count: 0
+- **Cloudflare Radar** (cloud_identity_infrastructure)
+  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
+  - Status: ok
+  - Item count: 20
   - In window count: 0
 - **Google DeepMind Blog** (ai_security_agentic_risk)
   - URL: https://deepmind.google/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 1
-- **Cloudflare Radar** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/cloudflare-radar/rss/
-  - Status: ok
-  - Item count: 20
+- **Coveware** (ransomware_ecrime_financial_crime)
+  - URL: https://www.coveware.com/blog?format=rss
+  - Status: parse_error
+  - Item count: 0
   - In window count: 0
-- **Cloudflare Security** (cloud_identity_infrastructure)
-  - URL: https://blog.cloudflare.com/tag/security/rss/
+- **Microsoft Security Update Guide** (vendor_security_advisories)
+  - URL: https://api.msrc.microsoft.com/update-guide/rss
   - Status: ok
-  - Item count: 20
-  - In window count: 0
+  - Item count: 100
+  - In window count: 91
 - **OpenSSF Blog** (ai_security_agentic_risk)
   - URL: https://openssf.org/feed/
   - Status: ok
@@ -560,23 +565,8 @@
   - Status: ok
   - Item count: 10
   - In window count: 0
-- **Coveware** (ransomware_ecrime_financial_crime)
-  - URL: https://www.coveware.com/blog?format=rss
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **Wiz Research** (cloud_identity_infrastructure)
   - URL: https://www.wiz.io/feed/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **Simon Willison** (ai_security_agentic_risk)
-  - URL: https://simonwillison.net/atom/everything/
-  - Status: ok
-  - Item count: 30
-  - In window count: 11
-- **GreyNoise** (cloud_identity_infrastructure)
-  - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 0
@@ -585,11 +575,16 @@
   - Status: ok
   - Item count: 20
   - In window count: 1
-- **Intel 471** (ransomware_ecrime_financial_crime)
-  - URL: https://intel471.com/blog/feed
+- **GreyNoise** (cloud_identity_infrastructure)
+  - URL: https://www.greynoise.io/blog/rss.xml
   - Status: ok
-  - Item count: 50
+  - Item count: 100
   - In window count: 0
+- **Simon Willison** (ai_security_agentic_risk)
+  - URL: https://simonwillison.net/atom/everything/
+  - Status: ok
+  - Item count: 30
+  - In window count: 11
 - **BankInfoSecurity** (ransomware_ecrime_financial_crime)
   - URL: https://www.bankinfosecurity.com/rss-feeds
   - Status: ok
@@ -610,6 +605,11 @@
   - Status: ok
   - Item count: 20
   - In window count: 0
+- **Intel 471** (ransomware_ecrime_financial_crime)
+  - URL: https://intel471.com/blog/feed
+  - Status: ok
+  - Item count: 50
+  - In window count: 0
 - **SecurityWeek** (cyber_news_breach_reporting)
   - URL: https://www.securityweek.com/feed/
   - Status: ok
@@ -620,58 +620,58 @@
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Google Cloud Security** (cloud_identity_infrastructure)
-  - URL: https://cloudblog.withgoogle.com/rss/
-  - Status: ok
-  - Item count: 20
-  - In window count: 1
-- **Team Cymru** (ransomware_ecrime_financial_crime)
-  - URL: https://www.team-cymru.com/post/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
 - **Cyble** (ransomware_ecrime_financial_crime)
   - URL: https://cyble.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
+- **Google Cloud Security** (cloud_identity_infrastructure)
+  - URL: https://cloudblog.withgoogle.com/rss/
+  - Status: ok
+  - Item count: 20
+  - In window count: 1
 - **Help Net Security** (cyber_news_breach_reporting)
   - URL: https://www.helpnetsecurity.com/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
-  - URL: https://www.infostealers.com/feed/
+- **Team Cymru** (ransomware_ecrime_financial_crime)
+  - URL: https://www.team-cymru.com/post/rss.xml
   - Status: ok
-  - Item count: 10
-  - In window count: 1
-- **Flashpoint** (ransomware_ecrime_financial_crime)
-  - URL: https://flashpoint.io/blog/feed/
-  - Status: ok
-  - Item count: 29
-  - In window count: 2
-- **Cyber Security News** (cyber_news_breach_reporting)
-  - URL: https://cybersecuritynews.com/feed/
-  - Status: parse_error
-  - Item count: 0
+  - Item count: 100
   - In window count: 0
 - **Dark Reading** (cyber_news_breach_reporting)
   - URL: https://www.darkreading.com/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 9
-- **GBHackers** (cyber_news_breach_reporting)
-  - URL: https://gbhackers.com/feed/
+- **Infostealers by Hudson Rock** (ransomware_ecrime_financial_crime)
+  - URL: https://www.infostealers.com/feed/
   - Status: ok
   - Item count: 10
-  - In window count: 10
+  - In window count: 1
+- **Cyber Security News** (cyber_news_breach_reporting)
+  - URL: https://cybersecuritynews.com/feed/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Flashpoint** (ransomware_ecrime_financial_crime)
+  - URL: https://flashpoint.io/blog/feed/
+  - Status: ok
+  - Item count: 29
+  - In window count: 2
 - **Ars Technica - Security** (cyber_news_breach_reporting)
   - URL: https://arstechnica.com/tag/security/feed/
   - Status: ok
   - Item count: 20
   - In window count: 2
-- **RealClearWorld** (policy_strategy_geopolitics)
-  - URL: https://www.realclearworld.com/index.xml
+- **GBHackers** (cyber_news_breach_reporting)
+  - URL: https://gbhackers.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
+- **Crisis Group** (policy_strategy_geopolitics)
+  - URL: https://www.crisisgroup.org/rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -680,13 +680,13 @@
   - Status: ok
   - Item count: 20
   - In window count: 7
-- **Crisis Group** (policy_strategy_geopolitics)
-  - URL: https://www.crisisgroup.org/rss
+- **Deutsche Telekom** (cyber_news_breach_reporting)
+  - URL: https://www.telekom.com/service/rss/1714/feed.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Deutsche Telekom** (cyber_news_breach_reporting)
-  - URL: https://www.telekom.com/service/rss/1714/feed.rss
+- **RealClearWorld** (policy_strategy_geopolitics)
+  - URL: https://www.realclearworld.com/index.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -695,16 +695,21 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **United Nations News** (policy_strategy_geopolitics)
-  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
-  - Status: ok
-  - Item count: 1
-  - In window count: 0
 - **Security Affairs** (cyber_news_breach_reporting)
   - URL: https://securityaffairs.com/feed
   - Status: ok
   - Item count: 10
   - In window count: 10
+- **Morning Brew** (cyber_news_breach_reporting)
+  - URL: https://www.morningbrew.com/feed
+  - Status: ok
+  - Item count: 2
+  - In window count: 1
+- **United Nations News** (policy_strategy_geopolitics)
+  - URL: https://news.un.org/feed/subscribe/en/news/all/rss.xml
+  - Status: ok
+  - Item count: 1
+  - In window count: 0
 - **Financial Times - Geopolitics** (policy_strategy_geopolitics)
   - URL: https://www.ft.com/geopolitics?format=rss
   - Status: ok
@@ -715,73 +720,58 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **The Hacker News** (cyber_news_breach_reporting)
-  - URL: https://feeds.feedburner.com/TheHackersNews
-  - Status: ok
-  - Item count: 50
-  - In window count: 50
-- **Infosecurity Magazine** (cyber_news_breach_reporting)
-  - URL: https://www.infosecurity-magazine.com/rss/news/
-  - Status: ok
-  - Item count: 100
-  - In window count: 0
-- **Morning Brew** (cyber_news_breach_reporting)
-  - URL: https://www.morningbrew.com/feed
-  - Status: ok
-  - Item count: 2
-  - In window count: 1
-- **The New York Times - World** (policy_strategy_geopolitics)
-  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
-  - Status: ok
-  - Item count: 2
-  - In window count: 2
-- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
-  - URL: https://media.rss.com/russian-news-decoded/feed.xml
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
 - **Geopolitical Futures** (policy_strategy_geopolitics)
   - URL: https://geopoliticalfutures.com/feed/
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Embrace the Red** (ai_security_agentic_risk)
-  - URL: https://embracethered.com/blog/index.xml
+- **The New York Times - World** (policy_strategy_geopolitics)
+  - URL: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+  - Status: ok
+  - Item count: 2
+  - In window count: 2
+- **Infosecurity Magazine** (cyber_news_breach_reporting)
+  - URL: https://www.infosecurity-magazine.com/rss/news/
   - Status: ok
   - Item count: 100
-  - In window count: 2
-- **The Guardian - World** (policy_strategy_geopolitics)
-  - URL: https://www.theguardian.com/world/rss
+  - In window count: 0
+- **Russia Decoded - Podcast** (policy_strategy_geopolitics)
+  - URL: https://media.rss.com/russian-news-decoded/feed.xml
   - Status: ok
-  - Item count: 3
-  - In window count: 3
-- **South China Morning Post** (policy_strategy_geopolitics)
-  - URL: https://www.scmp.com/rss/91/feed/
+  - Item count: 0
+  - In window count: 0
+- **The Hacker News** (cyber_news_breach_reporting)
+  - URL: https://feeds.feedburner.com/TheHackersNews
   - Status: ok
-  - Item count: 1
-  - In window count: 1
+  - Item count: 50
+  - In window count: 48
 - **US Congressional Hearings** (policy_strategy_geopolitics)
   - URL: https://www.govinfo.gov/rss/chrg.xml
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **NK PRO** (policy_strategy_geopolitics)
-  - URL: https://www.nknews.org/pro/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 8
 - **ReliefWeb** (policy_strategy_geopolitics)
   - URL: https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **South China Morning Post** (policy_strategy_geopolitics)
+  - URL: https://www.scmp.com/rss/91/feed/
+  - Status: ok
+  - Item count: 1
+  - In window count: 1
+- **The Guardian - World** (policy_strategy_geopolitics)
+  - URL: https://www.theguardian.com/world/rss
+  - Status: ok
+  - Item count: 3
+  - In window count: 3
+- **NK PRO** (policy_strategy_geopolitics)
+  - URL: https://www.nknews.org/pro/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 8
 - **Reddit r/netsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/netsec/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Reddit r/cybersecurity** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/cybersecurity/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -790,13 +780,38 @@
   - Status: ok
   - Item count: 10
   - In window count: 6
+- **Reddit r/cybersecurity** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/cybersecurity/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
 - **Reddit r/blueteamsec** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/blueteamsec/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
+- **Schneier on Security** (practitioner_analysis)
+  - URL: https://www.schneier.com/feed/atom/
+  - Status: ok
+  - Item count: 10
+  - In window count: 4
+- **Embrace the Red** (ai_security_agentic_risk)
+  - URL: https://embracethered.com/blog/index.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 2
 - **Reddit r/sysadmin** (reddit_practitioner_osint)
   - URL: https://www.reddit.com/r/sysadmin/.rss
+  - Status: ok
+  - Item count: 0
+  - In window count: 0
+- **Troy Hunt** (practitioner_analysis)
+  - URL: https://www.troyhunt.com/rss/
+  - Status: ok
+  - Item count: 15
+  - In window count: 1
+- **Reddit r/AskNetsec** (reddit_practitioner_osint)
+  - URL: https://www.reddit.com/r/AskNetsec/.rss
   - Status: ok
   - Item count: 0
   - In window count: 0
@@ -810,26 +825,6 @@
   - Status: ok
   - Item count: 0
   - In window count: 0
-- **Schneier on Security** (practitioner_analysis)
-  - URL: https://www.schneier.com/feed/atom/
-  - Status: ok
-  - Item count: 10
-  - In window count: 4
-- **Reddit r/AskNetsec** (reddit_practitioner_osint)
-  - URL: https://www.reddit.com/r/AskNetsec/.rss
-  - Status: ok
-  - Item count: 0
-  - In window count: 0
-- **Troy Hunt** (practitioner_analysis)
-  - URL: https://www.troyhunt.com/rss/
-  - Status: ok
-  - Item count: 15
-  - In window count: 1
-- **Graham Cluley** (practitioner_analysis)
-  - URL: https://grahamcluley.com/feed/
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **Virus Bulletin** (practitioner_analysis)
   - URL: https://www.virusbulletin.com/rss
   - Status: ok
@@ -839,6 +834,11 @@
   - URL: https://supplychainattack.org/feed.xml
   - Status: parse_error
   - Item count: 0
+  - In window count: 0
+- **Graham Cluley** (practitioner_analysis)
+  - URL: https://grahamcluley.com/feed/
+  - Status: ok
+  - Item count: 20
   - In window count: 0
 - **Krebs on Security** (practitioner_analysis)
   - URL: https://krebsonsecurity.com/feed/
@@ -850,16 +850,16 @@
   - Status: parse_error
   - Item count: 0
   - In window count: 0
-- **Cyren** (vendor_research_secondary)
-  - URL: https://www.cyren.com/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 10
 - **JFrog** (software_supply_chain)
   - URL: https://research.jfrog.com/rss.xml
   - Status: ok
   - Item count: 9
   - In window count: 0
+- **Cyren** (vendor_research_secondary)
+  - URL: https://www.cyren.com/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 10
 - **Socket** (software_supply_chain)
   - URL: https://socket.dev/api/blog/feed.atom
   - Status: ok
@@ -870,85 +870,85 @@
   - Status: ok
   - Item count: 10
   - In window count: 3
-- **tl;dr sec** (practitioner_analysis)
-  - URL: https://tldrsec.com/feed.xml
-  - Status: ok
-  - Item count: 20
-  - In window count: 0
 - **BforeAI** (vendor_research_secondary)
   - URL: https://bfore.ai/feed/
   - Status: ok
   - Item count: 10
   - In window count: 2
+- **tl;dr sec** (practitioner_analysis)
+  - URL: https://tldrsec.com/feed.xml
+  - Status: ok
+  - Item count: 20
+  - In window count: 0
 - **Brandefense** (vendor_research_secondary)
   - URL: https://brandefense.io/feed/
   - Status: ok
   - Item count: 10
   - In window count: 10
-- **Aikido Security** (software_supply_chain)
-  - URL: https://www.aikido.dev/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 1
-- **Mimecast** (vendor_research_secondary)
-  - URL: https://www.mimecast.com/blog/rss/
-  - Status: parse_error
-  - Item count: 0
-  - In window count: 0
 - **SecurityScorecard** (vendor_research_secondary)
   - URL: https://securityscorecard.com/feed/
   - Status: ok
   - Item count: 1
   - In window count: 0
+- **Mimecast** (vendor_research_secondary)
+  - URL: https://www.mimecast.com/blog/rss/
+  - Status: parse_error
+  - Item count: 0
+  - In window count: 0
+- **Aikido Security** (software_supply_chain)
+  - URL: https://www.aikido.dev/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 1
 - **Risky Business News** (practitioner_analysis)
   - URL: https://risky.biz/feeds/risky-business-news/
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **StepSecurity** (software_supply_chain)
-  - URL: https://www.stepsecurity.io/blog/rss.xml
-  - Status: ok
-  - Item count: 100
-  - In window count: 7
 - **BushidoToken** (practitioner_analysis)
   - URL: https://blog.bushidotoken.net/feeds/posts/default?alt=rss
   - Status: ok
   - Item count: 25
-  - In window count: 0
-- **ThreatMon** (vendor_research_secondary)
-  - URL: https://threatmon.io/feed/
-  - Status: ok
-  - Item count: 10
-  - In window count: 5
-- **Seqrite** (vendor_research_secondary)
-  - URL: https://www.seqrite.com/blog/feed/
-  - Status: ok
-  - Item count: 10
   - In window count: 0
 - **Netskope** (vendor_research_secondary)
   - URL: https://www.netskope.com/feed
   - Status: ok
   - Item count: 20
   - In window count: 1
+- **StepSecurity** (software_supply_chain)
+  - URL: https://www.stepsecurity.io/blog/rss.xml
+  - Status: ok
+  - Item count: 100
+  - In window count: 7
+- **Seqrite** (vendor_research_secondary)
+  - URL: https://www.seqrite.com/blog/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 0
+- **ThreatMon** (vendor_research_secondary)
+  - URL: https://threatmon.io/feed/
+  - Status: ok
+  - Item count: 10
+  - In window count: 5
 - **CloudSEK** (vendor_research_secondary)
   - URL: https://www.cloudsek.com/blog/rss.xml
   - Status: ok
   - Item count: 100
   - In window count: 0
-- **Zscaler Blog** (vendor_research_secondary)
-  - URL: https://www.zscaler.com/blogs/feeds
+- **Elastic Security Labs** (detection_response_operations)
+  - URL: https://www.elastic.co/security-labs/rss/feed.xml
   - Status: ok
-  - Item count: 50
+  - Item count: 100
   - In window count: 1
 - **IRONSCALES** (vendor_research_secondary)
   - URL: https://ironscales.com/threat-intelligence/rss.xml
   - Status: ok
   - Item count: 50
   - In window count: 3
-- **Elastic Security Labs** (detection_response_operations)
-  - URL: https://www.elastic.co/security-labs/rss/feed.xml
+- **Zscaler Blog** (vendor_research_secondary)
+  - URL: https://www.zscaler.com/blogs/feeds
   - Status: ok
-  - Item count: 100
+  - Item count: 50
   - In window count: 1
 - **WatchGuard - Secplicity** (vendor_research_secondary)
   - URL: https://www.watchguard.com/wgrd-security-hub/secplicity-blog/feed
@@ -967,7 +967,7 @@
 - Anchor signal: CVE-2026-137445
 - Theme key: cve-2026-137445
 - Cluster count: 2
-- Article count: 3
+- Article count: 2
 - Cohesion: 0.762
 - Shared strong signals: CVE-2026-137445
 - Member CVEs: (none)
@@ -978,14 +978,13 @@
 - Cluster IDs: 04280dec9e, 5239d804a4
 - Links:
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html#new_tab
-  - https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
 
 ### CVE-2026-149118 exploitation activity
 - Anchor signal: CVE-2026-149118
 - Theme key: cve-2026-149118
 - Cluster count: 2
-- Article count: 3
+- Article count: 2
 - Cohesion: 0.762
 - Shared strong signals: CVE-2026-149118
 - Member CVEs: (none)
@@ -996,14 +995,13 @@
 - Cluster IDs: 04280dec9e, 5239d804a4
 - Links:
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html#new_tab
-  - https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
 
 ### CVE-2026-149146 exploitation activity
 - Anchor signal: CVE-2026-149146
 - Theme key: cve-2026-149146
 - Cluster count: 2
-- Article count: 3
+- Article count: 2
 - Cohesion: 0.762
 - Shared strong signals: CVE-2026-149146
 - Member CVEs: (none)
@@ -1014,8 +1012,27 @@
 - Cluster IDs: 04280dec9e, 5239d804a4
 - Links:
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html#new_tab
-  - https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/
   - https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+
+### CVE-2026-107101 exploitation activity
+- Anchor signal: CVE-2026-107101
+- Theme key: cve-2026-107101
+- Cluster count: 3
+- Article count: 6
+- Cohesion: 0.258
+- Shared strong signals: CVE-2026-107101
+- Member CVEs: (none)
+- Also targets: (none)
+- Dominant features:
+  - cve_ids: CVE-2026-107101, CVE-2026-107105, CVE-2026-13403
+- Cluster IDs: c665d13763, bd68f3a357, 3edf338593
+- Links:
+  - https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
+  - https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+  - https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+  - https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html
+  - https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293
+  - https://flashpoint.io/blog/weekly-vulnerability-prioritization-report/
 
 ### CVE-2026-13403 exploitation activity
 - Anchor signal: CVE-2026-13403
@@ -1057,31 +1074,11 @@
   - https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293
   - https://flashpoint.io/blog/weekly-vulnerability-prioritization-report/
 
-### CVE-2026-107101 exploitation activity
-- Anchor signal: CVE-2026-107101
-- Theme key: cve-2026-107101
-- Cluster count: 3
-- Article count: 6
-- Cohesion: 0.258
-- Shared strong signals: CVE-2026-107101
-- Member CVEs: (none)
-- Also targets: (none)
-- Dominant features:
-  - cve_ids: CVE-2026-107101, CVE-2026-107105, CVE-2026-13403
-- Cluster IDs: c665d13763, bd68f3a357, 3edf338593
-- Links:
-  - https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
-  - https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
-  - https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
-  - https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html
-  - https://cyber.gc.ca/en/alerts-advisories/trellix-security-advisory-av26-1293
-  - https://flashpoint.io/blog/weekly-vulnerability-prioritization-report/
-
 ### CVE-2026-160777 exploitation activity
 - Anchor signal: CVE-2026-160777
 - Theme key: cve-2026-160777
 - Cluster count: 2
-- Article count: 4
+- Article count: 5
 - Cohesion: 0.625
 - Shared strong signals: CVE-2026-160777
 - Member CVEs: (none)
@@ -1091,6 +1088,7 @@
 - Cluster IDs: a3fa0e60be, a0f746c9d6
 - Links:
   - https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
+  - https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html
   - https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
   - https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308
 
@@ -1170,10 +1168,8 @@
 ## Forward signals
 
 ### Novelty
-- Novel cves: 3
-  - CVE-2026-124427 (first seen via Brandefense at 2027-01-01T17:06:07+00:00, cluster 4fbb8ce637)
-  - CVE-2026-149920 (first seen via Brandefense at 2027-01-01T17:06:07+00:00, cluster 4fbb8ce637)
-  - CVE-2026-163604 (first seen via Brandefense at 2027-01-01T17:06:07+00:00, cluster 4fbb8ce637)
+- Novel cves: 1
+  - CVE-2026-162901 (first seen via Brandefense at 2027-01-01T15:01:36+00:00, cluster fdee049aaa)
 - Novel actors: 0
 - Novel products: 0
 
@@ -1260,60 +1256,15 @@
 
 ## Clusters
 
-### Cluster 14fc653ab1 — score 43
-
-- Title: Actively Exploited SOGo Flaw in mailcow Exposes Every Mailbox on the Server (CVE-2026-160795)
-- Source: Orca Security Research (cloud_identity_infrastructure)
-- Published: 2026-12-29T22:35:28+00:00
-- Link: https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: CVE-2026-160795
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation, data_breach, zero_day
-- cve_ids: CVE-2026-160795
-- urgency_signals: actively_exploited, no_patch_yet, preauth_unauth, zero_day
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_2_operator
-
-#### Primary article taxonomy
-- threat_categories: zero_day, data_breach, active_exploitation
-- cve_ids: CVE-2026-160795
-- urgency_signals: actively_exploited, zero_day, preauth_unauth, no_patch_yet
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_2_operator
-
-#### Summary
-
-```
-An unauthenticated arbitrary file-read vulnerability in the SOGo webmail component is being actively exploited in the wild, affecting all mailcow installations with SOGo enabled through version 2026-12a. The flaw, now tracked as CVE-2026-160795, allows attackers to read files inside the SOGo container without any authentication, exposing internal Dovecot master credentials that grant access to every […]
-```
-
-#### Full body
-
-```
-An unauthenticated arbitrary file-read vulnerability in the SOGo webmail component is being actively exploited in the wild, affecting all mailcow installations with SOGo enabled through version 2026-12a. The flaw, now tracked as CVE-2026-160795, allows attackers to read files inside the SOGo container without any authentication, exposing internal Dovecot master credentials that grant access to every mailbox on the server. Given the active exploitation and the severity of the impact, immediate patching is required. mailcow SOGo vulnerability at a glance CVE: CVE-2026-160795 Severity: High (CVSS 4.0: 8.7, CVSS 3.1: 7.5) Type: Unauthenticated arbitrary file read (path traversal) Affected: All mailcow versions through 2026-12a with SOGo enabled, which is the default Fixed in: mailcow 2026-12b, released December 28, 2026 Exploitation: Active, as reported by the mailcow maintainers Impact: Access to every mailbox on the server How does the SOGo flaw expose every mailcow mailbox? The flaw lets an unauthenticated attacker read files inside the SOGo container, including the Dovecot master password that SOGo uses to access the mail storage backend. With this credential, an attacker can authenticate as any mailbox on the server, effectively bypassing all email account authentication. The issue originates from SOPE, the framework underlying SOGo, where insufficient path and resource validation in URL decoding leads to arbitrary file reads within the container. Attackers exploit it by sending specially crafted HTTP requests to the publicly accessible web interface. Attack complexity is low. Successful exploitation can lead to complete email account compromise, data exposure, and potential further lateral movement within the organization’s infrastructure. Is CVE-2026-160795 being exploited, and how severe is it? Yes. The mailcow maintainers reported active exploitation in the 2026-12b release notes. CVE-2026-160795 is rated High, with a CVSS score of 8.7 under version 4.0 and 7.5 under version 3.1. The ease of exploitation makes it an urgent fix, especially for internet-facing mailcow deployments. The flaw was reported by a security researcher who also provided the nginx mitigation rules. Which mailcow versions and container images are affected? All mailcow versions through 2026-12a are affected when SOGo is active. SOGo is enabled by default, so any internet-facing mailcow deployment that has not turned it off is at risk. Both vulnerable and fixed builds report SOGo version 5.12.14, so version checks alone cannot distinguish patched from unpatched systems. Administrators must verify their container image tags: Component Vulnerable (through 2026-12a) Fixed (2026-12b) SOGo sogo:5.12.14-1 sogo:5.12.14-2 Dovecot dovecot:2.3.21.1-6 dovecot:2.3.21.1-7 How to patch mailcow against the SOGo vulnerability Upgrade immediately to mailcow 2026-12b: Run ./update.sh from the mailcow-dockerized directory. Confirm the running images are sogo:5.12.14-2 and dovecot:2.3.21.1-7. If DOVECOT_MASTER_PASS was set manually in mailcow.conf, rotate the master password after updating. Mitigations if you cannot update mailcow immediately Disable SOGo entirely: Set SKIP_SOGO=y in mailcow.conf. This disables webmail, CalDAV, CardDAV, and ActiveSync. Apply nginx rules: Block encoded path traversal patterns using the rules in the mailcow 2026-12b release notes. Restrict public access: Limiting access to the mail web interface is strongly recommended until patching is complete. SOPE and SOGo patch timeline December 9, 2026: The SOPE patches addressing path and resource validation were committed publicly. December 28, 2026: mailcow shipped the patches in release 2026-12b. During this 19-day window, the vulnerability was effectively a zero-day with public fix details but no released patch. SOGo upstream has still not shipped a release containing these fixes, leaving standalone SOGo deployments without an official patch. How can Orca help find vulnerable mailcow images? Orca
-```
-
-#### Corroborating sources (1)
-
-- **Orca Security Research** (cloud_identity_infrastructure)
-  - Title: Actively Exploited SOGo Flaw in mailcow Exposes Every Mailbox on the Server (CVE-2026-160795)
-  - Published: 2026-12-29T22:35:28+00:00
-  - Link: https://orca.security/resources/blog/actively-exploited-sogo-flaw-in-mailcow-exposes-every-mailbox-on-the-server-cve-2026-160795/
-  - Summary: An unauthenticated arbitrary file-read vulnerability in the SOGo webmail component is being actively exploited in the wild, affecting all mailcow installations with SOGo enabled through version 2026-12a. The flaw, now tracked as CVE-2026-160795, allows attackers to read files inside the SOGo container without any authentication, exposing internal Dovecot master credentials that grant access to every […]
-
-### Cluster 04280dec9e — score 41
+### Cluster 04280dec9e — score 39
 
 - Title: Critical Apache ActiveMQ Classic vulnerability allows unauthenticated remote code execution on brokers with reachable WebSocket connectors.
 - Source: Security Risk Advisors (detection_response_operations)
 - Published: 2026-12-29T02:07:34+00:00
 - Link: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html#new_tab
 - Fetch status: ok
-- Member count: 2
-- Corroborating source count: 2
+- Member count: 1
+- Corroborating source count: 1
 - Strong signals: CVE-2026-149118
 
 #### Cluster taxonomy (union across members)
@@ -1342,18 +1293,13 @@ A critical vulnerability in Apache ActiveMQ Classic (CVE-2026-149118) allows una
 Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled  Swati Khandelwal  Dec 28, 2026 Vulnerability / Software Security A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as CVE-2026-149118 , affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0. The project rates it critical, and the CVE record carries no CVSS score yet. A crafted connection request can make the broker load configuration the attacker controls, and the broker processes that request before it checks who is connecting. Passwords and access rules do not stop an attack, and any resulting code would run with the privileges of the broker process. In its security advisory , the project said a WS or WSS connector must be enabled and reachable for an attack to work, and that WebSocket transport is "disabled by default in the standard broker configuration." It credits security researcher Kimheng Lim, under the handle scarface, with the find. The shipped defaults have not always had the connector off. The 5.19.6 and 6.2.5 configurations define the connector as active and listening on port 61614 across all interfaces. In 5.19.7 and 6.2.6 the same line is commented out, under a note that the extra transports are off by default to reduce the attack surface, and the files shipped with 5.19.12 and 6.4.0 keep it off. An administrator who kept a configuration file from those releases through later upgrades can still have the connector enabled, regardless of which version the broker runs now. The version number alone does not say whether a broker can be attacked. The effective configuration and who can access the connector's port determine that. A broker on 5.19.13 or 6.4.1 is fixed, whichever configuration it carries, so the check matters most for brokers that are not patched yet and whose operators assume WebSockets are off. Both fixed versions shipped late last week, according to the project's release announcements . The advisory names no workaround. But an attack needs a reachable connector, so disabling an unneeded WS or WSS connector, or restricting which clients can reach it, closes that path until the update is in place. Searches by The Hacker News found no public reports of attacks exploiting the flaw, and CISA's Known Exploited Vulnerabilities catalog had no entry for it as of today. ActiveMQ has been a target before. An earlier ActiveMQ flaw was added to that catalog on April 17, amid active exploitation. The flaw is one of 17 CVE records Apache published for ActiveMQ Classic over the same weekend. One of them, CVE-2026-149146, rated important, allows an authenticated subscriber to receive messages from topics it has no permission to read via wildcard durable subscriptions. The new releases check the subscriber's permissions when a newly created topic attaches to its subscription. For reactivated subscriptions, a separate advisory calls for enabling the opt-in WildcardAuthorizationPlugin, which the upgrade does not enable by default. Airflow Provider Fixes The Apache Airflow project published 11 advisories for nine of its provider packages over the weekend, all listed in its advisory index . Providers are separately versioned add-on packages, so a deployment is affected only where it uses one, and each fix is a separate package update. In the Keycloak provider, default roles let a Viewer read the audit log, Variable values and Connection details (CVE-2026-137445). The flaw affects versions 0.7.2 through 0.14.0, and only single-team deployments that set up permissions with the provider's command line tool under its AFFIRMATIVE decision strategy. Version 0.15.0 narrows the roles, and existing
 ```
 
-#### Corroborating sources (2)
+#### Corroborating sources (1)
 
 - **Security Risk Advisors** (detection_response_operations)
   - Title: Critical Apache ActiveMQ Classic vulnerability allows unauthenticated remote code execution on brokers with reachable WebSocket connectors.
   - Published: 2026-12-29T02:07:34+00:00
   - Link: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html#new_tab
   - Summary: A critical vulnerability in Apache ActiveMQ Classic (CVE-2026-149118) allows unauthenticated remote code execution on brokers with reachable WebSocket connectors, with patches available and no reported exploitation in the wild. The post Critical Apache ActiveMQ Classic vulnerability allows unauthenticated remote code execution on brokers with reachable WebSocket connectors. appeared first on Security Risk Advisors .
-- **Orca Security Research** (cloud_identity_infrastructure)
-  - Title: CVE-2026-149118: Critical Unauthenticated RCE in Apache ActiveMQ via WebSocket Connector
-  - Published: 2026-12-29T22:35:45+00:00
-  - Link: https://orca.security/resources/blog/cve-2026-149118-critical-unauthenticated-rce-in-apache-activemq-via-websocket-connector/
-  - Summary: A critical vulnerability (CVE-2026-149118) was disclosed affecting Apache ActiveMQ Classic, allowing attackers to achieve unauthenticated remote code execution via the WebSocket transport connector. Due to the potential for full broker compromise without any credentials, immediate patching is required. CVE-2026-149118 at a glance How does the ActiveMQ WebSocket vulnerability work? The issue originates from the WebSocket […]
 
 ### Cluster a3fa0e60be — score 31
 
@@ -1362,8 +1308,8 @@ Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSock
 - Published: 2026-12-31T12:00:00+00:00
 - Link: https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
 - Fetch status: ok
-- Member count: 3
-- Corroborating source count: 2
+- Member count: 4
+- Corroborating source count: 3
 - Strong signals: CVE-2026-160777
 
 #### Cluster taxonomy (union across members)
@@ -1391,13 +1337,18 @@ CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV
 Alert CISA Adds One Known Exploited Vulnerability to Catalog Release Date December 31, 2026 CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance. This product is provided subject to this Notification and this Privacy & Use policy. Please share your thoughts We recently updated our anonymous product survey ; we welcome your feedback.
 ```
 
-#### Corroborating sources (2)
+#### Corroborating sources (3)
 
 - **CISA Advisories** (government_authoritative)
   - Title: CISA Adds One Known Exploited Vulnerability to Catalog
   - Published: 2026-12-31T12:00:00+00:00
   - Link: https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
   - Summary: CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establish
+- **Security Affairs** (cyber_news_breach_reporting)
+  - Title: U.S. CISA adds Halo Service Solutions HaloPSA flaw to its Known Exploited Vulnerabilities catalog
+  - Published: 2027-01-01T18:29:07+00:00
+  - Link: https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-catalog.html
+  - Summary: U.S. CISA adds Halo Service Solutions HaloPSA vulnerability CVE-2026-160777 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Halo Service Solutions HaloPSA flaw, tracked as CVE-2026-160777 (CVSS score 4.0 of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. The vulnerabilities concern HaloPSA, a professional services automation platform used by […]
 - **The Hacker News** (cyber_news_breach_reporting)
   - Title: CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
   - Published: 2027-01-01T05:47:13+00:00
@@ -2076,99 +2027,6 @@ You need to enable JavaScript to run this app.
   - Link: https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/
   - Summary: Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post about Prompt2Pwn will follow in a day or two.
 
-### Cluster 07f63c21c5 — score 16
-
-- Title: ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates
-- Source: StepSecurity (software_supply_chain)
-- Published: 2027-01-01T09:23:14+00:00
-- Link: https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing
-- Fetch status: ok
-- Member count: 8
-- Corroborating source count: 3
-- Strong signals: GitHub
-
-#### Cluster taxonomy (union across members)
-- threat_categories: web_shell_backdoor
-- affected_products: GitHub
-- urgency_signals: preauth_unauth
-- content_type: incident_report, news_report
-- confidence_tier: tier_4_news, tier_5_chatter
-
-#### Primary article taxonomy
-- threat_categories: web_shell_backdoor
-- affected_products: GitHub
-- content_type: incident_report
-- confidence_tier: tier_5_chatter
-
-#### Summary
-
-```
-ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.
-```
-
-#### Full body
-
-```
-Back to Blog Threat Intel ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates A leaked ProjectDiscovery access token was used to backdoor GitHub Actions and release signed probe templates. Timeline, impact and what to do. Sai Likhith View LinkedIn January 1, 2027 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... Information is current as of 08:55 UTC on 1 January 2027. Action needed: if your workflows ran projectdiscovery/nuclei-action ( v3 ) between 05:25 and 06:48 UTC, or projectdiscovery/actions ( v1 ) between 04:30 and 05:17 UTC on 1 January 2027, rotate the secrets available to those jobs and delete the run logs. A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token. That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released. ProjectDiscovery has since removed the vulnerable workflow, restored the actions and deleted the probe templates. Their fix calls these “attacker probe templates”. StepSecurity’s AI analyst spotted this one. At 04:37 UTC on 1 January, it flagged suspicious activity in ProjectDiscovery’s GitHub organization, and we went looking. We responsibly disclosed our findings to ProjectDiscovery by email and in nuclei-templates #19007 . nuclei-action was changed to write secrets to job logs at 05:57 UTC. StepSecurity started blocking it at 06:17 UTC , while it was still serving the malicious code. We got a response from ProjectDiscovery at 06:59 UTC : “This activity was ours. We were running a large-scale offensive red-team against ProjectDiscovery with our own agents. They found the pull_request_target issue in nuclei-templates, and then went beyond the intended scope by using the pdteamx token on public repositories. [...] The pdteamx access has been revoked , and we are working through the rest of the list now.” ProjectDiscovery says their own red team started this. Even so, a few things did slip out for a while: a token, a signing key and, for about 50 minutes, whatever secrets nuclei-action@v3 users had in their jobs. These sat in job logs, and on public repositories anyone signed in to GitHub could have read them and misused them. We haven’t seen signs of that, but if this might be you, a quick rotation and a log cleanup will help you sleep better. The incident at a glance. Am I affected? Which components were affected, and when? Component Affected (UTC, 1 Jan 2027) What to do projectdiscovery/actions@v1 (steps that run setup/go or goreleaser ) 04:30 to 05:17 Rotate job secrets, delete run logs nuclei-action@v3 and nuclei-action/cache@v3 05:25 to 06:48 (secrets logged from 05:57) Rotate job secrets, delete run logs nuclei-templates main 04:14 to 06:55 Remove code/probes/ nuclei-templates release v10.5.6 Published 04:44, tag deleted 06:12 Remove downloaded copies httpx dev branch (marker commit) 05:08 to 05:13 Check anything built from dev then docs pages 05:24 to 07:03 No user action identified public-bugbounty-programs entry 05:28 to 07:02 Drop the marker entry if you synced it Were any tool releases affected? We found no new release of nuclei , httpx , tlsx , cloudlist or interactsh published on 1 January. The affected release is the templates release v10.5.6 . Could I have received v10.5.6 without downloading it? Yes. Nuclei checks for newer templates when it runs and updates them unless that check is turned off. An install that ran a scan between 04:44 and 06:12 UTC may have pulled v10.5.6 . Run nuclei -tv to see your template version, and look for code/probes/ . Use -duc ( -disable-update-check ) to stop automatic updates while you investigate. If you have it, quarantine that copy and check template directories, CI caches and container images for code/probes/ . Nuclei disables the code protocol by default , so check yo
-```
-
-#### Corroborating sources (3)
-
-- **StepSecurity** (software_supply_chain)
-  - Title: ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates
-  - Published: 2027-01-01T09:23:14+00:00
-  - Link: https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing
-  - Summary: ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
-  - Published: 2026-12-29T12:31:15+00:00
-  - Link: https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
-  - Summary: Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external
-- **GBHackers** (cyber_news_breach_reporting)
-  - Title: GitHub Actions Security Flaw Triggers Temporary Service Disruption
-  - Published: 2026-12-31T13:15:31+00:00
-  - Link: https://gbhackers.com/github-actions-security-flaw/
-  - Summary: GitHub Actions experienced reduced availability after GitHub moved to contain a potential security issue that could have allowed an attacker to compromise certain workflows. In a December 31 post on X, Vlad F said GitHub had completed patching and that Actions was operating normally. The statement did not confirm that anyone exploited the issue or […] The post GitHub Actions Security Flaw Triggers Temporary Service Disruption appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
-
-### Cluster cc3c3373f0 — score 15
-
-- Title: CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut
-- Source: GBHackers (cyber_news_breach_reporting)
-- Published: 2026-12-31T11:52:14+00:00
-- Link: https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/
-- Fetch status: fetch_failed:HTTPError
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation
-- affected_industries: government
-- urgency_signals: actively_exploited
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: active_exploitation
-- affected_industries: government
-- urgency_signals: actively_exploited
-- content_type: news_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four PaperCut flaws, three Trellix HX Console flaws, and one Broadcom VMware vCenter flaw. Federal civilian agencies face a January 2, 2027, remediation deadline for six entries and a January […] The post CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
-```
-
-#### Corroborating sources (1)
-
-- **GBHackers** (cyber_news_breach_reporting)
-  - Title: CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut
-  - Published: 2026-12-31T11:52:14+00:00
-  - Link: https://gbhackers.com/cisa-warns-vulnerabilities-in-vmware-trellix-and-papercut/
-  - Summary: The U.S. Cybersecurity and Infrastructure Security Agency added eight actively exploited vulnerabilities to its Known Exploited Vulnerabilities Catalog on December 30, 2026. The update covers four PaperCut flaws, three Trellix HX Console flaws, and one Broadcom VMware vCenter flaw. Federal civilian agencies face a January 2, 2027, remediation deadline for six entries and a January […] The post CISA Warns of 8 Actively Exploited Vulnerabilities in VMware, Trellix, and PaperCut appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
-
 ### Cluster 5239d804a4 — score 15
 
 - Title: Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
@@ -2212,48 +2070,59 @@ Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSock
   - Link: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
   - Summary: A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as
 
-### Cluster 001ca341e9 — score 14
+### Cluster 07f63c21c5 — score 15
 
-- Title: What is a data breach? Costs, causes and how to respond
-- Source: ESET WeLiveSecurity (threat_research_primary)
-- Published: 2026-12-29T10:08:44+00:00
-- Link: https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/
+- Title: ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates
+- Source: StepSecurity (software_supply_chain)
+- Published: 2027-01-01T09:23:14+00:00
+- Link: https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing
 - Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
+- Member count: 9
+- Corroborating source count: 3
+- Strong signals: GitHub
 
 #### Cluster taxonomy (union across members)
-- threat_categories: data_breach, phishing_social_eng, ransomware_extortion
-- affected_industries: financial_services, government, healthcare, legal_professional
-- content_type: incident_report
-- confidence_tier: tier_1_primary_research
+- threat_categories: web_shell_backdoor
+- affected_products: GitHub
+- urgency_signals: preauth_unauth
+- content_type: incident_report, news_report
+- confidence_tier: tier_4_news, tier_5_chatter
 
 #### Primary article taxonomy
-- threat_categories: ransomware_extortion, phishing_social_eng, data_breach
-- affected_industries: healthcare, financial_services, government, legal_professional
+- threat_categories: web_shell_backdoor
+- affected_products: GitHub
 - content_type: incident_report
-- confidence_tier: tier_1_primary_research
+- confidence_tier: tier_5_chatter
 
 #### Summary
 
 ```
-A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.
+ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.
 ```
 
 #### Full body
 
 ```
-Key takeaways A data breach involves unauthorized parties accessing sensitive or private information. According to Verizon’s 2026 Data Breach Investigations Report (DBIR), vulnerability exploitation was the initial attack vector in 31% of data breaches , followed by phishing (16%) and credential abuse (13%). IBM’s Cost of a Data Breach Report 2026 puts the average cost of a data breach at $11.5 million in the US and $4.99 million globally. Often, what happens in the first 72 hours has a significant impact on the final cost of remediating the breach. Each US state, as well as the District of Columbia, Guam, Puerto Rico and the US Virgin Islands, has its own data breach notification laws that run alongside existing federal laws. Introduction In general, the term data breach refers to the unauthorized access to or exfiltration of sensitive information such as personally identifiable information (PII), proprietary research, or state secrets. Legally and technically, however, bodies like the European Data Protection Board (EDPB) define a breach more broadly as any incident causing the accidental or unlawful destruction, loss, alteration, or exposure of personal data. This highlights a key distinction: a data leak is an instance of unintended exposure (frequently caused by system misconfigurations), whereas a data breach encompasses security incidents affecting data confidentiality, integrity, or availability . The scale of the problem is considerable, with the Identity Theft Resource Center (ITRC) recording 3,322 U.S. data compromises in 2025 affecting nearly 279 million individuals . The number of data compromises reported by the ITRC grew by 79% between 2021 and 2025. Notably, the estimated 278.8 million victims represent total number of breach notices sent out, rather than unique individuals, as one person may receive notices for multiple compromised accounts. Regardless of this overlap, a data compromise is far more than an IT problem: theft or destruction of data can trigger severe financial losses, erosion of customer trust, and heightened legal and regulatory scrutiny. The threshold for reporting and notification can be more stringent, and there’s a big difference between a confirmed breach and a reasonable belief that a breach has taken place. These thresholds vary depending on where the data holder and their customers are; in Europe, disclosure and thresholds are covered by both GDPR and the 2009 E-Privacy Directive, but individual US States, for example, enforce their own state laws while various attempts to create and pass federal laws have struggled. Data breach vs. security incident vs. data leak Every breach stems from a security incident, but not every incident constitutes a breach. According to European data protection rules and guidance, including the GDPR and the EDPB Guidelines on Data Breach Notification , a breach occurs whenever a security failure results in the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to personal data. While unauthorized access compromises data confidentiality, an incident also qualifies as a data breach if the integrity or availability of data is compromised (such as when ransomware encrypts critical files or data is permanently destroyed), even if an unauthorized third party never views or exfiltrates the information. Event What it means Security incident “An occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.” - source: National Institute of Standards and Technology (NIST) Data breach A security incident in which unauthorized parties or individuals access, modify, steal or publish sensitive information. This can include personal data including medical information, intellectual property, and fin
+Back to Blog Threat Intel ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates A leaked ProjectDiscovery access token was used to backdoor GitHub Actions and release signed probe templates. Timeline, impact and what to do. Sai Likhith View LinkedIn January 1, 2027 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... Information is current as of 08:55 UTC on 1 January 2027. Action needed: if your workflows ran projectdiscovery/nuclei-action ( v3 ) between 05:25 and 06:48 UTC, or projectdiscovery/actions ( v1 ) between 04:30 and 05:17 UTC on 1 January 2027, rotate the secrets available to those jobs and delete the run logs. A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token. That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released. ProjectDiscovery has since removed the vulnerable workflow, restored the actions and deleted the probe templates. Their fix calls these “attacker probe templates”. StepSecurity’s AI analyst spotted this one. At 04:37 UTC on 1 January, it flagged suspicious activity in ProjectDiscovery’s GitHub organization, and we went looking. We responsibly disclosed our findings to ProjectDiscovery by email and in nuclei-templates #19007 . nuclei-action was changed to write secrets to job logs at 05:57 UTC. StepSecurity started blocking it at 06:17 UTC , while it was still serving the malicious code. We got a response from ProjectDiscovery at 06:59 UTC : “This activity was ours. We were running a large-scale offensive red-team against ProjectDiscovery with our own agents. They found the pull_request_target issue in nuclei-templates, and then went beyond the intended scope by using the pdteamx token on public repositories. [...] The pdteamx access has been revoked , and we are working through the rest of the list now.” ProjectDiscovery says their own red team started this. Even so, a few things did slip out for a while: a token, a signing key and, for about 50 minutes, whatever secrets nuclei-action@v3 users had in their jobs. These sat in job logs, and on public repositories anyone signed in to GitHub could have read them and misused them. We haven’t seen signs of that, but if this might be you, a quick rotation and a log cleanup will help you sleep better. The incident at a glance. Am I affected? Which components were affected, and when? Component Affected (UTC, 1 Jan 2027) What to do projectdiscovery/actions@v1 (steps that run setup/go or goreleaser ) 04:30 to 05:17 Rotate job secrets, delete run logs nuclei-action@v3 and nuclei-action/cache@v3 05:25 to 06:48 (secrets logged from 05:57) Rotate job secrets, delete run logs nuclei-templates main 04:14 to 06:55 Remove code/probes/ nuclei-templates release v10.5.6 Published 04:44, tag deleted 06:12 Remove downloaded copies httpx dev branch (marker commit) 05:08 to 05:13 Check anything built from dev then docs pages 05:24 to 07:03 No user action identified public-bugbounty-programs entry 05:28 to 07:02 Drop the marker entry if you synced it Were any tool releases affected? We found no new release of nuclei , httpx , tlsx , cloudlist or interactsh published on 1 January. The affected release is the templates release v10.5.6 . Could I have received v10.5.6 without downloading it? Yes. Nuclei checks for newer templates when it runs and updates them unless that check is turned off. An install that ran a scan between 04:44 and 06:12 UTC may have pulled v10.5.6 . Run nuclei -tv to see your template version, and look for code/probes/ . Use -duc ( -disable-update-check ) to stop automatic updates while you investigate. If you have it, quarantine that copy and check template directories, CI caches and container images for code/probes/ . Nuclei disables the code protocol by default , so check yo
 ```
 
-#### Corroborating sources (1)
+#### Corroborating sources (3)
 
-- **ESET WeLiveSecurity** (threat_research_primary)
-  - Title: What is a data breach? Costs, causes and how to respond
-  - Published: 2026-12-29T10:08:44+00:00
-  - Link: https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/
-  - Summary: A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.
+- **StepSecurity** (software_supply_chain)
+  - Title: ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates
+  - Published: 2027-01-01T09:23:14+00:00
+  - Link: https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing
+  - Summary: ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
+  - Published: 2026-12-29T12:31:15+00:00
+  - Link: https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+  - Summary: Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external
+- **GBHackers** (cyber_news_breach_reporting)
+  - Title: Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets
+  - Published: 2027-01-01T20:15:36+00:00
+  - Link: https://gbhackers.com/projectdiscovery-nuclei-attack/
+  - Summary: A pull request from an hour-old GitHub account ran code in the CI of projectdiscovery/nuclei-templates on 1 January 2027 and leaked a personal access token. The token was then used across ProjectDiscovery repositories to push modified GitHub Actions and “attacker probe templates”. Those templates were signed and released automatically, so they carried valid signatures. ProjectDiscovery […] The post Hackers Compromise ProjectDiscovery Nuclei Templates to Deploy Signed Credential Stealer Targeting Cloud Secrets appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
 
 ### Cluster fd0ad145de — score 14
 
@@ -2300,43 +2169,48 @@ How to Detect a Vendor Breach Before Your Vendor Tells You Many organizations le
   - Link: https://www.recordedfuture.com/blog/vendor-data-breach
   - Summary: Discover how to spot a vendor data breach early, assess third-party risk signals, and reduce response time with threat intelligence.
 
-### Cluster a0f746c9d6 — score 14
+### Cluster 001ca341e9 — score 14
 
-- Title: Halo security advisory (AV26-1308) - Update 1
-- Source: Canadian Centre for Cyber Security (government_authoritative)
-- Published: 2026-12-31T18:08:10+00:00
-- Link: https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308
+- Title: What is a data breach? Costs, causes and how to respond
+- Source: ESET WeLiveSecurity (threat_research_primary)
+- Published: 2026-12-29T10:08:44+00:00
+- Link: https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/
 - Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
 
 #### Cluster taxonomy (union across members)
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-160777
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
+- threat_categories: data_breach, phishing_social_eng, ransomware_extortion
+- affected_industries: financial_services, government, healthcare, legal_professional
+- content_type: incident_report
+- confidence_tier: tier_1_primary_research
 
 #### Primary article taxonomy
-- threat_categories: active_exploitation
-- cve_ids: CVE-2026-160777
-- urgency_signals: actively_exploited
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_1_government
+- threat_categories: ransomware_extortion, phishing_social_eng, data_breach
+- affected_industries: healthcare, financial_services, government, legal_professional
+- content_type: incident_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.
+```
 
 #### Full body
 
 ```
-Halo security advisory (AV26-1308) - Update 1 Serial number: AV26-1308 Date: December 30, 2026 Updated: December 31, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. Update 1 On December 31, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-160777 to their Known Exploited Vulnerabilities (KEV) Catalog. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Halo Service Solutions Status Page CISA KEV: CVE-2026-160777 Date modified: 2026-12-31
+Key takeaways A data breach involves unauthorized parties accessing sensitive or private information. According to Verizon’s 2026 Data Breach Investigations Report (DBIR), vulnerability exploitation was the initial attack vector in 31% of data breaches , followed by phishing (16%) and credential abuse (13%). IBM’s Cost of a Data Breach Report 2026 puts the average cost of a data breach at $11.5 million in the US and $4.99 million globally. Often, what happens in the first 72 hours has a significant impact on the final cost of remediating the breach. Each US state, as well as the District of Columbia, Guam, Puerto Rico and the US Virgin Islands, has its own data breach notification laws that run alongside existing federal laws. Introduction In general, the term data breach refers to the unauthorized access to or exfiltration of sensitive information such as personally identifiable information (PII), proprietary research, or state secrets. Legally and technically, however, bodies like the European Data Protection Board (EDPB) define a breach more broadly as any incident causing the accidental or unlawful destruction, loss, alteration, or exposure of personal data. This highlights a key distinction: a data leak is an instance of unintended exposure (frequently caused by system misconfigurations), whereas a data breach encompasses security incidents affecting data confidentiality, integrity, or availability . The scale of the problem is considerable, with the Identity Theft Resource Center (ITRC) recording 3,322 U.S. data compromises in 2025 affecting nearly 279 million individuals . The number of data compromises reported by the ITRC grew by 79% between 2021 and 2025. Notably, the estimated 278.8 million victims represent total number of breach notices sent out, rather than unique individuals, as one person may receive notices for multiple compromised accounts. Regardless of this overlap, a data compromise is far more than an IT problem: theft or destruction of data can trigger severe financial losses, erosion of customer trust, and heightened legal and regulatory scrutiny. The threshold for reporting and notification can be more stringent, and there’s a big difference between a confirmed breach and a reasonable belief that a breach has taken place. These thresholds vary depending on where the data holder and their customers are; in Europe, disclosure and thresholds are covered by both GDPR and the 2009 E-Privacy Directive, but individual US States, for example, enforce their own state laws while various attempts to create and pass federal laws have struggled. Data breach vs. security incident vs. data leak Every breach stems from a security incident, but not every incident constitutes a breach. According to European data protection rules and guidance, including the GDPR and the EDPB Guidelines on Data Breach Notification , a breach occurs whenever a security failure results in the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to personal data. While unauthorized access compromises data confidentiality, an incident also qualifies as a data breach if the integrity or availability of data is compromised (such as when ransomware encrypts critical files or data is permanently destroyed), even if an unauthorized third party never views or exfiltrates the information. Event What it means Security incident “An occurrence that actually or imminently jeopardizes, without lawful authority, the integrity, confidentiality, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.” - source: National Institute of Standards and Technology (NIST) Data breach A security incident in which unauthorized parties or individuals access, modify, steal or publish sensitive information. This can include personal data including medical information, intellectual property, and fin
 ```
 
 #### Corroborating sources (1)
 
-- **Canadian Centre for Cyber Security** (government_authoritative)
-  - Title: Halo security advisory (AV26-1308) - Update 1
-  - Published: 2026-12-31T18:08:10+00:00
-  - Link: https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308
+- **ESET WeLiveSecurity** (threat_research_primary)
+  - Title: What is a data breach? Costs, causes and how to respond
+  - Published: 2026-12-29T10:08:44+00:00
+  - Link: https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/
+  - Summary: A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.
 
 ### Cluster 296e8687f5 — score 14
 
@@ -2925,6 +2799,44 @@ Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA
   - Link: https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
   - Summary: Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of
 
+### Cluster a0f746c9d6 — score 13
+
+- Title: Halo security advisory (AV26-1308) - Update 1
+- Source: Canadian Centre for Cyber Security (government_authoritative)
+- Published: 2026-12-31T18:08:10+00:00
+- Link: https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-160777
+- urgency_signals: actively_exploited
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Primary article taxonomy
+- threat_categories: active_exploitation
+- cve_ids: CVE-2026-160777
+- urgency_signals: actively_exploited
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_1_government
+
+#### Full body
+
+```
+Halo security advisory (AV26-1308) - Update 1 Serial number: AV26-1308 Date: December 30, 2026 Updated: December 31, 2026 As of December 28, 2026, Halo is affected by vulnerabilities in the following product: HaloPSA Prior to 2.250.115 Prior to 2.264.9 Halo indicates that CVE-2026-160777 is exploited in the wild. Update 1 On December 31, 2026, Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-160777 to their Known Exploited Vulnerabilities (KEV) Catalog. The Cyber Centre encourages users and administrators to review the provided web links and apply any necessary updates as they become available. Halo Service Solutions Status Page CISA KEV: CVE-2026-160777 Date modified: 2026-12-31
+```
+
+#### Corroborating sources (1)
+
+- **Canadian Centre for Cyber Security** (government_authoritative)
+  - Title: Halo security advisory (AV26-1308) - Update 1
+  - Published: 2026-12-31T18:08:10+00:00
+  - Link: https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308
+
 ### Cluster 9622b38e3a — score 13
 
 - Title: VMware security advisory (AV26-1279) – Update 1
@@ -3161,7 +3073,7 @@ December expanded ANY.RUN‘s threat detection coverage with 767 new Suricata ru
 #### Full body
 
 ```
-Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports Recent posts Your SOC Closed the Alert. Did It Close the Risk? 4142 0 Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU 4431 0 Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations 4587 0 Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports December expanded ANY.RUN ‘s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature . The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered during real-world malware analysis. ANY.RUN also published four new Threat Intelligence Reports examining a Windows backdoor, a phishing-as-a-service platform, a Java stealer, and a ClickFix campaign, offering actionable insights into their techniques and infrastructure. Let’s take a closer look at the latest detection updates and threat research published in December. New Behavioral Signatures In December, ANY.RUN introduced 47 new behavioral signatures covering malware families and RMM tools. These signatures help analysts recognize suspicious activity based on behavior observed during Interactive Sandbox analysis. The update includes two RMM tools and a broad range of malware families, expanding visibility into different types of malicious activity. RMM Detection Coverage The new signatures extend coverage to the following remote monitoring and management tools: RGSUPERVISION PCVISIT RG Supervision sample analyzed in ANY.RUN’s Sandbox RMM software can be used for legitimate remote administration, but it can also become part of malicious operations. Behavioral detection gives analysts additional context to distinguish expected administrative activity from suspicious use of these tools. Malware Family Detection Coverage The December update also introduces behavioral signatures for the following malware families: ATOM ATOMSTEALER BADNEWS BERSERK CLOADER COBA COBRA CORTIZOL DEADWAVE DIICOT ELEV EVOLUTIONRAT EZHELP FINALNIMAGENT FLYLEGIT FMVT GBR GLOBEIMPOSTER HAVOC KALINKACRYPT LATTICE LAWFULRAT LAZYWINSTEALER MDREL MOPS MOPSSTEALER NIGHTSTRIKE OLYMPIC PENUMBRA PROTOPTERUS RANDAPP REMUS REVSTEALER RUNELURE RUSTYSTEALER SERORAT SPARROWSHELL SYS010 ULTRAMOB VANTACORE VERMOSO WHIRLCOIL XISERAT YATTARAT ZELO ZEROCRYPT ZZSTEALER ATOM detected in ANY.RUN’s Sandbox These signatures expand behavioral detection coverage across a wide range of threats, giving analysts additional indicators to classify suspicious samples and investigate their activity. Learn from real-world cyber threats. Develop hands-on investigation skills with ANY.RUN. Start Investigating New YARA Rules December’s update also includes one new YARA signature , expanding file-level detection coverage: XMRIG YARA rules help identify files and artifacts matching specific patterns. Combined with behavioral and network-based detections, they provide another source of evidence when examining suspicious samples. New Suricata Rules ANY.RUN added 767 new Suricata rules in December, extending network-level detection coverage across phishing infrastructure , emerging attack tools, and command-and-control communications. Here are three notable additions: Delx landing page URL pattern (SID: 85009321) – Detects a specific snakecase-slug request pattern associated with a phishing kit’s landing pages. DomDiffer HTTP activity (SID: 81003715) – Tracks HTTP activity associated with the emerging AitM phishing kit. VShell/Snowlight WebSocket C2 activity (SID: 81003999) – Detects command-and-control communications from a Go-based backdoor encapsulated in the WebSocket protocol. A new phishing kit uncovered in ANY.RUN’s Interactive Sandbox These rules help analysts recognize suspicious network requ
+Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports Recent posts Your SOC Closed the Alert. Did It Close the Risk? 4524 0 Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU 4843 0 Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations 4970 0 Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports December expanded ANY.RUN ‘s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature . The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered during real-world malware analysis. ANY.RUN also published four new Threat Intelligence Reports examining a Windows backdoor, a phishing-as-a-service platform, a Java stealer, and a ClickFix campaign, offering actionable insights into their techniques and infrastructure. Let’s take a closer look at the latest detection updates and threat research published in December. New Behavioral Signatures In December, ANY.RUN introduced 47 new behavioral signatures covering malware families and RMM tools. These signatures help analysts recognize suspicious activity based on behavior observed during Interactive Sandbox analysis. The update includes two RMM tools and a broad range of malware families, expanding visibility into different types of malicious activity. RMM Detection Coverage The new signatures extend coverage to the following remote monitoring and management tools: RGSUPERVISION PCVISIT RG Supervision sample analyzed in ANY.RUN’s Sandbox RMM software can be used for legitimate remote administration, but it can also become part of malicious operations. Behavioral detection gives analysts additional context to distinguish expected administrative activity from suspicious use of these tools. Malware Family Detection Coverage The December update also introduces behavioral signatures for the following malware families: ATOM ATOMSTEALER BADNEWS BERSERK CLOADER COBA COBRA CORTIZOL DEADWAVE DIICOT ELEV EVOLUTIONRAT EZHELP FINALNIMAGENT FLYLEGIT FMVT GBR GLOBEIMPOSTER HAVOC KALINKACRYPT LATTICE LAWFULRAT LAZYWINSTEALER MDREL MOPS MOPSSTEALER NIGHTSTRIKE OLYMPIC PENUMBRA PROTOPTERUS RANDAPP REMUS REVSTEALER RUNELURE RUSTYSTEALER SERORAT SPARROWSHELL SYS010 ULTRAMOB VANTACORE VERMOSO WHIRLCOIL XISERAT YATTARAT ZELO ZEROCRYPT ZZSTEALER ATOM detected in ANY.RUN’s Sandbox These signatures expand behavioral detection coverage across a wide range of threats, giving analysts additional indicators to classify suspicious samples and investigate their activity. Learn from real-world cyber threats. Develop hands-on investigation skills with ANY.RUN. Start Investigating New YARA Rules December’s update also includes one new YARA signature , expanding file-level detection coverage: XMRIG YARA rules help identify files and artifacts matching specific patterns. Combined with behavioral and network-based detections, they provide another source of evidence when examining suspicious samples. New Suricata Rules ANY.RUN added 767 new Suricata rules in December, extending network-level detection coverage across phishing infrastructure , emerging attack tools, and command-and-control communications. Here are three notable additions: Delx landing page URL pattern (SID: 85009321) – Detects a specific snakecase-slug request pattern associated with a phishing kit’s landing pages. DomDiffer HTTP activity (SID: 81003715) – Tracks HTTP activity associated with the emerging AitM phishing kit. VShell/Snowlight WebSocket C2 activity (SID: 81003999) – Detects command-and-control communications from a Go-based backdoor encapsulated in the WebSocket protocol. A new phishing kit uncovered in ANY.RUN’s Interactive Sandbox These rules help analysts recognize suspicious network requ
 ```
 
 #### Corroborating sources (1)
@@ -3263,49 +3175,6 @@ Home Blog 90+ Data Breach Statistics: Trends, Common Causes, & How to Protect Yo
   - Published: 2026-12-28T17:00:00+00:00
   - Link: https://www.huntress.com/blog/data-breach-statistics
   - Summary: Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.
-
-### Cluster d3aa2f98c7 — score 11
-
-- Title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
-- Source: Microsoft Security Blog (threat_research_primary)
-- Published: 2026-12-31T20:00:00+00:00
-- Link: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
-- Fetch status: ok
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- affected_industries: financial_services
-- affected_products: Anthropic/Claude, OpenAI/ChatGPT
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- affected_industries: financial_services
-- affected_products: OpenAI/ChatGPT, Anthropic/Claude
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .
-```
-
-#### Full body
-
-```
-Share Link copied to clipboard! Content types News Research Topics AI and agents Threat trends AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate. Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. In controlled experiments, the highest-scoring open-weight attacker operated at a median inference cost of just $0.58 per run, while the highest-scoring defender, Claude Mythos 5.2, incurred a median inference cost of $13.05 per run, roughly 22 times higher in specific evaluations. Although these figures reflect different tasks and do not establish a universal attack-to-defense cost ratio, they illustrate the fundamental challenge: capable offensive AI can operate at very low marginal cost, while high-performing AI-powered defense may require substantially greater inference expenditure. Recent Microsoft Threat Intelligence research further illustrates this challenge, identifying a five-day campaign targeting 25 distinct hostnames belonging to financial institutions, with an estimated AI inference cost of approximately $30 over the entire campaign. Changing this equation requires advancing two frontiers of AI: what intelligence can accomplish and the cost of achieving those outcomes. As Microsoft CEO and Chairman Satya Nadella explores in The Two Frontiers of Intelligence , improving the economics of intelligence opens up new possibilities for what organizations can achieve. In cybersecurity, this means expanding advanced security testing across more applications, uncovering vulnerabilities earlier, and continuously strengthening defenses without a proportional increase in spending. Today, we are advancing both frontiers with MAI Cyber 2 Flash now available in MDASH in select regions, with availability in Microsoft Perception targeted for the first quarter of 2027 . In internal MDASH evaluations, MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate compared with 90.70% for GPT-6 Cyber, at approximately 11% of the model inference cost. To further lower the barrier to advanced vulnerability discovery, eligible MDASH customers accessing MAI Cyber 2 Flash through Microsoft Foundry can receive a 50% discount on applicable model inference charges through May 31, 2027. Learn more about the research and innovation behind MAI Cyber 2 Flash More security outcomes at a fraction of the cost At Microsoft Ignite 2026, we introduced MAI Cyber 2 Flash , a purpose-built cybersecurity model designed to deliver advanced security reasoning at a fraction of the model cost of general-purpose frontier models. By lowering the cost of individual security tasks, we can help defenders extend protection across more of their environment. We are translating these advances into tangible security outcomes across Microsoft Security, starting with two critical areas of proactive defense: vulnerability discovery with suggested fixes and pen testing. Uncover more vulnerabilities before attackers exploit them As AI accelerates attackers’ ability to discover and exploit vulnerabilities, organizations need to identify security weaknesses earlier and across a much broader attack surface. With MAI Cyber 2 Flash now in MDASH, Microsoft’s agentic vulnerability discovery capability, we are bringing advanced, cost-efficient security intelligence directly into the vulnerability discovery process. In our internal MDASH evaluation suite, which measures how effectively models discover known vulnerabilities across complex software projects, MAI Cyber 2 Flash achieves near-comparable performance to GPT-6 Cyber at a fraction of the model cost. The evaluation measures recall, the percentage of known vulnerabilities successfully identified, a
-```
-
-#### Corroborating sources (1)
-
-- **Microsoft Security Blog** (threat_research_primary)
-  - Title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
-  - Published: 2026-12-31T20:00:00+00:00
-  - Link: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
-  - Summary: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .
 
 ### Cluster f13418d427 — score 11
 
@@ -3690,6 +3559,49 @@ Threat Research Center Threat Research Malware Malware Abuse With RMMs: The Need
   - Link: https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
   - Summary: Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse. The post Abuse With RMMs: The Needle in a Haystack appeared first on Unit 42 .
 
+### Cluster d3aa2f98c7 — score 10
+
+- Title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
+- Source: Microsoft Security Blog (threat_research_primary)
+- Published: 2026-12-31T20:00:00+00:00
+- Link: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- affected_industries: financial_services
+- affected_products: Anthropic/Claude, OpenAI/ChatGPT
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- affected_industries: financial_services
+- affected_products: OpenAI/ChatGPT, Anthropic/Claude
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .
+```
+
+#### Full body
+
+```
+Share Link copied to clipboard! Content types News Research Topics AI and agents Threat trends AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate. Recent research from CyberWarBench highlights an emerging economic asymmetry in AI-powered cyber operations. In controlled experiments, the highest-scoring open-weight attacker operated at a median inference cost of just $0.58 per run, while the highest-scoring defender, Claude Mythos 5.2, incurred a median inference cost of $13.05 per run, roughly 22 times higher in specific evaluations. Although these figures reflect different tasks and do not establish a universal attack-to-defense cost ratio, they illustrate the fundamental challenge: capable offensive AI can operate at very low marginal cost, while high-performing AI-powered defense may require substantially greater inference expenditure. Recent Microsoft Threat Intelligence research further illustrates this challenge, identifying a five-day campaign targeting 25 distinct hostnames belonging to financial institutions, with an estimated AI inference cost of approximately $30 over the entire campaign. Changing this equation requires advancing two frontiers of AI: what intelligence can accomplish and the cost of achieving those outcomes. As Microsoft CEO and Chairman Satya Nadella explores in The Two Frontiers of Intelligence , improving the economics of intelligence opens up new possibilities for what organizations can achieve. In cybersecurity, this means expanding advanced security testing across more applications, uncovering vulnerabilities earlier, and continuously strengthening defenses without a proportional increase in spending. Today, we are advancing both frontiers with MAI Cyber 2 Flash now available in MDASH in select regions, with availability in Microsoft Perception targeted for the first quarter of 2027 . In internal MDASH evaluations, MAI Cyber 2 Flash achieved an 85.14% vulnerability discovery task success rate compared with 90.70% for GPT-6 Cyber, at approximately 11% of the model inference cost. To further lower the barrier to advanced vulnerability discovery, eligible MDASH customers accessing MAI Cyber 2 Flash through Microsoft Foundry can receive a 50% discount on applicable model inference charges through May 31, 2027. Learn more about the research and innovation behind MAI Cyber 2 Flash More security outcomes at a fraction of the cost At Microsoft Ignite 2026, we introduced MAI Cyber 2 Flash , a purpose-built cybersecurity model designed to deliver advanced security reasoning at a fraction of the model cost of general-purpose frontier models. By lowering the cost of individual security tasks, we can help defenders extend protection across more of their environment. We are translating these advances into tangible security outcomes across Microsoft Security, starting with two critical areas of proactive defense: vulnerability discovery with suggested fixes and pen testing. Uncover more vulnerabilities before attackers exploit them As AI accelerates attackers’ ability to discover and exploit vulnerabilities, organizations need to identify security weaknesses earlier and across a much broader attack surface. With MAI Cyber 2 Flash now in MDASH, Microsoft’s agentic vulnerability discovery capability, we are bringing advanced, cost-efficient security intelligence directly into the vulnerability discovery process. In our internal MDASH evaluation suite, which measures how effectively models discover known vulnerabilities across complex software projects, MAI Cyber 2 Flash achieves near-comparable performance to GPT-6 Cyber at a fraction of the model cost. The evaluation measures recall, the percentage of known vulnerabilities successfully identified, a
+```
+
+#### Corroborating sources (1)
+
+- **Microsoft Security Blog** (threat_research_primary)
+  - Title: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
+  - Published: 2026-12-31T20:00:00+00:00
+  - Link: https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
+  - Summary: AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .
+
 ### Cluster 4a1608ed63 — score 10
 
 - Title: Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks
@@ -3868,13 +3780,56 @@ Why Your Mitigated DDoS Attack Still Took You Down Real DDoS resilience keeps le
   - Link: https://www.netscout.com/blog/why-your-mitigated-ddos-attack-still-took-you-down
   - Summary: “Mitigated” doesn’t mean available. As direct-path DDoS attacks grow, enterprises should judge protection by whether legitimate users stay connected during an attack, not just whether the attack stopped.
 
+### Cluster 99f989ab53 — score 10
+
+- Title: LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In
+- Source: LevelBlue (threat_research_primary)
+- Published: 2026-12-29T15:00:01+00:00
+- Link: https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in
+- Fetch status: ok
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: mfa_bypass, phishing_social_eng
+- affected_industries: manufacturing_industrial
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Primary article taxonomy
+- threat_categories: phishing_social_eng, mfa_bypass
+- affected_industries: manufacturing_industrial
+- content_type: news_report
+- confidence_tier: tier_1_primary_research
+
+#### Summary
+
+```
+The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
+```
+
+#### Full body
+
+```
+Home LevelBlue Blog LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In December 29, 2026 5 Minute Read The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it. Over the year, our incident response teams and LevelBlue SpiderLabs tracked those changes through quarterly threat briefings , business email compromise (BEC) research , and a study of cyberwarfare . A few stand-out stats from 2026: 5x year-over-year increase in requests for emergency response from our teams 60% more incident response engagements in October 2026 than October 2025, earning it the nickname " Black October " By Q3 , 56% engagements began within 10 days of compromise (up from 49% in Q2 ) 79-100% of tracked BEC cases where MFA was deployed but bypassed by attackers 83% of attack cases involved data exfiltration by Q3 40% of monthly BEC samples tried to pull victims off corporate email and onto personal email, text, or chat apps Let's dig into the stories – and findings – behind the stats to prepare your team for what to keep an eye on in 2027. Attackers got faster and October proved it Intrusions that used to unfold over weeks now play out in days, and sometimes hours. The clock that matters shrank all year: by Q3, more than half of our engagements started within ten days of the initial compromise. Then came Black October . A surge of high-profile vulnerabilities, exploited at record speed, pushed our incident response engagements 60% higher than in October 2025, which was 35% above the normal monthly rate we had seen thus far in 2026. It fits a wider pattern: requests for emergency response from our team have increased fivefold year over year - a pattern we expect to continue. Our recommendation for 2027: Use quieter months to prepare for the next surge. Keep a current inventory of internet-facing systems, patch by what attackers can actually reach, and decide in advance who can revoke a session, isolate a host, or suspend an account. Anticipate threats and protect your business with LevelBlue. Explore Services Identity became the perimeter and trust became the way in Attackers stopped hacking systems and started logging into them. They used stolen credentials, hijacked OAuth tokens, exposed API keys, and machine identities nobody was watching. A valid login doesn't trip the alarms that malware does. Getting that login still starts with people. Social engineering was the #1 way in all year , and the playbook kept evolving: Teams impersonation, help desk scams, ClickFix campaigns that get victims to run the malicious command themselves, and vishing that talks users through an MFA bypass. MFA is now nearly universal, and it was bypassed in almost every BEC case where we saw it deployed . Deploying MFA isn't the finish line anymore. Deploying phishing-resistant MFA is. BEC data showed the same craft at scale. Six trends defined our 2026 BEC research , and we expect all six to stick around in 2027: Off the grid: victims get moved from work email to personal email, text, or chat apps, where security tools can't see. Tailored files: industry-specific attachments make the ask feel like routine business. Name in the subject line: impersonated executive names dodge filters that only inspect the "From" field. Pressure by repetition: follow-up emails manufacture urgency. Fake paper trails: invoice threads between "vendors" and "executives" make a fraudulent request look already approved. Bilingual bait: mixing English with an executive's native language adds believability and slips past detection. Our recommendation for 2027: Watch what happens after login, such as new device enrollments and unusual token use. Inventory OAuth grants, API keys, and service accounts, then shrink their permissions. Require callback veri
+```
+
+#### Corroborating sources (1)
+
+- **LevelBlue** (threat_research_primary)
+  - Title: LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In
+  - Published: 2026-12-29T15:00:01+00:00
+  - Link: https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in
+  - Summary: The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
+
 ### Cluster 9584f3c929 — score 10
 
 - Title: Secure Behavior Management: What to Measure Beyond Training Completions
 - Source: Cofense Blog (threat_research_primary)
 - Published: 2026-12-29T06:00:00+00:00
 - Link: https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions
-- Fetch status: not_attempted
+- Fetch status: ok
 - Member count: 1
 - Corroborating source count: 1
 - Strong signals: (none)
@@ -3895,6 +3850,12 @@ Why Your Mitigated DDoS Attack Still Took You Down Real DDoS resilience keeps le
 Secure Behavior Management (SBM) shifts the focus beyond training completions and simulated phishing click rates to measurable behavior change and security readiness. By connecting training performance with real-world phishing data, organizations can identify gaps in employee competency, guide targeted reinforcement, and measure program effectiveness. Cofense’s Secure Behavior Dashboard and Cofense Score help security leaders measure readiness, prioritize improvements, and track secure behaviors over time.
 ```
 
+#### Full body
+
+```
+Secure Behavior Management: What to Measure Beyond Training Completions December 29, 2026 Secure behavior management (SBM) shifts the focus from training activity to demonstrated security readiness and measurable behavior change. Training completion and simulated phishing click rates tell only part of the story. What matters is whether employees apply what they've learned when faced with actual threats. By measuring how employees respond to actual phishing attacks, security leaders can identify gaps between what employees know and how they behave. These insights help inform targeted training, reinforce secure behaviors and strengthen phishing defenses. Gartner® frames the opportunity in its December 2026 Market Overview: “The greatest and most neglected opportunity to reduce enterprise cybersecurity risk for any organization is human behavior” Gartner®, Market Overview for Secure Behavior Management Solutions , Richard Addiscott, Alex Michaels, William Candrick, and Elizabeth Davis, December 7, 2026, p. 1. Our Key Takeaways Training informed by real-world threat intelligence helps employees build competency against the threats they are likely to encounter. Real-world behavioral data provides insight into whether employees apply what they've learned when faced with actual threats. Connecting these insights helps organizations identify gaps in readiness, guide targeted reinforcement and measure improvement over time. What does secure behavior management measure? Secure behavior management focuses on building, assessing and improving the behaviors employees need to reduce cybersecurity risk. Gartner® cites “Modern SBM solutions instead measure the effect of interventions on real-world behaviors, including voluntary reporting of suspicious emails, reduced data and AI misuse, and adoption of desired security practices.” For a cybersecurity training program, this means looking beyond whether an employee clicks a simulated phish. Can they recognize suspicious activity, report it quickly and respond appropriately? More importantly, do those behaviors carry over into the real world? Understanding both demonstrated competency and actual behavior helps organizations evaluate program effectiveness and identify where employees need additional support. This shift from measuring human risk to building secure behaviors puts the emphasis on improving organizational readiness over time. W hy real-world threat data is important to secure behavior management Simulations provide valuable insight into what employees can demonstrate in a training environment. Real-world threat data adds another dimension by showing what happens when actual phishing threats reach their inboxes. As phishing tactics evolve, training must evolve with them. According to the 2026 Cofense Annual State of Email Security Report , 18% of malicious emails identified by Cofense in 2025 relied on conversational social engineering rather than links or attachments. This underscores the importance of building employee competency beyond traditional phishing indicators. Data captured by the security operations center (SOC) through Cofense Phishing Remediation reveals which threats reach employees, how employees respond, and which threats go unreported. These insights help security leaders understand whether training is translating into secure behaviors. Connecting these behavioral insights with training performance helps organizations make more informed decisions about what to teach, where to reinforce learning and how to improve secure behaviors over time. Three questions to ask at your next security program review 1. Are we preparing employees for the right threats? Evaluate whether your training program reflects the threats employees are likely to encounter. Review demonstrated competency across different phishing topics and tactics to identify strengths, weaknesses and gaps in training coverage. An organization may build a robust curriculum around credential phishing and not real
+```
+
 #### Corroborating sources (1)
 
 - **Cofense Blog** (threat_research_primary)
@@ -3902,41 +3863,6 @@ Secure Behavior Management (SBM) shifts the focus beyond training completions an
   - Published: 2026-12-29T06:00:00+00:00
   - Link: https://cofense.com/blog/secure-behavior-management-what-to-measure-beyond-training-completions
   - Summary: Secure Behavior Management (SBM) shifts the focus beyond training completions and simulated phishing click rates to measurable behavior change and security readiness. By connecting training performance with real-world phishing data, organizations can identify gaps in employee competency, guide targeted reinforcement, and measure program effectiveness. Cofense’s Secure Behavior Dashboard and Cofense Score help security leaders measure readiness, prioritize improvements, and track secure behaviors over time.
-
-### Cluster 99f989ab53 — score 10
-
-- Title: LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In
-- Source: LevelBlue (threat_research_primary)
-- Published: 2026-12-29T15:00:01+00:00
-- Link: https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Primary article taxonomy
-- threat_categories: phishing_social_eng
-- content_type: news_report
-- confidence_tier: tier_1_primary_research
-
-#### Summary
-
-```
-The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
-```
-
-#### Corroborating sources (1)
-
-- **LevelBlue** (threat_research_primary)
-  - Title: LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In
-  - Published: 2026-12-29T15:00:01+00:00
-  - Link: https://www.levelblue.com/blogs/levelblue-blog/levelblue-wrapped-2026-the-year-attackers-stopped-breaking-in-and-started-logging-in
-  - Summary: The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it.
 
 ### Cluster 27a269f369 — score 10
 
@@ -4177,107 +4103,6 @@ As businesses wrapped up 2026, cybercriminals were busy sending invoices, schedu
   - Link: https://any.run/cybersecurity-blog/major-cyber-attacks-december-2026/
   - Summary: As businesses wrapped up 2026, cybercriminals were busy sending invoices, scheduling job interviews, and inviting employees to Christmas dinner. Behind these everyday activities were attempts to steal corporate credentials, hijack business accounts, and gain remote access to company networks. In December, ANY.RUN researchers reported on seven major cyber attacks. Here’s how they unfolded and what […] The post Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU appeared first on ANY.RUN's Cybersecurity Blog .
 
-### Cluster c82193df89 — score 10
-
-- Title: Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials
-- Source: GBHackers (cyber_news_breach_reporting)
-- Published: 2027-01-01T10:13:17+00:00
-- Link: https://gbhackers.com/zapier-data-breach/
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- threat_categories: data_breach
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- threat_categories: data_breach
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from March 30 to July 27, […] The post Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
-```
-
-#### Corroborating sources (1)
-
-- **GBHackers** (cyber_news_breach_reporting)
-  - Title: Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials
-  - Published: 2027-01-01T10:13:17+00:00
-  - Link: https://gbhackers.com/zapier-data-breach/
-  - Summary: Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from March 30 to July 27, […] The post Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
-
-### Cluster d9e2a835f0 — score 10
-
-- Title: AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
-- Source: The Hacker News (cyber_news_breach_reporting)
-- Published: 2027-01-01T11:30:00+00:00
-- Link: https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- content_type: vulnerability_disclosure
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and
-```
-
-#### Corroborating sources (1)
-
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
-  - Published: 2027-01-01T11:30:00+00:00
-  - Link: https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
-  - Summary: Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and
-
-### Cluster c6abd179b6 — score 10
-
-- Title: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
-- Source: The Hacker News (cyber_news_breach_reporting)
-- Published: 2027-01-01T06:54:38+00:00
-- Link: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
-- Fetch status: not_attempted
-- Member count: 1
-- Corroborating source count: 1
-- Strong signals: (none)
-
-#### Cluster taxonomy (union across members)
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Primary article taxonomy
-- content_type: incident_report
-- confidence_tier: tier_4_news
-
-#### Summary
-
-```
-Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not
-```
-
-#### Corroborating sources (1)
-
-- **The Hacker News** (cyber_news_breach_reporting)
-  - Title: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
-  - Published: 2027-01-01T06:54:38+00:00
-  - Link: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
-  - Summary: Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not
-
 ### Cluster f9c69e29bb — score 10
 
 - Title: Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds
@@ -4498,6 +4323,107 @@ In this paper, CERT.PL and CIRCL describe how they built a structured collaborat
   - Link: https://cert.pl/en/posts/2026/12/working-on-cti-accross-borders/
   - Summary: In this paper, CERT.PL and CIRCL describe how they built a structured collaboration on cyber threat intelligence (CTI), from technical workshops and data exchange to joint analysis. It looks at what worked, what proved difficult, the role of open source tools and how other teams can get started.
 
+### Cluster c82193df89 — score 9
+
+- Title: Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials
+- Source: GBHackers (cyber_news_breach_reporting)
+- Published: 2027-01-01T10:13:17+00:00
+- Link: https://gbhackers.com/zapier-data-breach/
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- threat_categories: data_breach
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- threat_categories: data_breach
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from March 30 to July 27, […] The post Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
+```
+
+#### Corroborating sources (1)
+
+- **GBHackers** (cyber_news_breach_reporting)
+  - Title: Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials
+  - Published: 2027-01-01T10:13:17+00:00
+  - Link: https://gbhackers.com/zapier-data-breach/
+  - Summary: Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from March 30 to July 27, […] The post Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .
+
+### Cluster d9e2a835f0 — score 9
+
+- Title: AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2027-01-01T11:30:00+00:00
+- Link: https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- content_type: vulnerability_disclosure
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and
+```
+
+#### Corroborating sources (1)
+
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+  - Published: 2027-01-01T11:30:00+00:00
+  - Link: https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+  - Summary: Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and
+
+### Cluster c6abd179b6 — score 9
+
+- Title: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
+- Source: The Hacker News (cyber_news_breach_reporting)
+- Published: 2027-01-01T06:54:38+00:00
+- Link: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Primary article taxonomy
+- content_type: incident_report
+- confidence_tier: tier_4_news
+
+#### Summary
+
+```
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not
+```
+
+#### Corroborating sources (1)
+
+- **The Hacker News** (cyber_news_breach_reporting)
+  - Title: Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
+  - Published: 2027-01-01T06:54:38+00:00
+  - Link: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+  - Summary: Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not
+
 ### Cluster 9bba740ff5 — score 9
 
 - Title: ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
@@ -4565,3 +4491,71 @@ The U.S. airstrikes on Cuba this week have once again demonstrated the Trump adm
   - Published: 2026-12-29T08:19:24+00:00
   - Link: https://www.nknews.org/pro/us-attack-on-cuba-gives-kim-jong-un-another-reason-to-cling-to-his-nukes/
   - Summary: The U.S. airstrikes on Cuba this week have once again demonstrated the Trump administration’s willingness to use military force against adversaries, and could shape how North Korea approaches Washington in the years to come. For Pyongyang, the attack on Cuba’s alleged drone program carries particular significance given its decadeslong ideological ties with Havana and its […] The post US attack on Cuba gives Kim Jong Un another reason to cling to his nukes appeared first on NK PRO .
+
+### Cluster 5e79b2cc29 — score 9
+
+- Title: Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful
+- Source: Just Security (policy_strategy_geopolitics)
+- Published: 2026-12-29T12:21:47+00:00
+- Link: https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: (none)
+
+#### Cluster taxonomy (union across members)
+- content_type: incident_report
+- confidence_tier: tier_3_analysis
+
+#### Primary article taxonomy
+- content_type: incident_report
+- confidence_tier: tier_3_analysis
+
+#### Summary
+
+```
+Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful. The post Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful appeared first on Just Security .
+```
+
+#### Corroborating sources (1)
+
+- **Just Security** (policy_strategy_geopolitics)
+  - Title: Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful
+  - Published: 2026-12-29T12:21:47+00:00
+  - Link: https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba
+  - Summary: Over 100 US-based international law experts sign a letter calling U.S. attack on Cuba manifestly unlawful. The post Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful appeared first on Just Security .
+
+### Cluster fdee049aaa — score 9
+
+- Title: Dolibarr Google OAuth Callback Flaw Can Bypass Login
+- Source: Brandefense (vendor_research_secondary)
+- Published: 2027-01-01T15:01:36+00:00
+- Link: https://brandefense.io/security-news/dolibarr-google-oauth-bypass-cve-2026-162901/
+- Fetch status: not_attempted
+- Member count: 1
+- Corroborating source count: 1
+- Strong signals: CVE-2026-162901
+
+#### Cluster taxonomy (union across members)
+- cve_ids: CVE-2026-162901
+- content_type: news_report
+- confidence_tier: tier_5_chatter
+
+#### Primary article taxonomy
+- cve_ids: CVE-2026-162901
+- content_type: news_report
+- confidence_tier: tier_5_chatter
+
+#### Summary
+
+```
+CVE-2026-162901 can bypass Dolibarr Google OAuth login on a single-user installation. Review the prerequisites and verify release status before naming a fix.
+```
+
+#### Corroborating sources (1)
+
+- **Brandefense** (vendor_research_secondary)
+  - Title: Dolibarr Google OAuth Callback Flaw Can Bypass Login
+  - Published: 2027-01-01T15:01:36+00:00
+  - Link: https://brandefense.io/security-news/dolibarr-google-oauth-bypass-cve-2026-162901/
+  - Summary: CVE-2026-162901 can bypass Dolibarr Google OAuth login on a single-user installation. Review the prerequisites and verify release status before naming a fix.
