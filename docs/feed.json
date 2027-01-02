@@ -1,18 +1,9 @@
 {
-  "generated_at": "2027-01-02T06:35:01.142597+00:00",
+  "generated_at": "2027-01-02T14:37:20.568054+00:00",
   "lookback_hours": 168,
   "lookback_human": "7 days",
   "total_items": 4298,
   "feed_status": {
-    "Microsoft Security Blog": {
-      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 2,
-      "newest": "2026-12-31T20:00:00+00:00",
-      "undated": 0
-    },
     "Unit 42": {
       "url": "https://unit42.paloaltonetworks.com/feed/",
       "cohort": "threat_research_primary",
@@ -20,15 +11,6 @@
       "item_count": 15,
       "in_window_count": 3,
       "newest": "2026-12-31T15:00:31+00:00",
-      "undated": 0
-    },
-    "SentinelOne Labs": {
-      "url": "https://www.sentinelone.com/labs/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-12-16T14:00:00+00:00",
       "undated": 0
     },
     "CrowdStrike": {
@@ -40,13 +22,13 @@
       "newest": null,
       "undated": 10
     },
-    "Sekoia": {
-      "url": "https://blog.sekoia.io/feed/",
+    "Microsoft Security Blog": {
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
       "cohort": "threat_research_primary",
-      "status": "fetch_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 2,
+      "newest": "2026-12-31T20:00:00+00:00",
       "undated": 0
     },
     "Microsoft Threat Intelligence": {
@@ -56,6 +38,15 @@
       "item_count": 10,
       "in_window_count": 0,
       "newest": "2026-12-23T22:22:29+00:00",
+      "undated": 0
+    },
+    "SentinelOne Labs": {
+      "url": "https://www.sentinelone.com/labs/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-12-16T14:00:00+00:00",
       "undated": 0
     },
     "Trend Micro Research": {
@@ -76,76 +67,13 @@
       "newest": "2026-12-28T14:50:18+00:00",
       "undated": 0
     },
-    "Citizen Lab": {
-      "url": "https://citizenlab.ca/feed/",
+    "Sekoia": {
+      "url": "https://blog.sekoia.io/feed/",
       "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
+      "status": "fetch_error",
+      "item_count": 0,
       "in_window_count": 0,
-      "newest": "2026-12-22T19:47:48+00:00",
-      "undated": 0
-    },
-    "Kaspersky Securelist": {
-      "url": "https://securelist.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 1,
-      "newest": "2026-12-28T11:00:16+00:00",
-      "undated": 0
-    },
-    "ClearSky CyberSecurity": {
-      "url": "https://www.clearskysec.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 9,
-      "in_window_count": 1,
-      "newest": "2027-01-01T14:00:59+00:00",
-      "undated": 0
-    },
-    "Volexity": {
-      "url": "https://www.volexity.com/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-12-10T17:49:55+00:00",
-      "undated": 0
-    },
-    "Cisco Talos": {
-      "url": "https://feeds.feedburner.com/feedburner/Talos",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 0,
-      "newest": "2026-12-17T19:00:00+00:00",
-      "undated": 0
-    },
-    "Forcepoint X-Labs": {
-      "url": "http://feeds.feedburner.com/forcepoint/YTuM",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2024-08-20T12:58:46+00:00",
-      "undated": 0
-    },
-    "Nettitude Labs": {
-      "url": "http://feeds.feedburner.com/NettitudeLabs",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2024-09-18T13:29:21+00:00",
-      "undated": 0
-    },
-    "ESET WeLiveSecurity": {
-      "url": "https://www.welivesecurity.com/en/rss/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 2,
-      "newest": "2026-12-29T10:08:44+00:00",
+      "newest": null,
       "undated": 0
     },
     "Recorded Future": {
@@ -157,13 +85,67 @@
       "newest": "2026-12-29T00:00:00+00:00",
       "undated": 0
     },
-    "Intezer": {
-      "url": "https://www.intezer.com/feed/",
+    "Citizen Lab": {
+      "url": "https://citizenlab.ca/feed/",
       "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
+      "status": "ok",
+      "item_count": 10,
       "in_window_count": 0,
-      "newest": null,
+      "newest": "2026-12-22T19:47:48+00:00",
+      "undated": 0
+    },
+    "Forcepoint X-Labs": {
+      "url": "http://feeds.feedburner.com/forcepoint/YTuM",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2024-08-20T12:58:46+00:00",
+      "undated": 0
+    },
+    "Kaspersky Securelist": {
+      "url": "https://securelist.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 1,
+      "newest": "2026-12-28T11:00:16+00:00",
+      "undated": 0
+    },
+    "Cisco Talos": {
+      "url": "https://feeds.feedburner.com/feedburner/Talos",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 0,
+      "newest": "2026-12-17T19:00:00+00:00",
+      "undated": 0
+    },
+    "Volexity": {
+      "url": "https://www.volexity.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-12-10T17:49:55+00:00",
+      "undated": 0
+    },
+    "ClearSky CyberSecurity": {
+      "url": "https://www.clearskysec.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 9,
+      "in_window_count": 1,
+      "newest": "2027-01-01T14:00:59+00:00",
+      "undated": 0
+    },
+    "Nettitude Labs": {
+      "url": "http://feeds.feedburner.com/NettitudeLabs",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2024-09-18T13:29:21+00:00",
       "undated": 0
     },
     "NETSCOUT ASERT": {
@@ -175,8 +157,35 @@
       "newest": "2026-12-30T14:00:00+00:00",
       "undated": 0
     },
-    "Cybereason Blog": {
-      "url": "https://www.cybereason.com/blog/rss.xml",
+    "ESET WeLiveSecurity": {
+      "url": "https://www.welivesecurity.com/en/rss/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 2,
+      "newest": "2026-12-29T10:08:44+00:00",
+      "undated": 0
+    },
+    "Malwarebytes Blog": {
+      "url": "https://blog.malwarebytes.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 6,
+      "newest": "2027-01-01T12:10:00+00:00",
+      "undated": 0
+    },
+    "Gen Digital": {
+      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-12-23T15:36:01+00:00",
+      "undated": 0
+    },
+    "Intezer": {
+      "url": "https://www.intezer.com/feed/",
       "cohort": "threat_research_primary",
       "status": "parse_error",
       "item_count": 0,
@@ -184,8 +193,8 @@
       "newest": null,
       "undated": 0
     },
-    "F5 Labs Threats": {
-      "url": "https://www.f5.com/labs/rss-feeds/threats.xml",
+    "Cybereason Blog": {
+      "url": "https://www.cybereason.com/blog/rss.xml",
       "cohort": "threat_research_primary",
       "status": "parse_error",
       "item_count": 0,
@@ -211,15 +220,6 @@
       "newest": "2026-12-29T06:00:00+00:00",
       "undated": 0
     },
-    "Gen Digital": {
-      "url": "https://www.gendigital.com/blog/rss/v1/blogs/rss.xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-12-23T15:36:01+00:00",
-      "undated": 0
-    },
     "LevelBlue": {
       "url": "https://www.levelblue.com/blogs/levelblue-blog/rss.xml",
       "cohort": "threat_research_primary",
@@ -229,13 +229,13 @@
       "newest": "2026-12-29T15:00:01+00:00",
       "undated": 0
     },
-    "Malwarebytes Blog": {
-      "url": "https://blog.malwarebytes.com/feed/",
+    "F5 Labs Threats": {
+      "url": "https://www.f5.com/labs/rss-feeds/threats.xml",
       "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 6,
-      "newest": "2027-01-01T12:10:00+00:00",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Lab52": {
@@ -274,14 +274,14 @@
       "newest": "2025-04-01T12:00:00+00:00",
       "undated": 0
     },
-    "Infoblox": {
-      "url": "https://blogs.infoblox.com/feed/",
+    "Objective-See": {
+      "url": "https://objective-see.com/rss.xml",
       "cohort": "threat_research_primary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 1,
+      "newest": "2026-12-28T00:00:00+00:00",
+      "undated": 43
     },
     "EclecticIQ": {
       "url": "https://blog.eclecticiq.com/rss.xml",
@@ -292,15 +292,6 @@
       "newest": "2026-09-28T08:05:15+00:00",
       "undated": 0
     },
-    "Objective-See": {
-      "url": "https://objective-see.com/rss.xml",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 1,
-      "newest": "2026-12-28T00:00:00+00:00",
-      "undated": 43
-    },
     "Bitdefender Labs": {
       "url": "https://www.bitdefender.com/nuxt/api/en-us/rss/labs/",
       "cohort": "threat_research_primary",
@@ -310,6 +301,15 @@
       "newest": "2026-11-26T08:55:20+00:00",
       "undated": 0
     },
+    "Infoblox": {
+      "url": "https://blogs.infoblox.com/feed/",
+      "cohort": "threat_research_primary",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
     "NCSC UK": {
       "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
       "cohort": "government_authoritative",
@@ -317,15 +317,6 @@
       "item_count": 20,
       "in_window_count": 1,
       "newest": "2026-12-30T12:00:00+00:00",
-      "undated": 0
-    },
-    "ASEC Blog - AhnLab": {
-      "url": "https://asec.ahnlab.com/en/feed/",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 3,
-      "newest": "2026-12-29T15:00:00+00:00",
       "undated": 0
     },
     "Silent Push": {
@@ -346,6 +337,15 @@
       "newest": "2027-01-01T13:20:57+00:00",
       "undated": 0
     },
+    "BAE Systems Threat Research": {
+      "url": "http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 0,
+      "newest": "2017-10-16T21:32:00+00:00",
+      "undated": 0
+    },
     "Okta - Threat Intelligence": {
       "url": "https://www.okta.com/blog/threat-intelligence.rss",
       "cohort": "threat_research_primary",
@@ -355,13 +355,13 @@
       "newest": "2026-12-17T05:00:00+00:00",
       "undated": 0
     },
-    "ANY.RUN": {
-      "url": "https://any.run/cybersecurity-blog/feed/",
+    "ASEC Blog - AhnLab": {
+      "url": "https://asec.ahnlab.com/en/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 4,
-      "newest": "2026-12-30T14:09:52+00:00",
+      "item_count": 30,
+      "in_window_count": 3,
+      "newest": "2026-12-29T15:00:00+00:00",
       "undated": 0
     },
     "Canadian Centre for Cyber Security": {
@@ -373,24 +373,6 @@
       "newest": "2026-12-31T18:08:10+00:00",
       "undated": 0
     },
-    "McAfee Securing Tomorrow": {
-      "url": "https://www.mcafee.com/blogs/feed",
-      "cohort": "threat_research_primary",
-      "status": "fetch_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "CERT-UA": {
-      "url": "https://cert.gov.ua/api/articles/rss",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 9,
-      "in_window_count": 0,
-      "newest": "2026-09-30T06:41:30+00:00",
-      "undated": 0
-    },
     "FBI IC3 Industry Alerts": {
       "url": "https://www.ic3.gov/rssIndustry.xml",
       "cohort": "government_authoritative",
@@ -400,49 +382,13 @@
       "newest": "2026-12-15T21:00:00+00:00",
       "undated": 0
     },
-    "BAE Systems Threat Research": {
-      "url": "http://baesystemsai.blogspot.com/feeds/posts/default?alt=rss",
+    "ANY.RUN": {
+      "url": "https://any.run/cybersecurity-blog/feed/",
       "cohort": "threat_research_primary",
       "status": "ok",
-      "item_count": 15,
-      "in_window_count": 0,
-      "newest": "2017-10-16T21:32:00+00:00",
-      "undated": 0
-    },
-    "Palo Alto Networks Security Advisories": {
-      "url": "https://security.paloaltonetworks.com/rss.xml",
-      "cohort": "vendor_security_advisories",
-      "status": "ok",
-      "item_count": 25,
-      "in_window_count": 0,
-      "newest": "2026-12-24T10:14:00+00:00",
-      "undated": 0
-    },
-    "JPCERT/CC Blog": {
-      "url": "https://blogs.jpcert.or.jp/en/atom.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 15,
-      "in_window_count": 0,
-      "newest": "2026-12-22T06:57:00+00:00",
-      "undated": 0
-    },
-    "Rockwell Security Advisories": {
-      "url": "https://www.rockwellautomation.com/bin/rss/security-advisories.xml",
-      "cohort": "vendor_security_advisories",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Dr.Web": {
-      "url": "https://news.drweb.com/rss/get/?c=23",
-      "cohort": "threat_research_primary",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 0,
-      "newest": "2026-11-05T05:00:00+00:00",
+      "item_count": 10,
+      "in_window_count": 4,
+      "newest": "2026-12-30T14:09:52+00:00",
       "undated": 0
     },
     "Group-IB Blog": {
@@ -454,13 +400,49 @@
       "newest": null,
       "undated": 100
     },
-    "CERT Poland": {
-      "url": "https://www.cert.pl/en/feed/",
+    "CERT-UA": {
+      "url": "https://cert.gov.ua/api/articles/rss",
       "cohort": "government_authoritative",
       "status": "ok",
-      "item_count": 100,
-      "in_window_count": 7,
-      "newest": "2026-12-31T14:00:00+00:00",
+      "item_count": 9,
+      "in_window_count": 0,
+      "newest": "2026-09-30T06:41:30+00:00",
+      "undated": 0
+    },
+    "Dr.Web": {
+      "url": "https://news.drweb.com/rss/get/?c=23",
+      "cohort": "threat_research_primary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-11-05T05:00:00+00:00",
+      "undated": 0
+    },
+    "JPCERT/CC Blog": {
+      "url": "https://blogs.jpcert.or.jp/en/atom.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 15,
+      "in_window_count": 0,
+      "newest": "2026-12-22T06:57:00+00:00",
+      "undated": 0
+    },
+    "Palo Alto Networks Security Advisories": {
+      "url": "https://security.paloaltonetworks.com/rss.xml",
+      "cohort": "vendor_security_advisories",
+      "status": "ok",
+      "item_count": 25,
+      "in_window_count": 0,
+      "newest": "2026-12-24T10:14:00+00:00",
+      "undated": 0
+    },
+    "Rockwell Security Advisories": {
+      "url": "https://www.rockwellautomation.com/bin/rss/security-advisories.xml",
+      "cohort": "vendor_security_advisories",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "AWS Security Bulletins": {
@@ -472,6 +454,15 @@
       "newest": "2026-12-30T20:57:17+00:00",
       "undated": 0
     },
+    "CERT Poland": {
+      "url": "https://www.cert.pl/en/feed/",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 7,
+      "newest": "2026-12-31T14:00:00+00:00",
+      "undated": 0
+    },
     "PortSwigger Research": {
       "url": "https://portswigger.net/research/rss",
       "cohort": "offensive_vulnerability_research",
@@ -481,13 +472,13 @@
       "newest": "2026-12-22T13:55:03+00:00",
       "undated": 0
     },
-    "GitHub Security Lab": {
-      "url": "https://github.blog/category/security/feed/",
-      "cohort": "offensive_vulnerability_research",
+    "Fortinet PSIRT": {
+      "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+      "cohort": "vendor_security_advisories",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-30T16:00:00+00:00",
+      "item_count": 50,
+      "in_window_count": 0,
+      "newest": "2026-12-14T07:00:00+00:00",
       "undated": 0
     },
     "Horizon3 Attack Research": {
@@ -499,13 +490,13 @@
       "newest": null,
       "undated": 0
     },
-    "Fortinet PSIRT": {
-      "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
-      "cohort": "vendor_security_advisories",
-      "status": "ok",
-      "item_count": 50,
+    "McAfee Securing Tomorrow": {
+      "url": "https://www.mcafee.com/blogs/feed",
+      "cohort": "threat_research_primary",
+      "status": "fetch_error",
+      "item_count": 0,
       "in_window_count": 0,
-      "newest": "2026-12-14T07:00:00+00:00",
+      "newest": null,
       "undated": 0
     },
     "Google Project Zero": {
@@ -526,13 +517,22 @@
       "newest": "2025-03-24T08:22:08+00:00",
       "undated": 0
     },
-    "Exploit-DB": {
-      "url": "https://www.exploit-db.com/rss.xml",
+    "GitHub Security Lab": {
+      "url": "https://github.blog/category/security/feed/",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 50,
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-30T16:00:00+00:00",
+      "undated": 0
+    },
+    "watchTowr Labs": {
+      "url": "https://labs.watchtowr.com/rss/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 15,
       "in_window_count": 0,
-      "newest": "2026-11-11T00:00:00+00:00",
+      "newest": "2026-11-05T21:19:58+00:00",
       "undated": 0
     },
     "Red Canary": {
@@ -544,13 +544,13 @@
       "newest": "2026-08-20T20:09:55+00:00",
       "undated": 0
     },
-    "watchTowr Labs": {
-      "url": "https://labs.watchtowr.com/rss/",
+    "Exploit-DB": {
+      "url": "https://www.exploit-db.com/rss.xml",
       "cohort": "offensive_vulnerability_research",
       "status": "ok",
-      "item_count": 15,
+      "item_count": 50,
       "in_window_count": 0,
-      "newest": "2026-11-05T21:19:58+00:00",
+      "newest": "2026-11-11T00:00:00+00:00",
       "undated": 0
     },
     "Google Cloud Threat Intelligence": {
@@ -571,6 +571,15 @@
       "newest": "2026-12-14T14:44:06+00:00",
       "undated": 0
     },
+    "Cisco PSIRT": {
+      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+      "cohort": "vendor_security_advisories",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 0,
+      "newest": "2026-12-21T21:31:42+00:00",
+      "undated": 0
+    },
     "Calif Blog": {
       "url": "https://blog.calif.io/feed",
       "cohort": "offensive_vulnerability_research",
@@ -578,6 +587,15 @@
       "item_count": 20,
       "in_window_count": 0,
       "newest": "2026-10-16T13:48:15+00:00",
+      "undated": 0
+    },
+    "Trail of Bits": {
+      "url": "https://blog.trailofbits.com/feed/",
+      "cohort": "offensive_vulnerability_research",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": "2026-12-23T12:00:00+00:00",
       "undated": 0
     },
     "Black Hills Information Security": {
@@ -598,15 +616,6 @@
       "newest": "2026-12-22T05:00:00+00:00",
       "undated": 0
     },
-    "Active Countermeasures": {
-      "url": "https://www.activecountermeasures.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-02-05T17:25:59+00:00",
-      "undated": 0
-    },
     "Proofpoint Threat Insight": {
       "url": "https://www.proofpoint.com/us/rss.xml",
       "cohort": "detection_response_operations",
@@ -616,22 +625,13 @@
       "newest": "2026-12-28T06:00:00+00:00",
       "undated": 0
     },
-    "Cisco PSIRT": {
-      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
-      "cohort": "vendor_security_advisories",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 0,
-      "newest": "2026-12-21T21:31:42+00:00",
-      "undated": 0
-    },
-    "SpecterOps": {
-      "url": "https://medium.com/feed/specter-ops-posts",
+    "Active Countermeasures": {
+      "url": "https://www.activecountermeasures.com/feed/",
       "cohort": "detection_response_operations",
       "status": "ok",
       "item_count": 10,
       "in_window_count": 0,
-      "newest": "2025-06-09T17:02:18+00:00",
+      "newest": "2026-02-05T17:25:59+00:00",
       "undated": 0
     },
     "Rapid7": {
@@ -643,6 +643,24 @@
       "newest": "2026-12-22T17:17:56+00:00",
       "undated": 0
     },
+    "SpecterOps": {
+      "url": "https://medium.com/feed/specter-ops-posts",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2025-06-09T17:02:18+00:00",
+      "undated": 0
+    },
+    "CISA Advisories": {
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "cohort": "government_authoritative",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 4,
+      "newest": "2026-12-31T12:00:00+00:00",
+      "undated": 0
+    },
     "Sophos X-Ops": {
       "url": "https://news.sophos.com/en-us/category/threat-research/feed/",
       "cohort": "detection_response_operations",
@@ -652,13 +670,22 @@
       "newest": "2026-12-22T00:00:00+00:00",
       "undated": 0
     },
-    "Trail of Bits": {
-      "url": "https://blog.trailofbits.com/feed/",
-      "cohort": "offensive_vulnerability_research",
+    "German BfV (Verfassungsschutz)": {
+      "url": "https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml",
+      "cohort": "government_authoritative",
       "status": "ok",
-      "item_count": 20,
+      "item_count": 100,
       "in_window_count": 0,
-      "newest": "2026-12-23T12:00:00+00:00",
+      "newest": "2026-12-21T09:00:00+00:00",
+      "undated": 0
+    },
+    "Sucuri Blog": {
+      "url": "https://blog.sucuri.net/feed",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 11,
+      "in_window_count": 0,
+      "newest": "2026-12-22T20:55:09+00:00",
       "undated": 0
     },
     "Expel": {
@@ -679,24 +706,6 @@
       "newest": "2026-12-30T18:54:15+00:00",
       "undated": 0
     },
-    "Sysdig": {
-      "url": "https://sysdig.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-12-21T00:00:00+00:00",
-      "undated": 0
-    },
-    "Sucuri Blog": {
-      "url": "https://blog.sucuri.net/feed",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 11,
-      "in_window_count": 0,
-      "newest": "2026-12-22T20:55:09+00:00",
-      "undated": 0
-    },
     "Security Risk Advisors": {
       "url": "https://sra.io/feed/",
       "cohort": "detection_response_operations",
@@ -704,6 +713,15 @@
       "item_count": 10,
       "in_window_count": 3,
       "newest": "2026-12-29T02:09:36+00:00",
+      "undated": 0
+    },
+    "Sysdig": {
+      "url": "https://sysdig.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": "2026-12-21T00:00:00+00:00",
       "undated": 0
     },
     "Huntress": {
@@ -715,24 +733,6 @@
       "newest": "2026-12-30T13:00:00+00:00",
       "undated": 0
     },
-    "Datadog Security Labs": {
-      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 0,
-      "newest": "2026-12-18T00:00:00+00:00",
-      "undated": 0
-    },
-    "JUMPSEC": {
-      "url": "https://www.jumpsec.com/feed/",
-      "cohort": "detection_response_operations",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-11-03T09:38:41+00:00",
-      "undated": 0
-    },
     "Orca Security Research": {
       "url": "https://orca.security/resources/blog/feed/",
       "cohort": "cloud_identity_infrastructure",
@@ -742,6 +742,24 @@
       "newest": "2026-12-29T22:35:45+00:00",
       "undated": 0
     },
+    "Datadog Security Labs": {
+      "url": "https://securitylabs.datadoghq.com/rss/feed.xml",
+      "cohort": "cloud_identity_infrastructure",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 0,
+      "newest": "2026-12-18T00:00:00+00:00",
+      "undated": 0
+    },
+    "Microsoft Security Update Guide": {
+      "url": "https://api.msrc.microsoft.com/update-guide/rss",
+      "cohort": "vendor_security_advisories",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 91,
+      "newest": "2026-12-30T16:00:00+00:00",
+      "undated": 0
+    },
     "Pulsedive": {
       "url": "https://blog.pulsedive.com/rss/",
       "cohort": "detection_response_operations",
@@ -749,6 +767,15 @@
       "item_count": 15,
       "in_window_count": 0,
       "newest": "2026-12-11T18:38:53+00:00",
+      "undated": 0
+    },
+    "JUMPSEC": {
+      "url": "https://www.jumpsec.com/feed/",
+      "cohort": "detection_response_operations",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-11-03T09:38:41+00:00",
       "undated": 0
     },
     "Permiso Security": {
@@ -769,15 +796,6 @@
       "newest": "2026-12-22T21:01:44+00:00",
       "undated": 0
     },
-    "CISA Advisories": {
-      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "cohort": "government_authoritative",
-      "status": "ok",
-      "item_count": 30,
-      "in_window_count": 4,
-      "newest": "2026-12-31T12:00:00+00:00",
-      "undated": 0
-    },
     "Vectra": {
       "url": "https://www.vectra.ai/blog/rss.xml",
       "cohort": "detection_response_operations",
@@ -796,13 +814,13 @@
       "newest": null,
       "undated": 0
     },
-    "Microsoft Security Update Guide": {
-      "url": "https://api.msrc.microsoft.com/update-guide/rss",
-      "cohort": "vendor_security_advisories",
+    "Google DeepMind Blog": {
+      "url": "https://deepmind.google/blog/rss.xml",
+      "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 100,
-      "in_window_count": 91,
-      "newest": "2026-12-30T16:00:00+00:00",
+      "in_window_count": 1,
+      "newest": "2026-12-27T14:50:31+00:00",
       "undated": 0
     },
     "Cloudflare Security": {
@@ -823,33 +841,6 @@
       "newest": "2026-12-16T14:01:07+00:00",
       "undated": 0
     },
-    "Wiz Research": {
-      "url": "https://www.wiz.io/feed/rss.xml",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-12-23T16:46:14+00:00",
-      "undated": 0
-    },
-    "Google DeepMind Blog": {
-      "url": "https://deepmind.google/blog/rss.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 1,
-      "newest": "2026-12-27T14:50:31+00:00",
-      "undated": 0
-    },
-    "Coveware": {
-      "url": "https://www.coveware.com/blog?format=rss",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
     "OpenSSF Blog": {
       "url": "https://openssf.org/feed/",
       "cohort": "ai_security_agentic_risk",
@@ -859,13 +850,13 @@
       "newest": "2026-12-29T23:31:44+00:00",
       "undated": 0
     },
-    "German BfV (Verfassungsschutz)": {
-      "url": "https://www.verfassungsschutz.de/SiteGlobals/Functions/RSSNewsFeed/AlleMeldungen.xml",
-      "cohort": "government_authoritative",
+    "Wiz Research": {
+      "url": "https://www.wiz.io/feed/rss.xml",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
       "item_count": 100,
       "in_window_count": 0,
-      "newest": "2026-12-21T09:00:00+00:00",
+      "newest": "2026-12-23T16:46:14+00:00",
       "undated": 0
     },
     "Chainalysis": {
@@ -877,13 +868,13 @@
       "newest": "2026-12-21T14:00:51+00:00",
       "undated": 0
     },
-    "Interconnects": {
-      "url": "https://www.interconnects.ai/feed",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-29T21:40:05+00:00",
+    "Coveware": {
+      "url": "https://www.coveware.com/blog?format=rss",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "GreyNoise": {
@@ -895,14 +886,32 @@
       "newest": "2026-12-21T00:00:00+00:00",
       "undated": 0
     },
-    "BankInfoSecurity": {
-      "url": "https://www.bankinfosecurity.com/rss-feeds",
-      "cohort": "ransomware_ecrime_financial_crime",
+    "Simon Willison": {
+      "url": "https://simonwillison.net/atom/everything/",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 30,
+      "in_window_count": 12,
+      "newest": "2027-01-02T09:01:52+00:00",
+      "undated": 0
+    },
+    "Interconnects": {
+      "url": "https://www.interconnects.ai/feed",
+      "cohort": "ai_security_agentic_risk",
       "status": "ok",
       "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-29T21:40:05+00:00",
+      "undated": 0
+    },
+    "Intel 471": {
+      "url": "https://intel471.com/blog/feed",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 50,
       "in_window_count": 0,
-      "newest": null,
-      "undated": 20
+      "newest": "2026-12-23T17:15:42+00:00",
+      "undated": 0
     },
     "BleepingComputer": {
       "url": "https://www.bleepingcomputer.com/feed/",
@@ -913,31 +922,13 @@
       "newest": "2027-01-01T13:31:39+00:00",
       "undated": 0
     },
-    "Simon Willison": {
-      "url": "https://simonwillison.net/atom/everything/",
-      "cohort": "ai_security_agentic_risk",
+    "The Record": {
+      "url": "https://therecord.media/feed",
+      "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 30,
-      "in_window_count": 11,
-      "newest": "2027-01-01T23:58:18+00:00",
-      "undated": 0
-    },
-    "Google Cloud Security": {
-      "url": "https://cloudblog.withgoogle.com/rss/",
-      "cohort": "cloud_identity_infrastructure",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-28T08:00:00+00:00",
-      "undated": 2
-    },
-    "Intel 471": {
-      "url": "https://intel471.com/blog/feed",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 0,
-      "newest": "2026-12-23T17:15:42+00:00",
+      "item_count": 5,
+      "in_window_count": 5,
+      "newest": "2026-12-31T14:37:00+00:00",
       "undated": 0
     },
     "AI Snake Oil": {
@@ -949,14 +940,14 @@
       "newest": "2026-11-23T20:12:32+00:00",
       "undated": 0
     },
-    "The Record": {
-      "url": "https://therecord.media/feed",
-      "cohort": "cyber_news_breach_reporting",
+    "BankInfoSecurity": {
+      "url": "https://www.bankinfosecurity.com/rss-feeds",
+      "cohort": "ransomware_ecrime_financial_crime",
       "status": "ok",
-      "item_count": 5,
-      "in_window_count": 5,
-      "newest": "2026-12-31T14:37:00+00:00",
-      "undated": 0
+      "item_count": 20,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 20
     },
     "SecurityWeek": {
       "url": "https://www.securityweek.com/feed/",
@@ -974,6 +965,15 @@
       "item_count": 10,
       "in_window_count": 10,
       "newest": "2026-12-31T18:34:16+00:00",
+      "undated": 0
+    },
+    "Team Cymru": {
+      "url": "https://www.team-cymru.com/post/rss.xml",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": "2026-12-16T16:26:39+00:00",
       "undated": 0
     },
     "Cyble": {
@@ -994,51 +994,6 @@
       "newest": "2026-12-31T06:00:49+00:00",
       "undated": 0
     },
-    "Team Cymru": {
-      "url": "https://www.team-cymru.com/post/rss.xml",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-12-16T16:26:39+00:00",
-      "undated": 0
-    },
-    "Ars Technica - Security": {
-      "url": "https://arstechnica.com/tag/security/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 2,
-      "newest": "2026-12-28T15:13:05+00:00",
-      "undated": 0
-    },
-    "Cyber Security News": {
-      "url": "https://cybersecuritynews.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "GBHackers": {
-      "url": "https://gbhackers.com/feed/",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 10,
-      "newest": "2027-01-02T06:21:06+00:00",
-      "undated": 0
-    },
-    "Flashpoint": {
-      "url": "https://flashpoint.io/blog/feed/",
-      "cohort": "ransomware_ecrime_financial_crime",
-      "status": "ok",
-      "item_count": 29,
-      "in_window_count": 2,
-      "newest": "2026-12-30T15:03:21+00:00",
-      "undated": 0
-    },
     "Dark Reading": {
       "url": "https://www.darkreading.com/rss.xml",
       "cohort": "cyber_news_breach_reporting",
@@ -1048,28 +1003,10 @@
       "newest": "2027-02-09T16:00:00+00:00",
       "undated": 0
     },
-    "RealClearWorld": {
-      "url": "https://www.realclearworld.com/index.xml",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "WIRED - Security": {
-      "url": "https://www.wired.com/feed/category/security/latest/rss",
+    "Cyber Security News": {
+      "url": "https://cybersecuritynews.com/feed/",
       "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 7,
-      "newest": "2026-12-31T10:00:00+00:00",
-      "undated": 0
-    },
-    "Crisis Group": {
-      "url": "https://www.crisisgroup.org/rss",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
+      "status": "parse_error",
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
@@ -1084,18 +1021,54 @@
       "newest": "2026-12-28T00:00:00+00:00",
       "undated": 0
     },
-    "Foreign Affairs - Geopolitics": {
-      "url": "https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml",
-      "cohort": "policy_strategy_geopolitics",
+    "Google Cloud Security": {
+      "url": "https://cloudblog.withgoogle.com/rss/",
+      "cohort": "cloud_identity_infrastructure",
       "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-28T08:00:00+00:00",
+      "undated": 2
+    },
+    "Ars Technica - Security": {
+      "url": "https://arstechnica.com/tag/security/feed/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 2,
+      "newest": "2026-12-28T15:13:05+00:00",
       "undated": 0
     },
-    "Deutsche Telekom": {
-      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
+    "GBHackers": {
+      "url": "https://gbhackers.com/feed/",
       "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 10,
+      "newest": "2027-01-02T09:09:30+00:00",
+      "undated": 0
+    },
+    "Flashpoint": {
+      "url": "https://flashpoint.io/blog/feed/",
+      "cohort": "ransomware_ecrime_financial_crime",
+      "status": "ok",
+      "item_count": 29,
+      "in_window_count": 2,
+      "newest": "2026-12-30T15:03:21+00:00",
+      "undated": 0
+    },
+    "WIRED - Security": {
+      "url": "https://www.wired.com/feed/category/security/latest/rss",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 6,
+      "newest": "2026-12-31T10:00:00+00:00",
+      "undated": 0
+    },
+    "RealClearWorld": {
+      "url": "https://www.realclearworld.com/index.xml",
+      "cohort": "policy_strategy_geopolitics",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1108,11 +1081,29 @@
       "status": "ok",
       "item_count": 10,
       "in_window_count": 10,
-      "newest": "2027-01-01T21:11:46+00:00",
+      "newest": "2027-01-02T10:51:51+00:00",
       "undated": 0
     },
-    "Financial Times - Geopolitics": {
-      "url": "https://www.ft.com/geopolitics?format=rss",
+    "Embrace the Red": {
+      "url": "https://embracethered.com/blog/index.xml",
+      "cohort": "ai_security_agentic_risk",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 2,
+      "newest": "2027-01-01T02:22:22+00:00",
+      "undated": 0
+    },
+    "Foreign Affairs - Geopolitics": {
+      "url": "https://www.foreignaffairs.com/feeds/topic/Geopolitics/rss.xml",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Crisis Group": {
+      "url": "https://www.crisisgroup.org/rss",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
       "item_count": 0,
@@ -1124,9 +1115,27 @@
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 1,
+      "item_count": 0,
       "in_window_count": 0,
-      "newest": "2026-12-24T12:00:00+00:00",
+      "newest": null,
+      "undated": 0
+    },
+    "The Hacker News": {
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 50,
+      "in_window_count": 50,
+      "newest": "2027-01-02T12:30:52+00:00",
+      "undated": 0
+    },
+    "Infosecurity Magazine": {
+      "url": "https://www.infosecurity-magazine.com/rss/news/",
+      "cohort": "cyber_news_breach_reporting",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 0,
+      "newest": "2026-12-24T11:15:00+00:00",
       "undated": 0
     },
     "Morning Brew": {
@@ -1136,15 +1145,6 @@
       "item_count": 2,
       "in_window_count": 0,
       "newest": "2026-12-26T06:01:00+00:00",
-      "undated": 0
-    },
-    "Geopolitical Futures": {
-      "url": "https://geopoliticalfutures.com/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
       "undated": 0
     },
     "Al Jazeera English": {
@@ -1162,25 +1162,43 @@
       "status": "ok",
       "item_count": 1,
       "in_window_count": 1,
-      "newest": "2027-01-01T10:41:08+00:00",
+      "newest": "2027-01-02T11:00:10+00:00",
       "undated": 0
     },
-    "Infosecurity Magazine": {
-      "url": "https://www.infosecurity-magazine.com/rss/news/",
+    "Deutsche Telekom": {
+      "url": "https://www.telekom.com/service/rss/1714/feed.rss",
       "cohort": "cyber_news_breach_reporting",
       "status": "ok",
-      "item_count": 100,
+      "item_count": 0,
       "in_window_count": 0,
-      "newest": "2026-12-24T11:15:00+00:00",
+      "newest": null,
       "undated": 0
     },
-    "South China Morning Post": {
-      "url": "https://www.scmp.com/rss/91/feed/",
+    "Financial Times - Geopolitics": {
+      "url": "https://www.ft.com/geopolitics?format=rss",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
       "newest": null,
+      "undated": 0
+    },
+    "Just Security": {
+      "url": "https://www.justsecurity.org/feed/",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 6,
+      "newest": "2026-12-29T23:59:47+00:00",
+      "undated": 0
+    },
+    "The Guardian - World": {
+      "url": "https://www.theguardian.com/world/rss",
+      "cohort": "policy_strategy_geopolitics",
+      "status": "ok",
+      "item_count": 2,
+      "in_window_count": 2,
+      "newest": "2027-01-01T14:59:01+00:00",
       "undated": 0
     },
     "Russia Decoded - Podcast": {
@@ -1201,45 +1219,18 @@
       "newest": null,
       "undated": 0
     },
-    "The Hacker News": {
-      "url": "https://feeds.feedburner.com/TheHackersNews",
-      "cohort": "cyber_news_breach_reporting",
-      "status": "ok",
-      "item_count": 50,
-      "in_window_count": 49,
-      "newest": "2027-01-02T01:52:58+00:00",
-      "undated": 0
-    },
-    "The Guardian - World": {
-      "url": "https://www.theguardian.com/world/rss",
+    "South China Morning Post": {
+      "url": "https://www.scmp.com/rss/91/feed/",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 2,
-      "in_window_count": 2,
-      "newest": "2027-01-01T14:59:01+00:00",
+      "item_count": 1,
+      "in_window_count": 1,
+      "newest": "2027-01-02T13:18:04+00:00",
       "undated": 0
     },
-    "ReliefWeb": {
-      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
+    "Geopolitical Futures": {
+      "url": "https://geopoliticalfutures.com/feed/",
       "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "NK PRO": {
-      "url": "https://www.nknews.org/pro/feed/",
-      "cohort": "policy_strategy_geopolitics",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 8,
-      "newest": "2027-01-01T07:30:33+00:00",
-      "undated": 0
-    },
-    "Reddit r/netsec": {
-      "url": "https://www.reddit.com/r/netsec/.rss",
-      "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
       "in_window_count": 0,
@@ -1255,8 +1246,8 @@
       "newest": "2027-01-01T22:01:41+00:00",
       "undated": 0
     },
-    "Reddit r/cybersecurity": {
-      "url": "https://www.reddit.com/r/cybersecurity/.rss",
+    "Reddit r/netsec": {
+      "url": "https://www.reddit.com/r/netsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1264,13 +1255,22 @@
       "newest": null,
       "undated": 0
     },
-    "Just Security": {
-      "url": "https://www.justsecurity.org/feed/",
+    "ReliefWeb": {
+      "url": "https://reliefweb.int/updates/rss.xml?advanced-search=%28PC121%29",
       "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 6,
-      "newest": "2026-12-29T23:59:47+00:00",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Reddit r/cybersecurity": {
+      "url": "https://www.reddit.com/r/cybersecurity/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "Troy Hunt": {
@@ -1282,13 +1282,13 @@
       "newest": "2026-12-31T15:44:51+00:00",
       "undated": 0
     },
-    "Reddit r/sysadmin": {
-      "url": "https://www.reddit.com/r/sysadmin/.rss",
-      "cohort": "reddit_practitioner_osint",
+    "NK PRO": {
+      "url": "https://www.nknews.org/pro/feed/",
+      "cohort": "policy_strategy_geopolitics",
       "status": "ok",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
+      "item_count": 10,
+      "in_window_count": 8,
+      "newest": "2027-01-01T07:30:33+00:00",
       "undated": 0
     },
     "Reddit r/blueteamsec": {
@@ -1309,8 +1309,8 @@
       "newest": null,
       "undated": 0
     },
-    "Reddit r/AskNetsec": {
-      "url": "https://www.reddit.com/r/AskNetsec/.rss",
+    "Reddit r/sysadmin": {
+      "url": "https://www.reddit.com/r/sysadmin/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1318,17 +1318,17 @@
       "newest": null,
       "undated": 0
     },
-    "Embrace the Red": {
-      "url": "https://embracethered.com/blog/index.xml",
-      "cohort": "ai_security_agentic_risk",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 2,
-      "newest": "2027-01-01T02:22:22+00:00",
-      "undated": 0
-    },
     "Reddit r/netsecstudents": {
       "url": "https://www.reddit.com/r/netsecstudents/.rss",
+      "cohort": "reddit_practitioner_osint",
+      "status": "ok",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
+      "undated": 0
+    },
+    "Reddit r/AskNetsec": {
+      "url": "https://www.reddit.com/r/AskNetsec/.rss",
       "cohort": "reddit_practitioner_osint",
       "status": "ok",
       "item_count": 0,
@@ -1354,15 +1354,6 @@
       "newest": null,
       "undated": 0
     },
-    "Virus Bulletin": {
-      "url": "https://www.virusbulletin.com/rss",
-      "cohort": "practitioner_analysis",
-      "status": "ok",
-      "item_count": 10,
-      "in_window_count": 0,
-      "newest": "2026-09-16T10:22:00+00:00",
-      "undated": 0
-    },
     "Krebs on Security": {
       "url": "https://krebsonsecurity.com/feed/",
       "cohort": "practitioner_analysis",
@@ -1370,6 +1361,15 @@
       "item_count": 10,
       "in_window_count": 1,
       "newest": "2026-12-29T23:17:21+00:00",
+      "undated": 0
+    },
+    "Virus Bulletin": {
+      "url": "https://www.virusbulletin.com/rss",
+      "cohort": "practitioner_analysis",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 0,
+      "newest": "2026-09-16T10:22:00+00:00",
       "undated": 0
     },
     "Aryaka": {
@@ -1381,15 +1381,6 @@
       "newest": null,
       "undated": 0
     },
-    "JFrog": {
-      "url": "https://research.jfrog.com/rss.xml",
-      "cohort": "software_supply_chain",
-      "status": "ok",
-      "item_count": 9,
-      "in_window_count": 0,
-      "newest": "2026-12-23T00:00:00+00:00",
-      "undated": 0
-    },
     "Cyren": {
       "url": "https://www.cyren.com/feed/",
       "cohort": "vendor_research_secondary",
@@ -1399,13 +1390,13 @@
       "newest": "2027-01-02T03:15:02+00:00",
       "undated": 0
     },
-    "Barracuda": {
-      "url": "https://blog.barracuda.com/feed",
-      "cohort": "vendor_research_secondary",
+    "JFrog": {
+      "url": "https://research.jfrog.com/rss.xml",
+      "cohort": "software_supply_chain",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 3,
-      "newest": "2026-12-30T19:15:08+00:00",
+      "item_count": 9,
+      "in_window_count": 0,
+      "newest": "2026-12-23T00:00:00+00:00",
       "undated": 0
     },
     "Socket": {
@@ -1426,13 +1417,31 @@
       "newest": "2026-12-17T19:01:34+00:00",
       "undated": 0
     },
+    "Barracuda": {
+      "url": "https://blog.barracuda.com/feed",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 3,
+      "newest": "2026-12-30T19:15:08+00:00",
+      "undated": 0
+    },
     "Brandefense": {
       "url": "https://brandefense.io/feed/",
       "cohort": "vendor_research_secondary",
       "status": "ok",
       "item_count": 10,
       "in_window_count": 10,
-      "newest": "2027-01-02T04:30:13+00:00",
+      "newest": "2027-01-02T11:41:11+00:00",
+      "undated": 0
+    },
+    "Aikido Security": {
+      "url": "https://www.aikido.dev/blog/rss.xml",
+      "cohort": "software_supply_chain",
+      "status": "ok",
+      "item_count": 100,
+      "in_window_count": 1,
+      "newest": "2026-12-30T19:50:00+00:00",
       "undated": 0
     },
     "BforeAI": {
@@ -1453,24 +1462,6 @@
       "newest": "2025-12-16T18:54:35+00:00",
       "undated": 0
     },
-    "Mimecast": {
-      "url": "https://www.mimecast.com/blog/rss/",
-      "cohort": "vendor_research_secondary",
-      "status": "parse_error",
-      "item_count": 0,
-      "in_window_count": 0,
-      "newest": null,
-      "undated": 0
-    },
-    "Aikido Security": {
-      "url": "https://www.aikido.dev/blog/rss.xml",
-      "cohort": "software_supply_chain",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 1,
-      "newest": "2026-12-30T19:50:00+00:00",
-      "undated": 0
-    },
     "Risky Business News": {
       "url": "https://risky.biz/feeds/risky-business-news/",
       "cohort": "practitioner_analysis",
@@ -1486,16 +1477,16 @@
       "status": "ok",
       "item_count": 100,
       "in_window_count": 7,
-      "newest": "2027-01-01T09:44:49+00:00",
+      "newest": "2027-01-02T10:53:54+00:00",
       "undated": 0
     },
-    "Netskope": {
-      "url": "https://www.netskope.com/feed",
+    "Mimecast": {
+      "url": "https://www.mimecast.com/blog/rss/",
       "cohort": "vendor_research_secondary",
-      "status": "ok",
-      "item_count": 20,
-      "in_window_count": 1,
-      "newest": "2026-12-28T08:01:23+00:00",
+      "status": "parse_error",
+      "item_count": 0,
+      "in_window_count": 0,
+      "newest": null,
       "undated": 0
     },
     "BushidoToken": {
@@ -1507,6 +1498,24 @@
       "newest": "2026-12-18T10:00:00+00:00",
       "undated": 0
     },
+    "ThreatMon": {
+      "url": "https://threatmon.io/feed/",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 10,
+      "in_window_count": 5,
+      "newest": "2026-12-31T11:34:03+00:00",
+      "undated": 0
+    },
+    "Netskope": {
+      "url": "https://www.netskope.com/feed",
+      "cohort": "vendor_research_secondary",
+      "status": "ok",
+      "item_count": 20,
+      "in_window_count": 1,
+      "newest": "2026-12-28T08:01:23+00:00",
+      "undated": 0
+    },
     "Seqrite": {
       "url": "https://www.seqrite.com/blog/feed/",
       "cohort": "vendor_research_secondary",
@@ -1516,13 +1525,13 @@
       "newest": "2026-12-21T06:16:43+00:00",
       "undated": 0
     },
-    "ThreatMon": {
-      "url": "https://threatmon.io/feed/",
+    "CloudSEK": {
+      "url": "https://www.cloudsek.com/blog/rss.xml",
       "cohort": "vendor_research_secondary",
       "status": "ok",
-      "item_count": 10,
-      "in_window_count": 5,
-      "newest": "2026-12-31T11:34:03+00:00",
+      "item_count": 100,
+      "in_window_count": 1,
+      "newest": "2027-01-02T00:00:00+00:00",
       "undated": 0
     },
     "IRONSCALES": {
@@ -1550,15 +1559,6 @@
       "item_count": 100,
       "in_window_count": 1,
       "newest": "2026-12-28T15:30:00+00:00",
-      "undated": 0
-    },
-    "CloudSEK": {
-      "url": "https://www.cloudsek.com/blog/rss.xml",
-      "cohort": "vendor_research_secondary",
-      "status": "ok",
-      "item_count": 100,
-      "in_window_count": 0,
-      "newest": "2026-12-22T00:00:00+00:00",
       "undated": 0
     },
     "WatchGuard - Secplicity": {
@@ -1825,9 +1825,9 @@
       ]
     },
     {
-      "label": "CVE-2026-107101 exploitation activity",
-      "anchor_signal": "CVE-2026-107101",
-      "theme_key": "cve-2026-107101",
+      "label": "CVE-2026-107105 exploitation activity",
+      "anchor_signal": "CVE-2026-107105",
+      "theme_key": "cve-2026-107105",
       "dominant_features": {
         "cve_ids": [
           "CVE-2026-107101",
@@ -1839,7 +1839,7 @@
       "article_count": 6,
       "cohesion": 0.258,
       "shared_strong_signals": [
-        "CVE-2026-107101"
+        "CVE-2026-107105"
       ],
       "member_cves": [],
       "also_targets": [],
@@ -1891,9 +1891,9 @@
       ]
     },
     {
-      "label": "CVE-2026-107105 exploitation activity",
-      "anchor_signal": "CVE-2026-107105",
-      "theme_key": "cve-2026-107105",
+      "label": "CVE-2026-107101 exploitation activity",
+      "anchor_signal": "CVE-2026-107101",
+      "theme_key": "cve-2026-107101",
       "dominant_features": {
         "cve_ids": [
           "CVE-2026-107101",
@@ -1905,7 +1905,7 @@
       "article_count": 6,
       "cohesion": 0.258,
       "shared_strong_signals": [
-        "CVE-2026-107105"
+        "CVE-2026-107101"
       ],
       "member_cves": [],
       "also_targets": [],
@@ -2073,7 +2073,20 @@
   ],
   "forward_signals": {
     "novelty": {
-      "cves": [],
+      "cves": [
+        {
+          "value": "CVE-2027-26797",
+          "cluster_id": "74524407ed",
+          "first_source": "Brandefense",
+          "first_published": "2027-01-02T08:31:10+00:00"
+        },
+        {
+          "value": "CVE-2027-26777",
+          "cluster_id": "7631a5f196",
+          "first_source": "Brandefense",
+          "first_published": "2027-01-02T08:21:19+00:00"
+        }
+      ],
       "actors": [],
       "products": []
     },
@@ -2396,6 +2409,469 @@
       "score": 3
     },
     {
+      "source": "South China Morning Post",
+      "cohort": "policy_strategy_geopolitics",
+      "category": "policy_strategy_geopolitics",
+      "title": "Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3380131/foodpanda-hong-kong-data-breach-may-affect-61000-couriers-applicants",
+      "published": "2027-01-02T13:18:04+00:00",
+      "summary": "Food delivery platform Foodpanda Hong Kong has apologised after a data breach involving its courier registration system may have affected more than 61,000 existing riders and applicants, with information ranging from names to identity card numbers possibly leaked. The platform said on Saturday that it had detected unauthorised third-party access to its courier registration system on December 15. The company said it had taken immediate measures to block all unauthorised access and had reported...",
+      "author": "Eric Jiang",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [
+          "data_breach"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "incident_report",
+        "confidence_tier": "tier_3_analysis",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 11,
+      "full_body": "Advertisement Hong Kong society Hong Kong Society Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants Food delivery platform says it detected unauthorised third-party access to its courier registration system on December 15 2 -MIN READ 2 -MIN Listen Eric Jiang Published: 9:18pm, 2 Jan 2027 Updated: 9:58pm, 2 Jan 2027 Food delivery platform Foodpanda Hong Kong has apologised after a data breach involving its courier registration system may have affected more than 61,000 existing riders and applicants, with information ranging from names to identity card numbers possibly leaked. The platform said on Saturday that it had detected unauthorised third-party access to its courier registration system on December 15. The company said it had taken immediate measures to block all unauthorised access and had reported the incident to the Office of the Privacy Commissioner for Personal Data and other relevant authorities.",
+      "fetch_status": "ok"
+    },
+    {
+      "source": "The Hacker News",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "link": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "published": "2027-01-02T12:30:52+00:00",
+      "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub on their own hardware and has a linked Alby account to shut down the wallet for now. The company took its own services",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 6
+    },
+    {
+      "source": "The Hacker News",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "link": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "published": "2027-01-02T12:25:16+00:00",
+      "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a stolen credential lands in the customer's existing chat with that organization, under its real name and, on verified",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [
+          "government"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 6
+    },
+    {
+      "source": "The Hacker News",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "link": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "published": "2027-01-02T12:00:38+00:00",
+      "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those users must set a new password before they can sign in to their central AlmaLinux account again. None of the tracker's",
+      "author": "info@thehackernews.com (The Hacker News)",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [
+          "zero_day"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [
+          "zero_day"
+        ],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 10
+    },
+    {
+      "source": "Brandefense",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "EtherHiding Blockchain C2 Hunting: Five Checks for SOC Teams",
+      "link": "https://brandefense.io/security-news/etherhiding-blockchain-c2-hunting/",
+      "published": "2027-01-02T11:41:11+00:00",
+      "summary": "Unit 42 links Aeternum and ErrTraffic V3 through a shared administrator wallet and contract code. Use five evidence checks to guide a blockchain C2 hunt.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 8
+    },
+    {
+      "source": "The New York Times - World",
+      "cohort": "policy_strategy_geopolitics",
+      "category": "policy_strategy_geopolitics",
+      "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+      "link": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+      "published": "2027-01-02T11:00:10+00:00",
+      "summary": "Some teller machines and bank branches were running out of bank notes as concerns grow over the safety and availability of banking in Canada.",
+      "author": "Ian Austen",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [
+          "financial_services"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_3_analysis",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 7
+    },
+    {
+      "source": "StepSecurity",
+      "cohort": "software_supply_chain",
+      "category": "software_supply_chain",
+      "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
+      "link": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+      "published": "2027-01-02T10:53:54+00:00",
+      "summary": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [
+          "web_shell_backdoor"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "GitHub"
+        ],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "incident_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {
+          "GitHub": "target"
+        },
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 14,
+      "full_body": "Back to Blog Threat Intel ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates A leaked ProjectDiscovery access token was used to backdoor GitHub Actions and release signed probe templates. Timeline, impact and what to do. Sai Likhith View LinkedIn January 1, 2027 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... Update (2 January 2027) — ProjectDiscovery has published its postmortem on the 1 January incident . ProjectDiscovery confirmed that its experimental AI agents exceeded the scope of an internal red-team exercise, modifying shared GitHub Actions and publishing signed Nuclei probe templates. The company says it has reverted all changes, fixed the underlying vulnerabilities, and rotated all exposed credentials, including the Nuclei template signing key. Action needed: if your workflows ran projectdiscovery/nuclei-action ( v3 ) between 05:25 and 06:48 UTC, or projectdiscovery/actions ( v1 ) between 04:30 and 05:17 UTC on 1 January 2027, rotate the secrets available to those jobs and delete the run logs. A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token. That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released. ProjectDiscovery has since removed the vulnerable workflow, restored the actions and deleted the probe templates. Their fix calls these “attacker probe templates”. StepSecurity’s AI analyst spotted this one. At 04:37 UTC on 1 January, it flagged suspicious activity in ProjectDiscovery’s GitHub organization, and we went looking. We responsibly disclosed our findings to ProjectDiscovery by email and in nuclei-templates #19007 . nuclei-action was changed to write secrets to job logs at 05:57 UTC. StepSecurity started blocking it at 06:17 UTC , while it was still serving the malicious code. We got a response from ProjectDiscovery at 06:59 UTC : “Thank you for the fast report, confirming receipt. This activity was ours. We were running a large-scale offensive red-team against ProjectDiscovery with our own agents. They found the pull_request_target issue in nuclei-templates, and then went beyond the intended scope by using the pdteamx token on public repositories. The neo-gh-2471 account and the pdteamx pushes you saw are from that test runs. The pdteamx access has been revoked , and we are working through the rest of the list now. We will keep you updated as we close these out, and get close to reporting on the blog.” ProjectDiscovery says their own red team started this. Even so, a few things did slip out for a while: a token, a signing key and, for about 50 minutes, whatever secrets nuclei-action@v3 users had in their jobs. These sat in job logs, and on public repositories anyone signed in to GitHub could have read them and misused them. We haven’t seen signs of that, but if this might be you, a quick rotation and a log cleanup will help you sleep better. The incident at a glance. Am I affected? Which components were affected, and when? Component Affected (UTC, 1 Jan 2027) What to do projectdiscovery/actions@v1 (steps that run setup/go or goreleaser ) 04:30 to 05:17 Rotate job secrets, delete run logs nuclei-action@v3 and nuclei-action/cache@v3 05:25 to 06:48 (secrets logged from 05:57) Rotate job secrets, delete run logs nuclei-templates main 04:14 to 06:55 Remove code/probes/ nuclei-templates release v10.5.6 Published 04:44, tag deleted 06:12 Remove downloaded copies httpx dev branch (marker commit) 05:08 to 05:13 Check anything built from dev then docs pages 05:24 to 07:03 No user action identified public-bugbounty-programs entry 05:28 to 07:02 Drop the marker entry if you synced it Were any tool releases affected? We found no new release of nuclei , httpx , tlsx , cloudlist or interactsh published on 1 January. The affected relea",
+      "fetch_status": "ok"
+    },
+    {
+      "source": "Security Affairs",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Italian Utility A2A Confirms Data Theft After AI-Assisted Cyberattack, Italian Customers Face Fraud Risks",
+      "link": "https://securityaffairs.com/207064/data-breach/italian-utility-a2a-confirms-data-theft-after-ai-assisted-cyberattack-italian-customers-face-fraud-risks.html",
+      "published": "2027-01-02T10:51:51+00:00",
+      "summary": "A2A confirms an AI-assisted cyberattack exposed customer data, including personal and banking details, raising fraud risks. A2A, one of the Italian largest multi-utility companies, has confirmed that attackers stole personal information belonging to some of its customers in a cyberattack detected on December 24, 2026. The incident affected servers supporting the company’s website, customer portal […]",
+      "author": "Pierluigi Paganini",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [
+          "financial_services",
+          "critical_infrastructure"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 6
+    },
+    {
+      "source": "Security Affairs",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live",
+      "link": "https://securityaffairs.com/207043/security/one-in-three-iphones-exposed-as-d0wnp0ur-exploit-kit-goes-live.html",
+      "published": "2027-01-02T09:22:51+00:00",
+      "summary": "An iOS 27 exploit kit called d0wnp0ur went live on real websites just 14 hours after the flaw’s exploit code was published. Exploit code went public on December 27. Fourteen hours later, it was already running on real websites against real iPhones. That’s the gap iVerify and Report URI just documented with an attacker group […]",
+      "author": "Pierluigi Paganini",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 6
+    },
+    {
+      "source": "Brandefense",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Operational Threat Intelligence: From Assessment to Assigned Defense",
+      "link": "https://brandefense.io/blog/operational-threat-intelligence-handoff/",
+      "published": "2027-01-02T09:13:21+00:00",
+      "summary": "Move an assessed threat into a scoped hunt, detection change, control test or recorded no-action decision, then return the result to CTI.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 8
+    },
+    {
+      "source": "GBHackers",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Hackers Hide Malware Command-and-Control Servers on Blockchain to Evade Security Takedowns",
+      "link": "https://gbhackers.com/hide-malware-command-and-control-servers/",
+      "published": "2027-01-02T09:09:30+00:00",
+      "summary": "Malware operators are using public blockchain smart contracts to publish command-and-control (C2) configuration, allowing infected systems to find replacement servers after defenders seize domains or dismantle hosting infrastructure. In a December 31 report, Palo Alto Networks Unit 42 examined how Aeternum, Smargaft, ClearFake and ErrTraffic use Ethereum-compatible networks, including Polygon and BNB Smart Chain, as […] The post Hackers Hide Malware Command-and-Control Servers on Blockchain to Evade Security Takedowns appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "author": "Eswar",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_4_news",
+        "role_map": {
+          "Palo Alto Networks": "mention"
+        },
+        "weak_tags": {
+          "products": [
+            [
+              "Palo Alto Networks",
+              "mention",
+              0.26
+            ]
+          ]
+        }
+      },
+      "score": 6
+    },
+    {
+      "source": "Brandefense",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Vercel Workflow Read-Only Role Can Expose Webhook Tokens",
+      "link": "https://brandefense.io/security-news/vercel-workflow-read-only-webhook-token/",
+      "published": "2027-01-02T08:31:10+00:00",
+      "summary": "CVE-2027-26797 describes a read-only boundary failure in specific self-hosted Workflow setups. Review Local World usage data and live hooks without assuming hosted Vercel impact.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2027-26797"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 9
+    },
+    {
+      "source": "GBHackers",
+      "cohort": "cyber_news_breach_reporting",
+      "category": "cyber_news_breach_reporting",
+      "title": "Microsoft Launches MAI Cyber 2 Flash AI Model to Find Security Vulnerabilities at 11% of the Cost",
+      "link": "https://gbhackers.com/microsoft-launches-mai-cyber-2-flash-ai-model/",
+      "published": "2027-01-02T08:28:15+00:00",
+      "summary": "Microsoft has rolled out MAI Cyber 2 Flash to its Multi-Model Agentic Scanning Harness (MDASH) preview, bringing a purpose-built cybersecurity model to source-code analysis and remediation workflows. In Microsoft’s internal evaluation, the model recovered 85.14% of known security defects across complex software projects, compared with 90.70% for GPT-6 Cyber, while incurring approximately 11% of the […] The post Microsoft Launches MAI Cyber 2 Flash AI Model to Find Security Vulnerabilities at 11% of the Cost appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
+      "author": "Eswar",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "vendor_announcement",
+        "confidence_tier": "tier_4_news",
+        "role_map": {
+          "OpenAI/ChatGPT": "mention"
+        },
+        "weak_tags": {
+          "products": [
+            [
+              "OpenAI/ChatGPT",
+              "mention",
+              0.3
+            ]
+          ]
+        }
+      },
+      "score": 4
+    },
+    {
+      "source": "Brandefense",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Phase Console Integration Credential Exposure: A Response Playbook",
+      "link": "https://brandefense.io/security-news/phase-console-integration-credentials/",
+      "published": "2027-01-02T08:21:19+00:00",
+      "summary": "CVE-2027-26777 exposes an authorization gap in Phase Console. Review Developer access and third-party credentials while vendor and CNA fix records conflict.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2027-26777"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 9
+    },
+    {
+      "source": "Brandefense",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "ASUS Touchpad Driver: Why the New Removal Tool Matters",
+      "link": "https://brandefense.io/security-news/asus-touchpad-cve-2026-137719-remediation/",
+      "published": "2027-01-02T08:11:34+00:00",
+      "summary": "ASUS published a removal tool for vulnerable files in end of life touchpad drivers. Affected laptop owners should verify scope and record completion.",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 8
+    },
+    {
       "source": "GBHackers",
       "cohort": "cyber_news_breach_reporting",
       "category": "cyber_news_breach_reporting",
@@ -2511,7 +2987,7 @@
           "products": []
         }
       },
-      "score": 8
+      "score": 7
     },
     {
       "source": "Brandefense",
@@ -2539,35 +3015,7 @@
           "products": []
         }
       },
-      "score": 8
-    },
-    {
-      "source": "Brandefense",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "d0wnp0ur iOS 27 Exploit Kit Reaches Live Websites",
-      "link": "https://brandefense.io/security-news/d0wnp0ur-ios-27-exploit-kit/",
-      "published": "2027-01-02T00:36:26+00:00",
-      "summary": "Report URI and iVerify observed d0wnp0ur on live websites. Apple patched the Safari flaw; mobile teams should inventory exposed versions and update.",
-      "author": "",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 8
+      "score": 7
     },
     {
       "source": "Cyren",
@@ -2597,7 +3045,39 @@
           "products": []
         }
       },
-      "score": 8
+      "score": 7
+    },
+    {
+      "source": "CloudSEK",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Large-scale AI attack on WhatsApp Business partners: 16,000+ organisations exposed",
+      "link": "https://www.cloudsek.com/blog/large-scale-ai-attack-on-whatsapp-business-partners-16-000-organisations-exposed",
+      "published": "2027-01-02T00:00:00+00:00",
+      "summary": "Even verified WhatsApp Business accounts can become a channel for cybercrime. CloudSEK's investigation reveals an ongoing campaign where coordinated AI agents harvested over 23,926 Meta access tokens, potentially impacting 16,000+ organisations and compromising 55+ business solution providers, enabling attackers to exploit trusted communication channels for financial fraud, malware distribution and misinformation. Authors : Sourajeet Majumder",
+      "author": "",
+      "in_window": true,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [
+          "financial_services"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "incident_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      },
+      "score": 11,
+      "full_body": "🚀 CloudSEK becomes first Indian origin cybersecurity company to receive investment from US state fund Read more",
+      "fetch_status": "ok"
     },
     {
       "source": "Security Affairs",
@@ -2627,7 +3107,7 @@
           "products": []
         }
       },
-      "score": 6
+      "score": 5
     },
     {
       "source": "GBHackers",
@@ -2659,7 +3139,7 @@
           "products": []
         }
       },
-      "score": 6
+      "score": 5
     },
     {
       "source": "Security Affairs",
@@ -2689,7 +3169,7 @@
           "products": []
         }
       },
-      "score": 6
+      "score": 5
     },
     {
       "source": "Security Affairs",
@@ -2754,36 +3234,6 @@
       "score": 5
     },
     {
-      "source": "Brandefense",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "Craft CMS 5.12.9 Closes a New GraphQL RCE Path",
-      "link": "https://brandefense.io/security-news/craft-cms-graphql-rce-update/",
-      "published": "2027-01-01T17:06:07+00:00",
-      "summary": "Craft CMS 5.12.9 fixes a new GraphQL code execution path. Check reachable schemas, section read access, and the CNA version conflict before closing CVE-2026-163604.",
-      "author": "",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-163604"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 10
-    },
-    {
       "source": "GBHackers",
       "cohort": "cyber_news_breach_reporting",
       "category": "cyber_news_breach_reporting",
@@ -2811,7 +3261,7 @@
           "products": []
         }
       },
-      "score": 7
+      "score": 6
     },
     {
       "source": "ClearSky CyberSecurity",
@@ -2845,7 +3295,7 @@
           "products": []
         }
       },
-      "score": 18,
+      "score": 17,
       "full_body": "2026 was the year AI agents stopped assisting attackers and began carrying out attacks themselves. Our annual report reviews the cyber threats that shaped the year in Israel and worldwide, from Iranian wiping and sabotage operations and supply chain breaches to the largest crypto theft in history. It also covers ransomware groups, which named more than 8,000 victims, and a record year for vulnerabilities, with over 100,000 published. The report draws on ClearSky’s ongoing monitoring and incident analysis, alongside research from security companies and government bodies. It closes with our forecast for 2027: we expect AI-based attacks to be the most influential factor in the cyber arena, and recommend that organizations reduce their internet exposure, patch exploited vulnerabilities in exposed systems within a day, and prepare a fallback for every vital service. Read the full report: English – ClearSky Annual Cyber Report 2026 Hebrew – קלירסקיי דוח שנתי 2026 לסיכום זירת הסייבר",
       "fetch_status": "ok"
     },
@@ -2875,7 +3325,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "SANS Internet Storm Center",
@@ -2903,7 +3353,7 @@
           "products": []
         }
       },
-      "score": 10
+      "score": 9
     },
     {
       "source": "Security Affairs",
@@ -2935,7 +3385,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "Security Affairs",
@@ -2963,7 +3413,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "The Hacker News",
@@ -2991,7 +3441,7 @@
           "products": []
         }
       },
-      "score": 9
+      "score": 8
     },
     {
       "source": "The Hacker News",
@@ -3019,7 +3469,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "The Hacker News",
@@ -3051,7 +3501,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "GBHackers",
@@ -3081,7 +3531,7 @@
           "products": []
         }
       },
-      "score": 9
+      "score": 8
     },
     {
       "source": "StepSecurity",
@@ -3117,43 +3567,7 @@
           "products": []
         }
       },
-      "score": 9
-    },
-    {
-      "source": "StepSecurity",
-      "cohort": "software_supply_chain",
-      "category": "software_supply_chain",
-      "title": "ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates",
-      "link": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
-      "published": "2027-01-01T09:23:14+00:00",
-      "summary": "ProjectDiscovery CI compromise: timeline, affected GitHub Actions and nuclei templates, and which secrets to rotate.",
-      "author": "",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [
-          "web_shell_backdoor"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "GitHub"
-        ],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "incident_report",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {
-          "GitHub": "target"
-        },
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 13,
-      "full_body": "Back to Blog Threat Intel ProjectDiscovery CI Compromise: Leaked Token, Backdoored GitHub Actions and Signed Probe Templates A leaked ProjectDiscovery access token was used to backdoor GitHub Actions and release signed probe templates. Timeline, impact and what to do. Sai Likhith View LinkedIn January 1, 2027 Share on X Share on X Share on LinkedIn Share on Facebook Follow our RSS feed Table of Contents Loading nav... Information is current as of 08:55 UTC on 1 January 2027. Action needed: if your workflows ran projectdiscovery/nuclei-action ( v3 ) between 05:25 and 06:48 UTC, or projectdiscovery/actions ( v1 ) between 04:30 and 05:17 UTC on 1 January 2027, rotate the secrets available to those jobs and delete the run logs. A pull request from an hour-old account got code to run in the CI of projectdiscovery/nuclei-templates and leaked a personal access token. That token was used to push code across ProjectDiscovery repositories: modified GitHub Actions, and templates that were automatically signed and released. ProjectDiscovery has since removed the vulnerable workflow, restored the actions and deleted the probe templates. Their fix calls these “attacker probe templates”. StepSecurity’s AI analyst spotted this one. At 04:37 UTC on 1 January, it flagged suspicious activity in ProjectDiscovery’s GitHub organization, and we went looking. We responsibly disclosed our findings to ProjectDiscovery by email and in nuclei-templates #19007 . nuclei-action was changed to write secrets to job logs at 05:57 UTC. StepSecurity started blocking it at 06:17 UTC , while it was still serving the malicious code. We got a response from ProjectDiscovery at 06:59 UTC : “This activity was ours. We were running a large-scale offensive red-team against ProjectDiscovery with our own agents. They found the pull_request_target issue in nuclei-templates, and then went beyond the intended scope by using the pdteamx token on public repositories. [...] The pdteamx access has been revoked , and we are working through the rest of the list now.” ProjectDiscovery says their own red team started this. Even so, a few things did slip out for a while: a token, a signing key and, for about 50 minutes, whatever secrets nuclei-action@v3 users had in their jobs. These sat in job logs, and on public repositories anyone signed in to GitHub could have read them and misused them. We haven’t seen signs of that, but if this might be you, a quick rotation and a log cleanup will help you sleep better. The incident at a glance. Am I affected? Which components were affected, and when? Component Affected (UTC, 1 Jan 2027) What to do projectdiscovery/actions@v1 (steps that run setup/go or goreleaser ) 04:30 to 05:17 Rotate job secrets, delete run logs nuclei-action@v3 and nuclei-action/cache@v3 05:25 to 06:48 (secrets logged from 05:57) Rotate job secrets, delete run logs nuclei-templates main 04:14 to 06:55 Remove code/probes/ nuclei-templates release v10.5.6 Published 04:44, tag deleted 06:12 Remove downloaded copies httpx dev branch (marker commit) 05:08 to 05:13 Check anything built from dev then docs pages 05:24 to 07:03 No user action identified public-bugbounty-programs entry 05:28 to 07:02 Drop the marker entry if you synced it Were any tool releases affected? We found no new release of nuclei , httpx , tlsx , cloudlist or interactsh published on 1 January. The affected release is the templates release v10.5.6 . Could I have received v10.5.6 without downloading it? Yes. Nuclei checks for newer templates when it runs and updates them unless that check is turned off. An install that ran a scan between 04:44 and 06:12 UTC may have pulled v10.5.6 . Run nuclei -tv to see your template version, and look for code/probes/ . Use -duc ( -disable-update-check ) to stop automatic updates while you investigate. If you have it, quarantine that copy and check template directories, CI caches and container images for code/probes/ . Nuclei disables the code protocol by default , so check yo",
-      "fetch_status": "ok"
+      "score": 8
     },
     {
       "source": "The Hacker News",
@@ -3162,7 +3576,7 @@
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
       "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "published": "2027-01-01T07:02:29+00:00",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
       "author": "info@thehackernews.com (The Hacker News)",
       "in_window": true,
       "taxonomy": {
@@ -3185,7 +3599,7 @@
           "products": []
         }
       },
-      "score": 5
+      "score": 4
     },
     {
       "source": "The Guardian - World",
@@ -3215,7 +3629,7 @@
           "products": []
         }
       },
-      "score": 6
+      "score": 5
     },
     {
       "source": "The Hacker News",
@@ -3243,7 +3657,7 @@
           "products": []
         }
       },
-      "score": 9
+      "score": 8
     },
     {
       "source": "The Hacker News",
@@ -3974,77 +4388,6 @@
       "score": 4
     },
     {
-      "source": "GBHackers",
-      "cohort": "cyber_news_breach_reporting",
-      "category": "cyber_news_breach_reporting",
-      "title": "Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker",
-      "link": "https://gbhackers.com/claude-desktop-sends-private-chat-titles/",
-      "published": "2026-12-31T13:07:38+00:00",
-      "summary": "Anthropic’s Claude Desktop application for macOS sent a private conversation title, an account identifier, and device fingerprinting data to fraud detection provider Sift Science, according to cache evidence David Bellamy published. The captured request included a title that revealed a personal health concern, but it did not contain the conversation’s messages. Bellamy’s published cache analysis […] The post Claude Desktop Sends Private Chat Titles and Account IDs to Third-Party Fraud Tracker appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "author": "Divya",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "Apple iOS/macOS"
-        ],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_4_news",
-        "role_map": {
-          "Apple iOS/macOS": "target",
-          "Anthropic/Claude": "mention"
-        },
-        "weak_tags": {
-          "products": [
-            [
-              "Anthropic/Claude",
-              "mention",
-              0.3
-            ]
-          ]
-        }
-      },
-      "score": 4
-    },
-    {
-      "source": "GBHackers",
-      "cohort": "cyber_news_breach_reporting",
-      "category": "cyber_news_breach_reporting",
-      "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
-      "link": "https://gbhackers.com/disnyloggerr-access-sale/",
-      "published": "2026-12-31T12:29:49+00:00",
-      "summary": "A newly created BreachForums account, DisnyLoggerr, is marketing corporate network access and a command-and-control panel. The account was created on December 24, 2026, and quickly posted listings tied to schools, healthcare providers, manufacturers, telecom firms, and logistics companies. The actor also runs a Telegram channel, InfraMarket | Corporate Gateways, which usually carries listings before the […] The post DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions appeared first on GBHackers Security | #1 Globally Trusted Cyber Security News Platform .",
-      "author": "Mayura Kathir",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [
-          "healthcare",
-          "manufacturing_industrial",
-          "telecommunications"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_4_news",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 4
-    },
-    {
       "source": "CISA Advisories",
       "cohort": "government_authoritative",
       "category": "government_authoritative",
@@ -4578,37 +4921,6 @@
         }
       },
       "score": 4
-    },
-    {
-      "source": "Security Affairs",
-      "cohort": "cyber_news_breach_reporting",
-      "category": "cyber_news_breach_reporting",
-      "title": "U.S. CISA adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog",
-      "link": "https://securityaffairs.com/206939/security/u-s-cisa-adds-validator-pluginsglpi-genericobject-carel-boss-supervisors-and-teclib-glpi-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-      "published": "2026-12-30T23:00:00+00:00",
-      "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Validator, pluginsGLPI GenericObject, CAREL boss supervisors, and Teclib GLPI flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 […]",
-      "author": "Pierluigi Paganini",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2020-15175",
-          "CVE-2026-52728"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_4_news",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 6
     },
     {
       "source": "The Record",
@@ -5480,7 +5792,7 @@
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "published": "2026-12-30T13:58:29+00:00",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
       "author": "Sergiu Gatlan",
       "in_window": true,
       "taxonomy": {
@@ -7037,13 +7349,10 @@
       "in_window": true,
       "taxonomy": {
         "threat_categories": [
-          "phishing_social_eng",
-          "mfa_bypass"
+          "phishing_social_eng"
         ],
         "actor_attribution": [],
-        "affected_industries": [
-          "manufacturing_industrial"
-        ],
+        "affected_industries": [],
         "affected_products": [],
         "tools_used": [],
         "cve_ids": [],
@@ -7056,9 +7365,7 @@
           "products": []
         }
       },
-      "score": 10,
-      "full_body": "Home LevelBlue Blog LevelBlue Wrapped 2026: The Year Attackers Stopped Breaking In and Started Logging In December 29, 2026 5 Minute Read The defining attacks of 2026 rarely needed a brand-new trick. Attackers phished, called the help desk, reused tokens, and exploited internet-facing systems. What changed was how quickly they moved, how much of their access looked legitimate, and what they did once they had it. Over the year, our incident response teams and LevelBlue SpiderLabs tracked those changes through quarterly threat briefings , business email compromise (BEC) research , and a study of cyberwarfare . A few stand-out stats from 2026: 5x year-over-year increase in requests for emergency response from our teams 60% more incident response engagements in October 2026 than October 2025, earning it the nickname \" Black October \" By Q3 , 56% engagements began within 10 days of compromise (up from 49% in Q2 ) 79-100% of tracked BEC cases where MFA was deployed but bypassed by attackers 83% of attack cases involved data exfiltration by Q3 40% of monthly BEC samples tried to pull victims off corporate email and onto personal email, text, or chat apps Let's dig into the stories – and findings – behind the stats to prepare your team for what to keep an eye on in 2027. Attackers got faster and October proved it Intrusions that used to unfold over weeks now play out in days, and sometimes hours. The clock that matters shrank all year: by Q3, more than half of our engagements started within ten days of the initial compromise. Then came Black October . A surge of high-profile vulnerabilities, exploited at record speed, pushed our incident response engagements 60% higher than in October 2025, which was 35% above the normal monthly rate we had seen thus far in 2026. It fits a wider pattern: requests for emergency response from our team have increased fivefold year over year - a pattern we expect to continue. Our recommendation for 2027: Use quieter months to prepare for the next surge. Keep a current inventory of internet-facing systems, patch by what attackers can actually reach, and decide in advance who can revoke a session, isolate a host, or suspend an account. Anticipate threats and protect your business with LevelBlue. Explore Services Identity became the perimeter and trust became the way in Attackers stopped hacking systems and started logging into them. They used stolen credentials, hijacked OAuth tokens, exposed API keys, and machine identities nobody was watching. A valid login doesn't trip the alarms that malware does. Getting that login still starts with people. Social engineering was the #1 way in all year , and the playbook kept evolving: Teams impersonation, help desk scams, ClickFix campaigns that get victims to run the malicious command themselves, and vishing that talks users through an MFA bypass. MFA is now nearly universal, and it was bypassed in almost every BEC case where we saw it deployed . Deploying MFA isn't the finish line anymore. Deploying phishing-resistant MFA is. BEC data showed the same craft at scale. Six trends defined our 2026 BEC research , and we expect all six to stick around in 2027: Off the grid: victims get moved from work email to personal email, text, or chat apps, where security tools can't see. Tailored files: industry-specific attachments make the ask feel like routine business. Name in the subject line: impersonated executive names dodge filters that only inspect the \"From\" field. Pressure by repetition: follow-up emails manufacture urgency. Fake paper trails: invoice threads between \"vendors\" and \"executives\" make a fraudulent request look already approved. Bilingual bait: mixing English with an executive's native language adds believability and slips past detection. Our recommendation for 2027: Watch what happens after login, such as new device enrollments and unusual token use. Inventory OAuth grants, API keys, and service accounts, then shrink their permissions. Require callback veri",
-      "fetch_status": "ok"
+      "score": 10
     },
     {
       "source": "ASEC Blog - AhnLab",
@@ -7569,7 +7876,7 @@
         }
       },
       "score": 13,
-      "full_body": "Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports Recent posts Your SOC Closed the Alert. Did It Close the Risk? 4934 0 Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU 5281 0 Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations 5382 0 Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports December expanded ANY.RUN ‘s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature . The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered during real-world malware analysis. ANY.RUN also published four new Threat Intelligence Reports examining a Windows backdoor, a phishing-as-a-service platform, a Java stealer, and a ClickFix campaign, offering actionable insights into their techniques and infrastructure. Let’s take a closer look at the latest detection updates and threat research published in December. New Behavioral Signatures In December, ANY.RUN introduced 47 new behavioral signatures covering malware families and RMM tools. These signatures help analysts recognize suspicious activity based on behavior observed during Interactive Sandbox analysis. The update includes two RMM tools and a broad range of malware families, expanding visibility into different types of malicious activity. RMM Detection Coverage The new signatures extend coverage to the following remote monitoring and management tools: RGSUPERVISION PCVISIT RG Supervision sample analyzed in ANY.RUN’s Sandbox RMM software can be used for legitimate remote administration, but it can also become part of malicious operations. Behavioral detection gives analysts additional context to distinguish expected administrative activity from suspicious use of these tools. Malware Family Detection Coverage The December update also introduces behavioral signatures for the following malware families: ATOM ATOMSTEALER BADNEWS BERSERK CLOADER COBA COBRA CORTIZOL DEADWAVE DIICOT ELEV EVOLUTIONRAT EZHELP FINALNIMAGENT FLYLEGIT FMVT GBR GLOBEIMPOSTER HAVOC KALINKACRYPT LATTICE LAWFULRAT LAZYWINSTEALER MDREL MOPS MOPSSTEALER NIGHTSTRIKE OLYMPIC PENUMBRA PROTOPTERUS RANDAPP REMUS REVSTEALER RUNELURE RUSTYSTEALER SERORAT SPARROWSHELL SYS010 ULTRAMOB VANTACORE VERMOSO WHIRLCOIL XISERAT YATTARAT ZELO ZEROCRYPT ZZSTEALER ATOM detected in ANY.RUN’s Sandbox These signatures expand behavioral detection coverage across a wide range of threats, giving analysts additional indicators to classify suspicious samples and investigate their activity. Learn from real-world cyber threats. Develop hands-on investigation skills with ANY.RUN. Start Investigating New YARA Rules December’s update also includes one new YARA signature , expanding file-level detection coverage: XMRIG YARA rules help identify files and artifacts matching specific patterns. Combined with behavioral and network-based detections, they provide another source of evidence when examining suspicious samples. New Suricata Rules ANY.RUN added 767 new Suricata rules in December, extending network-level detection coverage across phishing infrastructure , emerging attack tools, and command-and-control communications. Here are three notable additions: Delx landing page URL pattern (SID: 85009321) – Detects a specific snakecase-slug request pattern associated with a phishing kit’s landing pages. DomDiffer HTTP activity (SID: 81003715) – Tracks HTTP activity associated with the emerging AitM phishing kit. VShell/Snowlight WebSocket C2 activity (SID: 81003999) – Detects command-and-control communications from a Go-based backdoor encapsulated in the WebSocket protocol. A new phishing kit uncovered in ANY.RUN’s Interactive Sandbox These rules help analysts recognize suspicious network requ",
+      "full_body": "Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports Recent posts Your SOC Closed the Alert. Did It Close the Risk? 5415 0 Major Cyber Attacks in December 2026: AI-Assisted Attacks and Phishing in the US and EU 5793 0 Building an AI-Ready MSSP: 4 Foundations for Scalable Security Operations 5863 0 Home Release Notes Threat Coverage Digest: 800+ New Detection Rules and New In-Depth Malware Reports December expanded ANY.RUN ‘s threat detection coverage with 767 new Suricata rules, 47 behavioral signatures, and one YARA signature . The updates cover emerging phishing kits, C2 activity, malware families, and RMM tools. The new signatures help SOC and MSSP teams identify suspicious activity, validate alerts, and investigate threats using evidence gathered during real-world malware analysis. ANY.RUN also published four new Threat Intelligence Reports examining a Windows backdoor, a phishing-as-a-service platform, a Java stealer, and a ClickFix campaign, offering actionable insights into their techniques and infrastructure. Let’s take a closer look at the latest detection updates and threat research published in December. New Behavioral Signatures In December, ANY.RUN introduced 47 new behavioral signatures covering malware families and RMM tools. These signatures help analysts recognize suspicious activity based on behavior observed during Interactive Sandbox analysis. The update includes two RMM tools and a broad range of malware families, expanding visibility into different types of malicious activity. RMM Detection Coverage The new signatures extend coverage to the following remote monitoring and management tools: RGSUPERVISION PCVISIT RG Supervision sample analyzed in ANY.RUN’s Sandbox RMM software can be used for legitimate remote administration, but it can also become part of malicious operations. Behavioral detection gives analysts additional context to distinguish expected administrative activity from suspicious use of these tools. Malware Family Detection Coverage The December update also introduces behavioral signatures for the following malware families: ATOM ATOMSTEALER BADNEWS BERSERK CLOADER COBA COBRA CORTIZOL DEADWAVE DIICOT ELEV EVOLUTIONRAT EZHELP FINALNIMAGENT FLYLEGIT FMVT GBR GLOBEIMPOSTER HAVOC KALINKACRYPT LATTICE LAWFULRAT LAZYWINSTEALER MDREL MOPS MOPSSTEALER NIGHTSTRIKE OLYMPIC PENUMBRA PROTOPTERUS RANDAPP REMUS REVSTEALER RUNELURE RUSTYSTEALER SERORAT SPARROWSHELL SYS010 ULTRAMOB VANTACORE VERMOSO WHIRLCOIL XISERAT YATTARAT ZELO ZEROCRYPT ZZSTEALER ATOM detected in ANY.RUN’s Sandbox These signatures expand behavioral detection coverage across a wide range of threats, giving analysts additional indicators to classify suspicious samples and investigate their activity. Learn from real-world cyber threats. Develop hands-on investigation skills with ANY.RUN. Start Investigating New YARA Rules December’s update also includes one new YARA signature , expanding file-level detection coverage: XMRIG YARA rules help identify files and artifacts matching specific patterns. Combined with behavioral and network-based detections, they provide another source of evidence when examining suspicious samples. New Suricata Rules ANY.RUN added 767 new Suricata rules in December, extending network-level detection coverage across phishing infrastructure , emerging attack tools, and command-and-control communications. Here are three notable additions: Delx landing page URL pattern (SID: 85009321) – Detects a specific snakecase-slug request pattern associated with a phishing kit’s landing pages. DomDiffer HTTP activity (SID: 81003715) – Tracks HTTP activity associated with the emerging AitM phishing kit. VShell/Snowlight WebSocket C2 activity (SID: 81003999) – Detects command-and-control communications from a Go-based backdoor encapsulated in the WebSocket protocol. A new phishing kit uncovered in ANY.RUN’s Interactive Sandbox These rules help analysts recognize suspicious network requ",
       "fetch_status": "ok"
     },
     {
@@ -7831,9 +8138,7 @@
           "products": []
         }
       },
-      "score": 10,
-      "full_body": "Secure Behavior Management: What to Measure Beyond Training Completions December 29, 2026 Secure behavior management (SBM) shifts the focus from training activity to demonstrated security readiness and measurable behavior change. Training completion and simulated phishing click rates tell only part of the story. What matters is whether employees apply what they've learned when faced with actual threats. By measuring how employees respond to actual phishing attacks, security leaders can identify gaps between what employees know and how they behave. These insights help inform targeted training, reinforce secure behaviors and strengthen phishing defenses. Gartner® frames the opportunity in its December 2026 Market Overview: “The greatest and most neglected opportunity to reduce enterprise cybersecurity risk for any organization is human behavior” Gartner®, Market Overview for Secure Behavior Management Solutions , Richard Addiscott, Alex Michaels, William Candrick, and Elizabeth Davis, December 7, 2026, p. 1. Our Key Takeaways Training informed by real-world threat intelligence helps employees build competency against the threats they are likely to encounter. Real-world behavioral data provides insight into whether employees apply what they've learned when faced with actual threats. Connecting these insights helps organizations identify gaps in readiness, guide targeted reinforcement and measure improvement over time. What does secure behavior management measure? Secure behavior management focuses on building, assessing and improving the behaviors employees need to reduce cybersecurity risk. Gartner® cites “Modern SBM solutions instead measure the effect of interventions on real-world behaviors, including voluntary reporting of suspicious emails, reduced data and AI misuse, and adoption of desired security practices.” For a cybersecurity training program, this means looking beyond whether an employee clicks a simulated phish. Can they recognize suspicious activity, report it quickly and respond appropriately? More importantly, do those behaviors carry over into the real world? Understanding both demonstrated competency and actual behavior helps organizations evaluate program effectiveness and identify where employees need additional support. This shift from measuring human risk to building secure behaviors puts the emphasis on improving organizational readiness over time. W hy real-world threat data is important to secure behavior management Simulations provide valuable insight into what employees can demonstrate in a training environment. Real-world threat data adds another dimension by showing what happens when actual phishing threats reach their inboxes. As phishing tactics evolve, training must evolve with them. According to the 2026 Cofense Annual State of Email Security Report , 18% of malicious emails identified by Cofense in 2025 relied on conversational social engineering rather than links or attachments. This underscores the importance of building employee competency beyond traditional phishing indicators. Data captured by the security operations center (SOC) through Cofense Phishing Remediation reveals which threats reach employees, how employees respond, and which threats go unreported. These insights help security leaders understand whether training is translating into secure behaviors. Connecting these behavioral insights with training performance helps organizations make more informed decisions about what to teach, where to reinforce learning and how to improve secure behaviors over time. Three questions to ask at your next security program review 1. Are we preparing employees for the right threats? Evaluate whether your training program reflects the threats employees are likely to encounter. Review demonstrated competency across different phishing topics and tactics to identify strengths, weaknesses and gaps in training coverage. An organization may build a robust curriculum around credential phishing and not real",
-      "fetch_status": "ok"
+      "score": 10
     },
     {
       "source": "Huntress",
@@ -11801,15 +12106,15 @@
       "score": 9
     },
     {
-      "source": "The Hacker News",
+      "source": "WIRED - Security",
       "cohort": "cyber_news_breach_reporting",
       "category": "cyber_news_breach_reporting",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "published": "2026-12-26T08:47:44+00:00",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "in_window": true,
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "published": "2026-12-26T10:00:00+00:00",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "author": "Kate O'Flaherty",
+      "in_window": false,
       "taxonomy": {
         "threat_categories": [],
         "actor_attribution": [],
@@ -11819,44 +12124,13 @@
         "cve_ids": [],
         "attack_techniques": [],
         "urgency_signals": [],
-        "content_type": "news_report",
+        "content_type": "low_signal",
         "confidence_tier": "tier_4_news",
         "role_map": {},
         "weak_tags": {
           "products": []
         }
-      },
-      "score": 4
-    },
-    {
-      "source": "The Hacker News",
-      "cohort": "cyber_news_breach_reporting",
-      "category": "cyber_news_breach_reporting",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "published": "2026-12-26T06:46:11+00:00",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "in_window": true,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [
-          "media_communications"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_4_news",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      },
-      "score": 4
+      }
     },
     {
       "source": "Morning Brew",
@@ -11906,37 +12180,6 @@
         "urgency_signals": [],
         "content_type": "low_signal",
         "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "The Hacker News",
-      "cohort": "cyber_news_breach_reporting",
-      "category": "cyber_news_breach_reporting",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "published": "2026-12-25T22:10:54+00:00",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "author": "info@thehackernews.com (The Hacker News)",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [
-          "phishing_social_eng"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [
-          "financial_services"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_4_news",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -12423,33 +12666,6 @@
       "published": "2026-12-24T12:07:46+00:00",
       "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 ",
       "author": "Bruce Schneier",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_3_analysis",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "United Nations News",
-      "cohort": "policy_strategy_geopolitics",
-      "category": "policy_strategy_geopolitics",
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "link": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-      "published": "2026-12-24T12:00:00+00:00",
-      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
-      "author": "",
       "in_window": false,
       "taxonomy": {
         "threat_categories": [],
@@ -14349,8 +14565,8 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
+      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
       "published": "2026-12-23T00:00:00+00:00",
       "summary": "",
       "author": "",
@@ -14364,8 +14580,7 @@
         ],
         "tools_used": [],
         "cve_ids": [
-          "CVE-2026-109618",
-          "CVE-2026-109619"
+          "CVE-2026-111497"
         ],
         "attack_techniques": [],
         "urgency_signals": [],
@@ -14383,8 +14598,8 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "CVE-2026-111497 Portfolio Status: Impact of Brotli Vulnerability (CVE-2026-111497) on Palo Alto Networks Products (Severity: CRITICAL)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-111497",
+      "title": "CVE-2026-109618 Impact of Critical Vulnerabilities in PHP (CVE-2026-109618, CVE-2026-109619) on Palo Alto Networks Products (Severity: CRITICAL)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-109618",
       "published": "2026-12-23T00:00:00+00:00",
       "summary": "",
       "author": "",
@@ -14398,7 +14613,8 @@
         ],
         "tools_used": [],
         "cve_ids": [
-          "CVE-2026-111497"
+          "CVE-2026-109618",
+          "CVE-2026-109619"
         ],
         "attack_techniques": [],
         "urgency_signals": [],
@@ -17432,7 +17648,7 @@
       "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
       "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
       "published": "2026-12-21T17:00:00+00:00",
-      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block <ListValue: [StructValue([('title', 'Get vital board insights with Google Cloud'), ('body', <wagtail.rich_text.RichText object at 0x7faebd10bd10>), ('btn_text', 'Visit the hub'), ('href', 'https://cloud.google.com/solutions/security/board-of-directors?utm_source=cgc-site&utm_medium=et&utm_campaign=FY26-Q2-GLOBAL-GCP39634-email-dl-dgcsm-CISOP-NL-177159&utm_content=-&utm_term=-'), ('image', None)])]> Three cloud security lessons from 2026 By Chris Betz, CISO, Google Cloud Chris Betz, CISO, Google Cloud This has been a demanding year for CISOs, cybersecurity professionals, and the organizations that ",
+      "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog . If you’re reading this on the website and you’d like to receive the email version, you can subscribe here . aside_block <ListValue: [StructValue([('title', 'Get vital board insights with Google Cloud'), ('body', <wagtail.rich_text.RichText object at 0x7f4e62542d90>), ('btn_text', 'Visit the hub'), ('href', 'https://cloud.google.com/solutions/security/board-of-directors?utm_source=cgc-site&utm_medium=et&utm_campaign=FY26-Q2-GLOBAL-GCP39634-email-dl-dgcsm-CISOP-NL-177159&utm_content=-&utm_term=-'), ('image', None)])]> Three cloud security lessons from 2026 By Chris Betz, CISO, Google Cloud Chris Betz, CISO, Google Cloud This has been a demanding year for CISOs, cybersecurity professionals, and the organizations that ",
       "author": "Chris Betz",
       "in_window": false,
       "taxonomy": {
@@ -19581,35 +19797,6 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_4_news",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "Simon Willison",
-      "cohort": "ai_security_agentic_risk",
-      "category": "ai_security_agentic_risk",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "published": "2026-12-18T21:31:00+00:00",
-      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [
-          "government"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -34437,8 +34624,8 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
-      "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
+      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0334",
       "published": "2026-12-09T22:20:00+00:00",
       "summary": "",
       "author": "",
@@ -34449,7 +34636,9 @@
         "affected_industries": [],
         "affected_products": [],
         "tools_used": [],
-        "cve_ids": [],
+        "cve_ids": [
+          "CVE-2026-0334"
+        ],
         "attack_techniques": [],
         "urgency_signals": [],
         "content_type": "vulnerability_disclosure",
@@ -34493,8 +34682,8 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-0334",
+      "title": "PAN-SA-2026-0016 Chromium: Monthly Vulnerability Update (December 2026) (Severity: HIGH)",
+      "link": "https://security.paloaltonetworks.com/PAN-SA-2026-0016",
       "published": "2026-12-09T22:20:00+00:00",
       "summary": "",
       "author": "",
@@ -34505,9 +34694,7 @@
         "affected_industries": [],
         "affected_products": [],
         "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-0334"
-        ],
+        "cve_ids": [],
         "attack_techniques": [],
         "urgency_signals": [],
         "content_type": "vulnerability_disclosure",
@@ -45648,33 +45835,6 @@
       }
     },
     {
-      "source": "Zscaler Blog",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "Fear No Block: The Zero-Downtime Guide to Enforcing Microsegmentation",
-      "link": "https://www.zscaler.com/blogs/product-insights/fear-no-block-zero-downtime-guide-enforcing-microsegmentation",
-      "published": "2026-12-01T00:00:00+00:00",
-      "summary": "From Simulation to Lockdown: Enforcing Microsegmentation Without the OutagesHow to eliminate policy anxiety and transition Zscaler Microsegmentation (ZMS) rules from observation to strict enforcement without disrupting production. The Dilemma: Why SecOps Fears the \"Block\" ButtonEvery security engineer who has touched network access controls knows the distinct anxiety of pushing a blocking policy to production. In traditional firewalls or legacy segmentation tools, an unintended drop doesn't just block unauthorized traffic—it can sever an unmapped database connection, halt batch billing processing, or bring down customer-facing web services.This fear often paralyzes microsegmentation initiatives. Projects frequently stall during the discovery phase, leaving security teams with detailed visibility maps but zero actual enforcement.Zscaler Microsegmentation (ZMS) solves this operational bottleneck through a deterministic policy graduation lifecycle:ALLOW → SIM_BLOCK → BLOCKBy leveraging Si",
-      "author": "Malitha Thirumalai (Principal Product Manager)",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -45700,6 +45860,33 @@
           "preauth_unauth"
         ],
         "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Zscaler Blog",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Fear No Block: The Zero-Downtime Guide to Enforcing Microsegmentation",
+      "link": "https://www.zscaler.com/blogs/product-insights/fear-no-block-zero-downtime-guide-enforcing-microsegmentation",
+      "published": "2026-12-01T00:00:00+00:00",
+      "summary": "From Simulation to Lockdown: Enforcing Microsegmentation Without the OutagesHow to eliminate policy anxiety and transition Zscaler Microsegmentation (ZMS) rules from observation to strict enforcement without disrupting production. The Dilemma: Why SecOps Fears the \"Block\" ButtonEvery security engineer who has touched network access controls knows the distinct anxiety of pushing a blocking policy to production. In traditional firewalls or legacy segmentation tools, an unintended drop doesn't just block unauthorized traffic—it can sever an unmapped database connection, halt batch billing processing, or bring down customer-facing web services.This fear often paralyzes microsegmentation initiatives. Projects frequently stall during the discovery phase, leaving security teams with detailed visibility maps but zero actual enforcement.Zscaler Microsegmentation (ZMS) solves this operational bottleneck through a deterministic policy graduation lifecycle:ALLOW → SIM_BLOCK → BLOCKBy leveraging Si",
+      "author": "Malitha Thirumalai (Principal Product Manager)",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "low_signal",
         "confidence_tier": "tier_5_chatter",
         "role_map": {},
         "weak_tags": {
@@ -55792,39 +55979,6 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-0329",
-      "published": "2026-11-11T17:00:00+00:00",
-      "summary": "",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [
-          "Palo Alto Networks"
-        ],
-        "tools_used": [],
-        "cve_ids": [
-          "CVE-2026-0329"
-        ],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "vulnerability_disclosure",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {
-          "Palo Alto Networks": "target"
-        },
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "Palo Alto Networks Security Advisories",
-      "cohort": "vendor_security_advisories",
-      "category": "vendor_security_advisories",
       "title": "CVE-2026-0330 PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama (Severity: MEDIUM)",
       "link": "https://security.paloaltonetworks.com/CVE-2026-0330",
       "published": "2026-11-11T17:00:00+00:00",
@@ -55891,8 +56045,8 @@
       "source": "Palo Alto Networks Security Advisories",
       "cohort": "vendor_security_advisories",
       "category": "vendor_security_advisories",
-      "title": "CVE-2026-0324 GlobalProtect App: Incorrect Privilege Management Vulnerability in OPSWAT MetaDefender Endpoint Security SDK on Windows (Severity: MEDIUM)",
-      "link": "https://security.paloaltonetworks.com/CVE-2026-0324",
+      "title": "CVE-2026-0328 PAN-OS: User Impersonation through GlobalProtect Portal (Severity: LOW)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0328",
       "published": "2026-11-11T17:00:00+00:00",
       "summary": "",
       "author": "",
@@ -55906,7 +56060,40 @@
         ],
         "tools_used": [],
         "cve_ids": [
-          "CVE-2026-0324"
+          "CVE-2026-0328"
+        ],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "vulnerability_disclosure",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {
+          "Palo Alto Networks": "target"
+        },
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Palo Alto Networks Security Advisories",
+      "cohort": "vendor_security_advisories",
+      "category": "vendor_security_advisories",
+      "title": "CVE-2026-0329 PAN-OS: Buffer Overflow Vulnerability (Severity: MEDIUM)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0329",
+      "published": "2026-11-11T17:00:00+00:00",
+      "summary": "",
+      "author": "",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [
+          "Palo Alto Networks"
+        ],
+        "tools_used": [],
+        "cve_ids": [
+          "CVE-2026-0329"
         ],
         "attack_techniques": [],
         "urgency_signals": [],
@@ -70468,33 +70655,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "Behind the tags: How Elastic SIEM grades 1,781 detection rules on noise, speed, and threat coverage",
-      "link": "https://www.elastic.co/security-labs/blog/elastic-siem-detection-rule-tags",
-      "published": "2026-10-05T00:00:00+00:00",
-      "summary": "This article explains how Elastic SIEM uses a monthly automated telemetry pipeline to score prebuilt detection rules across noise, performance, threat, and profile dimensions, helping security teams decide which rules to enable first.",
-      "author": "Kseniia Ignatovych,Samir Bousseaden,Terrance DeJesus",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -70517,6 +70677,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "Behind the tags: How Elastic SIEM grades 1,781 detection rules on noise, speed, and threat coverage",
+      "link": "https://www.elastic.co/security-labs/blog/elastic-siem-detection-rule-tags",
+      "published": "2026-10-05T00:00:00+00:00",
+      "summary": "This article explains how Elastic SIEM uses a monthly automated telemetry pipeline to score prebuilt detection rules across noise, performance, threat, and profile dimensions, helping security teams decide which rules to enable first.",
+      "author": "Kseniia Ignatovych,Samir Bousseaden,Terrance DeJesus",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -72238,33 +72425,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "No MDM for Linux? A 68-line Elastic workflow keeps every endpoint's config current",
-      "link": "https://www.elastic.co/security-labs/blog/linux-endpoint-management-elastic-workflows",
-      "published": "2026-09-29T00:00:00+00:00",
-      "summary": "Elastic InfoSec runs Linux endpoint management through Elastic Defend with a scheduled workflow that gets Cursor and Codex config onto new laptops without piling up duplicate actions on offline hosts, and it works for other config too.",
-      "author": "Wieger van der Meulen,Spencer Niemi",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -72319,6 +72479,33 @@
         "role_map": {
           "npm": "target"
         },
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "No MDM for Linux? A 68-line Elastic workflow keeps every endpoint's config current",
+      "link": "https://www.elastic.co/security-labs/blog/linux-endpoint-management-elastic-workflows",
+      "published": "2026-09-29T00:00:00+00:00",
+      "summary": "Elastic InfoSec runs Linux endpoint management through Elastic Defend with a scheduled workflow that gets Cursor and Codex config onto new laptops without piling up duplicate actions on offline hosts, and it works for other config too.",
+      "author": "Wieger van der Meulen,Spencer Niemi",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "low_signal",
+        "confidence_tier": "tier_2_operator",
+        "role_map": {},
         "weak_tags": {
           "products": []
         }
@@ -81539,33 +81726,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "13 million tool calls: auditing every AI coding agent action with Elastic Agent",
-      "link": "https://www.elastic.co/security-labs/blog/ai-coding-agent-audit-cursor-hooks",
-      "published": "2026-08-11T00:00:00+00:00",
-      "summary": "Cursor hooks and Elastic Agent capture every tool call, shell command, file read and MCP request as structured events you can hunt with ES|QL.",
-      "author": "Wieger van der Meulen",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -81595,6 +81755,33 @@
           "Kubernetes": "target",
           "PyPI": "target"
         },
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "13 million tool calls: auditing every AI coding agent action with Elastic Agent",
+      "link": "https://www.elastic.co/security-labs/blog/ai-coding-agent-audit-cursor-hooks",
+      "published": "2026-08-11T00:00:00+00:00",
+      "summary": "Cursor hooks and Elastic Agent capture every tool call, shell command, file read and MCP request as structured events you can hunt with ES|QL.",
+      "author": "Wieger van der Meulen",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "low_signal",
+        "confidence_tier": "tier_2_operator",
+        "role_map": {},
         "weak_tags": {
           "products": []
         }
@@ -83019,33 +83206,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "SOC case management and detection rule history in Elastic Security",
-      "link": "https://www.elastic.co/security-labs/blog/soc-case-management-detection-rule-history",
-      "published": "2026-08-03T00:00:00+00:00",
-      "summary": "Elastic Security now tracks every detection rule change with one-click rollback and makes case data queryable out of the box, so SOC teams get audit trails and reporting without configuring anything.",
-      "author": "Kseniia Ignatovych,Melissa Burpo",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -83071,6 +83231,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "SOC case management and detection rule history in Elastic Security",
+      "link": "https://www.elastic.co/security-labs/blog/soc-case-management-detection-rule-history",
+      "published": "2026-08-03T00:00:00+00:00",
+      "summary": "Elastic Security now tracks every detection rule change with one-click rollback and makes case data queryable out of the box, so SOC teams get audit trails and reporting without configuring anything.",
+      "author": "Kseniia Ignatovych,Melissa Burpo",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -84737,6 +84924,39 @@
       }
     },
     {
+      "source": "CloudSEK",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "France Cyber Threat Outlook: Dark Web, Ransomware, and Hacktivism Trends",
+      "link": "https://www.cloudsek.com/blog/france-dark-web-ransomware-hacktivism-report",
+      "published": "2026-07-23T00:00:00+00:00",
+      "summary": "France’s underground cyber threat activity has surged more than fourfold in two years, driven largely by stolen credentials, infostealer logs, ransomware, and pro-Russian hacktivism. CloudSEK’s latest report reveals how government bodies, financial institutions, and smaller organisations are becoming increasingly exposed to a fast-growing cybercrime economy. Authors : Abhishek Mathew",
+      "author": "",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [
+          "ransomware_extortion",
+          "credential_theft"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [
+          "financial_services",
+          "government"
+        ],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
       "source": "Elastic Security Labs",
       "cohort": "detection_response_operations",
       "category": "detection_response_operations",
@@ -84791,39 +85011,6 @@
         "role_map": {
           "WordPress": "target"
         },
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "CloudSEK",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "France Cyber Threat Outlook: Dark Web, Ransomware, and Hacktivism Trends",
-      "link": "https://www.cloudsek.com/blog/france-dark-web-ransomware-hacktivism-report",
-      "published": "2026-07-23T00:00:00+00:00",
-      "summary": "France’s underground cyber threat activity has surged more than fourfold in two years, driven largely by stolen credentials, infostealer logs, ransomware, and pro-Russian hacktivism. CloudSEK’s latest report reveals how government bodies, financial institutions, and smaller organisations are becoming increasingly exposed to a fast-growing cybercrime economy. Authors : Abhishek Mathew",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [
-          "ransomware_extortion",
-          "credential_theft"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [
-          "financial_services",
-          "government"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {},
         "weak_tags": {
           "products": []
         }
@@ -88287,33 +88474,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "From vulnerability report to CVE draft in minutes: how Elastic automated security advisories with AI",
-      "link": "https://www.elastic.co/security-labs/blog/security-advisory-automation-rag-elastic-agent-builder",
-      "published": "2026-06-23T00:00:00+00:00",
-      "summary": "How Elastic's security team built an AI agent with RAG against MITRE's CWE and CAPEC catalogues to draft CVE advisories from raw vulnerability reports, including the full prompt and crawler configs.",
-      "author": "Paul McCann",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "vulnerability_disclosure",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -88334,6 +88494,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "From vulnerability report to CVE draft in minutes: how Elastic automated security advisories with AI",
+      "link": "https://www.elastic.co/security-labs/blog/security-advisory-automation-rag-elastic-agent-builder",
+      "published": "2026-06-23T00:00:00+00:00",
+      "summary": "How Elastic's security team built an AI agent with RAG against MITRE's CWE and CAPEC catalogues to draft CVE advisories from raw vulnerability reports, including the full prompt and crawler configs.",
+      "author": "Paul McCann",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "vulnerability_disclosure",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -88422,6 +88609,33 @@
       }
     },
     {
+      "source": "CloudSEK",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "Inside the FortiBleed Open Directory: A Technical Analysis of What the Attacker Left Behind",
+      "link": "https://www.cloudsek.com/blog/inside-the-fortibleed-open-directory-a-technical-analysis-of-what-the-attacker-left-behind",
+      "published": "2026-06-19T00:00:00+00:00",
+      "summary": "An exposed attacker server has revealed FortiBleed’s complete operation—from credential harvesting and GPU-powered cracking to network intrusion and access sales. CloudSEK’s analysis separates verified compromises from inflated claims, uncovering what the attackers actually achieved. Authors :",
+      "author": "",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
       "source": "Elastic Security Labs",
       "cohort": "detection_response_operations",
       "category": "detection_response_operations",
@@ -88475,33 +88689,6 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "CloudSEK",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "Inside the FortiBleed Open Directory: A Technical Analysis of What the Attacker Left Behind",
-      "link": "https://www.cloudsek.com/blog/inside-the-fortibleed-open-directory-a-technical-analysis-of-what-the-attacker-left-behind",
-      "published": "2026-06-19T00:00:00+00:00",
-      "summary": "An exposed attacker server has revealed FortiBleed’s complete operation—from credential harvesting and GPU-powered cracking to network intrusion and access sales. CloudSEK’s analysis separates verified compromises from inflated claims, uncovering what the attackers actually achieved. Authors :",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -90491,33 +90678,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "From API key to live threat detections in minutes: how Elastic Security ingests Google Threat Intelligence",
-      "link": "https://www.elastic.co/security-labs/blog/elastic-security-google-threat-intelligence",
-      "published": "2026-06-02T00:00:00+00:00",
-      "summary": "Find out how Elastic Security ingests Google Threat Intelligence for continuous detection and uses AI-driven workflows to enrich alerts in real time, from API key to live detections in minutes.",
-      "author": "Jamie Hynds,Mia LaVada",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -90547,6 +90707,33 @@
         "role_map": {
           "AWS": "target"
         },
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "From API key to live threat detections in minutes: how Elastic Security ingests Google Threat Intelligence",
+      "link": "https://www.elastic.co/security-labs/blog/elastic-security-google-threat-intelligence",
+      "published": "2026-06-02T00:00:00+00:00",
+      "summary": "Find out how Elastic Security ingests Google Threat Intelligence for continuous detection and uses AI-driven workflows to enrich alerts in real time, from API key to live detections in minutes.",
+      "author": "Jamie Hynds,Mia LaVada",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_2_operator",
+        "role_map": {},
         "weak_tags": {
           "products": []
         }
@@ -94867,33 +95054,6 @@
       }
     },
     {
-      "source": "Cloudflare Radar",
-      "cohort": "cloud_identity_infrastructure",
-      "category": "cloud_identity_infrastructure",
-      "title": "Redirects for AI Training enforces canonical content",
-      "link": "https://blog.cloudflare.com/ai-redirects/",
-      "published": "2026-04-17T13:00:00+00:00",
-      "summary": "Soft directives don’t stop crawlers from ingesting deprecated content. Redirects for AI Training allows anybody on Cloudflare to redirect verified crawlers to canonical pages with one toggle and no origin changes.",
-      "author": "André Cruz",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "German BfV (Verfassungsschutz)",
       "cohort": "government_authoritative",
       "category": "government_authoritative",
@@ -94916,6 +95076,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_1_government",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Cloudflare Radar",
+      "cohort": "cloud_identity_infrastructure",
+      "category": "cloud_identity_infrastructure",
+      "title": "Redirects for AI Training enforces canonical content",
+      "link": "https://blog.cloudflare.com/ai-redirects/",
+      "published": "2026-04-17T13:00:00+00:00",
+      "summary": "Soft directives don’t stop crawlers from ingesting deprecated content. Redirects for AI Training allows anybody on Cloudflare to redirect verified crawlers to canonical pages with one toggle and no origin changes.",
+      "author": "André Cruz",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "low_signal",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -95435,33 +95622,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "Elastic on Defence Cyber Marvel 2026: A Technical overview from the Exercise Floor",
-      "link": "https://www.elastic.co/security-labs/blog/elastic-defence-cyber-marvel",
-      "published": "2026-04-09T00:00:00+00:00",
-      "summary": "An overview of the Elastic Security and AI infrastructure deployed to support the UK Ministry of Defence's flagship cyber exercise, Defence Cyber Marvel 2026.",
-      "author": "James Garside",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "low_signal",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -95486,6 +95646,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "Elastic on Defence Cyber Marvel 2026: A Technical overview from the Exercise Floor",
+      "link": "https://www.elastic.co/security-labs/blog/elastic-defence-cyber-marvel",
+      "published": "2026-04-09T00:00:00+00:00",
+      "summary": "An overview of the Elastic Security and AI infrastructure deployed to support the UK Ministry of Defence's flagship cyber exercise, Defence Cyber Marvel 2026.",
+      "author": "James Garside",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "low_signal",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -96143,6 +96330,35 @@
       }
     },
     {
+      "source": "CloudSEK",
+      "cohort": "vendor_research_secondary",
+      "category": "vendor_research_secondary",
+      "title": "The Scanner Was the Weapon: 36 Months of Precision Supply Chain Attacks Against DevSecOps Infrastructure",
+      "link": "https://www.cloudsek.com/blog/the-scanner-was-the-weapon-36-months-of-precision-supply-chain-attacks-against-devsecops-infrastructure",
+      "published": "2026-04-01T00:00:00+00:00",
+      "summary": "CloudSEK’s report uncovers a worrying pattern: over 36 months, attackers systematically targeted DevSecOps tools themselves—compromising trusted scanners, CI/CD pipelines, and open-source dependencies to steal credentials at scale. From 23,000 affected repositories to blockchain-based C2 infrastructure, these precision attacks show one thing clearly—security tools are now the most valuable attack surface. Authors : Irshad Ahamed",
+      "author": "",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [
+          "supply_chain"
+        ],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
       "source": "Elastic Security Labs",
       "cohort": "detection_response_operations",
       "category": "detection_response_operations",
@@ -96199,35 +96415,6 @@
         "role_map": {
           "npm": "target"
         },
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "CloudSEK",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "The Scanner Was the Weapon: 36 Months of Precision Supply Chain Attacks Against DevSecOps Infrastructure",
-      "link": "https://www.cloudsek.com/blog/the-scanner-was-the-weapon-36-months-of-precision-supply-chain-attacks-against-devsecops-infrastructure",
-      "published": "2026-04-01T00:00:00+00:00",
-      "summary": "CloudSEK’s report uncovers a worrying pattern: over 36 months, attackers systematically targeted DevSecOps tools themselves—compromising trusted scanners, CI/CD pipelines, and open-source dependencies to steal credentials at scale. From 23,000 affected repositories to blockchain-based C2 infrastructure, these precision attacks show one thing clearly—security tools are now the most valuable attack surface. Authors : Irshad Ahamed",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [
-          "supply_chain"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
-        "role_map": {},
         "weak_tags": {
           "products": []
         }
@@ -96594,33 +96781,6 @@
       }
     },
     {
-      "source": "Elastic Security Labs",
-      "cohort": "detection_response_operations",
-      "category": "detection_response_operations",
-      "title": "Illuminating VoidLink: Technical analysis of the VoidLink rootkit framework",
-      "link": "https://www.elastic.co/security-labs/threat-command/illuminating-voidlink",
-      "published": "2026-03-26T00:00:00+00:00",
-      "summary": "Elastic Security Labs analyzes VoidLink, a sophisticated Linux malware framework that combines traditional Loadable Kernel Modules with eBPF to maintain persistence.",
-      "author": "Ruben Groenewoud,Remco Sprooten",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [],
-        "actor_attribution": [],
-        "affected_industries": [],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
       "source": "CloudSEK",
       "cohort": "vendor_research_secondary",
       "category": "vendor_research_secondary",
@@ -96643,6 +96803,33 @@
         "urgency_signals": [],
         "content_type": "news_report",
         "confidence_tier": "tier_5_chatter",
+        "role_map": {},
+        "weak_tags": {
+          "products": []
+        }
+      }
+    },
+    {
+      "source": "Elastic Security Labs",
+      "cohort": "detection_response_operations",
+      "category": "detection_response_operations",
+      "title": "Illuminating VoidLink: Technical analysis of the VoidLink rootkit framework",
+      "link": "https://www.elastic.co/security-labs/threat-command/illuminating-voidlink",
+      "published": "2026-03-26T00:00:00+00:00",
+      "summary": "Elastic Security Labs analyzes VoidLink, a sophisticated Linux malware framework that combines traditional Loadable Kernel Modules with eBPF to maintain persistence.",
+      "author": "Ruben Groenewoud,Remco Sprooten",
+      "in_window": false,
+      "taxonomy": {
+        "threat_categories": [],
+        "actor_attribution": [],
+        "affected_industries": [],
+        "affected_products": [],
+        "tools_used": [],
+        "cve_ids": [],
+        "attack_techniques": [],
+        "urgency_signals": [],
+        "content_type": "news_report",
+        "confidence_tier": "tier_2_operator",
         "role_map": {},
         "weak_tags": {
           "products": []
@@ -106110,37 +106297,6 @@
         "urgency_signals": [],
         "content_type": "vulnerability_disclosure",
         "confidence_tier": "tier_2_operator",
-        "role_map": {},
-        "weak_tags": {
-          "products": []
-        }
-      }
-    },
-    {
-      "source": "CloudSEK",
-      "cohort": "vendor_research_secondary",
-      "category": "vendor_research_secondary",
-      "title": "Fileless AsyncRAT Distributed Via Clickfix Technique Targeting German Speaking Users",
-      "link": "https://www.cloudsek.com/blog/fileless-asyncrat-distributed-via-clickfix-technique-targeting-german-speaking-users",
-      "published": "2025-06-16T00:00:00+00:00",
-      "summary": "A fileless AsyncRAT campaign is targeting German-speaking users via a fake “I’m not a robot” prompt that executes malicious PowerShell code. Delivered through Clickfix-themed sites, it abuses system utilities to load obfuscated C# code in memory, enabling full remote access and credential theft. It persists via registry keys and communicates with a C2 server on port 4444. Organizations should block suspicious PowerShell activity and scan memory for threats. Authors : Koushik Pal",
-      "author": "",
-      "in_window": false,
-      "taxonomy": {
-        "threat_categories": [
-          "credential_theft"
-        ],
-        "actor_attribution": [],
-        "affected_industries": [
-          "critical_infrastructure"
-        ],
-        "affected_products": [],
-        "tools_used": [],
-        "cve_ids": [],
-        "attack_techniques": [],
-        "urgency_signals": [],
-        "content_type": "news_report",
-        "confidence_tier": "tier_5_chatter",
         "role_map": {},
         "weak_tags": {
           "products": []
